@@ -14,7 +14,7 @@
 - `chara_info/manual_zukan_no_from_release_date.py`（手動用）: 初登場日（前後の確定番号の日付の間）×レア度帯×OCR属性タイプ×名前順結果×消去法×同候補グループは日付順割当で未確定番号を推定。名前順なしでも名前順決定69件と全一致。2026-12-26 に448件を反映し zukan_no_master は1276件すべて確定（No.1〜1276、重複・欠番なし）
 - `chara_info/dev_08_chara_table.py`: 各マスタを結合した大テーブル `chara_master/master_chara_table.csv`（図鑑番号順。図鑑番号・確定状況・cd・名前・二つ名・レア度・属性・タイプ・name_master・yomi・sex・初登場日・キャラURL・初登場記事URL/タイトル）。dev_07 の後に実行
 - 2026-12-29 方針: GitHub Actions 運用。全件取得は行わない（dev_04 は diff のみ、dev_07 は master_first_release の最新 news_no−30 から最新まで取得し未登録キャラだけ照合、news_cache 不使用）。マスタは `master_〇〇.csv` 形式に改名（master_zukan_no / master_name / master_zokusei_type / master_chara / master_first_release / master_chara_table）。`dev_01_refetch_updated.py`: アップデート対象キャラの raw を `raw_chara_html/old/`・`raw_chara_json/old/` に `_YYYYMMDD` 付きで退避してから取り直す（アップデートのお知らせの書き方が統一されていないため自動検出はしない。ローカルでキャラページ URL かキャラコードを指定して手動実行）
-- GitHub Actions: `.github/workflows/update_chara.yml`（毎日18:00 JST＋手動、dev_01〜08 の diff → `chara_info/ci_check.py` で要確認をジョブサマリへ → 変更を直接コミット）。`requirements-ci.txt`、`.gitignore`（スクショ・crops は除外、icon_imgs・news_cache はコミット）、`.gitattributes`（CSV は改行変換なし）。dev_01 diff は既存キャラに到達しないと異常終了。2026-12-29 ローカル通し実行で新キャラ リリ(聖夜) を仮 No.1277・初登場 2026-12-29 で取得。git 未初期化・GitHub リポジトリ未作成
+- GitHub Actions: `.github/workflows/update_chara.yml`（毎日18:00 JST＋手動、dev_01〜08 の diff → `chara_info/ci_check.py` で要確認をジョブサマリへ → 変更を直接コミット）。`requirements-ci.txt`、`.gitignore`（スクショ・crops は除外、icon_imgs・news_cache はコミット）、`.gitattributes`（CSV は改行変換なし）。dev_01 diff は既存キャラに到達しないと異常終了。2026-12-29 ローカル通し実行で新キャラ リリ(聖夜) を仮 No.1277・初登場 2026-12-29 で取得。2026-12-30 git 初期化・GitHub（apricot496/ryuon_info, private）へ push 済み（作者は noreply アドレス）。メモ・指示書.md・要件定義書・chara_info/要件定義.md・.claude/・.vscode/ はコミット対象外
 
 **Not started / backlog**
 
