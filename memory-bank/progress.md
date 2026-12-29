@@ -1,0 +1,27 @@
+# Progress
+
+**What works**
+
+- `ougi_details.csv` から奥義記事本文を読んで、`奥義レベル` で始まる効果テーブルの抽出を行えるようにした
+- 生成した抽出結果を HTML 形式で保存できるスクリプトを用意した
+
+- `chara_info/manual_zukan_no_from_screenshot.py`（手動用）: ゲーム内図鑑スクショ（`chara_info/zukan_screenshots/`）から図鑑番号を画像照合で読み取り `master_zukan_no.csv` の空欄に反映。既定はチェック用CSV出力のみ、`--apply` で master 反映。属性一致＋番号帯レア度（ソフト制約。121〜448 は SR/SSR: No.124, 232 が SR）で絞り込み。No.1〜168 全件判定済み（未反映）
+- `chara_info/manual_zukan_no_check_app.py`（streamlit）: スクショ切り出しとサイトアイコンを並べて目視確認、NG（`zukan_no_work/zukan_no_ng.csv`）/低信頼の OK（`zukan_no_ok.csv`）を付け、「反映」ボタンで master に書き込み。未所持（灰色「？」、彩度で判定）は空欄のまま、空欄・抜け番号チェックあり。2026-12-19 時点で No.1〜1272 のうち 845件反映、447件未所持、No.1268 のみ未確定（master に該当キャラ未登録の可能性。LR枠111に対し master LR 110件）。照合は既定でチェック済み（master 入力済み・`zukan_no_unowned.csv`）を除外、`--all` で全件
+
+- `master_zukan_no.csv` に `zukan_no_status`（確定/仮/未判明）。`chara_info/dev_06_zukan_no_provisional.py`: dev_05 が追加した新規キャラに「既知最大番号+1」から仮番号（同時リリースは順番不確定）。スクショ照合で仮番号は上書きされ確定に
+- `chara_info/manual_zukan_no_from_name_order.py`（手動用）: 図鑑を名前順で撮ったスクショ（`スクショテスト/名前順/` 0001.png〜）で未所持番号を推定。前後の所持キャラ名（アイコン照合）＋name_variant_count で名前境目の振り分け×番号帯レア度×OCR属性タイプ×消去法。chara_master の yomi で未所持名の位置も決める。目視指定は `zukan_no_name_order_manual.csv`。結果 `zukan_no_name_order_result.csv`（全件）・`_confirmed.csv`（決定）・`_choices.csv`（2択）、`--apply` で unique/elimination のみ確定反映。1体も所持していない名前（35名41体）は位置が分からず other_name（要確認）
+- `chara_info/dev_07_first_release_master.py`: ニュース記事（news/4〜、1秒間隔、`news_cache/news_pages.jsonl` に保存し続きから取得）から初登場日 → `chara_master/master_first_release.csv`。照合は「[二つ名]名前 NEW!」優先→「[二つ名]名前」→一意の「[二つ名]」→名前のみ（二つ名なしの(黒)など）。全1276件に日付あり。図鑑No.71以下は固定日（INITIAL_RELEASE_DATE）
+- `chara_info/manual_zukan_no_from_release_date.py`（手動用）: 初登場日（前後の確定番号の日付の間）×レア度帯×OCR属性タイプ×名前順結果×消去法×同候補グループは日付順割当で未確定番号を推定。名前順なしでも名前順決定69件と全一致。2026-12-26 に448件を反映し zukan_no_master は1276件すべて確定（No.1〜1276、重複・欠番なし）
+- `chara_info/dev_08_chara_table.py`: 各マスタを結合した大テーブル `chara_master/master_chara_table.csv`（図鑑番号順。図鑑番号・確定状況・cd・名前・二つ名・レア度・属性・タイプ・name_master・yomi・sex・初登場日・キャラURL・初登場記事URL/タイトル）。dev_07 の後に実行
+- 2026-12-29 方針: GitHub Actions 運用。全件取得は行わない（dev_04 は diff のみ、dev_07 は master_first_release の最新 news_no−30 から最新まで取得し未登録キャラだけ照合、news_cache 不使用）。マスタは `master_〇〇.csv` 形式に改名（master_zukan_no / master_name / master_zokusei_type / master_chara / master_first_release / master_chara_table）。`dev_01_refetch_updated.py`: アップデート対象キャラの raw を `raw_chara_html/old/`・`raw_chara_json/old/` に `_YYYYMMDD` 付きで退避してから取り直す（アップデートのお知らせの書き方が統一されていないため自動検出はしない。ローカルでキャラページ URL かキャラコードを指定して手動実行）
+- GitHub Actions: `.github/workflows/update_chara.yml`（毎日18:00 JST＋手動、dev_01〜08 の diff → `chara_info/ci_check.py` で要確認をジョブサマリへ → 変更を直接コミット）。`requirements-ci.txt`、`.gitignore`（スクショ・crops は除外、icon_imgs・news_cache はコミット）、`.gitattributes`（CSV は改行変換なし）。dev_01 diff は既存キャラに到達しないと異常終了。2026-12-29 ローカル通し実行で新キャラ リリ(聖夜) を仮 No.1277・初登場 2026-12-29 で取得。git 未初期化・GitHub リポジトリ未作成
+
+**Not started / backlog**
+
+- 出力HTMLの内容レビュー
+
+**Known issues**
+
+- 一部の記事では同一テーブルが重複して抽出される場合があり、重複除去の見直しが必要な可能性がある
+
+_Keep bullets factual and small; link issues or PRs when useful._

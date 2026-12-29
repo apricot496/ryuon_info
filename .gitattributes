@@ -1,0 +1,6 @@
+# CSV は Python の csv モジュールが CRLF で書くので、改行を変換しない
+*.csv -text
+*.jsonl -text
+*.py text eol=lf
+*.yml text eol=lf
+*.md text eol=lf

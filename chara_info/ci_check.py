@@ -1,0 +1,66 @@
+"""定期実行（GitHub Actions）のあとの「要確認」一覧を Markdown で出力する。
+
+- master_chara に読み・性別が無い name_master（新しい名前）
+- 図鑑番号が「仮」のキャラ（同じ日に複数体なら順番をゲーム内で確認）
+- 初登場日が見つからないキャラ
+- 属性・タイプが空欄・不明のキャラ
+
+実行: python chara_info/ci_check.py >> "$GITHUB_STEP_SUMMARY"
+"""
+from __future__ import annotations
+
+import csv
+from collections import defaultdict
+from pathlib import Path
+
+MASTER_DIR = Path(__file__).resolve().parent / "chara_master"
+
+
+def read(name: str) -> list[dict[str, str]]:
+    with (MASTER_DIR / name).open(encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def main() -> None:
+    zukan = read("master_zukan_no.csv")
+    names = read("master_name.csv")
+    chara = {r["name_master"]: r for r in read("master_chara.csv")}
+    release = {r["character_cd"]: r for r in read("master_first_release.csv")}
+    zokusei = {r["character_cd"]: r for r in read("master_zokusei_type.csv")}
+
+    sections: list[tuple[str, list[str]]] = []
+
+    missing_names = sorted({r["name_master"] for r in names
+                            if not chara.get(r["name_master"], {}).get("yomi") or not chara.get(r["name_master"], {}).get("sex")})
+    sections.append(("master_chara.csv に読み・性別を追加", missing_names))
+
+    provisional = [r for r in zukan if r.get("zukan_no_status") == "仮"]
+    by_date = defaultdict(list)
+    for r in provisional:
+        by_date[release.get(r["character_cd"], {}).get("first_date", "")].append(r)
+    lines = []
+    for r in sorted(provisional, key=lambda r: int(r["zukan_no"] or 0)):
+        d = release.get(r["character_cd"], {}).get("first_date", "")
+        same = "（同日リリースあり: 順番をゲーム内で確認）" if len(by_date[d]) > 1 else ""
+        lines.append(f"No.{r['zukan_no']} [{r['epithet']}] {r['character_name']} {r['rarity']} {d}{same}")
+    sections.append(("図鑑番号が仮（ゲーム内で確認して確定）", lines))
+
+    sections.append(("初登場日が見つからない", [f"[{r['epithet']}] {r['character_name']}" for r in zukan
+                                         if not release.get(r["character_cd"], {}).get("first_date")]))
+    sections.append(("属性・タイプが空欄・不明", [f"{r['character_name']} ({r.get('zokusei', '')}/{r.get('type', '')})"
+                                          for cd, r in zokusei.items()
+                                          if r.get("zokusei", "") in {"", "不明"} or r.get("type", "") in {"", "不明"}]))
+
+    print("## 要確認")
+    total = 0
+    for title, items in sections:
+        total += len(items)
+        print(f"\n### {title}（{len(items)}件）")
+        for item in items:
+            print(f"- {item}")
+    if not total:
+        print("\nなし")
+
+
+if __name__ == "__main__":
+    main()
