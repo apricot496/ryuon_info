@@ -371,10 +371,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身に6.0秒間の挑発と無敵(受ける攻撃を3回まで無効)",
      "normalized": {
-      "label": "自身：挑発（6s）",
+      "label": "〔自身に6.0秒間の挑発と〕自身：無敵 3回",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "自身に6.0秒間の挑発と"
+      ],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -384,9 +386,9 @@
        "exclude_self": false
       },
       "category": "プラス効果",
-      "effect": "挑発",
-      "amount": "",
-      "duration_s": "6",
+      "effect": "無敵",
+      "amount": "3回",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""

@@ -428,11 +428,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身がカウンター発動時に自身に4秒間の不死(18%で致死ダメージをHP1で耐える)",
      "normalized": {
-      "label": "〔自身カウンター発動時に自身に4秒間〕自身：不死 18%",
+      "label": "〔自身カウンター発動時〕自身：不死（4s）18%",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "自身カウンター発動時に自身に4秒間"
+       "自身カウンター発動時"
       ],
       "cond_prob": "",
       "target": {
@@ -445,7 +445,7 @@
       "category": "プラス効果",
       "effect": "不死",
       "amount": "18%",
-      "duration_s": "",
+      "duration_s": "4",
       "prob": "",
       "note": "",
       "rule_note": ""

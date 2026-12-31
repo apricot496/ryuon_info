@@ -237,21 +237,21 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "自身の防御力を7.0秒間15%上昇、さらにドンパチ・タイマン時に敵3体へ70%で拘束",
-     "target": "敵3体",
+     "item_text": "自身の防御力を7.0秒間15%上昇",
+     "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の防御力を7.0秒間15%上昇、さらにドンパチ・タイマン時に敵3体へ70%で拘束",
+     "item_text_filled": "自身の防御力を7.0秒間15%上昇",
      "normalized": {
-      "label": "敵3体：防御力上昇（7s）15%",
+      "label": "自身：防御力上昇（7s）15%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "自身",
        "filter": "",
-       "count": "3体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -260,6 +260,39 @@
       "amount": "15%",
       "duration_s": "7",
       "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "さらにドンパチ・タイマン時に敵3体へ70%で拘束",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "さらにドンパチ・タイマン時に敵3体へ70%で拘束",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：拘束 (70%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ドンパチ・タイマン時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "拘束",
+      "amount": "",
+      "duration_s": "",
+      "prob": "70",
       "note": "",
       "rule_note": ""
      }

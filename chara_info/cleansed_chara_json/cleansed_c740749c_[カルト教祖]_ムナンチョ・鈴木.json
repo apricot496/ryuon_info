@@ -182,8 +182,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "補助タイプの味方の特殊効果の付与確率を20%上昇",
      "normalized": {
-      "label": "補助タイプ：（未対応）補助タイプの味方の特殊効果の付与確率を20%上昇",
-      "unresolved": true,
+      "label": "補助タイプ：特殊効果付与確率上昇 20%",
+      "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
@@ -194,9 +194,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "状態異常",
+      "effect": "特殊効果付与確率上昇",
+      "amount": "20%",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -646,8 +646,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "被ダメージを特殊効果中の敵人数×7%の確率で自身の無効化",
      "normalized": {
-      "label": "自身：（未対応）被ダメージを特殊効果中の敵人数×7%の確率で自身の無効化",
-      "unresolved": true,
+      "label": "自身：被ダメージ無効 (7%×特殊効果中の敵人数)",
+      "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
@@ -658,11 +658,11 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
+      "category": "プラス効果",
+      "effect": "被ダメージ無効",
       "amount": "",
       "duration_s": "",
-      "prob": "",
+      "prob": "7%×特殊効果中の敵人数",
       "note": "",
       "rule_note": ""
      }

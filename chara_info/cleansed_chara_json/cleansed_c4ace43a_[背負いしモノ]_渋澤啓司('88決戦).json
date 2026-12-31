@@ -105,11 +105,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方が再起するたびに自身へ5秒間の不死(20%で致死ダメージをHP1で耐える)",
      "normalized": {
-      "label": "〔味方が再起するたびに自身へ5秒間〕自身：不死 20%",
+      "label": "〔味方が再起するたび〕自身：不死（5s）20%",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "味方が再起するたびに自身へ5秒間"
+       "味方が再起するたび"
       ],
       "cond_prob": "",
       "target": {
@@ -122,7 +122,7 @@
       "category": "プラス効果",
       "effect": "不死",
       "amount": "20%",
-      "duration_s": "",
+      "duration_s": "5",
       "prob": "",
       "note": "",
       "rule_note": ""

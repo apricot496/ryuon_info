@@ -214,10 +214,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身へ12秒間の挑発と反射（被ダメージの45%を攻撃者へ反射）",
      "normalized": {
-      "label": "自身：挑発（12s）",
+      "label": "〔自身へ12秒間の挑発と〕自身：反射 45%",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "自身へ12秒間の挑発と"
+      ],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -227,9 +229,9 @@
        "exclude_self": false
       },
       "category": "プラス効果",
-      "effect": "挑発",
-      "amount": "",
-      "duration_s": "12",
+      "effect": "反射",
+      "amount": "45%",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -260,10 +262,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身へ12秒間の挑発と反射（被ダメージの62%を攻撃者へ反射）",
      "normalized": {
-      "label": "自身：挑発（12s）",
+      "label": "〔自身へ12秒間の挑発と〕自身：反射 62%",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "自身へ12秒間の挑発と"
+      ],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -273,9 +277,9 @@
        "exclude_self": false
       },
       "category": "プラス効果",
-      "effect": "挑発",
-      "amount": "",
-      "duration_s": "12",
+      "effect": "反射",
+      "amount": "62%",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""

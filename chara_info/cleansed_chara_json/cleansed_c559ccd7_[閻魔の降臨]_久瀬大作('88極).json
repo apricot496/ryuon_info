@@ -166,10 +166,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身へ4.0秒間の挑発と再起(致死ダメージ時HP30%復帰)",
      "normalized": {
-      "label": "自身：挑発（4s）",
+      "label": "〔自身へ4.0秒間の挑発と〕自身：再起 HP30%",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "自身へ4.0秒間の挑発と"
+      ],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -179,9 +181,9 @@
        "exclude_self": false
       },
       "category": "プラス効果",
-      "effect": "挑発",
-      "amount": "",
-      "duration_s": "4",
+      "effect": "再起",
+      "amount": "HP30%",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""

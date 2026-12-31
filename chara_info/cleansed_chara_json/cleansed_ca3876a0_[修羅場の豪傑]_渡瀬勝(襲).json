@@ -1187,11 +1187,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成のBS・HACTで敵が特殊効果解除時に敵全体のバトルスキルCTを5秒間30%減速",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔BS・HAで敵が特殊効果解除時〕敵全体：BSのCT減速（5s）30%",
+      "label": "〔ドンパチ迎撃時〕〔BS・HA〕敵全体：特殊効果解除",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
-       "BS・HAで敵が特殊効果解除時"
+       "BS・HA"
       ],
       "cond_prob": "",
       "target": {
@@ -1201,10 +1201,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "CT",
-      "effect": "BSのCT減速",
-      "amount": "30%",
-      "duration_s": "5",
+      "category": "解除",
+      "effect": "特殊効果解除",
+      "amount": "",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""

@@ -660,8 +660,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身の防御力を攻撃タイプの敵人数×7%%上昇",
      "normalized": {
-      "label": "自身：（未対応）自身の防御力を攻撃タイプの敵人数×7%%上昇",
-      "unresolved": true,
+      "label": "自身：防御力上昇 7%×攻撃タイプの敵人数",
+      "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
@@ -672,9 +672,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "7%×攻撃タイプの敵人数",
       "duration_s": "",
       "prob": "",
       "note": "",

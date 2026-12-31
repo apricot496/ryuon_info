@@ -739,11 +739,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの襲撃部隊編成のBS・HACTで味方の特殊効果解除時にバトルスキルCTの高い敵2体のバトルスキルCTを20%後退",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕〔BS・HAで味方の特殊効果解除時〕敵2体(BSのCT高)：BSのCT後退 20%",
+      "label": "〔ドンパチ襲撃時〕〔BS・HAで味方〕敵2体(BSのCT高)：特殊効果解除",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
       "cond": [
-       "BS・HAで味方の特殊効果解除時"
+       "BS・HAで味方"
       ],
       "cond_prob": "",
       "target": {
@@ -753,9 +753,9 @@
        "select": "BSのCT高",
        "exclude_self": false
       },
-      "category": "CT",
-      "effect": "BSのCT後退",
-      "amount": "20%",
+      "category": "解除",
+      "effect": "特殊効果解除",
+      "amount": "",
       "duration_s": "",
       "prob": "",
       "note": "",

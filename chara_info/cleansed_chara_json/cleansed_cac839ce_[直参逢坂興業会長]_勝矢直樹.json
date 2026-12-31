@@ -89,10 +89,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身へ10秒間の挑発と反射（被ダメージの70%を攻撃者へ反射）",
      "normalized": {
-      "label": "自身：挑発（10s）",
+      "label": "〔自身へ10秒間の挑発と〕自身：反射 70%",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "自身へ10秒間の挑発と"
+      ],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -102,9 +104,9 @@
        "exclude_self": false
       },
       "category": "プラス効果",
-      "effect": "挑発",
-      "amount": "",
-      "duration_s": "10",
+      "effect": "反射",
+      "amount": "70%",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""

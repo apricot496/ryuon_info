@@ -551,10 +551,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方生存人数3人以上のとき自身のヒートアクションCT15%加速",
      "normalized": {
-      "label": "自身：（未対応）味方生存人数3人以上のとき自身のHACT15%加速",
-      "unresolved": true,
+      "label": "〔味方生存人数3人以上時〕自身：HAのCT加速 15%",
+      "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "味方生存人数3人以上時"
+      ],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -563,9 +565,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "CT",
+      "effect": "HAのCT加速",
+      "amount": "15%",
       "duration_s": "",
       "prob": "",
       "note": "",

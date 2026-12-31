@@ -83,17 +83,48 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "味方全体へ地方極道と海外組織の特性を持つ味方人数×20%分10秒間通常攻撃時のヒート上昇量を増加、さらにドンパチ・タイマン時に敵へ同人数×50ヒート減少",
+     "item_text": "味方全体へ地方極道と海外組織の特性を持つ味方人数×20%分10秒間通常攻撃時のヒート上昇量を増加",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ地方極道と海外組織の特性を持つ味方人数×20%分10秒間通常攻撃時のヒート上昇量を増加",
+     "normalized": {
+      "label": "全体：（未対応）味方全体へ地方極道と海外組織の特性を持つ味方人数×20%分10秒間通常攻撃時のヒート上昇量を増加",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "さらにドンパチ・タイマン時に敵へ同人数×50ヒート減少",
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体へ地方極道と海外組織の特性を持つ味方人数×20%分10秒間通常攻撃時のヒート上昇量を増加、さらにドンパチ・タイマン時に敵へ同人数×50ヒート減少",
+     "item_text_filled": "さらにドンパチ・タイマン時に敵へ同人数×50ヒート減少",
      "normalized": {
-      "label": "〔味方全体へ地方極道と海外組織の特性を持つ味方人数×20%分10秒間通常攻撃時のヒート上昇量を増加、さらにドンパチ・タイマン時〕敵：（未対応）味方全体へ地方極道と海外組織の特性を持つ味方人数×20%分10秒間通常攻撃時のヒート上昇量を増加、さらにドンパチ・タイマン時に敵へ同人数×50ヒート減少",
+      "label": "〔ドンパチ・タイマン時〕敵：（未対応）さらにドンパチ・タイマン時に敵へ同人数×50ヒート減少",
       "unresolved": true,
       "mode": "",
       "cond": [
-       "味方全体へ地方極道と海外組織の特性を持つ味方人数×20%分10秒間通常攻撃時のヒート上昇量を増加、さらにドンパチ・タイマン時"
+       "ドンパチ・タイマン時"
       ],
       "cond_prob": "",
       "target": {
@@ -177,28 +208,59 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "地方極道と街の住人と海外組織の特性を持つ味方へ麻痺を無効、さらにドンパチ・タイマン時に最大HPを3000上昇",
-     "target": "自身",
-     "target_source": "既定",
+     "item_text": "地方極道と街の住人と海外組織の特性を持つ味方へ麻痺を無効",
+     "target": "地方極道と街の住人と海外組織の特性を持つ味方",
+     "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "地方極道と街の住人と海外組織の特性を持つ味方へ麻痺を無効、さらにドンパチ・タイマン時に最大HPを3000上昇",
+     "item_text_filled": "地方極道と街の住人と海外組織の特性を持つ味方へ麻痺を無効",
      "normalized": {
-      "label": "〔地方極道と街の住人と海外組織の特性を持つ味方へ〕自身：麻痺無効",
+      "label": "地方極道と街の住人と海外組織：麻痺無効",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "地方極道と街の住人と海外組織の特性を持つ味方へ"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "自身",
-       "filter": "",
+       "side": "味方",
+       "filter": "地方極道と街の住人と海外組織",
        "count": "",
        "select": "",
        "exclude_self": false
       },
       "category": "耐性",
       "effect": "麻痺無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "さらにドンパチ・タイマン時に最大HPを3000上昇",
+     "target": "地方極道と街の住人と海外組織の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "さらにドンパチ・タイマン時に地方極道と街の住人と海外組織の特性を持つ味方へ最大HPを3000上昇",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕地方極道と街の住人と海外組織：（未対応）さらにドンパチ・タイマン時に地方極道と街の住人と海外組織の特性を持つ味方へ最大HPを3000上昇",
+      "unresolved": true,
+      "mode": "",
+      "cond": [
+       "ドンパチ・タイマン時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "地方極道と街の住人と海外組織",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
       "amount": "",
       "duration_s": "",
       "prob": "",

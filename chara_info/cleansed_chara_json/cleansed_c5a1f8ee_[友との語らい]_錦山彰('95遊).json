@@ -463,11 +463,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時にBS・HACTで自身の特殊効果解除時に敵全体へ5秒間の泥酔(行動毎20000ダメージ)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔BS・HAで自身の特殊効果解除時〕敵全体：泥酔（5s）20000/行動",
+      "label": "〔ドンパチ・タイマン時〕〔BS・HA〕敵全体：特殊効果解除",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
-       "BS・HAで自身の特殊効果解除時"
+       "BS・HA"
       ],
       "cond_prob": "",
       "target": {
@@ -477,10 +477,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "特殊効果",
-      "effect": "泥酔",
-      "amount": "20000/行動",
-      "duration_s": "5",
+      "category": "解除",
+      "effect": "特殊効果解除",
+      "amount": "",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""

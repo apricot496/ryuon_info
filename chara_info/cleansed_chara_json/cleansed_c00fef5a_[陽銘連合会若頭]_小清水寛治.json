@@ -43,8 +43,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "地方極道の特性を持つ敵のスキルクールタイム20%減速(ドンパチ・タイマン時)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵[地方極道]：（未対応）地方極道の特性を持つ敵のBSCT20%減速",
-      "unresolved": true,
+      "label": "〔ドンパチ・タイマン時〕敵[地方極道]：BSのCT減速 20%",
+      "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
@@ -55,9 +55,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "20%",
       "duration_s": "",
       "prob": "",
       "note": "",

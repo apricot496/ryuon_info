@@ -523,11 +523,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "BS・HACTで味方の特殊効果解除時に全味方に6.0秒間の無敵(受ける攻撃を2回まで無効)",
      "normalized": {
-      "label": "〔BS・HAで味方の特殊効果解除時〕全体：無敵（6s）2回",
+      "label": "〔BS・HAで味方〕全体：特殊効果解除",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "BS・HAで味方の特殊効果解除時"
+       "BS・HAで味方"
       ],
       "cond_prob": "",
       "target": {
@@ -537,10 +537,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "プラス効果",
-      "effect": "無敵",
-      "amount": "2回",
-      "duration_s": "6",
+      "category": "解除",
+      "effect": "特殊効果解除",
+      "amount": "",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""

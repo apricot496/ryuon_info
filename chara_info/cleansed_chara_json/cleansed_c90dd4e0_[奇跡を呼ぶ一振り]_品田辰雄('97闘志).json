@@ -807,23 +807,23 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成のBS・HACTで味方の特殊効果解除時に味方のヒートゲージを500増加",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔BS・HAで味方の特殊効果解除時〕全体：ヒートゲージ上昇 500",
+      "label": "〔ドンパチ迎撃時〕〔BS・HA〕味方：特殊効果解除",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
-       "BS・HAで味方の特殊効果解除時"
+       "BS・HA"
       ],
       "cond_prob": "",
       "target": {
        "side": "味方",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
-      "category": "ゲージ",
-      "effect": "ヒートゲージ上昇",
-      "amount": "500",
+      "category": "解除",
+      "effect": "特殊効果解除",
+      "amount": "",
       "duration_s": "",
       "prob": "",
       "note": "",

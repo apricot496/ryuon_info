@@ -776,11 +776,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成時BS・HACTで味方の特殊効果解除時に攻撃タイプの敵の攻撃力を6.0秒間40%減少",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔BS・HAで味方の特殊効果解除時〕敵[攻撃タイプ]：攻撃力減少（6s）40%",
+      "label": "〔ドンパチ迎撃時〕〔BS・HAで味方〕敵[攻撃タイプ]：特殊効果解除",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
-       "BS・HAで味方の特殊効果解除時"
+       "BS・HAで味方"
       ],
       "cond_prob": "",
       "target": {
@@ -790,10 +790,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "ステータス",
-      "effect": "攻撃力減少",
-      "amount": "40%",
-      "duration_s": "6",
+      "category": "解除",
+      "effect": "特殊効果解除",
+      "amount": "",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""

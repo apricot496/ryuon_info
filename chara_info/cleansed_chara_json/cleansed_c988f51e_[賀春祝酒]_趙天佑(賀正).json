@@ -633,11 +633,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成時にBS・HACTで味方の特殊効果解除時に敵3体へ4秒間の睡眠(BS・HACTのダメージ2回まで有効)",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔BS・HAで味方の特殊効果解除時〕敵3体：睡眠（4s）（BS・HAのダメージ2回まで有効）",
+      "label": "〔ドンパチ迎撃時〕〔BS・HAで味方〕敵3体：特殊効果解除",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
-       "BS・HAで味方の特殊効果解除時"
+       "BS・HAで味方"
       ],
       "cond_prob": "",
       "target": {
@@ -647,10 +647,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "特殊効果",
-      "effect": "睡眠",
-      "amount": "（BS・HAのダメージ2回まで有効）",
-      "duration_s": "4",
+      "category": "解除",
+      "effect": "特殊効果解除",
+      "amount": "",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""

@@ -381,7 +381,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に自身へ10.00秒間の無敵(受ける攻撃を2回まで無効)",
      "normalized": {
-      "label": "〔バトル開始時〕自身：無敵（10.00s）2回",
+      "label": "〔バトル開始時〕自身：無敵（10s）2回",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -398,7 +398,7 @@
       "category": "プラス効果",
       "effect": "無敵",
       "amount": "2回",
-      "duration_s": "10.00",
+      "duration_s": "10",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -429,8 +429,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身へ無敵状態の味方人数×25%状態異常になる確率減少",
      "normalized": {
-      "label": "自身：（未対応）自身へ無敵状態の味方人数×25%状態異常になる確率減少",
-      "unresolved": true,
+      "label": "自身：被状態異常確率減少 25%×無敵状態の味方人数",
+      "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
@@ -441,9 +441,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "25%×無敵状態の味方人数",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -506,8 +506,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身へ無敵状態の味方人数×25%状態異常になる確率減少",
      "normalized": {
-      "label": "自身：（未対応）自身へ無敵状態の味方人数×25%状態異常になる確率減少",
-      "unresolved": true,
+      "label": "自身：被状態異常確率減少 25%×無敵状態の味方人数",
+      "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
@@ -518,9 +518,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "25%×無敵状態の味方人数",
       "duration_s": "",
       "prob": "",
       "note": "",

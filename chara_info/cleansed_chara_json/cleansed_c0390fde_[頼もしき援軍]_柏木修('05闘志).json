@@ -353,8 +353,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身のBSのヒートゲージ上昇量を敵生存人数×12%上昇",
      "normalized": {
-      "label": "自身：（未対応）自身のBSのヒートゲージ上昇量を敵生存人数×12%上昇",
-      "unresolved": true,
+      "label": "自身：ヒートゲージ獲得量上昇（BS） 12%×敵生存人数",
+      "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
@@ -365,9 +365,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "ゲージ量",
+      "effect": "ヒートゲージ獲得量上昇（BS）",
+      "amount": "12%×敵生存人数",
       "duration_s": "",
       "prob": "",
       "note": "",

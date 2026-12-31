@@ -189,13 +189,44 @@
     },
     {
      "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "プラス効果解除",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へプラス効果解除",
+     "normalized": {
+      "label": "敵3体：プラス効果解除",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "プラス効果解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
+    },
+    {
+     "item_no": 3,
      "group_no": "2",
      "depends_on": "",
-     "item_text": "プラス効果解除、さらに陽属性の敵に攻撃力120%の貫通追撃",
-     "target": "プラス効果解除、さらに陽属性の敵",
+     "item_text": "さらに陽属性の敵に攻撃力120%の貫通追撃",
+     "target": "さらに陽属性の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "プラス効果解除、さらに陽属性の敵に攻撃力120%の貫通追撃",
+     "item_text_filled": "さらに陽属性の敵に攻撃力120%の貫通追撃",
      "normalized": {
       "label": "（戦闘外）：貫通追撃 120%",
       "unresolved": false,

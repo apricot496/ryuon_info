@@ -603,11 +603,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成のBS・HACTで味方の特殊効果解除時に自身を除く味方2体のバトルスキルCTを30%進行",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔BS・HAで味方の特殊効果解除時〕味方2体(自身除く)：BSのCT進行 30%",
+      "label": "〔ドンパチ迎撃時〕〔BS・HAで味方〕味方2体(自身除く)：特殊効果解除",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
-       "BS・HAで味方の特殊効果解除時"
+       "BS・HAで味方"
       ],
       "cond_prob": "",
       "target": {
@@ -617,9 +617,9 @@
        "select": "",
        "exclude_self": true
       },
-      "category": "CT",
-      "effect": "BSのCT進行",
-      "amount": "30%",
+      "category": "解除",
+      "effect": "特殊効果解除",
+      "amount": "",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -713,8 +713,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方のBS・HACTの消費ゲージ増加を1強化",
      "normalized": {
-      "label": "全体：（未対応）全味方のBS・HAの消費ゲージ増加を1強化",
-      "unresolved": true,
+      "label": "全体：HAコスト増加量増加（BS・HA） 1",
+      "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
@@ -725,9 +725,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "BS・HA強化",
+      "effect": "HAコスト増加量増加（BS・HA）",
+      "amount": "1",
       "duration_s": "",
       "prob": "",
       "note": "",

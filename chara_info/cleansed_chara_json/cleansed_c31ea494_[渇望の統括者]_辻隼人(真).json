@@ -337,7 +337,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時にBS・HACTで敵の状態異常解除後に敵全体の攻撃力を4秒間15%減少",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕（戦闘外）：攻撃力減少（4s）15%",
+      "label": "〔ドンパチ・タイマン時〕（戦闘外）：状態異常解除",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -349,10 +349,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "ステータス",
-      "effect": "攻撃力減少",
-      "amount": "15%",
-      "duration_s": "4",
+      "category": "解除",
+      "effect": "状態異常解除",
+      "amount": "",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""

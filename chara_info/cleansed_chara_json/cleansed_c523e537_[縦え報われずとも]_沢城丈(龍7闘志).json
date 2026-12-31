@@ -191,17 +191,48 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "攻撃力の高い敵1体へ攻撃力800%で回避不可攻撃、さらに自身の残HP50％以下のとき敵4体へ攻撃力200%で4回の回避不可連打攻撃",
+     "item_text": "攻撃力の高い敵1体へ攻撃力800%で回避不可攻撃",
+     "target": "攻撃力の高い敵1体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い敵1体へ攻撃力800%で回避不可攻撃",
+     "normalized": {
+      "label": "敵1体(攻撃力高)：回避不可攻撃 800%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "1体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "回避不可攻撃",
+      "amount": "800%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "さらに自身の残HP50％以下のとき敵4体へ攻撃力200%で4回の回避不可連打攻撃",
      "target": "敵4体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い敵1体へ攻撃力800%で回避不可攻撃、さらに自身の残HP50％以下のとき敵4体へ攻撃力200%で4回の回避不可連打攻撃",
+     "item_text_filled": "さらに自身の残HP50％以下のとき敵4体へ攻撃力200%で4回の回避不可連打攻撃",
      "normalized": {
-      "label": "〔攻撃力の高い〕敵4体：回避不可攻撃 800%",
+      "label": "〔残HP50%以下時〕敵4体：回避不可攻撃 200%×4回",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "攻撃力の高い"
+       "残HP50%以下時"
       ],
       "cond_prob": "",
       "target": {
@@ -213,7 +244,7 @@
       },
       "category": "攻撃",
       "effect": "回避不可攻撃",
-      "amount": "800%",
+      "amount": "200%×4回",
       "duration_s": "",
       "prob": "",
       "note": "",

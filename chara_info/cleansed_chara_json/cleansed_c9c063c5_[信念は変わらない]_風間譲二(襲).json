@@ -475,10 +475,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時、敵戦闘不能時に自身のヒートアクションCT50%進行",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕自身：（未対応）敵戦闘不能時に自身のHACT50%進行",
-      "unresolved": true,
+      "label": "〔ドンパチ・タイマン時〕〔敵戦闘不能時〕自身：HAのCT進行 50%",
+      "unresolved": false,
       "mode": "ドンパチ・タイマン時",
-      "cond": [],
+      "cond": [
+       "敵戦闘不能時"
+      ],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -487,9 +489,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "CT",
+      "effect": "HAのCT進行",
+      "amount": "50%",
       "duration_s": "",
       "prob": "",
       "note": "",

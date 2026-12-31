@@ -120,8 +120,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃タイプの敵へ3秒間スキルCT10%減速(ドンパチ・タイマン時)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵[攻撃タイプ]：（未対応）攻撃タイプの敵へ3秒間BSCT10%減速",
-      "unresolved": true,
+      "label": "〔ドンパチ・タイマン時〕敵[攻撃タイプ]：BSのCT減速 10%",
+      "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
@@ -132,9 +132,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "10%",
       "duration_s": "",
       "prob": "",
       "note": "",

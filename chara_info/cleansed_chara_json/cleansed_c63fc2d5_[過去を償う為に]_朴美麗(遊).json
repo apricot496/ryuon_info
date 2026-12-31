@@ -83,16 +83,49 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "味方全体のHPを25%回復、さらにドンパチ・タイマン時に異性の敵3体へ7.0秒間の魅了",
-     "target": "異性の敵3体",
+     "item_text": "味方全体のHPを25%回復",
+     "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体のHPを25%回復、さらにドンパチ・タイマン時に異性の敵3体へ7.0秒間の魅了",
+     "item_text_filled": "味方全体のHPを25%回復",
      "normalized": {
-      "label": "（戦闘外）：HP回復 25%",
+      "label": "全体：HP回復 25%",
       "unresolved": false,
       "mode": "",
       "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "さらにドンパチ・タイマン時に異性の敵3体へ7.0秒間の魅了",
+     "target": "異性の敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "さらにドンパチ・タイマン時に異性の敵3体へ7.0秒間の魅了",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕（戦闘外）：魅了（7s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ドンパチ・タイマン時"
+      ],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -101,10 +134,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "回復",
-      "effect": "HP回復",
-      "amount": "25%",
-      "duration_s": "",
+      "category": "状態異常",
+      "effect": "魅了",
+      "amount": "",
+      "duration_s": "7",
       "prob": "",
       "note": "",
       "rule_note": ""

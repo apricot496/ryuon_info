@@ -89,8 +89,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身に12秒間挑発",
      "normalized": {
-      "label": "自身：（未対応）自身に12秒間挑発",
-      "unresolved": true,
+      "label": "自身：挑発（12s）",
+      "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
@@ -101,10 +101,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
+      "category": "プラス効果",
+      "effect": "挑発",
       "amount": "",
-      "duration_s": "",
+      "duration_s": "12",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -120,8 +120,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "HPを1秒毎に自身に10%継続回復",
      "normalized": {
-      "label": "自身：（未対応）HPを1秒毎に自身に10%継続回復",
-      "unresolved": true,
+      "label": "自身：継続回復 10%/1s",
+      "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
@@ -132,9 +132,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "回復",
+      "effect": "継続回復",
+      "amount": "10%/1s",
       "duration_s": "",
       "prob": "",
       "note": "",

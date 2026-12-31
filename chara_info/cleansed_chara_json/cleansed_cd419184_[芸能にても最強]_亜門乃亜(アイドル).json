@@ -443,10 +443,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "男性の敵人数×スキルクールタイム5%加速",
      "normalized": {
-      "label": "自身：（未対応）男性の敵人数×BSCT5%加速",
-      "unresolved": true,
+      "label": "〔男性〕自身：BSのCT加速 5%",
+      "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "男性"
+      ],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -455,9 +457,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "5%",
       "duration_s": "",
       "prob": "",
       "note": "",

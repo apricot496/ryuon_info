@@ -505,8 +505,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "被ダメージを男性の敵人数×3%の確率で自身に無効化",
      "normalized": {
-      "label": "自身：（未対応）被ダメージを男性の敵人数×3%の確率で自身に無効化",
-      "unresolved": true,
+      "label": "自身：被ダメージ無効 (3%×男性の敵人数)",
+      "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
@@ -517,11 +517,11 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
+      "category": "プラス効果",
+      "effect": "被ダメージ無効",
       "amount": "",
       "duration_s": "",
-      "prob": "",
+      "prob": "3%×男性の敵人数",
       "note": "",
       "rule_note": ""
      }

@@ -585,12 +585,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "被ダメージを15%の確率で海外組織の特性を持つ味方に無効化",
      "normalized": {
-      "label": "〔被ダメージを15%の確率〕海外組織：（未対応）被ダメージを15%の確率で海外組織の特性を持つ味方に無効化",
-      "unresolved": true,
+      "label": "海外組織：被ダメージ無効 (15%)",
+      "unresolved": false,
       "mode": "",
-      "cond": [
-       "被ダメージを15%の確率"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "味方",
@@ -599,11 +597,11 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
+      "category": "プラス効果",
+      "effect": "被ダメージ無効",
       "amount": "",
       "duration_s": "",
-      "prob": "",
+      "prob": "15",
       "note": "",
       "rule_note": ""
      }

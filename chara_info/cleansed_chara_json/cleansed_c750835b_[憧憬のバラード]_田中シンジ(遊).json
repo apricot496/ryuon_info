@@ -336,8 +336,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体へ阻害(BS・HACTのステータス上昇効果を無効化)",
      "normalized": {
-      "label": "敵全体：（未対応）敵全体へ阻害(BS・HAのステータス上昇効果を無効化)",
-      "unresolved": true,
+      "label": "敵全体：阻害 （BS・HAのステータス上昇効果を無効化）",
+      "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
@@ -348,9 +348,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "プラス効果",
+      "effect": "阻害",
+      "amount": "（BS・HAのステータス上昇効果を無効化）",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -413,8 +413,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体へ阻害(BS・HACTのステータス上昇効果を無効化)",
      "normalized": {
-      "label": "敵全体：（未対応）敵全体へ阻害(BS・HAのステータス上昇効果を無効化)",
-      "unresolved": true,
+      "label": "敵全体：阻害 （BS・HAのステータス上昇効果を無効化）",
+      "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
@@ -425,9 +425,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "プラス効果",
+      "effect": "阻害",
+      "amount": "（BS・HAのステータス上昇効果を無効化）",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -584,7 +584,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマンの被ダメージ時50％の確率で敵単体へ4.00秒間の封印付与",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔被ダメージ時(50%)〕敵単体：封印（4.00s）",
+      "label": "〔ドンパチ・タイマン時〕〔被ダメージ時(50%)〕敵単体：封印（4s）",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
@@ -601,7 +601,7 @@
       "category": "状態異常",
       "effect": "封印",
       "amount": "",
-      "duration_s": "4.00",
+      "duration_s": "4",
       "prob": "",
       "note": "",
       "rule_note": ""

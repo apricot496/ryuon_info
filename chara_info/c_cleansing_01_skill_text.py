@@ -29,6 +29,7 @@
   - 二択（70%で｢A｣または30%で｢B｣）は 1 項目にし、枝ごとの箇条を or_branches に持つ
 
 正規化: 各項目の "normalized" に c_cleansing_02_normalize.to_json の結果を入れる（奥義・ゲージ上昇の枠は除く）
+  表記ゆれ対応表 normalize_terms.csv（kind=言い換え/条件の言い換え/モード/条件/対象/効果、原文の言い回しの数字は n）も毎回作る
 """
 from __future__ import annotations
 
@@ -41,7 +42,7 @@ from pathlib import Path
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from c_cleansing_02_normalize import SKIP_GROUPS as NORMALIZE_SKIP, to_json as normalize  # noqa: E402
+from c_cleansing_02_normalize import SKIP_GROUPS as NORMALIZE_SKIP, TERM_FIELDS, term_rows, to_json as normalize  # noqa: E402
 
 BASE = Path(__file__).resolve().parent
 RAW_DIR = BASE / "raw_chara_json"
@@ -49,6 +50,7 @@ OUT_DIR = BASE / "cleansed_chara_json"
 OLD_DIR = OUT_DIR / "old"
 DICT_EFFECT = BASE / "rules" / "dict_effect_seed.csv"
 MASTER_CSV = BASE / "chara_master" / "master_chara_table.csv"
+TERMS_CSV = BASE / "normalize_terms.csv"  # 表記ゆれ対応表（原文の言い回し → 正規化後）。毎回作り直す
 # マスタから JSON の "master" に入れる列（character_cd / character_name は JSON の先頭に既にある）
 MASTER_COLS = ["zukan_no", "zukan_no_status", "epithet", "rarity", "zokusei", "type", "name_master", "yomi",
                "sex", "first_date", "chara_info_url", "news_url", "news_title"]
@@ -110,7 +112,9 @@ def split_points(s: str) -> list[int]:
     for i, ch in enumerate(s):
         if dm[i] or i == 0 or i == len(s) - 1:
             continue
-        if ch == "/":
+        if ch == "、" and s[i + 1:].startswith("さらに") and s[:i].endswith(PREDICATES):
+            pts.append(i)  # 「〜回避不可攻撃、さらに自身の残HP50%以下のとき〜」
+        elif ch == "/":
             if not (s[i - 1].isdigit() and s[i + 1].isdigit()):
                 pts.append(i)
         elif ch == "し" and s[:i].endswith(PREDICATES) and not s[i + 1:].startswith(("て", "た", "、")):
@@ -406,6 +410,11 @@ def main() -> None:
                 archive(p, stamp)
             counts["raw削除でold退避"] += 1
     print(" / ".join(f"{k} {v}" for k, v in counts.items()))
+    with TERMS_CSV.open("w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=TERM_FIELDS)
+        w.writeheader()
+        w.writerows(term_rows())
+    print(f"表記ゆれ対応表: {TERMS_CSV.name}")
 
 
 if __name__ == "__main__":

@@ -337,10 +337,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ヒートゲージ4以下のとき自身へヒートアクションCT12%加速",
      "normalized": {
-      "label": "自身：（未対応）ヒートゲージ4以下のとき自身へHACT12%加速",
-      "unresolved": true,
+      "label": "〔ヒートゲージ4以下時〕自身：HAのCT加速 12%",
+      "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "ヒートゲージ4以下時"
+      ],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -349,9 +351,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "CT",
+      "effect": "HAのCT加速",
+      "amount": "12%",
       "duration_s": "",
       "prob": "",
       "note": "",

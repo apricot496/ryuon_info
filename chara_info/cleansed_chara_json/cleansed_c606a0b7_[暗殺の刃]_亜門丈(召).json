@@ -384,11 +384,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "BS・HACTで味方の状態異常解除時に全味方の攻撃力を6秒間30%上昇",
      "normalized": {
-      "label": "〔BS・HAで味方の状態異常解除時〕全体：攻撃力上昇（6s）30%",
+      "label": "〔BS・HAで味方〕全体：状態異常解除",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "BS・HAで味方の状態異常解除時"
+       "BS・HAで味方"
       ],
       "cond_prob": "",
       "target": {
@@ -398,10 +398,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "ステータス",
-      "effect": "攻撃力上昇",
-      "amount": "30%",
-      "duration_s": "6",
+      "category": "解除",
+      "effect": "状態異常解除",
+      "amount": "",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""

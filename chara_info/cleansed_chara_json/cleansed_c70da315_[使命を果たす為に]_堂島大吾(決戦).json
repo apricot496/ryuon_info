@@ -232,10 +232,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身へ10.0秒間の挑発と反射(被ダメージの60%を攻撃者へ反射)",
      "normalized": {
-      "label": "自身：挑発（10s）",
+      "label": "〔自身へ10.0秒間の挑発と〕自身：反射 60%",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "自身へ10.0秒間の挑発と"
+      ],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -245,9 +247,9 @@
        "exclude_self": false
       },
       "category": "プラス効果",
-      "effect": "挑発",
-      "amount": "",
-      "duration_s": "10",
+      "effect": "反射",
+      "amount": "60%",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -463,10 +465,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身の付与する反射の与ダメージを20%強化",
      "normalized": {
-      "label": "自身：（未対応）自身の付与する反射の与ダメージを20%強化",
-      "unresolved": true,
+      "label": "〔自身の付与する〕自身：反射ダメージ増加 20%",
+      "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "自身の付与する"
+      ],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -475,9 +479,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "BS・HA強化",
+      "effect": "反射ダメージ増加",
+      "amount": "20%",
       "duration_s": "",
       "prob": "",
       "note": "",

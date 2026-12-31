@@ -569,12 +569,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "被ダメージを10%の確率で仮装の特性を持つ味方に無効化",
      "normalized": {
-      "label": "〔被ダメージを10%の確率〕仮装：（未対応）被ダメージを10%の確率で仮装の特性を持つ味方に無効化",
-      "unresolved": true,
+      "label": "仮装：被ダメージ無効 (10%)",
+      "unresolved": false,
       "mode": "",
-      "cond": [
-       "被ダメージを10%の確率"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "味方",
@@ -583,11 +581,11 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
+      "category": "プラス効果",
+      "effect": "被ダメージ無効",
       "amount": "",
       "duration_s": "",
-      "prob": "",
+      "prob": "10",
       "note": "",
       "rule_note": ""
      }

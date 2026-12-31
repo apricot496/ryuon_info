@@ -414,10 +414,12 @@
      "battle_scope": "戦闘外",
      "item_text_filled": "襲撃部隊の攻撃時、獲得Ptに総連撃数の14%加算",
      "normalized": {
-      "label": "〔襲撃時〕（戦闘外）：（未対応）攻撃時、獲得Ptに総連撃数の14%加算",
-      "unresolved": true,
+      "label": "〔襲撃時〕〔攻撃時〕（戦闘外）：獲得Pt 総連撃数×14%",
+      "unresolved": false,
       "mode": "襲撃時",
-      "cond": [],
+      "cond": [
+       "攻撃時"
+      ],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -426,9 +428,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "戦闘外",
+      "effect": "獲得Pt",
+      "amount": "総連撃数×14%",
       "duration_s": "",
       "prob": "",
       "note": "",

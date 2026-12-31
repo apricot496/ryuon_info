@@ -569,11 +569,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身被ダメージ時40%の確率で自身に4秒間の不死(20%で致死ダメージをHP1で耐える)",
      "normalized": {
-      "label": "〔自身被ダメージ時自身に4秒間(40%)〕自身：不死 20%",
+      "label": "〔自身被ダメージ時(40%)〕自身：不死（4s）20%",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "自身被ダメージ時自身に4秒間"
+       "自身被ダメージ時"
       ],
       "cond_prob": "40",
       "target": {
@@ -586,7 +586,7 @@
       "category": "プラス効果",
       "effect": "不死",
       "amount": "20%",
-      "duration_s": "",
+      "duration_s": "4",
       "prob": "",
       "note": "",
       "rule_note": ""

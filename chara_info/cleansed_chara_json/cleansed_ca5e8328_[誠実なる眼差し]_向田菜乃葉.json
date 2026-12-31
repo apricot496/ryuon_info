@@ -693,11 +693,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成時BS・HACTで味方の状態異常解除時に敵3体へ5秒間の魅了",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔BS・HAで味方の状態異常解除時〕敵3体：魅了（5s）",
+      "label": "〔ドンパチ迎撃時〕〔BS・HAで味方〕敵3体：状態異常解除",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
-       "BS・HAで味方の状態異常解除時"
+       "BS・HAで味方"
       ],
       "cond_prob": "",
       "target": {
@@ -707,10 +707,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "状態異常",
-      "effect": "魅了",
+      "category": "解除",
+      "effect": "状態異常解除",
       "amount": "",
-      "duration_s": "5",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""

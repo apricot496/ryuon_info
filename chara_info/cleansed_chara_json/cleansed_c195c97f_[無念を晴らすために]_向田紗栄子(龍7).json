@@ -129,17 +129,48 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "残HPの低い味方2体のHPを40%回復、さらにドンパチ・タイマン時に男性の敵2体へ70%で4.0秒間の魅了",
+     "item_text": "残HPの低い味方2体のHPを40%回復",
+     "target": "残HPの低い味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方2体のHPを40%回復",
+     "normalized": {
+      "label": "2体(残HP低)：HP回復 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "2体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "さらにドンパチ・タイマン時に男性の敵2体へ70%で4.0秒間の魅了",
      "target": "男性の敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPの低い味方2体のHPを40%回復、さらにドンパチ・タイマン時に男性の敵2体へ70%で4.0秒間の魅了",
+     "item_text_filled": "さらにドンパチ・タイマン時に男性の敵2体へ70%で4.0秒間の魅了",
      "normalized": {
-      "label": "〔残HPの低い味方2体〕敵[男性]2体：HP回復 40%",
+      "label": "〔ドンパチ・タイマン時〕敵[男性]2体：魅了（4s） (70%)",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "残HPの低い味方2体"
+       "ドンパチ・タイマン時"
       ],
       "cond_prob": "",
       "target": {
@@ -149,11 +180,11 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "回復",
-      "effect": "HP回復",
-      "amount": "40%",
-      "duration_s": "",
-      "prob": "",
+      "category": "状態異常",
+      "effect": "魅了",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "70",
       "note": "",
       "rule_note": ""
      }

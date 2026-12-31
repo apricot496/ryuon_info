@@ -899,11 +899,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの襲撃部隊編成時にBS・HACTで味方が状態異常または特殊効果解除時に街の住人・水商売・和服の特性を持つ味方のバトルスキルCTを6秒間30%加速",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕〔BS・HAで味方が状態異常または特殊効果解除時〕街の住人・水商売・和服：BSのCT加速（6s）30%",
+      "label": "〔ドンパチ襲撃時〕〔BS・HAで味方が状態異常また〕街の住人・水商売・和服：特殊効果解除",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
       "cond": [
-       "BS・HAで味方が状態異常または特殊効果解除時"
+       "BS・HAで味方が状態異常また"
       ],
       "cond_prob": "",
       "target": {
@@ -913,10 +913,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "CT",
-      "effect": "BSのCT加速",
-      "amount": "30%",
-      "duration_s": "6",
+      "category": "解除",
+      "effect": "特殊効果解除",
+      "amount": "",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -1090,8 +1090,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "和服の特性を持つ味方の攻撃を5秒間回避不可にする",
      "normalized": {
-      "label": "和服：（未対応）和服の特性を持つ味方の攻撃を5秒間回避不可にする",
-      "unresolved": true,
+      "label": "和服：回避不可付与（5s）",
+      "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
@@ -1102,10 +1102,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
+      "category": "攻撃性能",
+      "effect": "回避不可付与",
       "amount": "",
-      "duration_s": "",
+      "duration_s": "5",
       "prob": "",
       "note": "",
       "rule_note": ""

@@ -1107,12 +1107,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成で敵がBS・HACTで状態異常解除時に敵のバトルスキルCTを5秒間30%減速",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔敵がBS・HAで状態異常解除時〕敵：BSのCT減速（5s）30%",
+      "label": "〔ドンパチ迎撃時〕敵：状態異常解除",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
-      "cond": [
-       "敵がBS・HAで状態異常解除時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "敵",
@@ -1121,10 +1119,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "CT",
-      "effect": "BSのCT減速",
-      "amount": "30%",
-      "duration_s": "5",
+      "category": "解除",
+      "effect": "状態異常解除",
+      "amount": "",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""

@@ -730,8 +730,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に敵全体の通常攻撃のヒートゲージ上昇量を30%減少(最高値のみ適用)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵全体：（未対応）敵全体の通常攻撃のヒートゲージ上昇量を30%減少",
-      "unresolved": true,
+      "label": "〔ドンパチ・タイマン時〕敵全体：ヒートゲージ獲得量減少 30%",
+      "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
@@ -742,9 +742,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "ゲージ量",
+      "effect": "ヒートゲージ獲得量減少",
+      "amount": "30%",
       "duration_s": "",
       "prob": "",
       "note": "最高値のみ適用",

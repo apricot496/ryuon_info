@@ -160,13 +160,13 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "敵ランダムに4回攻撃力300%攻撃、さらにドンパチ・タイマン時に敵3体へ70%で拘束",
-     "target": "敵3体",
+     "item_text": "敵ランダムに4回攻撃力300%攻撃",
+     "target": "敵ランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに4回攻撃力300%攻撃、さらにドンパチ・タイマン時に敵3体へ70%で拘束",
+     "item_text_filled": "敵ランダムに4回攻撃力300%攻撃",
      "normalized": {
-      "label": "敵3体：攻撃 300%×4回",
+      "label": "敵：攻撃 300%×4回",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -174,7 +174,7 @@
       "target": {
        "side": "敵",
        "filter": "",
-       "count": "3体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -183,6 +183,39 @@
       "amount": "300%×4回",
       "duration_s": "",
       "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "さらにドンパチ・タイマン時に敵3体へ70%で拘束",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "さらにドンパチ・タイマン時に敵3体へ70%で拘束",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：拘束 (70%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ドンパチ・タイマン時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "拘束",
+      "amount": "",
+      "duration_s": "",
+      "prob": "70",
       "note": "",
       "rule_note": ""
      }
