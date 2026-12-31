@@ -7,7 +7,7 @@
 - 「zukan_no_master に反映」ボタン: NG 以外の反映予定（would_apply）＋ OK を付けたものを
   zukan_no が空欄の行にだけ書き込む（入力済みの番号・他キャラが使用中の番号は変更しない）
 
-実行: streamlit run chara_info/manual_zukan_no_check_app.py
+実行: streamlit run chara_info/tools/manual_zukan_no_check_app.py
 """
 
 from __future__ import annotations
@@ -19,7 +19,7 @@ import streamlit as st
 
 from manual_zukan_no_from_screenshot import MASTER_FIELDS, assign_zukan_no
 
-CHARA_DIR = Path(__file__).resolve().parent
+CHARA_DIR = Path(__file__).resolve().parent.parent  # chara_info/
 WORK_DIR = CHARA_DIR / "zukan_no_work"  # 照合の作業用CSV（master ではないもの）
 ICON_DIR = CHARA_DIR / "icon_imgs"
 CROP_DIR = CHARA_DIR / "zukan_crops"

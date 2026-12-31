@@ -32,24 +32,29 @@ jobs:
       - run: pip install -r requirements-ci.txt
 
       # すべて差分のみ（全件取得はしない）
-      - name: dev_01 図鑑の新規キャラ取得
-        run: python chara_info/dev_01_scrape_zukan_diff.py
-      - name: dev_02 レアリティ
-        run: python chara_info/dev_02_rare_check_diff.py
-      - name: dev_03 name_master
-        run: python chara_info/dev_03_create_name_master_diff.py
-      - name: dev_04 属性・タイプ
-        run: python chara_info/dev_04_zokusei_type_check_diff.py
-      - name: dev_05 図鑑番号マスタ
-        run: python chara_info/dev_05_zukan_no_master_diff.py
-      - name: dev_06 仮の図鑑番号
-        run: python chara_info/dev_06_zukan_no_provisional.py
-      - name: dev_07 初登場日
-        run: python chara_info/dev_07_first_release_master.py
-      - name: dev_08 大テーブル
-        run: python chara_info/dev_08_chara_table.py
-      - name: dev_09 スキル効果の原文・箇条化（キャラ別JSON、更新時は old/ へ退避）
-        run: python chara_info/dev_09_skill_text.py
+      # a_raw: サイトから取得 / b_master: マスタ作成 / c_cleansing: スキル効果のクレンジング
+      - name: a_raw_01 図鑑の新規キャラ取得
+        run: python chara_info/a_raw_01_zukan_new.py
+      - name: a_raw_02 新しいニュース（奥義・更新キャラの検出）
+        run: python chara_info/a_raw_02_news.py
+      - name: a_raw_03 更新キャラのページ取り直し（変化が無ければ old/ に残さない）
+        run: python chara_info/a_raw_03_refetch_updated.py --auto
+      - name: b_master_01 レアリティ
+        run: python chara_info/b_master_01_rarity.py
+      - name: b_master_02 name_master
+        run: python chara_info/b_master_02_name.py
+      - name: b_master_03 属性・タイプ
+        run: python chara_info/b_master_03_zokusei_type.py
+      - name: b_master_04 図鑑番号マスタ（新規キャラ追加＋仮番号）
+        run: python chara_info/b_master_04_zukan_no.py
+      - name: b_master_05 初登場日
+        run: python chara_info/b_master_05_first_release.py
+      - name: b_master_06 大テーブル
+        run: python chara_info/b_master_06_chara_table.py
+      - name: b_master_07 奥義マスタ
+        run: python chara_info/b_master_07_ougi.py
+      - name: c_cleansing_01 スキル効果の原文・箇条化（キャラ別JSON、raw 更新時は old/ へ退避）
+        run: python chara_info/c_cleansing_01_skill_text.py
 
       - name: 要確認の一覧
         run: python chara_info/ci_check.py >> "$GITHUB_STEP_SUMMARY"

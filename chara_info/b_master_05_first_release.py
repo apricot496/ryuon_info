@@ -2,13 +2,13 @@
 
 master_first_release.csv に記録済みの最新の記事番号（news_no）から少し戻ったところ
 （START_BACK 件前）から最新まで https://ryu.sega-online.jp/news/{n}/ を取得し、
-初登場日が空欄のキャラ（dev_05 で追加された新規キャラなど）だけを照合する。
+初登場日が空欄のキャラ（b_master_04 で追加された新規キャラなど）だけを照合する。
 記録済みのキャラの初登場日は変えない（図鑑番号・名前・二つ名・レアリティは master_zukan_no に合わせて更新）。
 記事が無い番号（302/404）が MAX_MISSING 件続いたら最新まで取得したとみなす。
 
 使い方:
-  python dev_07_first_release_master.py            # 取得 → 照合 → マスタ更新
-  python dev_07_first_release_master.py --dry-run  # 保存しない
+  python b_master_05_first_release.py            # 取得 → 照合 → マスタ更新
+  python b_master_05_first_release.py --dry-run  # 保存しない
 
 照合（空白を除き、全角・半角をそろえて比較）:
   new      「[二つ名]キャラ名 NEW!」（新キャラ紹介。これがあれば最優先）

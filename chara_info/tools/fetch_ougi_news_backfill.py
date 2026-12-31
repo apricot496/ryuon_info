@@ -2,7 +2,7 @@
 
 入力: リポジトリ直下の ougi_links.csv, maintenance_hit_words.csv, update_hit_words.csv, ougi_table_urls.csv
       ＋ このフォルダの extra_urls.csv（手で追加する記事）
-出力: chara_info/master_ougi/news_html/{news_no}.html
+出力: chara_info/news_html/{news_no}.html（過去分の一括取得用。新しい記事は a_raw_02_news.py が毎日追加）
 """
 from __future__ import annotations
 
@@ -13,9 +13,10 @@ from pathlib import Path
 
 import requests
 
-HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
-OUT = HERE / "news_html"
+CHARA = Path(__file__).resolve().parents[1]
+HERE = CHARA / "master_ougi"
+ROOT = CHARA.parent
+OUT = CHARA / "news_html"
 SOURCES = ["ougi_links.csv", "maintenance_hit_words.csv", "update_hit_words.csv", "ougi_table_urls.csv"]
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)", "Accept-Language": "ja-JP,ja;q=0.9"}
 

@@ -1,10 +1,10 @@
 """龍が如く ONLINE キャラクター図鑑のスクレイピング共通処理。
 
-scraping_zukan.ipynb の処理をまとめたもの。
-dev_01_scrape_zukan_all.py（全件取得）と dev_01_scrape_zukan_diff.py（差分取得）から使う。
+tools/notebooks/scraping_zukan.ipynb の処理をまとめたもの。
+a_raw_01_zukan_new.py（新規・全件取得）と a_raw_03_refetch_updated.py（更新キャラの取り直し）から使う。
 
 出力:
-    scraped_chara_link.csv   キャラ一覧（図鑑の並び順。rarity 列は dev_02_rare_check.py が埋める）
+    scraped_chara_link.csv   キャラ一覧（図鑑の並び順。rarity 列は b_master_01_rarity.py が埋める）
     icon_imgs/               アイコン画像
     raw_chara_html/          キャラ詳細ページの table 部分
     raw_chara_json/          raw_chara_html を JSON に変換したもの

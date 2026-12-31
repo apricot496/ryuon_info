@@ -8,10 +8,10 @@
   - raw が更新された（ハッシュが違う）ときは、前の cleansed を cleansed_chara_json/old/ に
     ファイル名の末尾に _<YYYYMMDD> を付けて移してから作る（raw_chara_json/old/ と同じ規則）
   - raw が無くなったキャラの cleansed も old/ に移す
+  - 毎回全キャラを作り直し、中身が前と同じファイルは書き換えない（変わったキャラのファイルだけ更新）
   - raw は同じでもクレンジングの規則（このスクリプト・rules）やマスタの行
-    （chara_master/master_chara_table.csv: 図鑑番号・属性・タイプ・レアリティ・初登場日・URL 等）が変わったときは、
-    old に移さず上書きする
-  - --all で全キャラを作り直す（old には移さない）
+    （chara_master/master_chara_table.csv: 図鑑番号・属性・タイプ・レアリティ・初登場日・URL 等）で
+    中身が変わったときは、old に移さず上書きする
 
 箇条化のルール:
   - 「（〇〇レベル最大時）」は level_note 列へ移す
@@ -28,7 +28,6 @@
 """
 from __future__ import annotations
 
-import argparse
 import csv
 import hashlib
 import json
@@ -286,12 +285,6 @@ def file_hash(path: Path) -> str:
     return hashlib.sha256(lf_bytes(path)).hexdigest()[:16]
 
 
-def rules_version() -> str:
-    """クレンジング規則の版（このスクリプトと効果辞書の内容ハッシュ）"""
-    h = hashlib.sha256(lf_bytes(Path(__file__)) + lf_bytes(DICT_EFFECT))
-    return h.hexdigest()[:16]
-
-
 def cleanse(d: dict) -> list[dict]:
     skills = []
     for key, v in d.items():
@@ -328,49 +321,44 @@ def load_master() -> dict[str, dict]:
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--all", action="store_true", help="全キャラを作り直す（old には移さない）")
-    args = ap.parse_args()
     OUT_DIR.mkdir(exist_ok=True)
     stamp = date.today().strftime("%Y%m%d")
-    version = rules_version()
     master = load_master()
     existing = {}
     for p in OUT_DIR.glob("cleansed_*.json"):
         existing.setdefault(p.stem.split("_")[1], []).append(p)
-    counts = {"新規": 0, "更新(old退避)": 0, "規則・マスタ変更で再作成": 0, "変更なし": 0, "raw削除でold退避": 0}
+    counts = {"新規": 0, "raw更新(old退避)": 0, "規則・マスタ変更で上書き": 0, "変更なし": 0, "raw削除でold退避": 0}
     seen = set()
     for path in sorted(RAW_DIR.glob("raw_*.json")):
         d = json.loads(path.read_text(encoding="utf-8"))
         cd = d["character_cd"]
         seen.add(cd)
         src_hash = file_hash(path)
-        m = master.get(cd, {k: "" for k in MASTER_COLS})
         out = OUT_DIR / f"cleansed_{path.stem[len('raw_'):]}.json"
+        doc = {
+            "character_cd": cd, "character_name": d.get("character_name", ""), "sub_name": d.get("sub_name", ""),
+            "master": master.get(cd, {k: "" for k in MASTER_COLS}),
+            "source_file": f"raw_chara_json/{path.name}", "source_hash": src_hash,
+            "skills": cleanse(d),
+        }
+        text = json.dumps(doc, ensure_ascii=False, indent=1) + "\n"
         prev_files = existing.get(cd, [])
-        prev = json.loads(prev_files[0].read_text(encoding="utf-8")) if prev_files else None
-        if prev and prev.get("source_hash") == src_hash and prev.get("rules_version") == version \
-                and prev.get("master") == m and prev_files == [out] and not args.all:
+        prev_text = prev_files[0].read_text(encoding="utf-8") if prev_files else None
+        if prev_files == [out] and prev_text == text:
             counts["変更なし"] += 1
             continue
-        if prev and prev.get("source_hash") != src_hash:
+        if prev_text is not None and json.loads(prev_text).get("source_hash") != src_hash:
             for p in prev_files:
                 archive(p, stamp)
-            counts["更新(old退避)"] += 1
-        elif prev:
+            counts["raw更新(old退避)"] += 1
+        elif prev_files:
             for p in prev_files:
                 if p != out:
                     p.unlink()  # 名前だけ変わった同一 raw の古いファイル
-            counts["規則・マスタ変更で再作成"] += 1
+            counts["規則・マスタ変更で上書き"] += 1
         else:
             counts["新規"] += 1
-        doc = {
-            "character_cd": cd, "character_name": d.get("character_name", ""), "sub_name": d.get("sub_name", ""),
-            "master": m,
-            "source_file": f"raw_chara_json/{path.name}", "source_hash": src_hash, "rules_version": version,
-            "skills": cleanse(d),
-        }
-        out.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        out.write_text(text, encoding="utf-8")
     for cd, files in existing.items():
         if cd not in seen:
             for p in files:

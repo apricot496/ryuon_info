@@ -44,7 +44,7 @@ from manual_zukan_no_from_screenshot import (
 
 SCREENSHOT_DIR = CHARA_DIR / "スクショテスト" / "名前順"
 NAME_MASTER_CSV = CHARA_DIR / "chara_master" / "master_name.csv"
-VARIANT_COUNT_CSV = CHARA_DIR / "name_variant_count.csv"  # dev_03 が出力する名前ごとのキャラ数
+VARIANT_COUNT_CSV = CHARA_DIR / "name_variant_count.csv"  # b_master_02 が出力する名前ごとのキャラ数
 OCR_ZOKUSEI_CSV = WORK_DIR / "zukan_no_zokusei_type.csv"
 RESULT_CSV = WORK_DIR / "zukan_no_name_order_result.csv"
 CELLS_CSV = WORK_DIR / "zukan_no_name_order_cells.csv"

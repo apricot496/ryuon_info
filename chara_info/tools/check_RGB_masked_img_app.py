@@ -1,6 +1,6 @@
 """icon_imgs/ の画像を複数選択し、指定した RGB 範囲のマスク画像を確認する Streamlit アプリ。
 
-起動: streamlit run chara_info/check_RGB_masked_img_app.py
+起動: streamlit run chara_info/tools/check_RGB_masked_img_app.py
 """
 
 from pathlib import Path
@@ -9,7 +9,7 @@ import numpy as np
 import streamlit as st
 from PIL import Image
 
-CHARA_DIR = Path(__file__).resolve().parent
+CHARA_DIR = Path(__file__).resolve().parent.parent  # chara_info/
 ICON_DIR = CHARA_DIR / "icon_imgs"
 
 

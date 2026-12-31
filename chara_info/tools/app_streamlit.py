@@ -4,7 +4,7 @@ import pandas as pd
 import streamlit as st
 
 
-CHARA_DIR = Path(__file__).resolve().parent
+CHARA_DIR = Path(__file__).resolve().parent.parent  # chara_info/
 CHARACTER_CSV = CHARA_DIR / "scraped_chara_link.csv"
 zokusei_TYPE_CSV = CHARA_DIR / "chara_master" / "master_zokusei_type.csv"
 ICON_DIR = CHARA_DIR / "icon_imgs"

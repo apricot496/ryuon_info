@@ -1,6 +1,9 @@
 """scraped_chara_link.csv から master_name.csv と name_variant_count.csv を作る共通処理。
 
-dev_03_create_name_master_all.py（全件作り直し）と dev_03_create_name_master_diff.py（新規キャラのみ追加）から使う。
+実行:
+  python chara_info/b_master_02_name.py         # 新規キャラだけ追加（定期実行）
+  python chara_info/b_master_02_name.py --all   # 全件作り直し
+name_variant_count.csv は毎回集計し直す。
 
 出力:
     chara_master/master_name.csv   character_cd, character_name, name_master, chara_info_url
@@ -93,3 +96,11 @@ def run(overwrite: bool) -> None:
             print(f"  追加: {row['character_name']} → {row['name_master']}")
     print(f"出力: {NAME_MASTER_CSV}")
     print(f"出力: {VARIANT_COUNT_CSV}")
+
+
+if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser(description="master_name.csv と name_variant_count.csv を作ります。")
+    parser.add_argument("--all", action="store_true", help="全件作り直す（指定なしは新規キャラのみ追加）")
+    run(overwrite=parser.parse_args().all)

@@ -4,6 +4,8 @@
 - 図鑑番号が「仮」のキャラ（同じ日に複数体なら順番をゲーム内で確認）
 - 初登場日が見つからないキャラ
 - 属性・タイプが空欄・不明のキャラ
+- 取り直し候補（refetch_queue.csv）のうち、まだ変化が確認できていないもの
+- 奥義マスタの「要確認」
 
 実行: python chara_info/ci_check.py >> "$GITHUB_STEP_SUMMARY"
 """
@@ -13,7 +15,15 @@ import csv
 from collections import defaultdict
 from pathlib import Path
 
-MASTER_DIR = Path(__file__).resolve().parent / "chara_master"
+CHARA_DIR = Path(__file__).resolve().parent
+MASTER_DIR = CHARA_DIR / "chara_master"
+
+
+def read_path(path: Path) -> list[dict[str, str]]:
+    if not path.exists():
+        return []
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
 
 
 def read(name: str) -> list[dict[str, str]]:
@@ -50,6 +60,13 @@ def main() -> None:
     sections.append(("属性・タイプが空欄・不明", [f"{r['character_name']} ({r.get('zokusei', '')}/{r.get('type', '')})"
                                           for cd, r in zokusei.items()
                                           if r.get("zokusei", "") in {"", "不明"} or r.get("type", "") in {"", "不明"}]))
+
+    queue = read_path(CHARA_DIR / "refetch_queue.csv")
+    sections.append(("キャラページの取り直し待ち（ニュースで更新を検出、ページはまだ同じ）",
+                     [f"{q['character_name']}（news/{q['news_no']} {q['news_title']}、試行 {q.get('attempts') or 0} 回）"
+                      for q in queue if q["status"] == "pending"]))
+    ougi = read_path(CHARA_DIR / "master_ougi" / "master_ougi.csv")
+    sections.append(("奥義マスタの要確認", [f"{r['ougi']} Lv.{r['level']}: {r['note']}" for r in ougi if "要確認" in r.get("note", "")]))
 
     print("## 要確認")
     total = 0

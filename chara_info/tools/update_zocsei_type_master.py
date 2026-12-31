@@ -2,7 +2,7 @@ import csv
 from pathlib import Path
 
 
-base = Path(__file__).resolve().parent
+base = Path(__file__).resolve().parent.parent  # chara_info/
 name_master_path = base / "chara_master" / "master_name.csv"
 dev_master_path = base / "chara_master" / "dev_zocsei_type_master.csv"
 output_path = base / "chara_master" / "zocsei_type_master.csv"

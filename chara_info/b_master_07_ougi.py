@@ -1,11 +1,11 @@
 """奥義マスタを作る。
 
 入力:
-  news_html/*.html                  fetch_ougi_news.py で取得した奥義関連ニュース
-  ../raw_chara_json/*.json          キャラが持つ奥義名（奥義の一覧はここから決める）
-  ../raw_chara_html/*.html          キャラページの「奥義 〇〇 Lv.1（消費ポイント：N） 効果」＝現行の Lv.1
-  ../chara_master/master_chara_table.csv  所持キャラ数・初登場日
-出力:
+  news_html/*.html                  ニュース（新しい記事は a_raw_02_news.py が毎日追加。過去分は tools/fetch_ougi_news_backfill.py）
+  raw_chara_json/*.json             キャラが持つ奥義名（奥義の一覧はここから決める）
+  raw_chara_html/*.html             キャラページの「奥義 〇〇 Lv.1（消費ポイント：N） 効果」＝現行の Lv.1
+  chara_master/master_chara_table.csv  所持キャラ数・初登場日
+出力（master_ougi/）:
   ougi_history.csv  ニュースから拾った奥義の記載（日付順の履歴。新規・調整前・調整後・紹介）
   master_ougi.csv   奥義×レベルの最新版（Lv.1 はキャラページを優先、Lv.2〜5 は最新のニュース）
 
@@ -14,7 +14,7 @@
   - Lv.1 はキャラページの記載（ゲーム内の現行表示）で上書きし、ニュースと違えば note に残す
   - レベル別の消費ptが見つからないレベルは Lv.1 と同値（レベルで消費ptが変わらない奥義）
   - MAX_LEVEL の奥義はそのレベルまで（命中の構えは Lv.2 まで）
-  - manual_overrides.csv（ougi, level, column, value）があれば最後に上書きする。手で直す値はここに書く
+  - master_ougi/manual_overrides.csv（ougi, level, column, value）があれば最後に上書きする。手で直す値はここに書く
   - 表記統一: Lv.2〜5 は Lv.1（キャラページ）の文の数値だけをレベルの値に差し替える
     （どの数値が変わるかはニュースの Lv.1 と Lv.N を比べて決める）。Lv.1 で省かれた % はニュースから補う。
     「コスト変動」の奥義は効果がレベル共通なので Lv.1 と同文。元の文は effect_raw
@@ -31,9 +31,9 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup
 
-HERE = Path(__file__).resolve().parent
-CHARA = HERE.parent
-NEWS_DIR = HERE / "news_html"
+CHARA = Path(__file__).resolve().parent
+HERE = CHARA / "master_ougi"
+NEWS_DIR = CHARA / "news_html"
 HISTORY_CSV = HERE / "ougi_history.csv"
 MASTER_CSV = HERE / "master_ougi.csv"
 

@@ -1,6 +1,8 @@
 """raw_chara_html からレアリティを判定し scraped_chara_link.csv の rarity 列を埋める共通処理。
 
-dev_02_rare_check_all.py（全件再判定）と dev_02_rare_check_diff.py（未判定のみ）から使う。
+実行:
+  python chara_info/b_master_01_rarity.py         # 空欄・不明のキャラだけ判定（定期実行）
+  python chara_info/b_master_01_rarity.py --all   # 全件を再判定
 """
 
 from __future__ import annotations
@@ -136,3 +138,10 @@ def run(overwrite: bool) -> None:
 
     print(f"更新: {CSV_PATH}")
 
+
+if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser(description="raw_chara_html からレアリティを判定します。")
+    parser.add_argument("--all", action="store_true", help="全件を再判定する（指定なしは空欄・不明のみ）")
+    run(overwrite=parser.parse_args().all)

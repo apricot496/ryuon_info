@@ -1,10 +1,10 @@
 """【手動用】ゲーム内図鑑のスクショから図鑑番号を読み取り chara_master/master_zukan_no.csv に反映する。
 
-dev_01〜05 のパイプラインとは別に、プレイヤーが撮ったスクショがあるときだけ手で実行する。
+定期実行のパイプライン（a_raw_01〜b_master_04）とは別に、プレイヤーが撮ったスクショがあるときだけ手で実行する。
 
 1. 図鑑画面（ソート: 番号順）のスクショを zukan_screenshots/ に置く（ファイル名は自由）
 2. 「No.x」ラベルを OCR で読み、その真上のアイコンを切り出す
-3. 図鑑番号の範囲で決まるレア度（RARITY_BY_NO_RANGE）と、属性マーク（dev_04 の判定）が同じキャラに絞り、icon_imgs/ のアイコンと顔部分（バッジ類を避けた中央下部）を画像比較して最も近いキャラを選ぶ
+3. 図鑑番号の範囲で決まるレア度（RARITY_BY_NO_RANGE）と、属性マーク（b_master_03 の判定）が同じキャラに絞り、icon_imgs/ のアイコンと顔部分（バッジ類を避けた中央下部）を画像比較して最も近いキャラを選ぶ
 4. 信頼度が十分なものだけ zukan_no が空欄の行に入れる（入力済みの番号は変更しない）
 
 出力:
@@ -24,10 +24,10 @@ dev_01〜05 のパイプラインとは別に、プレイヤーが撮ったス�
 - chara_master/master_zukan_no.csv      … --apply を付けたときだけ更新
 
 実行:
-  python chara_info/manual_zukan_no_from_screenshot.py                    # zukan_screenshots/ 内の全画像。チェック用CSVのみ
-  python chara_info/manual_zukan_no_from_screenshot.py a.png b.png
-  python chara_info/manual_zukan_no_from_screenshot.py --apply            # 確認後、master に反映
-  python chara_info/manual_zukan_no_from_screenshot.py --all              # チェック済みも含めて全件照合
+  python chara_info/tools/manual_zukan_no_from_screenshot.py                    # zukan_screenshots/ 内の全画像。チェック用CSVのみ
+  python chara_info/tools/manual_zukan_no_from_screenshot.py a.png b.png
+  python chara_info/tools/manual_zukan_no_from_screenshot.py --apply            # 確認後、master に反映
+  python chara_info/tools/manual_zukan_no_from_screenshot.py --all              # チェック済みも含めて全件照合
 """
 
 from __future__ import annotations
@@ -42,9 +42,12 @@ import numpy as np
 from PIL import Image
 from rapidocr_onnxruntime import RapidOCR
 
-from dev_04_zokusei_type_check import judge_attribute, judge_type
+import sys
 
-CHARA_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # chara_info/ の b_master_03 を読む
+from b_master_03_zokusei_type import judge_attribute, judge_type  # noqa: E402
+
+CHARA_DIR = Path(__file__).resolve().parent.parent  # chara_info/
 WORK_DIR = CHARA_DIR / "zukan_no_work"  # 照合の作業用CSV（master ではないもの）
 ICON_DIR = CHARA_DIR / "icon_imgs"
 SCREENSHOT_DIR = CHARA_DIR / "zukan_screenshots"
@@ -59,7 +62,7 @@ CROP_DIR = CHARA_DIR / "zukan_crops"
 
 MASTER_FIELDS = ["character_cd", "character_name", "epithet", "rarity", "zukan_no", "zukan_no_status"]
 
-# zukan_no_status: 確定 = スクショ・ゲーム内で確認済み / 仮 = dev_06 がリリース順で推定 / 未判明 = 未所持で番号不明
+# zukan_no_status: 確定 = スクショ・ゲーム内で確認済み / 仮 = b_master_04 がリリース順で推定 / 未判明 = 未所持で番号不明
 CONFIRMED, PROVISIONAL, UNKNOWN = "確定", "仮", "未判明"
 
 
@@ -72,7 +75,7 @@ def assign_zukan_no(master: list[dict[str, str]], cd: str, no: str) -> tuple[str
     """照合結果 (cd, no) を master に確定番号として書き込む（master を直接変更）。
 
     確定済みの番号は変えない。仮番号は上書きし、同じ番号を仮で持つ別キャラからは番号を外す
-    （外されたキャラは dev_06 で振り直す）。戻り値: (status, メモ)
+    （外されたキャラは b_master_04 で振り直す）。戻り値: (status, メモ)
     """
     row = next((r for r in master if r["character_cd"] == cd), None)
     if row is None:
@@ -86,7 +89,7 @@ def assign_zukan_no(master: list[dict[str, str]], cd: str, no: str) -> tuple[str
         if is_confirmed(holder):
             return "no_used_by_other", ""
         holder["zukan_no"], holder["zukan_no_status"] = "", ""
-        notes.append(f"仮番号 No.{no} を {holder['character_name']} から外した（dev_06 で振り直し）")
+        notes.append(f"仮番号 No.{no} を {holder['character_name']} から外した（b_master_04 で振り直し）")
     if cur and cur != no:
         notes.append(f"仮番号 No.{cur} → 確定 No.{no}")
     row["zukan_no"], row["zukan_no_status"] = no, CONFIRMED

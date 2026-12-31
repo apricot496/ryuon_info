@@ -1,7 +1,9 @@
 """icon_imgs/ の全アイコンから属性・タイプを判定し chara_master/master_zokusei_type.csv を作成する。
 
 判定ロジックは dev_test_zokusei_type_check.ipynb と同じ。
-dev_04_zokusei_type_check_all.py（全件再判定）と dev_04_zokusei_type_check_diff.py（未判定のみ）から使う。
+実行:
+  python chara_info/b_master_03_zokusei_type.py         # 属性・タイプが空欄のアイコンだけ判定（定期実行）
+  python chara_info/b_master_03_zokusei_type.py --all   # 全アイコンを再判定
 """
 
 from __future__ import annotations
@@ -158,6 +160,7 @@ def parse_args(description: str) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=description)
     parser.add_argument("--limit", type=int, default=0, help="新たに判定する最大件数（0は全件）")
     parser.add_argument("--save-every", type=int, default=100, help="途中保存する件数間隔")
+    parser.add_argument("--all", action="store_true", help="全アイコンを再判定する（指定なしは空欄のみ）")
     return parser.parse_args()
 
 
@@ -201,3 +204,7 @@ def run(overwrite: bool, limit: int = 0, save_every: int = 100) -> None:
     print(f"完了: 判定 {processed} 件 / スキップ {skipped} 件 / 合計 {len(rows)} 件")
     print(f"属性不明 {unknown_zokusei} 件 / タイプ不明 {unknown_type} 件 → {OUTPUT_CSV}")
 
+
+if __name__ == "__main__":
+    args = parse_args("アイコンから属性・タイプを判定します。")
+    run(overwrite=args.all, limit=args.limit, save_every=args.save_every)
