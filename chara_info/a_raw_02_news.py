@@ -84,7 +84,7 @@ def fetch(session: requests.Session, n: int) -> tuple[dict, str]:
 
 
 def body_text(html: str) -> str:
-    soup = BeautifulSoup(html, "html.parser")
+    soup = BeautifulSoup(html.replace("--!>", "-->"), "html.parser")  # 崩れたコメントの読み方を環境でそろえる
     content = soup.select_one("section.contents") or soup.select_one("article") or soup.body or soup
     for side in content.select(".blockSide"):
         side.decompose()

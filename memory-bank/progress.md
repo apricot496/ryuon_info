@@ -20,6 +20,7 @@
 - ルール表 `chara_info/rules/`: mode_rules.csv（モード別編成）、target_rules.csv（対象選択）、dict_effect_seed.csv（効果語彙・ストーリー/救援で味方から無効の効果）、mode_modifiers.csv（タイマン固定ダメ等0.5倍・攻撃支援・特効ボーナス）、combo_bonus.csv（総連撃→Pt上昇%）、glossary.csv（ゲージ単位、連撃数、迎撃部隊の持ち越し・同時マッチ合算、Pt%加算など）
 
 - `chara_info/master_ougi/`: tools/fetch_ougi_news_backfill.py（直下の ougi_links / maintenance_hit_words / update_hit_words / ougi_table_urls の239記事を news_html/ にキャッシュ）→ b_master_07_ougi.py で ougi_history.csv（ニュースの奥義記載610行: 新規/紹介/キャラ紹介/調整前/調整後）と master_ougi.csv（30奥義×Lv1〜5）。Lv1 はキャラページ（raw_chara_html）の現行表示を優先、Lv2〜5 は最新ニュース。Lv2〜5 不明: ボス貫通闇討・ボス闇討(効果)・命中・攻撃の陣・特攻・逆境2種・防御の陣
+  - 2027-01-01: 定期実行では新規奥義の行だけ追加し、既存の行は変えない（違いは ougi_update_candidates.csv → ci_check に表示、全部作り直しは --all）。HTML の「--!>」は読む前に「-->」に直す（Python のバージョンで解析結果が違ったため）
   - 2026-12-31: 全30奥義×Lv埋め済み（147行）。文章のみの調整（効果値・必要奥義pt）も解析、ref_urls 列追加。手動修正は manual_overrides.csv。残る要確認: 仁王の構え Lv2〜5
 
 **Not started / backlog**

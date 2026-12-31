@@ -5,7 +5,7 @@
 - 初登場日が見つからないキャラ
 - 属性・タイプが空欄・不明のキャラ
 - 取り直し候補（refetch_queue.csv）のうち、まだ変化が確認できていないもの
-- 奥義マスタの「要確認」
+- 奥義マスタの「要確認」と、ニュース等と違う項目（ougi_update_candidates.csv）
 
 実行: python chara_info/ci_check.py >> "$GITHUB_STEP_SUMMARY"
 """
@@ -67,6 +67,9 @@ def main() -> None:
                       for q in queue if q["status"] == "pending"]))
     ougi = read_path(CHARA_DIR / "master_ougi" / "master_ougi.csv")
     sections.append(("奥義マスタの要確認", [f"{r['ougi']} Lv.{r['level']}: {r['note']}" for r in ougi if "要確認" in r.get("note", "")]))
+    cands = read_path(CHARA_DIR / "master_ougi" / "ougi_update_candidates.csv")
+    sections.append(("奥義マスタとニュース等の違い（自動では反映しない）",
+                     [f"{r['ougi']} Lv.{r['level']} {r['column']}: master「{r['master']}」/ 作り直し「{r['rebuilt']}」（{r['source']}）" for r in cands]))
 
     print("## 要確認")
     total = 0

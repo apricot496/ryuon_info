@@ -6,8 +6,15 @@
   raw_chara_html/*.html             キャラページの「奥義 〇〇 Lv.1（消費ポイント：N） 効果」＝現行の Lv.1
   chara_master/master_chara_table.csv  所持キャラ数・初登場日
 出力（master_ougi/）:
-  ougi_history.csv  ニュースから拾った奥義の記載（日付順の履歴。新規・調整前・調整後・紹介）
+  ougi_history.csv  ニュースから拾った奥義の記載（日付順の履歴。新規・調整前・調整後・紹介）。毎回作り直す
   master_ougi.csv   奥義×レベルの最新版（Lv.1 はキャラページを優先、Lv.2〜5 は最新のニュース）
+  ougi_update_candidates.csv  既存の奥義で、ニュース・キャラページから作り直した値が master と違う項目（要確認）
+
+更新の扱い:
+  - 通常（定期実行）: master_ougi.csv にまだ無い奥義（新規奥義）の行だけ追加する。
+    既にある奥義の行は変えない（人の手で直した値を守るため）。作り直した値と違う項目は
+    ougi_update_candidates.csv に出す（ci_check が表示）。直すときは manual_overrides.csv に書くか --all
+  - --all: 全奥義を作り直す（manual_overrides.csv は最後に上書き）
 
 最新版の決め方:
   - 同じ奥義・レベルの記載のうち、日付が最も新しいもの（調整前は除く）
@@ -21,6 +28,7 @@
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import glob
 import json
@@ -36,6 +44,9 @@ HERE = CHARA / "master_ougi"
 NEWS_DIR = CHARA / "news_html"
 HISTORY_CSV = HERE / "ougi_history.csv"
 MASTER_CSV = HERE / "master_ougi.csv"
+CANDIDATES_CSV = HERE / "ougi_update_candidates.csv"
+CAND_FIELDS = ["ougi", "level", "column", "master", "rebuilt", "source"]
+COMPARE_COLS = ["cost", "effect"]  # 既存の奥義で違いを確認する列
 
 HIST_FIELDS = ["date", "news_no", "news_title", "ougi", "level", "kind", "cost", "effect", "url"]
 MASTER_FIELDS = [
@@ -105,7 +116,7 @@ def ougi_type(name: str) -> str:
 # ---------------------------------------------------------------- 奥義一覧・キャラページ
 def load_ougi_names() -> dict[str, str]:
     names: dict[str, str] = {}
-    for f in glob.glob(str(CHARA / "raw_chara_json" / "*.json")):
+    for f in sorted(glob.glob(str(CHARA / "raw_chara_json" / "*.json"))):
         d = json.loads(Path(f).read_text(encoding="utf-8"))
         for k in ("奥義", "絶技奥義"):
             n = (d.get(k) or {}).get("name", "")
@@ -123,12 +134,12 @@ def load_holders() -> tuple[Counter, dict[str, str]]:
         table = {r["character_cd"]: r for r in csv.DictReader(f)}
     holders: Counter = Counter()
     first: dict[str, str] = {}
-    for f in glob.glob(str(CHARA / "raw_chara_json" / "*.json")):
+    for f in sorted(glob.glob(str(CHARA / "raw_chara_json" / "*.json"))):
         d = json.loads(Path(f).read_text(encoding="utf-8"))
         date = table.get(d["character_cd"], {}).get("first_date", "")
         for n in {(d.get(k) or {}).get("name", "") for k in ("奥義", "絶技奥義")} - {""}:
             holders[n] += 1
-            if date and (n not in first or date < first[n]):
+            if date and (n not in first or (date, d["character_cd"]) < (first[n], FIRST_HOLDER_CD[n])):  # 同日なら cd 順
                 first[n] = date
                 FIRST_HOLDER_CD[n] = d["character_cd"]
     return holders, first
@@ -171,7 +182,9 @@ def parse_level(cell: str) -> str:
 
 
 def parse_news(path: Path, names: dict[str, str]) -> list[dict[str, str]]:
-    soup = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
+    # 「<!--blank--!>」の --!> を閉じと読むかは Python のバージョンで違う（古い html.parser は後ろの表まで
+    # コメントとして飲み込む）。どの環境でも同じ結果になるよう先に --> にそろえる
+    soup = BeautifulSoup(path.read_text(encoding="utf-8").replace("--!>", "-->"), "html.parser")
     art = soup.select_one("article") or soup.body
     no = path.stem
     base = {
@@ -422,6 +435,9 @@ def unify(rows: list[dict], news: dict[str, str], same_src_lv1: dict[str, str]) 
 
 # ---------------------------------------------------------------- まとめ
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--all", action="store_true", help="既存の奥義も含めて全部作り直す")
+    args = parser.parse_args()
     names = load_ougi_names()
     history: list[dict[str, str]] = []
     for p in sorted(NEWS_DIR.glob("*.html"), key=lambda p: int(p.stem)):
@@ -509,12 +525,41 @@ def main() -> None:
                 else:
                     print("手動修正の対象が見つからない:", m)
     print(f"手動修正 {applied} 件を適用")
+    if not args.all and MASTER_CSV.exists():
+        rows = keep_existing(rows)
     with MASTER_CSV.open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=MASTER_FIELDS)
         w.writeheader()
         w.writerows(rows)
     filled = sum(1 for r in rows if r["effect"])
     print(f"履歴 {len(history)} 行 / マスタ {len(rows)} 行（効果あり {filled}、奥義 {len({r['ougi'] for r in rows})} 種）")
+
+
+def keep_existing(rebuilt: list[dict]) -> list[dict]:
+    """既存の奥義は master の行をそのまま使い、新規奥義の行だけ足す。違いは候補ファイルへ"""
+    with MASTER_CSV.open(encoding="utf-8-sig", newline="") as f:
+        current = list(csv.DictReader(f))
+    have = {r["ougi"] for r in current}
+    by_key = {(r["ougi"], r["level"]): r for r in current}
+    added = [r for r in rebuilt if r["ougi"] not in have]
+    cands = []
+    for r in rebuilt:
+        old = by_key.get((r["ougi"], r["level"]))
+        if old is None:
+            continue
+        for c in COMPARE_COLS:
+            if (old.get(c) or "") != (r.get(c) or ""):
+                cands.append({"ougi": r["ougi"], "level": r["level"], "column": c, "master": old.get(c, ""),
+                              "rebuilt": r.get(c, ""), "source": r.get(f"{c}_source", "")})
+    with CANDIDATES_CSV.open("w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=CAND_FIELDS)
+        w.writeheader()
+        w.writerows(cands)
+    for n in sorted({r["ougi"] for r in added}):
+        print(f"新規奥義を追加: {n}")
+    print(f"既存の奥義は変更なし（作り直した値と違う項目 {len(cands)} 件 → {CANDIDATES_CSV.name}）")
+    order = {(r["ougi"], r["level"]): i for i, r in enumerate(rebuilt)}  # 並びは作り直しと同じ（種類→名前→Lv）
+    return sorted(current + added, key=lambda r: order.get((r["ougi"], r["level"]), len(order)))
 
 
 if __name__ == "__main__":
