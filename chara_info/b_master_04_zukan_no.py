@@ -1,4 +1,4 @@
-"""図鑑番号マスタ chara_master/master_zukan_no.csv を更新する（新規キャラの追加＋仮番号）。
+"""図鑑番号マスタ chara_master/manual_zukan_no.csv を更新する（新規キャラの追加＋仮番号）。
 
 1. 新規キャラの追加
    scraped_chara_link.csv の新規キャラを zukan_no 空欄で追加する。入力済みの zukan_no は変更しない
@@ -26,7 +26,7 @@ from pathlib import Path
 
 CHARA_DIR = Path(__file__).resolve().parent
 INPUT_CSV = CHARA_DIR / "scraped_chara_link.csv"
-MASTER_CSV = CHARA_DIR / "chara_master" / "master_zukan_no.csv"
+MASTER_CSV = CHARA_DIR / "chara_master" / "manual_zukan_no.csv"
 WORK_DIR = CHARA_DIR / "zukan_no_work"
 KNOWN_NO_CSVS = [  # (パス, 番号の列名)
     (WORK_DIR / "zukan_no_unowned.csv", "zukan_no"),

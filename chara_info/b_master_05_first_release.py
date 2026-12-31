@@ -3,7 +3,7 @@
 master_first_release.csv に記録済みの最新の記事番号（news_no）から少し戻ったところ
 （START_BACK 件前）から最新まで https://ryu.sega-online.jp/news/{n}/ を取得し、
 初登場日が空欄のキャラ（b_master_04 で追加された新規キャラなど）だけを照合する。
-記録済みのキャラの初登場日は変えない（図鑑番号・名前・二つ名・レアリティは master_zukan_no に合わせて更新）。
+記録済みのキャラの初登場日は変えない（図鑑番号・名前・二つ名・レアリティは manual_zukan_no に合わせて更新）。
 記事が無い番号（302/404）が MAX_MISSING 件続いたら最新まで取得したとみなす。
 
 使い方:
@@ -31,7 +31,7 @@ import requests
 from bs4 import BeautifulSoup
 
 CHARA_DIR = Path(__file__).resolve().parent
-MASTER_CSV = CHARA_DIR / "chara_master" / "master_zukan_no.csv"
+MASTER_CSV = CHARA_DIR / "chara_master" / "manual_zukan_no.csv"
 OUTPUT_CSV = CHARA_DIR / "chara_master" / "master_first_release.csv"
 
 NEWS_URL = "https://ryu.sega-online.jp/news/{n}/"

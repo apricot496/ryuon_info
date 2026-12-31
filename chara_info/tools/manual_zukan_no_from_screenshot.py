@@ -1,4 +1,4 @@
-"""【手動用】ゲーム内図鑑のスクショから図鑑番号を読み取り chara_master/master_zukan_no.csv に反映する。
+"""【手動用】ゲーム内図鑑のスクショから図鑑番号を読み取り chara_master/manual_zukan_no.csv に反映する。
 
 定期実行のパイプライン（a_raw_01〜b_master_04）とは別に、プレイヤーが撮ったスクショがあるときだけ手で実行する。
 
@@ -21,7 +21,7 @@
 - master に図鑑番号が入っている番号、未所持と判定済みの番号（zukan_no_work/zukan_no_unowned.csv）は照合しない
 - ファイル名（0757_0777.png 形式）の範囲がすべてチェック済みのスクショは OCR も行わない
 - 全件やり直すとき（新キャラを入手して未所持が減ったときなど）は --all を付ける
-- chara_master/master_zukan_no.csv      … --apply を付けたときだけ更新
+- chara_master/manual_zukan_no.csv      … --apply を付けたときだけ更新
 
 実行:
   python chara_info/tools/manual_zukan_no_from_screenshot.py                    # zukan_screenshots/ 内の全画像。チェック用CSVのみ
@@ -51,7 +51,7 @@ CHARA_DIR = Path(__file__).resolve().parent.parent  # chara_info/
 WORK_DIR = CHARA_DIR / "zukan_no_work"  # 照合の作業用CSV（master ではないもの）
 ICON_DIR = CHARA_DIR / "icon_imgs"
 SCREENSHOT_DIR = CHARA_DIR / "zukan_screenshots"
-MASTER_CSV = CHARA_DIR / "chara_master" / "master_zukan_no.csv"
+MASTER_CSV = CHARA_DIR / "chara_master" / "manual_zukan_no.csv"
 RESULT_CSV = WORK_DIR / "zukan_no_match_result.csv"
 CHECK_CSV = WORK_DIR / "zukan_no_master_check.csv"
 ZOKUSEI_CSV = CHARA_DIR / "chara_master" / "master_zokusei_type.csv"
@@ -322,7 +322,7 @@ def crop_icons(image: Image.Image, labels: list[dict], bounds: tuple[int, int] |
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("images", nargs="*", type=Path, help="スクショ（省略時は zukan_screenshots/ 内の全画像）")
-    parser.add_argument("--apply", action="store_true", help="master_zukan_no.csv に反映する（省略時はチェック用CSVのみ）")
+    parser.add_argument("--apply", action="store_true", help="manual_zukan_no.csv に反映する（省略時はチェック用CSVのみ）")
     parser.add_argument("--all", action="store_true", help="チェック済み（master 入力済み・未所持判定済み）の番号も照合し直す")
     args = parser.parse_args()
 

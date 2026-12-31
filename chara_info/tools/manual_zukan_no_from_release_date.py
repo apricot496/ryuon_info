@@ -15,7 +15,7 @@
 
 使い方:
   python manual_zukan_no_from_release_date.py           # 結果CSVだけ出力
-  python manual_zukan_no_from_release_date.py --apply   # 決まったものを zukan_no_master に「確定」で反映
+  python manual_zukan_no_from_release_date.py --apply   # 決まったものを manual_zukan_no に「確定」で反映
 
 status: unique 候補1体 / elimination 消去法 / date_order 同じ候補を取り合う番号を初登場日の順で割当
         name_order 名前順スクショで決定済み / ambiguous 候補複数 / none 候補なし
@@ -54,7 +54,7 @@ def shift(d: str, days: int) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--apply", action="store_true", help="決まったものを master_zukan_no.csv に確定で反映する")
+    parser.add_argument("--apply", action="store_true", help="決まったものを manual_zukan_no.csv に確定で反映する")
     parser.add_argument("--ignore-name-order", action="store_true", help="名前順スクショの結果を使わない（精度確認用）")
     args = parser.parse_args()
 
@@ -220,7 +220,7 @@ def main() -> None:
             else:
                 print(f"  No.{r['zukan_no']} {r['character_name']}: {status}")
         write_csv(MASTER_CSV, MASTER_FIELDS, master)
-        print(f"zukan_no_master に反映: {applied} 件 → {MASTER_CSV}")
+        print(f"manual_zukan_no に反映: {applied} 件 → {MASTER_CSV}")
 
 
 if __name__ == "__main__":

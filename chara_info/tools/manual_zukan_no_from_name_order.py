@@ -4,15 +4,15 @@
 前後の所持キャラの名前から「どの名前のキャラか」が絞れる。そこに
   - 番号帯のレアリティ（RARITY_BY_NO_RANGE）
   - ゲーム内OCRの属性・タイプ（zukan_no_work/zukan_no_zokusei_type.csv）
-  - zukan_no_master の未確定キャラ（確定済みキャラは除外）
+  - manual_zukan_no の未確定キャラ（確定済みキャラは除外）
 を合わせ、候補が1体になったもの・消去法で決まったものを結果にする。
 
 使い方:
   python manual_zukan_no_from_name_order.py            # 結果CSVだけ出力
-  python manual_zukan_no_from_name_order.py --apply    # unique / elimination を zukan_no_master に「確定」で反映
+  python manual_zukan_no_from_name_order.py --apply    # unique / elimination を manual_zukan_no に「確定」で反映
 
 出力（zukan_no_work/）: _result.csv 全件 / _confirmed.csv 決まったもの / _choices.csv 2択まで絞れたもの
-名前の並びは master_chara.csv の yomi（読み）順。1体も所持していない名前も読みで位置を決める。
+名前の並びは manual_chara.csv の yomi（読み）順。1体も所持していない名前も読みで位置を決める。
 
 status:
   manual       zukan_no_work/zukan_no_name_order_manual.csv で目視指定したもの（zukan_no,character_cd,memo）
@@ -51,7 +51,7 @@ CELLS_CSV = WORK_DIR / "zukan_no_name_order_cells.csv"
 CONFIRMED_CSV = WORK_DIR / "zukan_no_name_order_confirmed.csv"  # 決まったもの（unique / elimination / manual）
 CHOICES_CSV = WORK_DIR / "zukan_no_name_order_choices.csv"  # 2択まで絞れたもの
 MANUAL_CSV = WORK_DIR / "zukan_no_name_order_manual.csv"  # 目視で決めたもの（zukan_no,character_cd,memo）
-CHARA_MASTER_CSV = CHARA_DIR / "chara_master" / "master_chara.csv"  # name_master ごとの読み（yomi）
+CHARA_MASTER_CSV = CHARA_DIR / "chara_master" / "manual_chara.csv"  # name_master ごとの読み（yomi）
 
 COLUMNS = 7
 ROW_PITCH_RATIO = 1.12  # 行の間隔 / 列の間隔（実測 180 / 160）
@@ -125,7 +125,7 @@ def grid_cells(image: Image.Image, boxes: list[dict]) -> tuple[list[dict], set[i
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("images", nargs="*", type=Path, help=f"スクショ（省略時は {SCREENSHOT_DIR.name}/ 内の全画像を名前順）")
-    parser.add_argument("--apply", action="store_true", help="決まったものを master_zukan_no.csv に確定で反映する")
+    parser.add_argument("--apply", action="store_true", help="決まったものを manual_zukan_no.csv に確定で反映する")
     args = parser.parse_args()
 
     images = args.images or sorted(p for p in SCREENSHOT_DIR.glob("*") if p.suffix.lower() in {".png", ".jpg", ".jpeg"})
@@ -413,7 +413,7 @@ def main() -> None:
             else:
                 print(f"  No.{no} {by_cd[cd]['character_name']}: {status}")
         write_csv(MASTER_CSV, MASTER_FIELDS, master)
-        print(f"zukan_no_master に反映: {applied} 件 → {MASTER_CSV}")
+        print(f"manual_zukan_no に反映: {applied} 件 → {MASTER_CSV}")
 
 
 if __name__ == "__main__":

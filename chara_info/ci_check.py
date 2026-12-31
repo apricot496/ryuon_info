@@ -32,9 +32,9 @@ def read(name: str) -> list[dict[str, str]]:
 
 
 def main() -> None:
-    zukan = read("master_zukan_no.csv")
+    zukan = read("manual_zukan_no.csv")
     names = read("master_name.csv")
-    chara = {r["name_master"]: r for r in read("master_chara.csv")}
+    chara = {r["name_master"]: r for r in read("manual_chara.csv")}
     release = {r["character_cd"]: r for r in read("master_first_release.csv")}
     zokusei = {r["character_cd"]: r for r in read("master_zokusei_type.csv")}
 
@@ -42,7 +42,7 @@ def main() -> None:
 
     missing_names = sorted({r["name_master"] for r in names
                             if not chara.get(r["name_master"], {}).get("yomi") or not chara.get(r["name_master"], {}).get("sex")})
-    sections.append(("master_chara.csv に読み・性別を追加", missing_names))
+    sections.append(("manual_chara.csv に読み・性別を追加", missing_names))
 
     provisional = [r for r in zukan if r.get("zukan_no_status") == "仮"]
     by_date = defaultdict(list)

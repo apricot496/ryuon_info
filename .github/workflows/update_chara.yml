@@ -56,6 +56,9 @@ jobs:
       - name: c_cleansing_01 スキル効果の原文・箇条化（キャラ別JSON、raw 更新時は old/ へ退避）
         run: python chara_info/c_cleansing_01_skill_text.py
 
+      - name: z_history 前回コミットからの変更を履歴に追記
+        run: python chara_info/z_history.py
+
       - name: 要確認の一覧
         run: python chara_info/ci_check.py >> "$GITHUB_STEP_SUMMARY"
 

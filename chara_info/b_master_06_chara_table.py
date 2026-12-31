@@ -1,10 +1,10 @@
 """各マスタをキャラ単位でまとめた大テーブル（図鑑番号順）を作る。
 
 入力（chara_master/）:
-  master_zukan_no.csv       図鑑番号・確定状況・キャラ名・二つ名・レアリティ
+  manual_zukan_no.csv       図鑑番号・確定状況・キャラ名・二つ名・レアリティ
   master_zokusei_type.csv   属性・タイプ
   master_name.csv           name_master・キャラページURL
-  master_chara.csv          name_master ごとの読み・性別
+  manual_chara.csv          name_master ごとの読み・性別
   master_first_release.csv  初登場日・初登場記事
 出力: chara_master/master_chara_table.csv
 """
@@ -31,11 +31,11 @@ def read(name: str) -> list[dict[str, str]]:
 def main() -> None:
     zokusei = {r["character_cd"]: r for r in read("master_zokusei_type.csv")}
     names = {r["character_cd"]: r for r in read("master_name.csv")}
-    chara = {r["name_master"]: r for r in read("master_chara.csv")}
+    chara = {r["name_master"]: r for r in read("manual_chara.csv")}
     release = {r["character_cd"]: r for r in read("master_first_release.csv")}
 
     rows = []
-    for r in read("master_zukan_no.csv"):
+    for r in read("manual_zukan_no.csv"):
         cd = r["character_cd"]
         nm = names.get(cd, {}).get("name_master", "")
         rel = release.get(cd, {})

@@ -1,7 +1,7 @@
 """奥義関連ニュースの HTML を取得してキャッシュする（取得済みはスキップ、1秒間隔）。
 
 入力: リポジトリ直下の ougi_links.csv, maintenance_hit_words.csv, update_hit_words.csv, ougi_table_urls.csv
-      ＋ このフォルダの extra_urls.csv（手で追加する記事）
+      ＋ このフォルダの manual_extra_urls.csv（手で追加する記事）
 出力: chara_info/news_html/{news_no}.html（過去分の一括取得用。新しい記事は a_raw_02_news.py が毎日追加）
 """
 from __future__ import annotations
@@ -23,7 +23,7 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)", "Accept-La
 
 def news_numbers() -> list[int]:
     nums: set[int] = set()
-    for p in [ROOT / n for n in SOURCES] + [HERE / "extra_urls.csv"]:
+    for p in [ROOT / n for n in SOURCES] + [HERE / "manual_extra_urls.csv"]:
         if p.exists():
             nums.update(int(n) for n in re.findall(r"/news/(\d+)/", p.read_text(encoding="utf-8-sig")))
     return sorted(nums)

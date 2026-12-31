@@ -4,7 +4,7 @@
 - NG: zukan_no_work/zukan_no_ng.csv に (zukan_no, character_cd) で保存。照合スクリプトを再実行すると
   その番号の候補から外れ、次点のキャラが選ばれる
 - OK: 低信頼・競合のものだけに出るチェック。zukan_no_work/zukan_no_ok.csv に保存。反映対象になる
-- 「zukan_no_master に反映」ボタン: NG 以外の反映予定（would_apply）＋ OK を付けたものを
+- 「manual_zukan_no に反映」ボタン: NG 以外の反映予定（would_apply）＋ OK を付けたものを
   zukan_no が空欄の行にだけ書き込む（入力済みの番号・他キャラが使用中の番号は変更しない）
 
 実行: streamlit run chara_info/tools/manual_zukan_no_check_app.py
@@ -24,7 +24,7 @@ WORK_DIR = CHARA_DIR / "zukan_no_work"  # 照合の作業用CSV（master では�
 ICON_DIR = CHARA_DIR / "icon_imgs"
 CROP_DIR = CHARA_DIR / "zukan_crops"
 RESULT_CSV = WORK_DIR / "zukan_no_match_result.csv"
-MASTER_CSV = CHARA_DIR / "chara_master" / "master_zukan_no.csv"
+MASTER_CSV = CHARA_DIR / "chara_master" / "manual_zukan_no.csv"
 NG_CSV = WORK_DIR / "zukan_no_ng.csv"
 OK_CSV = WORK_DIR / "zukan_no_ok.csv"
 KEY_FIELDS = ["zukan_no", "character_cd"]
@@ -176,7 +176,7 @@ for start in range(0, len(shown), COLUMNS):
 
 st.divider()
 st.caption("反映後の判定結果（already_set 表示）は manual_zukan_no_from_screenshot.py の再実行で更新される")
-if st.button("zukan_no_master に反映", type="primary"):
+if st.button("manual_zukan_no に反映", type="primary"):
     count, skipped = apply_to_master(rows_list)  # skipped: 反映できなかった理由・仮番号の付け替えメモ
     st.success(f"{count}件を {MASTER_CSV.name} に反映しました")
     for msg in skipped:

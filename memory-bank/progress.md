@@ -5,10 +5,10 @@
 - `ougi_details.csv` から奥義記事本文を読んで、`奥義レベル` で始まる効果テーブルの抽出を行えるようにした
 - 生成した抽出結果を HTML 形式で保存できるスクリプトを用意した
 
-- `chara_info/tools/manual_zukan_no_from_screenshot.py`（手動用）: ゲーム内図鑑スクショ（`chara_info/zukan_screenshots/`）から図鑑番号を画像照合で読み取り `master_zukan_no.csv` の空欄に反映。既定はチェック用CSV出力のみ、`--apply` で master 反映。属性一致＋番号帯レア度（ソフト制約。121〜448 は SR/SSR: No.124, 232 が SR）で絞り込み。No.1〜168 全件判定済み（未反映）
+- `chara_info/tools/manual_zukan_no_from_screenshot.py`（手動用）: ゲーム内図鑑スクショ（`chara_info/zukan_screenshots/`）から図鑑番号を画像照合で読み取り `manual_zukan_no.csv` の空欄に反映。既定はチェック用CSV出力のみ、`--apply` で master 反映。属性一致＋番号帯レア度（ソフト制約。121〜448 は SR/SSR: No.124, 232 が SR）で絞り込み。No.1〜168 全件判定済み（未反映）
 - `chara_info/tools/manual_zukan_no_check_app.py`（streamlit）: スクショ切り出しとサイトアイコンを並べて目視確認、NG（`zukan_no_work/zukan_no_ng.csv`）/低信頼の OK（`zukan_no_ok.csv`）を付け、「反映」ボタンで master に書き込み。未所持（灰色「？」、彩度で判定）は空欄のまま、空欄・抜け番号チェックあり。2026-12-19 時点で No.1〜1272 のうち 845件反映、447件未所持、No.1268 のみ未確定（master に該当キャラ未登録の可能性。LR枠111に対し master LR 110件）。照合は既定でチェック済み（master 入力済み・`zukan_no_unowned.csv`）を除外、`--all` で全件
 
-- `master_zukan_no.csv` に `zukan_no_status`（確定/仮/未判明）。`chara_info/b_master_04_zukan_no.py（旧 dev_06）`: dev_05 が追加した新規キャラに「既知最大番号+1」から仮番号（同時リリースは順番不確定）。スクショ照合で仮番号は上書きされ確定に
+- `manual_zukan_no.csv` に `zukan_no_status`（確定/仮/未判明）。`chara_info/b_master_04_zukan_no.py（旧 dev_06）`: dev_05 が追加した新規キャラに「既知最大番号+1」から仮番号（同時リリースは順番不確定）。スクショ照合で仮番号は上書きされ確定に
 - `chara_info/tools/manual_zukan_no_from_name_order.py`（手動用）: 図鑑を名前順で撮ったスクショ（`スクショテスト/名前順/` 0001.png〜）で未所持番号を推定。前後の所持キャラ名（アイコン照合）＋name_variant_count で名前境目の振り分け×番号帯レア度×OCR属性タイプ×消去法。chara_master の yomi で未所持名の位置も決める。目視指定は `zukan_no_name_order_manual.csv`。結果 `zukan_no_name_order_result.csv`（全件）・`_confirmed.csv`（決定）・`_choices.csv`（2択）、`--apply` で unique/elimination のみ確定反映。1体も所持していない名前（35名41体）は位置が分からず other_name（要確認）
 - `chara_info/b_master_05_first_release.py`: ニュース記事（news/4〜、1秒間隔、`news_cache/news_pages.jsonl` に保存し続きから取得）から初登場日 → `chara_master/master_first_release.csv`。照合は「[二つ名]名前 NEW!」優先→「[二つ名]名前」→一意の「[二つ名]」→名前のみ（二つ名なしの(黒)など）。全1276件に日付あり。図鑑No.71以下は固定日（INITIAL_RELEASE_DATE）
 - `chara_info/tools/manual_zukan_no_from_release_date.py`（手動用）: 初登場日（前後の確定番号の日付の間）×レア度帯×OCR属性タイプ×名前順結果×消去法×同候補グループは日付順割当で未確定番号を推定。名前順なしでも名前順決定69件と全一致。2026-12-26 に448件を反映し zukan_no_master は1276件すべて確定（No.1〜1276、重複・欠番なし）
@@ -41,3 +41,5 @@ _Keep bullets factual and small; link issues or PRs when useful._
   - b_master_07_ougi.py を Actions に追加（入力は chara_info/news_html/）。過去分取得は tools/fetch_ougi_news_backfill.py
   - c_cleansing_01: rules_version を廃止。毎回全件計算し中身が変わったファイルだけ書く（raw の source_hash が変われば old 退避）
   - ci_check: 取り直し待ち・奥義の要確認を追加
+- 2027-01-01 手入力を含むファイルは `manual_` を付ける: chara_master/manual_chara.csv（読み・性別、旧 master_chara）、chara_master/manual_zukan_no.csv（確定番号＋自動の仮番号、旧 master_zukan_no）、master_ougi/manual_overrides.csv・manual_extra_urls.csv。rules/ は全部手入力
+- 2027-01-01 `chara_info/z_history.py`: git HEAD と比べて history/raw_changes.csv（キャラページの新規/更新/削除、内容ハッシュ前後、きっかけ news/番号・new・manual、old/ のファイル）と history/master_changes.csv（マスタの行追加/削除/値の変更）に追記。Actions の最後（コミット前）に実行
