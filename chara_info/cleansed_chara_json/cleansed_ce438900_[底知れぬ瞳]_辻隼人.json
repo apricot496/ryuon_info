@@ -41,7 +41,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "クエストクリア時の資金獲得量が10%上昇"
+     "item_text_filled": "クエストクリア時の資金獲得量が10%上昇",
+     "normalized": {
+      "label": "〔クエストクリア時〕（戦闘外）：資金獲得量上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "クエストクリア時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "資金獲得量上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +89,28 @@
      "target": "最もHPが低い味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "最もHPが低い味方へ8.0秒間の不死（47%で致死ダメージを耐える）"
+     "item_text_filled": "最もHPが低い味方へ8.0秒間の不死（47%で致死ダメージを耐える）",
+     "normalized": {
+      "label": "味方(HP最低)：（未対応）最もHPが低い味方へ8.0秒間の不死(47%で致死ダメージを耐える)",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "",
+       "select": "HP最低",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +135,28 @@
      "target": "攻撃力の高い敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い敵2体へ140%攻撃"
+     "item_text_filled": "攻撃力の高い敵2体へ140%攻撃",
+     "normalized": {
+      "label": "敵2体(攻撃力高)：（未対応）攻撃力の高い敵2体へ140%攻撃",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -101,7 +166,28 @@
      "target": "攻撃力の高い敵2体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い敵2体へ52%で6.0秒間の混乱"
+     "item_text_filled": "攻撃力の高い敵2体へ52%で6.0秒間の混乱",
+     "normalized": {
+      "label": "敵2体(攻撃力高)：混乱（6s） (52%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "混乱",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "52",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +212,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御力が7%上昇（ドンパチ・救援イベント時は更に6%上昇）"
+     "item_text_filled": "防御力が7%上昇（ドンパチ・救援イベント時は更に6%上昇）",
+     "normalized": {
+      "label": "自身：防御力上昇 7%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "7%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

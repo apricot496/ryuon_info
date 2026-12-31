@@ -41,7 +41,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "クエストクリア時の資金獲得量が100%上昇"
+     "item_text_filled": "クエストクリア時の資金獲得量が100%上昇",
+     "normalized": {
+      "label": "〔クエストクリア時〕（戦闘外）：資金獲得量上昇 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "クエストクリア時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "資金獲得量上昇",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +89,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体へ14.0秒間の無敵(攻撃タイプ以外の味方は受ける攻撃を2回まで無効、攻撃タイプの味方は4回まで無効)"
+     "item_text_filled": "味方全体へ14.0秒間の無敵(攻撃タイプ以外の味方は受ける攻撃を2回まで無効、攻撃タイプの味方は4回まで無効)",
+     "normalized": {
+      "label": "全体：（未対応）味方全体へ14.0秒間の無敵(攻撃タイプ以外の味方は受ける攻撃を2回まで無効、攻撃タイプの味方は4回まで無効)",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +135,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体に攻撃力400%攻撃"
+     "item_text_filled": "敵単体に攻撃力400%攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 400%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "400%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -101,7 +166,28 @@
      "target": "攻撃力の高い味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い味方3体の攻撃力・速度を8秒間30%上昇"
+     "item_text_filled": "攻撃力の高い味方3体の攻撃力・速度を8秒間30%上昇",
+     "normalized": {
+      "label": "3体(攻撃力高)：攻撃力・速度上昇（8s）30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力・速度上昇",
+      "amount": "30%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +212,28 @@
      "target": "攻撃タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの味方の人数×14%攻撃力上昇"
+     "item_text_filled": "攻撃タイプの味方の人数×14%攻撃力上昇",
+     "normalized": {
+      "label": "自身：攻撃力上昇 14%×攻撃タイプの味方の人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "14%×攻撃タイプの味方の人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +258,28 @@
      "target": "攻撃タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの敵の人数×5.0%回避率上昇"
+     "item_text_filled": "攻撃タイプの敵の人数×5.0%回避率上昇",
+     "normalized": {
+      "label": "自身：回避率上昇 5%×攻撃タイプの敵の人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率上昇",
+      "amount": "5%×攻撃タイプの敵の人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,28 @@
      "target": "体属性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "体属性の味方の速度が100%上昇"
+     "item_text_filled": "体属性の味方の速度が100%上昇",
+     "normalized": {
+      "label": "体属性：速度上昇 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "体属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度上昇",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体の回避率を10.0秒間30.0%低下と敵全体へ70%で打撲(10.0秒間に1500ダメージ)"
+     "item_text_filled": "敵3体の回避率を10.0秒間30.0%低下と敵全体へ70%で打撲(10.0秒間に1500ダメージ)",
+     "normalized": {
+      "label": "敵3体：回避率減少（10s）30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率減少",
+      "amount": "30%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "打撲状態の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "打撲状態の敵のスキルクールタイムを8秒間50%減速(ドンパチ・タイマン時)"
+     "item_text_filled": "打撲状態の敵のスキルクールタイムを8秒間50%減速(ドンパチ・タイマン時)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[打撲状態]：BSのCT減速（8s）50%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "打撲状態",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "50%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -116,7 +179,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "通常攻撃の連撃数を1加算"
+     "item_text_filled": "通常攻撃の連撃数を1加算",
+     "normalized": {
+      "label": "自身：通常攻撃の連撃数加算 +1",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "連撃",
+      "effect": "通常攻撃の連撃数加算",
+      "amount": "+1",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -126,7 +210,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵打撲者数×10%速度上昇"
+     "item_text_filled": "敵打撲者数×10%速度上昇",
+     "normalized": {
+      "label": "自身：（未対応）敵打撲者数×10%速度上昇",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +256,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "通常攻撃の連撃数を1加算"
+     "item_text_filled": "通常攻撃の連撃数を1加算",
+     "normalized": {
+      "label": "自身：通常攻撃の連撃数加算 +1",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "連撃",
+      "effect": "通常攻撃の連撃数加算",
+      "amount": "+1",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -161,7 +287,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "通常攻撃時に25%の確率で打撲付与(10秒間で1500ダメージ)"
+     "item_text_filled": "通常攻撃時に25%の確率で打撲付与(10秒間で1500ダメージ)",
+     "normalized": {
+      "label": "〔通常攻撃時(25%)〕敵1体：打撲（10s）1500",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "通常攻撃時"
+      ],
+      "cond_prob": "25",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "1体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "打撲",
+      "amount": "1500",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,30 @@
      "target": "8%味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵の状態異常者1人毎に8%味方全体の状態異常を除く全ダメージをカット"
+     "item_text_filled": "敵の状態異常者1人毎に8%味方全体の状態異常を除く全ダメージをカット",
+     "normalized": {
+      "label": "〔敵の状態異常者1人毎〕（戦闘外）：（未対応）敵の状態異常者1人毎に8%味方全体の状態異常を除く全ダメージをカット",
+      "unresolved": true,
+      "mode": "",
+      "cond": [
+       "敵の状態異常者1人毎"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +89,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体へ10.0秒間の無敵(受ける攻撃を3回まで無効)"
+     "item_text_filled": "味方全体へ10.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "normalized": {
+      "label": "全体：無敵（10s）3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "3回",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +135,28 @@
      "target": "公務員の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "公務員の特性を持つ味方へ10秒間防御力40%上昇"
+     "item_text_filled": "公務員の特性を持つ味方へ10秒間防御力40%上昇",
+     "normalized": {
+      "label": "公務員：防御力上昇（10s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "公務員",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "40%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -101,7 +166,28 @@
      "target": "公務員の特性を持つ味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "公務員の特性を持つ味方へHP50%回復"
+     "item_text_filled": "公務員の特性を持つ味方へHP50%回復",
+     "normalized": {
+      "label": "公務員：HP回復 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "公務員",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +212,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の状態異常にする確率を12%上昇"
+     "item_text_filled": "全味方の状態異常にする確率を12%上昇",
+     "normalized": {
+      "label": "全体：状態異常付与確率上昇 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "状態異常付与確率上昇",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +258,28 @@
      "target": "状態異常中の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常中の敵の速度を90%減少"
+     "item_text_filled": "状態異常中の敵の速度を90%減少",
+     "normalized": {
+      "label": "敵[状態異常中]：速度減少 90%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "状態異常中",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度減少",
+      "amount": "90%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

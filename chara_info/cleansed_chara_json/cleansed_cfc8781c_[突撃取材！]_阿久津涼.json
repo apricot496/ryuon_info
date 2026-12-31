@@ -41,7 +41,28 @@
      "target": "補助タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方の防御力が10%上昇"
+     "item_text_filled": "補助タイプの味方の防御力が10%上昇",
+     "normalized": {
+      "label": "補助タイプ：防御力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方3体のスキルクールタイムを7.0秒間37%加速"
+     "item_text_filled": "味方3体のスキルクールタイムを7.0秒間37%加速",
+     "normalized": {
+      "label": "3体：BSのCT加速（7s）37%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "37%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方3体の攻撃力と防御力を8.0秒間32%上昇"
+     "item_text_filled": "味方3体の攻撃力と防御力を8.0秒間32%上昇",
+     "normalized": {
+      "label": "3体：攻撃力・防御力上昇（8s）32%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力・防御力上昇",
+      "amount": "32%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -116,7 +179,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "会心率が7.0%上昇（ドンパチで敵陣営よりも連合Ptの割合が少ない場合は更に6.0%上昇）"
+     "item_text_filled": "会心率が7.0%上昇（ドンパチで敵陣営よりも連合Ptの割合が少ない場合は更に6.0%上昇）",
+     "normalized": {
+      "label": "自身：会心率上昇 7%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "7%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

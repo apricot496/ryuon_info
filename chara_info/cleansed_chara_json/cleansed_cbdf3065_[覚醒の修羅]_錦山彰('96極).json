@@ -41,7 +41,28 @@
      "target": "東城会と組長の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "東城会と組長の特性を持つ味方のバトルスキルCTが20%加速"
+     "item_text_filled": "東城会と組長の特性を持つ味方のバトルスキルCTが20%加速",
+     "normalized": {
+      "label": "東城会と組長：BSのCT加速 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "東城会と組長",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "攻撃力の高い味方2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い味方2体へ8.0秒間の会心率60%上昇"
+     "item_text_filled": "攻撃力の高い味方2体へ8.0秒間の会心率60%上昇",
+     "normalized": {
+      "label": "2体(攻撃力高)：会心率上昇（8s）60%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "60%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "攻撃力の高い味方2体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い味方2体へ会心威力30%上昇"
+     "item_text_filled": "攻撃力の高い味方2体へ会心威力30%上昇",
+     "normalized": {
+      "label": "2体(攻撃力高)：会心威力上昇 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心威力上昇",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "東城会と組長の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "東城会と組長の特性を持つ味方のバトルスキルCTを24%進行"
+     "item_text_filled": "東城会と組長の特性を持つ味方のバトルスキルCTを24%進行",
+     "normalized": {
+      "label": "東城会と組長：BSのCT進行 24%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "東城会と組長",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "24%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵単体へ出血(10.0秒間でHP50%減少)"
+     "item_text_filled": "ドンパチ・タイマン時に敵単体へ出血(10.0秒間でHP50%減少)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵単体：出血（10s）HP50%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "出血",
+      "amount": "HP50%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,28 @@
      "target": "東城会と組長の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "東城会と組長の特性を持つ味方の状態異常を除く相手へのダメージを12%増幅"
+     "item_text_filled": "東城会と組長の特性を持つ味方の状態異常を除く相手へのダメージを12%増幅",
+     "normalized": {
+      "label": "東城会と組長：ダメージ増幅 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "東城会と組長",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "ダメージ増幅",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +287,30 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HP50%以上のとき全味方の攻撃力を15%上昇"
+     "item_text_filled": "残HP50%以上のとき全味方の攻撃力を15%上昇",
+     "normalized": {
+      "label": "〔残HP50%以上時〕全体：攻撃力上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +335,28 @@
      "target": "再起状態の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に再起状態の敵のバトルスキルCTを12%減速"
+     "item_text_filled": "ドンパチ・タイマン時に再起状態の敵のバトルスキルCTを12%減速",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[再起状態]：BSのCT減速 12%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "再起状態",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

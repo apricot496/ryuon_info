@@ -41,7 +41,28 @@
      "target": "公務員の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "公務員の特性を持つ味方の防御力を25%上昇"
+     "item_text_filled": "公務員の特性を持つ味方の防御力を25%上昇",
+     "normalized": {
+      "label": "公務員：防御力上昇 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "公務員",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体に10秒間の回復不可"
+     "item_text_filled": "敵3体に10秒間の回復不可",
+     "normalized": {
+      "label": "敵3体：回復不可（10s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "回復不可",
+      "amount": "",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体へ80%で10秒間の骨折(行動毎8000ダメージ)"
+     "item_text_filled": "敵全体へ80%で10秒間の骨折(行動毎8000ダメージ)",
+     "normalized": {
+      "label": "敵全体：骨折（10s）8000/行動 (80%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "骨折",
+      "amount": "8000/行動",
+      "duration_s": "10",
+      "prob": "80",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "骨折状態の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "骨折状態の敵の攻撃力を10秒間40%減少"
+     "item_text_filled": "骨折状態の敵の攻撃力を10秒間40%減少",
+     "normalized": {
+      "label": "敵[骨折状態]：攻撃力減少（10s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "骨折状態",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "40%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,28 @@
      "target": "骨折状態の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "骨折状態の敵のスキルクールタイムを10%減速(ドンパチ・タイマン時)"
+     "item_text_filled": "骨折状態の敵のスキルクールタイムを10%減速(ドンパチ・タイマン時)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[骨折状態]：BSのCT減速 10%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "骨折状態",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +256,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "通常攻撃時50%の確率で6秒間の封印付与"
+     "item_text_filled": "通常攻撃時50%の確率で6秒間の封印付与",
+     "normalized": {
+      "label": "〔通常攻撃時(50%)〕敵1体：封印（6s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "通常攻撃時"
+      ],
+      "cond_prob": "50",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "1体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

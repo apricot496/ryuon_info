@@ -41,7 +41,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方の防御力が25%上昇"
+     "item_text_filled": "防御タイプの味方の防御力が25%上昇",
+     "normalized": {
+      "label": "防御タイプ：防御力上昇 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵2体へ防御力700%攻撃"
+     "item_text_filled": "敵2体へ防御力700%攻撃",
+     "normalized": {
+      "label": "敵2体：防御力攻撃 700%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "防御力攻撃",
+      "amount": "700%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の防御力を7.0秒間40%上昇"
+     "item_text_filled": "自身の防御力を7.0秒間40%上昇",
+     "normalized": {
+      "label": "自身：防御力上昇（7s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "40%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に強壮(25000ダメージまでHP減少無効)"
+     "item_text_filled": "自身に強壮(25000ダメージまでHP減少無効)",
+     "normalized": {
+      "label": "自身：強壮 25000",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "強壮",
+      "amount": "25000",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に10.0秒間の挑発"
+     "item_text_filled": "自身に10.0秒間の挑発",
+     "normalized": {
+      "label": "自身：挑発（10s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発",
+      "amount": "",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -121,7 +226,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HPを1秒毎に自身に12%継続回復"
+     "item_text_filled": "HPを1秒毎に自身に12%継続回復",
+     "normalized": {
+      "label": "自身：（未対応）HPを1秒毎に自身に12%継続回復",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -146,7 +272,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方生存人数3人以上のとき自身に防御力無視の無効付与"
+     "item_text_filled": "味方生存人数3人以上のとき自身に防御力無視の無効付与",
+     "normalized": {
+      "label": "〔味方生存人数3人以上時〕自身：防御力無視無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "味方生存人数3人以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "防御力無視無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -156,7 +305,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に防御力を10%上昇"
+     "item_text_filled": "自身に防御力を10%上昇",
+     "normalized": {
+      "label": "自身：防御力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -181,7 +351,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に不死(26%で致死ダメージをHP1で耐える)"
+     "item_text_filled": "自身に不死(26%で致死ダメージをHP1で耐える)",
+     "normalized": {
+      "label": "自身：不死 26%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "不死",
+      "amount": "26%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +397,28 @@
      "target": "一度のBSやHACTで受ける自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "一度のBSやHACTで受ける自身への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より受けるダメージが80%減少(最高値のみ適用)"
+     "item_text_filled": "一度のBSやHACTで受ける自身への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より受けるダメージが80%減少(最高値のみ適用)",
+     "normalized": {
+      "label": "自身：多段攻撃の被ダメージ逓減 80%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "多段攻撃の被ダメージ逓減",
+      "amount": "80%",
+      "duration_s": "",
+      "prob": "",
+      "note": "最高値のみ適用",
+      "rule_note": ""
+     }
     }
    ]
   },

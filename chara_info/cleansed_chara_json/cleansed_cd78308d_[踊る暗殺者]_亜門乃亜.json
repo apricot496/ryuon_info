@@ -41,7 +41,28 @@
      "target": "陰属性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "陰属性の味方の攻撃力が10%上昇"
+     "item_text_filled": "陰属性の味方の攻撃力が10%上昇",
+     "normalized": {
+      "label": "陰属性：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "陰属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "状態異常中の味方優先で味方2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常中の味方優先で味方2体のHPを28%回復"
+     "item_text_filled": "状態異常中の味方優先で味方2体のHPを28%回復",
+     "normalized": {
+      "label": "2体(状態異常中優先)：HP回復 28%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "2体",
+       "select": "状態異常中優先",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "28%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "状態異常中の味方優先で味方2体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常中の味方優先で味方2体の状態異常回復"
+     "item_text_filled": "状態異常中の味方優先で味方2体の状態異常回復",
+     "normalized": {
+      "label": "2体(状態異常中優先)：状態異常回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "2体",
+       "select": "状態異常中優先",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "状態異常回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の防御力を8.0秒間18%上昇"
+     "item_text_filled": "味方全体の防御力を8.0秒間18%上昇",
+     "normalized": {
+      "label": "全体：防御力上昇（8s）18%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "18%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の状態異常を回復"
+     "item_text_filled": "味方全体の状態異常を回復",
+     "normalized": {
+      "label": "全体：状態異常回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "状態異常回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御力が9%上昇（ドンパチで敵陣営よりも連合Ptの割合が少ない場合は更に9%上昇）"
+     "item_text_filled": "防御力が9%上昇（ドンパチで敵陣営よりも連合Ptの割合が少ない場合は更に9%上昇）",
+     "normalized": {
+      "label": "自身：防御力上昇 9%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "9%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

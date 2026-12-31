@@ -41,7 +41,28 @@
      "target": "技属性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "技属性の味方へ10%分状態異常を除く全ダメージカット"
+     "item_text_filled": "技属性の味方へ10%分状態異常を除く全ダメージカット",
+     "normalized": {
+      "label": "技属性：ダメージカット 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "技属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,30 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "技属性の味方が攻撃毎に全味方のHPを8%回復"
+     "item_text_filled": "技属性の味方が攻撃毎に全味方のHPを8%回復",
+     "normalized": {
+      "label": "〔技属性の味方が攻撃毎〕全体：HP回復 8%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "技属性の味方が攻撃毎"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "8%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -61,7 +105,28 @@
      "target": "全味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の攻撃力を1%上昇"
+     "item_text_filled": "全味方の攻撃力を1%上昇",
+     "normalized": {
+      "label": "全体：攻撃力上昇 1%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "1%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -86,7 +151,28 @@
      "target": "攻撃タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの味方の会心率が5.0%上昇"
+     "item_text_filled": "攻撃タイプの味方の会心率が5.0%上昇",
+     "normalized": {
+      "label": "攻撃タイプ：会心率上昇 5%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "攻撃タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "5%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -111,7 +197,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力490%攻撃"
+     "item_text_filled": "敵単体へ攻撃力490%攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 490%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "490%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -121,7 +228,28 @@
      "target": "味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方3体の速度を7.0秒間37%上昇"
+     "item_text_filled": "味方3体の速度を7.0秒間37%上昇",
+     "normalized": {
+      "label": "3体：速度上昇（7s）37%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度上昇",
+      "amount": "37%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -146,7 +274,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力620%攻撃"
+     "item_text_filled": "敵単体へ攻撃力620%攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 620%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "620%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -156,7 +305,28 @@
      "target": "味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方3体の速度を7.0秒間37%上昇"
+     "item_text_filled": "味方3体の速度を7.0秒間37%上昇",
+     "normalized": {
+      "label": "3体：速度上昇（7s）37%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度上昇",
+      "amount": "37%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -181,7 +351,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力210%攻撃"
+     "item_text_filled": "敵3体へ攻撃力210%攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 210%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "210%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -191,7 +382,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の速度を10.0秒間55%上昇"
+     "item_text_filled": "自身の速度を10.0秒間55%上昇",
+     "normalized": {
+      "label": "自身：速度上昇（10s）55%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度上昇",
+      "amount": "55%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -216,7 +428,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力255%攻撃"
+     "item_text_filled": "敵3体へ攻撃力255%攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 255%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "255%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -226,7 +459,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の速度を10.0秒間75%上昇"
+     "item_text_filled": "自身の速度を10.0秒間75%上昇",
+     "normalized": {
+      "label": "自身：速度上昇（10s）75%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度上昇",
+      "amount": "75%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -251,7 +505,30 @@
      "target": "体属性の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "体属性の敵に対して攻撃力が14%上昇"
+     "item_text_filled": "体属性の敵に対して攻撃力が14%上昇",
+     "normalized": {
+      "label": "〔体属性の敵に対して〕自身：攻撃力上昇 14%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "体属性の敵に対して"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "14%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -276,7 +553,28 @@
      "target": "攻撃タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの敵の人数×10%攻撃力上昇"
+     "item_text_filled": "攻撃タイプの敵の人数×10%攻撃力上昇",
+     "normalized": {
+      "label": "自身：攻撃力上昇 10%×攻撃タイプの敵の人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%×攻撃タイプの敵の人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -301,7 +599,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身が状態異常時に会心率が19.0%上昇"
+     "item_text_filled": "自身が状態異常時に会心率が19.0%上昇",
+     "normalized": {
+      "label": "〔自身状態異常時〕自身：会心率上昇 19%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身状態異常時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "19%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -326,7 +647,28 @@
      "target": "攻撃タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの味方の人数×4.0%会心率上昇"
+     "item_text_filled": "攻撃タイプの味方の人数×4.0%会心率上昇",
+     "normalized": {
+      "label": "自身：会心率上昇 4%×攻撃タイプの味方の人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "4%×攻撃タイプの味方の人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

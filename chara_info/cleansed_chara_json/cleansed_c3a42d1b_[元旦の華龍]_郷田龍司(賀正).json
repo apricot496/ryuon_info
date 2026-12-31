@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の攻撃力が20%上昇"
+     "item_text_filled": "全味方の攻撃力が20%上昇",
+     "normalized": {
+      "label": "全体：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力800%で反射無視攻撃"
+     "item_text_filled": "敵3体へ攻撃力800%で反射無視攻撃",
+     "normalized": {
+      "label": "敵3体：反射無視攻撃 800%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "反射無視攻撃",
+      "amount": "800%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "残HPの低い敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPの低い敵単体へ攻撃力500%追撃"
+     "item_text_filled": "残HPの低い敵単体へ攻撃力500%追撃",
+     "normalized": {
+      "label": "敵単体(残HP低)：追撃 500%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "追撃",
+      "amount": "500%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ10.0秒間の攻撃力30%上昇"
+     "item_text_filled": "自身へ10.0秒間の攻撃力30%上昇",
+     "normalized": {
+      "label": "自身：攻撃力上昇（10s）30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "30%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ防御無視付与"
+     "item_text_filled": "自身へ防御無視付与",
+     "normalized": {
+      "label": "自身：防御力無視付与",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃性能",
+      "effect": "防御力無視付与",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身がBS・HACTによるプラス効果を受けるたび自身の攻撃力を5.0秒間8%上昇"
+     "item_text_filled": "自身がBS・HACTによるプラス効果を受けるたび自身の攻撃力を5.0秒間8%上昇",
+     "normalized": {
+      "label": "〔自身BS・HAによるプラス効果を受けるたび〕自身：攻撃力上昇（5s）8%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身BS・HAによるプラス効果を受けるたび"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "8%",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +289,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に対するBS・HACTのマイナス効果を70%の確率で無効化し、本来の効果の30%分をプラス効果に転換"
+     "item_text_filled": "自身に対するBS・HACTのマイナス効果を70%の確率で無効化し、本来の効果の30%分をプラス効果に転換",
+     "normalized": {
+      "label": "自身：マイナス効果転換（BS・HA） 30% (70%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "マイナス効果転換（BS・HA）",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "70",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +335,30 @@
      "target": "和服の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵生存人数3人以上のとき和服の特性を持つ味方のバトルスキルCTを15%加速"
+     "item_text_filled": "敵生存人数3人以上のとき和服の特性を持つ味方のバトルスキルCTを15%加速",
+     "normalized": {
+      "label": "〔敵生存人数3人以上時〕和服：BSのCT加速 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "敵生存人数3人以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "和服",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

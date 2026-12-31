@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の防御力が20%上昇"
+     "item_text_filled": "全味方の防御力が20%上昇",
+     "normalized": {
+      "label": "全体：防御力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体に攻撃力700%で攻撃"
+     "item_text_filled": "敵単体に攻撃力700%で攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 700%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "700%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "東城会の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "東城会の特性を持つ味方へ再起(致死ダメージ時にHP38%で復帰)"
+     "item_text_filled": "東城会の特性を持つ味方へ再起(致死ダメージ時にHP38%で復帰)",
+     "normalized": {
+      "label": "東城会：再起 HP38%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "東城会",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "再起",
+      "amount": "HP38%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体へ280%攻撃"
+     "item_text_filled": "敵全体へ280%攻撃",
+     "normalized": {
+      "label": "敵全体：（未対応）敵全体へ280%攻撃",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体のHPを26%回復"
+     "item_text_filled": "味方全体のHPを26%回復",
+     "normalized": {
+      "label": "全体：HP回復 26%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "26%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "東城会特性を持つ味方人数×8%分状態異常を除く全てのダメージをカット"
+     "item_text_filled": "東城会特性を持つ味方人数×8%分状態異常を除く全てのダメージをカット",
+     "normalized": {
+      "label": "自身：ダメージカット 8%×東城会特性を持つ味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "8%×東城会特性を持つ味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +287,28 @@
      "target": "組長の特性を持つ敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "組長の特性を持つ敵の攻撃力を40%減少(ドンパチ・タイマン時)"
+     "item_text_filled": "組長の特性を持つ敵の攻撃力を40%減少(ドンパチ・タイマン時)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[組長]：攻撃力減少 40%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "組長",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

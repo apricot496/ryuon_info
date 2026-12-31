@@ -41,7 +41,28 @@
      "target": "補助タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方の速度を10%上昇"
+     "item_text_filled": "補助タイプの味方の速度を10%上昇",
+     "normalized": {
+      "label": "補助タイプ：速度上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "補助タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方の速度を15%上昇"
+     "item_text_filled": "補助タイプの味方の速度を15%上昇",
+     "normalized": {
+      "label": "補助タイプ：速度上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力140%攻撃"
+     "item_text_filled": "敵3体へ攻撃力140%攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 140%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "140%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -101,7 +164,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ10%で10秒間の封印"
+     "item_text_filled": "敵3体へ10%で10秒間の封印",
+     "normalized": {
+      "label": "敵3体：封印（10s） (10%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "10",
+      "prob": "10",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力170%攻撃"
+     "item_text_filled": "敵3体へ攻撃力170%攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 170%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "170%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -136,7 +241,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ15%で10秒間の封印"
+     "item_text_filled": "敵3体へ15%で10秒間の封印",
+     "normalized": {
+      "label": "敵3体：封印（10s） (15%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "10",
+      "prob": "15",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +287,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力432%攻撃"
+     "item_text_filled": "敵単体へ攻撃力432%攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 432%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "432%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -171,7 +318,28 @@
      "target": "速度が高い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "速度が高い敵3体の速度を7秒間61%減少"
+     "item_text_filled": "速度が高い敵3体の速度を7秒間61%減少",
+     "normalized": {
+      "label": "敵3体(速度高)：速度減少（7s）61%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "速度高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度減少",
+      "amount": "61%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -196,7 +364,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力460%攻撃"
+     "item_text_filled": "敵単体へ攻撃力460%攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 460%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "460%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -206,7 +395,28 @@
      "target": "速度が高い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "速度が高い敵3体の速度を7秒間70%減少"
+     "item_text_filled": "速度が高い敵3体の速度を7秒間70%減少",
+     "normalized": {
+      "label": "敵3体(速度高)：速度減少（7s）70%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "速度高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度減少",
+      "amount": "70%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -231,7 +441,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自パーティの体属性キャラクター1体につき速度を6%上昇"
+     "item_text_filled": "自パーティの体属性キャラクター1体につき速度を6%上昇",
+     "normalized": {
+      "label": "自身：速度上昇 6%×体属性の味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度上昇",
+      "amount": "6%×体属性の味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -256,7 +487,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自パーティの体属性キャラクター1体につき防御力が11%上昇"
+     "item_text_filled": "自パーティの体属性キャラクター1体につき防御力が11%上昇",
+     "normalized": {
+      "label": "自身：防御力上昇 11%×体属性の味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "11%×体属性の味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -281,7 +533,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自パーティの体属性キャラクター1体につき封印成功率が5%上昇"
+     "item_text_filled": "自パーティの体属性キャラクター1体につき封印成功率が5%上昇",
+     "normalized": {
+      "label": "自身：（未対応）自パーティの体属性キャラクター1体につき封印成功率が5%上昇",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -306,7 +579,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自パーティの体属性キャラクター1体につき封印成功率が10%上昇"
+     "item_text_filled": "自パーティの体属性キャラクター1体につき封印成功率が10%上昇",
+     "normalized": {
+      "label": "自身：（未対応）自パーティの体属性キャラクター1体につき封印成功率が10%上昇",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

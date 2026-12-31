@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の攻撃力が30%上昇"
+     "item_text_filled": "全味方の攻撃力が30%上昇",
+     "normalized": {
+      "label": "全体：攻撃力上昇 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,30 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に味方のヒートゲージ200増加"
+     "item_text_filled": "バトル開始時に味方のヒートゲージ200増加",
+     "normalized": {
+      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "200",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +120,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力550%で2回の連打攻撃"
+     "item_text_filled": "敵3体へ攻撃力550%で2回の連打攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 550%×2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "550%×2回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -86,7 +151,28 @@
      "target": "残HPの低い敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPの低い敵単体へ攻撃力300%で防御力無視追撃"
+     "item_text_filled": "残HPの低い敵単体へ攻撃力300%で防御力無視追撃",
+     "normalized": {
+      "label": "敵単体(残HP低)：防御力無視追撃 300%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "防御力無視追撃",
+      "amount": "300%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -111,7 +197,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に強壮(40000ダメージまでHP減少無効)"
+     "item_text_filled": "味方全体に強壮(40000ダメージまでHP減少無効)",
+     "normalized": {
+      "label": "全体：強壮 40000",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "強壮",
+      "amount": "40000",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -121,7 +228,28 @@
      "target": "攻撃タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの味方のバトルスキルCTを20%進行"
+     "item_text_filled": "攻撃タイプの味方のバトルスキルCTを20%進行",
+     "normalized": {
+      "label": "攻撃タイプ：BSのCT進行 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "攻撃タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -146,7 +274,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に強壮(50000ダメージまでHP減少無効)"
+     "item_text_filled": "味方全体に強壮(50000ダメージまでHP減少無効)",
+     "normalized": {
+      "label": "全体：強壮 50000",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "強壮",
+      "amount": "50000",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -156,7 +305,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に6.0秒間の無敵(受ける攻撃を1回まで無効)"
+     "item_text_filled": "味方全体に6.0秒間の無敵(受ける攻撃を1回まで無効)",
+     "normalized": {
+      "label": "全体：無敵（6s）1回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "1回",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -166,7 +336,28 @@
      "target": "攻撃タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの味方のバトルスキルCTを30%進行"
+     "item_text_filled": "攻撃タイプの味方のバトルスキルCTを30%進行",
+     "normalized": {
+      "label": "攻撃タイプ：BSのCT進行 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "攻撃タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -191,7 +382,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の特殊効果になる確率を70%減少"
+     "item_text_filled": "自身の特殊効果になる確率を70%減少",
+     "normalized": {
+      "label": "自身：被特殊効果確率減少 70%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被特殊効果確率減少",
+      "amount": "70%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -201,7 +413,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の状態異常を除く相手へのダメージを10%増幅"
+     "item_text_filled": "自身の状態異常を除く相手へのダメージを10%増幅",
+     "normalized": {
+      "label": "自身：ダメージ増幅 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "ダメージ増幅",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -226,7 +459,28 @@
      "target": "東城会と組長の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "東城会と組長の特性を持つ味方の攻撃力を12%上昇"
+     "item_text_filled": "東城会と組長の特性を持つ味方の攻撃力を12%上昇",
+     "normalized": {
+      "label": "東城会と組長：攻撃力上昇 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "東城会と組長",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -236,7 +490,28 @@
      "target": "東城会と組長の特性を持つ味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "東城会と組長の特性を持つ味方の会心率を15%上昇"
+     "item_text_filled": "東城会と組長の特性を持つ味方の会心率を15%上昇",
+     "normalized": {
+      "label": "東城会と組長：会心率上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "東城会と組長",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -261,7 +536,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のBS・HACTのヒートゲージ減少を200低減"
+     "item_text_filled": "敵のBS・HACTのヒートゲージ減少を200低減",
+     "normalized": {
+      "label": "全体：被ヒートゲージ減少（敵BS・HA）の軽減 200",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "被ヒートゲージ減少（敵BS・HA）の軽減",
+      "amount": "200",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -271,7 +567,28 @@
      "target": "敵",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵のバトルスキルCTを10%減速"
+     "item_text_filled": "ドンパチ・タイマン時に敵のバトルスキルCTを10%減速",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵：BSのCT減速 10%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の攻撃力が30%上昇"
+     "item_text_filled": "全味方の攻撃力が30%上昇",
+     "normalized": {
+      "label": "全体：攻撃力上昇 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,30 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に味方のヒートゲージ200増加"
+     "item_text_filled": "バトル開始時に味方のヒートゲージ200増加",
+     "normalized": {
+      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "200",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +120,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵3体へ60%で4.0秒間の魅了"
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ60%で4.0秒間の魅了",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：魅了（4s） (60%)",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "魅了",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "60",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +166,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に7.0秒間の無敵(受ける攻撃を2回まで無効)"
+     "item_text_filled": "味方全体に7.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "normalized": {
+      "label": "全体：無敵（7s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "2回",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +197,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に攻撃力を40%上昇"
+     "item_text_filled": "味方全体に攻撃力を40%上昇",
+     "normalized": {
+      "label": "全体：攻撃力上昇 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +243,28 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt1獲得"
+     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt1獲得",
+     "normalized": {
+      "label": "〔襲撃時〕（戦闘外）：奥義pt獲得 +1/撃破",
+      "unresolved": false,
+      "mode": "襲撃時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "奥義pt獲得",
+      "amount": "+1/撃破",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -146,7 +274,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の魅了成功確率を20%上昇"
+     "item_text_filled": "自身の魅了成功確率を20%上昇",
+     "normalized": {
+      "label": "自身：魅了付与確率上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "魅了付与確率上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +320,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常になる確率を100%減少"
+     "item_text_filled": "状態異常になる確率を100%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -181,7 +351,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の状態異常を除く相手へのダメージを12%増幅"
+     "item_text_filled": "全味方の状態異常を除く相手へのダメージを12%増幅",
+     "normalized": {
+      "label": "全体：ダメージ増幅 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "ダメージ増幅",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +397,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のバトルスキルCTを防御タイプの敵人数×5%加速"
+     "item_text_filled": "自身のバトルスキルCTを防御タイプの敵人数×5%加速",
+     "normalized": {
+      "label": "自身：BSのCT加速 5%×防御タイプの敵人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "5%×防御タイプの敵人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -216,7 +428,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の攻撃力を防御タイプの敵人数×3%上昇"
+     "item_text_filled": "全味方の攻撃力を防御タイプの敵人数×3%上昇",
+     "normalized": {
+      "label": "全体：攻撃力上昇 3%×防御タイプの敵人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "3%×防御タイプの敵人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

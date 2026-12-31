@@ -41,7 +41,30 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方生存者2人以上のとき全味方の防御力90%上昇"
+     "item_text_filled": "防御タイプの味方生存者2人以上のとき全味方の防御力90%上昇",
+     "normalized": {
+      "label": "〔防御タイプの味方生存者2人以上時〕全体：防御力上昇 90%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "防御タイプの味方生存者2人以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "90%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +74,30 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方生存者1人以上のとき全味方のスキルCT30%加速"
+     "item_text_filled": "回復タイプの味方生存者1人以上のとき全味方のスキルCT30%加速",
+     "normalized": {
+      "label": "〔回復タイプの味方生存者1人以上時〕全体：（未対応）回復タイプの味方生存者1人以上のとき全味方のBSCT30%加速",
+      "unresolved": true,
+      "mode": "",
+      "cond": [
+       "回復タイプの味方生存者1人以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +122,28 @@
      "target": "技属性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "技属性の味方の防御力が15%上昇"
+     "item_text_filled": "技属性の味方の防御力が15%上昇",
+     "normalized": {
+      "label": "技属性：防御力上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "技属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +168,28 @@
      "target": "味方2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方2体へ10秒間の反射付与（被ダメージの32%を攻撃者へ反射）"
+     "item_text_filled": "味方2体へ10秒間の反射付与（被ダメージの32%を攻撃者へ反射）",
+     "normalized": {
+      "label": "2体：（未対応）味方2体へ10秒間の反射付与(被ダメージの32%を攻撃者へ反射)",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +214,28 @@
      "target": "味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方3体へ10秒間の反射付与（被ダメージの50%を攻撃者へ反射）"
+     "item_text_filled": "味方3体へ10秒間の反射付与（被ダメージの50%を攻撃者へ反射）",
+     "normalized": {
+      "label": "3体：（未対応）味方3体へ10秒間の反射付与(被ダメージの50%を攻撃者へ反射)",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +260,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体のHPを7.0秒間1秒毎に4%継続回復"
+     "item_text_filled": "味方全体のHPを7.0秒間1秒毎に4%継続回復",
+     "normalized": {
+      "label": "全体：継続回復（7s）4%/1s",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "継続回復",
+      "amount": "4%/1s",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -176,7 +306,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体のHPを7.0秒間1秒毎に5%継続回復"
+     "item_text_filled": "味方全体のHPを7.0秒間1秒毎に5%継続回復",
+     "normalized": {
+      "label": "全体：継続回復（7s）5%/1s",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "継続回復",
+      "amount": "5%/1s",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -201,7 +352,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HP50%以上のとき防御力が9%上昇"
+     "item_text_filled": "HP50%以上のとき防御力が9%上昇",
+     "normalized": {
+      "label": "〔残HP50%以上時〕自身：防御力上昇 9%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "9%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -226,7 +400,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HP50%以上のとき防御力が20%上昇"
+     "item_text_filled": "HP50%以上のとき防御力が20%上昇",
+     "normalized": {
+      "label": "〔残HP50%以上時〕自身：防御力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -251,7 +448,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃時10%の確率でHPが24%回復"
+     "item_text_filled": "攻撃時10%の確率でHPが24%回復",
+     "normalized": {
+      "label": "〔攻撃時(10%)〕自身：HP回復 24%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "攻撃時"
+      ],
+      "cond_prob": "10",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "24%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -276,7 +496,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃時15%の確率でHPが40%回復"
+     "item_text_filled": "攻撃時15%の確率でHPが40%回復",
+     "normalized": {
+      "label": "〔攻撃時(15%)〕自身：HP回復 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "攻撃時"
+      ],
+      "cond_prob": "15",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

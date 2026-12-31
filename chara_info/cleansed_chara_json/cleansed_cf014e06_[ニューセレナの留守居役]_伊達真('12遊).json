@@ -41,7 +41,28 @@
      "target": "補助タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に補助タイプの敵のバトルスキルCTが20%減速"
+     "item_text_filled": "ドンパチ・タイマン時に補助タイプの敵のバトルスキルCTが20%減速",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[補助タイプ]：BSのCT減速 20%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体へ10.0秒間の骨折(行動毎8000ダメージ)"
+     "item_text_filled": "敵全体へ10.0秒間の骨折(行動毎8000ダメージ)",
+     "normalized": {
+      "label": "敵全体：骨折（10s）8000/行動",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "骨折",
+      "amount": "8000/行動",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵2体へ10.0秒間の骨折(行動毎10000ダメージ)"
+     "item_text_filled": "敵2体へ10.0秒間の骨折(行動毎10000ダメージ)",
+     "normalized": {
+      "label": "敵2体：骨折（10s）10000/行動",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "骨折",
+      "amount": "10000/行動",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -101,7 +164,28 @@
      "target": "敵2体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵2体へ回復不可"
+     "item_text_filled": "敵2体へ回復不可",
+     "normalized": {
+      "label": "敵2体：回復不可",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "回復不可",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -111,7 +195,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の回避率を7.0秒間40%上昇"
+     "item_text_filled": "自身の回避率を7.0秒間40%上昇",
+     "normalized": {
+      "label": "自身：回避率上昇（7s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率上昇",
+      "amount": "40%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,28 @@
      "target": "骨折状態の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "骨折状態の敵の攻撃力・会心率を15%減少"
+     "item_text_filled": "骨折状態の敵の攻撃力・会心率を15%減少",
+     "normalized": {
+      "label": "敵[骨折状態]：攻撃力・会心率減少 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "骨折状態",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力・会心率減少",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +287,28 @@
      "target": "街の住人の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "街の住人の特性を持つ味方のバトルスキルCTを12%加速"
+     "item_text_filled": "街の住人の特性を持つ味方のバトルスキルCTを12%加速",
+     "normalized": {
+      "label": "街の住人：BSのCT加速 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +333,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のBS・HACTのカウンター発動確率を20%低減(※この効果は重複できない)"
+     "item_text_filled": "敵のBS・HACTのカウンター発動確率を20%低減(※この効果は重複できない)",
+     "normalized": {
+      "label": "敵全体：カウンター発動確率（BS・HA）の低減 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "カウンター発動確率（BS・HA）の低減",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "この効果は重複できない",
+      "rule_note": ""
+     }
     }
    ]
   },

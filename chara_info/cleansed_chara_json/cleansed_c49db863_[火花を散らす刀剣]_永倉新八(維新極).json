@@ -41,7 +41,28 @@
      "target": "和服と維新の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "和服と維新の特性を持つ味方の攻撃力が30%上昇"
+     "item_text_filled": "和服と維新の特性を持つ味方の攻撃力が30%上昇",
+     "normalized": {
+      "label": "和服と維新：攻撃力上昇 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "和服と維新",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,28 @@
      "target": "ドンパチ・タイマンで開幕BSが3人以上の襲撃・迎撃部隊",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマンで開幕BSが3人以上の襲撃・迎撃部隊に対してCTの高い3体のバトルスキルCTを20%後退"
+     "item_text_filled": "ドンパチ・タイマンで開幕BSが3人以上の襲撃・迎撃部隊に対してCTの高い3体のバトルスキルCTを20%後退",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[開幕BS3人以上]3体(BSのCT高)：BSのCT後退 20%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "開幕BS3人以上",
+       "count": "3体",
+       "select": "BSのCT高",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT後退",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +118,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に8.0秒間の状態異常予防(状態異常を1回まで無効)"
+     "item_text_filled": "味方全体に8.0秒間の状態異常予防(状態異常を1回まで無効)",
+     "normalized": {
+      "label": "全体：状態異常予防（8s）1回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "状態異常予防",
+      "amount": "1回",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -86,7 +149,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に特殊効果予防(特殊効果を1回まで無効)"
+     "item_text_filled": "味方全体に特殊効果予防(特殊効果を1回まで無効)",
+     "normalized": {
+      "label": "全体：特殊効果予防 1回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "特殊効果予防",
+      "amount": "1回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -96,7 +180,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に攻撃力を20%上昇"
+     "item_text_filled": "味方全体に攻撃力を20%上昇",
+     "normalized": {
+      "label": "全体：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -121,7 +226,28 @@
      "target": "攻撃力の高い味方2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い味方2体のバトルスキルCTを30%進行"
+     "item_text_filled": "攻撃力の高い味方2体のバトルスキルCTを30%進行",
+     "normalized": {
+      "label": "2体(攻撃力高)：BSのCT進行 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -146,7 +272,28 @@
      "target": "攻撃力の高い味方2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い味方2体のバトルスキルCTを35%進行"
+     "item_text_filled": "攻撃力の高い味方2体のバトルスキルCTを35%進行",
+     "normalized": {
+      "label": "2体(攻撃力高)：BSのCT進行 35%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "35%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +318,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体のかばう・無敵解除"
+     "item_text_filled": "敵全体のかばう・無敵解除",
+     "normalized": {
+      "label": "敵全体：無敵解除",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "無敵解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -181,7 +349,28 @@
      "target": "攻撃力の高い味方2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い味方2体のバトルスキルCTを30%進行"
+     "item_text_filled": "攻撃力の高い味方2体のバトルスキルCTを30%進行",
+     "normalized": {
+      "label": "2体(攻撃力高)：BSのCT進行 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +395,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体のかばう・無敵解除"
+     "item_text_filled": "敵全体のかばう・無敵解除",
+     "normalized": {
+      "label": "敵全体：無敵解除",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "無敵解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -216,7 +426,28 @@
      "target": "攻撃力の高い味方2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い味方2体のバトルスキルCTを35%進行"
+     "item_text_filled": "攻撃力の高い味方2体のバトルスキルCTを35%進行",
+     "normalized": {
+      "label": "2体(攻撃力高)：BSのCT進行 35%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "35%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -241,7 +472,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の攻撃力を10%上昇(和服と維新の特性を持つ味方は+8%上昇)"
+     "item_text_filled": "全味方の攻撃力を10%上昇(和服と維新の特性を持つ味方は+8%上昇)",
+     "normalized": {
+      "label": "全体：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -266,7 +518,28 @@
      "target": "和服と維新の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "和服と維新の特性を持つ味方への麻痺を無効"
+     "item_text_filled": "和服と維新の特性を持つ味方への麻痺を無効",
+     "normalized": {
+      "label": "和服と維新：麻痺無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "和服と維新",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "麻痺無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -276,7 +549,28 @@
      "target": "和服と維新の特性を持つ味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "和服と維新の特性を持つ味方へ状態異常を除く相手へのダメージを10%増幅"
+     "item_text_filled": "和服と維新の特性を持つ味方へ状態異常を除く相手へのダメージを10%増幅",
+     "normalized": {
+      "label": "和服と維新：ダメージ増幅 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "和服と維新",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "ダメージ増幅",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -301,7 +595,28 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt2獲得"
+     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt2獲得",
+     "normalized": {
+      "label": "〔襲撃時〕（戦闘外）：奥義pt獲得 +2/撃破",
+      "unresolved": false,
+      "mode": "襲撃時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "奥義pt獲得",
+      "amount": "+2/撃破",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -311,7 +626,28 @@
      "target": "回復タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に回復タイプの敵のアビリティのバトルスキルCT後退を12%低減(最高値のみ適用)"
+     "item_text_filled": "ドンパチ・タイマン時に回復タイプの敵のアビリティのバトルスキルCT後退を12%低減(最高値のみ適用)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕全体：被BSのCT後退（敵[回復タイプ]アビリティ）の軽減 12%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "被BSのCT後退（敵[回復タイプ]アビリティ）の軽減",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "最高値のみ適用",
+      "rule_note": ""
+     }
     }
    ]
   },

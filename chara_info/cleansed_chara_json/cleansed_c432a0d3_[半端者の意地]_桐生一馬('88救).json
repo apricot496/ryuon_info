@@ -41,7 +41,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方の防御力を30%上昇"
+     "item_text_filled": "防御タイプの味方の防御力を30%上昇",
+     "normalized": {
+      "label": "防御タイプ：防御力上昇 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方のカウンターはプラス効果解除の影響を受けない"
+     "item_text_filled": "防御タイプの味方のカウンターはプラス効果解除の影響を受けない",
+     "normalized": {
+      "label": "防御タイプ：プラス効果解除無効（カウンター）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（カウンター）",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +118,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方の防御力が30%上昇"
+     "item_text_filled": "防御タイプの味方の防御力が30%上昇",
+     "normalized": {
+      "label": "防御タイプ：防御力上昇 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -86,7 +149,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に防御タイプの味方のカウンターはプラス効果解除の影響を受けない"
+     "item_text_filled": "ドンパチ・タイマン時に防御タイプの味方のカウンターはプラス効果解除の影響を受けない",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕防御タイプ：プラス効果解除無効（カウンター）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（カウンター）",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -111,7 +195,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に7.0秒間の挑発"
+     "item_text_filled": "自身に7.0秒間の挑発",
+     "normalized": {
+      "label": "自身：挑発（7s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発",
+      "amount": "",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -121,7 +226,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方に7.0秒間のカウンターを付与(50%の確率で防御力150%反撃)"
+     "item_text_filled": "防御タイプの味方に7.0秒間のカウンターを付与(50%の確率で防御力150%反撃)",
+     "normalized": {
+      "label": "防御タイプ：カウンター 50%（7s） 防御力反撃150%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "カウンター",
+      "amount": "50%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -146,7 +272,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の防御力を7.0秒間40%上昇"
+     "item_text_filled": "味方全体の防御力を7.0秒間40%上昇",
+     "normalized": {
+      "label": "全体：防御力上昇（7s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "40%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -156,7 +303,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の無敵(受ける攻撃を1回まで無効)"
+     "item_text_filled": "味方全体の無敵(受ける攻撃を1回まで無効)",
+     "normalized": {
+      "label": "全体：無敵 1回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "1回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -181,7 +349,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の防御力を7.0秒間40%上昇"
+     "item_text_filled": "味方全体の防御力を7.0秒間40%上昇",
+     "normalized": {
+      "label": "全体：防御力上昇（7s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "40%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -191,7 +380,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の無敵(受ける攻撃を3回まで無効)"
+     "item_text_filled": "味方全体の無敵(受ける攻撃を3回まで無効)",
+     "normalized": {
+      "label": "全体：無敵 3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -216,7 +426,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方の防御力を12%上昇"
+     "item_text_filled": "防御タイプの味方の防御力を12%上昇",
+     "normalized": {
+      "label": "防御タイプ：防御力上昇 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -226,7 +457,28 @@
      "target": "防御タイプの味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方に12%分状態異常を除く全ダメージカット"
+     "item_text_filled": "防御タイプの味方に12%分状態異常を除く全ダメージカット",
+     "normalized": {
+      "label": "防御タイプ：ダメージカット 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -251,7 +503,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のBS・HACTの防御力減少を15%低減"
+     "item_text_filled": "敵のBS・HACTの防御力減少を15%低減",
+     "normalized": {
+      "label": "全体：被防御力減少（敵BS・HA）の軽減 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "被防御力減少（敵BS・HA）の軽減",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -261,7 +534,28 @@
      "target": "敵",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のBS・HACTのバトルスキルCT後退を15%低減"
+     "item_text_filled": "敵のBS・HACTのバトルスキルCT後退を15%低減",
+     "normalized": {
+      "label": "全体：被BSのCT後退（敵BS・HA）の軽減 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "被BSのCT後退（敵BS・HA）の軽減",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -286,7 +580,30 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身がカウンター発動時に敵単体へ3秒間の封印付与"
+     "item_text_filled": "自身がカウンター発動時に敵単体へ3秒間の封印付与",
+     "normalized": {
+      "label": "〔自身カウンター発動時〕敵単体：封印（3s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身カウンター発動時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -296,7 +613,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の防御力を3秒間10%上昇"
+     "item_text_filled": "自身の防御力を3秒間10%上昇",
+     "normalized": {
+      "label": "自身：防御力上昇（3s）10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "10%",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,28 @@
      "target": "近江と組長と上裸の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "近江と組長と上裸の特性を持つ味方の攻撃力が20%上昇"
+     "item_text_filled": "近江と組長と上裸の特性を持つ味方の攻撃力が20%上昇",
+     "normalized": {
+      "label": "近江と組長と上裸：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "近江と組長と上裸",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,30 @@
      "target": "近江と組長と上裸の特性を持つ味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に近江と組長と上裸の特性を持つ味方に6秒間の無敵(受ける攻撃を1回まで無効)"
+     "item_text_filled": "バトル開始時に近江と組長と上裸の特性を持つ味方に6秒間の無敵(受ける攻撃を1回まで無効)",
+     "normalized": {
+      "label": "〔バトル開始時〕近江と組長と上裸：無敵（6s）1回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "近江と組長と上裸",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "1回",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +120,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力1000%攻撃"
+     "item_text_filled": "敵3体へ攻撃力1000%攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 1000%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "1000%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -86,7 +151,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体のプラス効果解除"
+     "item_text_filled": "敵全体のプラス効果解除",
+     "normalized": {
+      "label": "敵全体：プラス効果解除",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "プラス効果解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -111,7 +197,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力400%で3回の連打攻撃"
+     "item_text_filled": "敵3体へ攻撃力400%で3回の連打攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 400%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "400%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +243,28 @@
      "target": "敵4体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵4体へ攻撃力400%で3回の連打攻撃"
+     "item_text_filled": "敵4体へ攻撃力400%で3回の連打攻撃",
+     "normalized": {
+      "label": "敵4体：攻撃 400%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "4体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "400%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -146,7 +274,28 @@
      "target": "敵4体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵4体へ遅効性の打撲(4.0秒後に50000ダメージ)"
+     "item_text_filled": "ドンパチ・タイマン時に敵4体へ遅効性の打撲(4.0秒後に50000ダメージ)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵4体：打撲 （4.0秒後に50000ダメージ）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "4体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "打撲",
+      "amount": "（4.0秒後に50000ダメージ）",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +320,28 @@
      "target": "近江と組長と上裸の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "近江と組長と上裸の特性を持つ味方の攻撃力を12%上昇"
+     "item_text_filled": "近江と組長と上裸の特性を持つ味方の攻撃力を12%上昇",
+     "normalized": {
+      "label": "近江と組長と上裸：攻撃力上昇 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "近江と組長と上裸",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -181,7 +351,28 @@
      "target": "補助タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に補助タイプの敵のバトルスキルCTを12%減速"
+     "item_text_filled": "ドンパチ・タイマン時に補助タイプの敵のバトルスキルCTを12%減速",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[補助タイプ]：BSのCT減速 12%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +397,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の状態異常になる確率を100%減少"
+     "item_text_filled": "自身の状態異常になる確率を100%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -216,7 +428,28 @@
      "target": "回復タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に回復タイプの敵のアビリティのバトルスキルCT後退を12%低減(最高値のみ適用)"
+     "item_text_filled": "ドンパチ・タイマン時に回復タイプの敵のアビリティのバトルスキルCT後退を12%低減(最高値のみ適用)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕全体：被BSのCT後退（敵[回復タイプ]アビリティ）の軽減 12%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "被BSのCT後退（敵[回復タイプ]アビリティ）の軽減",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "最高値のみ適用",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -241,7 +474,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に自身がBS・HACTによるプラス効果を受けるたび自身の攻撃力と会心率を4秒間10%上昇"
+     "item_text_filled": "ドンパチ・タイマン時に自身がBS・HACTによるプラス効果を受けるたび自身の攻撃力と会心率を4秒間10%上昇",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕〔自身BS・HAによるプラス効果を受けるたび〕自身：攻撃力・会心率上昇（4s）10%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [
+       "自身BS・HAによるプラス効果を受けるたび"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力・会心率上昇",
+      "amount": "10%",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

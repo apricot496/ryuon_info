@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の再起はプラス効果解除の効果を受けない(ドンパチ・タイマン時)"
+     "item_text_filled": "全味方の再起はプラス効果解除の効果を受けない(ドンパチ・タイマン時)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕全体：プラス効果解除",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "プラス効果解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵4体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵4体へ防御力680%攻撃"
+     "item_text_filled": "敵4体へ防御力680%攻撃",
+     "normalized": {
+      "label": "敵4体：防御力攻撃 680%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "4体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "防御力攻撃",
+      "amount": "680%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に再起(致死ダメージ時にHP42%で復帰)"
+     "item_text_filled": "自身に再起(致死ダメージ時にHP42%で復帰)",
+     "normalized": {
+      "label": "自身：再起 HP42%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "再起",
+      "amount": "HP42%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体へ再起(致死ダメージ時にHP36%で復帰)"
+     "item_text_filled": "味方全体へ再起(致死ダメージ時にHP36%で復帰)",
+     "normalized": {
+      "label": "全体：再起 HP36%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "再起",
+      "amount": "HP36%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方が再起する度に自身の防御力を16%上昇"
+     "item_text_filled": "味方が再起する度に自身の防御力を16%上昇",
+     "normalized": {
+      "label": "〔味方が再起するたび〕自身：防御力上昇 16%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "味方が再起するたび"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "16%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -136,7 +243,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のスキルCTを10%進行"
+     "item_text_filled": "自身のスキルCTを10%進行",
+     "normalized": {
+      "label": "自身：BSのCT進行 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +289,28 @@
      "target": "近江または暗殺者の特性を持つ敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "近江または暗殺者の特性を持つ敵の攻撃力と会心率を12%減少(ドンパチ・タイマン時)"
+     "item_text_filled": "近江または暗殺者の特性を持つ敵の攻撃力と会心率を12%減少(ドンパチ・タイマン時)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[近江または暗殺者]：攻撃力・会心率減少 12%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "近江または暗殺者",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力・会心率減少",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方の防御力が40%上昇"
+     "item_text_filled": "防御タイプの味方の防御力が40%上昇",
+     "normalized": {
+      "label": "防御タイプ：防御力上昇 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,28 @@
      "target": "上裸の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "上裸の特性を持つ味方への恐怖を無効"
+     "item_text_filled": "上裸の特性を持つ味方への恐怖を無効",
+     "normalized": {
+      "label": "上裸：恐怖無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "上裸",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "恐怖無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -61,7 +103,30 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチで自身がかばう度に敵単体のバトルスキルCTを8%後退"
+     "item_text_filled": "ドンパチで自身がかばう度に敵単体のバトルスキルCTを8%後退",
+     "normalized": {
+      "label": "〔ドンパチ時〕〔自身かばうたび〕敵単体：BSのCT後退 8%",
+      "unresolved": false,
+      "mode": "ドンパチ時",
+      "cond": [
+       "自身かばうたび"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT後退",
+      "amount": "8%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
@@ -71,7 +136,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方に6.0秒間の無敵(受ける攻撃を2回まで無効)"
+     "item_text_filled": "全味方に6.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "normalized": {
+      "label": "全体：無敵（6s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "2回",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -96,7 +182,28 @@
      "target": "敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵2体へ防御力1000%攻撃"
+     "item_text_filled": "敵2体へ防御力1000%攻撃",
+     "normalized": {
+      "label": "敵2体：防御力攻撃 1000%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "防御力攻撃",
+      "amount": "1000%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -106,7 +213,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に自身に4.0秒間のかばう(被ダメージの40%を軽減)"
+     "item_text_filled": "ドンパチ・タイマン時に自身に4.0秒間のかばう(被ダメージの40%を軽減)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕自身：かばう（4s）（被ダメージの40%を軽減）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "かばう",
+      "amount": "（被ダメージの40%を軽減）",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -131,7 +259,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の特殊効果回復"
+     "item_text_filled": "味方全体の特殊効果回復",
+     "normalized": {
+      "label": "全体：特殊効果回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "特殊効果回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -141,7 +290,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方のバトルスキルCTを30%進行"
+     "item_text_filled": "防御タイプの味方のバトルスキルCTを30%進行",
+     "normalized": {
+      "label": "防御タイプ：BSのCT進行 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -166,7 +336,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の特殊効果回復"
+     "item_text_filled": "味方全体の特殊効果回復",
+     "normalized": {
+      "label": "全体：特殊効果回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "特殊効果回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -176,7 +367,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)"
+     "item_text_filled": "味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "normalized": {
+      "label": "全体：無敵（8s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "2回",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -186,7 +398,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方のバトルスキルCTを30%進行"
+     "item_text_filled": "防御タイプの味方のバトルスキルCTを30%進行",
+     "normalized": {
+      "label": "防御タイプ：BSのCT進行 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -211,7 +444,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に不死(30%で致死ダメージをHP1で耐える)"
+     "item_text_filled": "自身に不死(30%で致死ダメージをHP1で耐える)",
+     "normalized": {
+      "label": "自身：不死 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "不死",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -221,7 +475,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身にかばう効果による被ダメージの軽減率を50%強化"
+     "item_text_filled": "自身にかばう効果による被ダメージの軽減率を50%強化",
+     "normalized": {
+      "label": "自身：かばう軽減率強化 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "かばう軽減率強化",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -246,7 +521,30 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)全味方に6.0秒間の無敵(受ける攻撃を2回まで無効)"
+     "item_text_filled": "自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)全味方に6.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "normalized": {
+      "label": "〔自身被特殊効果時〕全体：無敵（6s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身被特殊効果時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "2回",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -256,7 +554,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵のヒートゲージ200減少"
+     "item_text_filled": "ドンパチ・タイマン時に敵のヒートゲージ200減少",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵全体：ヒートゲージ減少 200",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ減少",
+      "amount": "200",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -281,7 +600,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の特殊効果になる確率を100%減少"
+     "item_text_filled": "自身の特殊効果になる確率を100%減少",
+     "normalized": {
+      "label": "自身：被特殊効果確率減少 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被特殊効果確率減少",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -291,7 +631,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方へ被貫通攻撃の防御力無視効果を50%低減(重複可能)"
+     "item_text_filled": "防御タイプの味方へ被貫通攻撃の防御力無視効果を50%低減(重複可能)",
+     "normalized": {
+      "label": "防御タイプ：被貫通攻撃の防御力無視の軽減 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被貫通攻撃の防御力無視の軽減",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "重複可能",
+      "rule_note": ""
+     }
     }
    ]
   },

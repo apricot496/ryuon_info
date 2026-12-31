@@ -41,7 +41,28 @@
      "target": "攻撃タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの味方の攻撃力が10%上昇"
+     "item_text_filled": "攻撃タイプの味方の攻撃力が10%上昇",
+     "normalized": {
+      "label": "攻撃タイプ：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "攻撃タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "攻撃タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの味方の攻撃力が15%上昇"
+     "item_text_filled": "攻撃タイプの味方の攻撃力が15%上昇",
+     "normalized": {
+      "label": "攻撃タイプ：攻撃力上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "攻撃タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力180%の3連打攻撃"
+     "item_text_filled": "敵単体へ攻撃力180%の3連打攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 180%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "180%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -101,7 +164,30 @@
      "target": "敵単体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HP50%以上で敵単体へ防御力無視の攻撃力290%追撃"
+     "item_text_filled": "HP50%以上で敵単体へ防御力無視の攻撃力290%追撃",
+     "normalized": {
+      "label": "〔残HP50%以上〕敵単体：追撃 290%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以上"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "追撃",
+      "amount": "290%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +212,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力180%の3連打攻撃"
+     "item_text_filled": "敵単体へ攻撃力180%の3連打攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 180%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "180%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -136,7 +243,30 @@
      "target": "敵単体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HP50%以上で敵単体へ防御力無視の攻撃力320%追撃"
+     "item_text_filled": "HP50%以上で敵単体へ防御力無視の攻撃力320%追撃",
+     "normalized": {
+      "label": "〔残HP50%以上〕敵単体：追撃 320%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以上"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "追撃",
+      "amount": "320%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +291,28 @@
      "target": "防御力の高い敵優先で敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御力の高い敵優先で敵2体へ防御力無視の攻撃力420%攻撃"
+     "item_text_filled": "防御力の高い敵優先で敵2体へ防御力無視の攻撃力420%攻撃",
+     "normalized": {
+      "label": "敵2体(防御力高)：攻撃 420%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "防御力高",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "420%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +337,28 @@
      "target": "防御力の高い敵優先で敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御力の高い敵優先で敵2体へ防御力無視の攻撃力460%攻撃"
+     "item_text_filled": "防御力の高い敵優先で敵2体へ防御力無視の攻撃力460%攻撃",
+     "normalized": {
+      "label": "敵2体(防御力高)：攻撃 460%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "防御力高",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "460%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -211,7 +383,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HP50%以上のとき攻撃力が9%上昇"
+     "item_text_filled": "HP50%以上のとき攻撃力が9%上昇",
+     "normalized": {
+      "label": "〔残HP50%以上時〕自身：攻撃力上昇 9%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "9%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -236,7 +431,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HP50%以上のとき速度が14%上昇"
+     "item_text_filled": "HP50%以上のとき速度が14%上昇",
+     "normalized": {
+      "label": "〔残HP50%以上時〕自身：速度上昇 14%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度上昇",
+      "amount": "14%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -261,7 +479,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃時10%の確率でHPが30%回復"
+     "item_text_filled": "攻撃時10%の確率でHPが30%回復",
+     "normalized": {
+      "label": "〔攻撃時(10%)〕自身：HP回復 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "攻撃時"
+      ],
+      "cond_prob": "10",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

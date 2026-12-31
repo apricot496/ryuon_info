@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方のスキルクールタイムを10%加速"
+     "item_text_filled": "全味方のスキルクールタイムを10%加速",
+     "normalized": {
+      "label": "全体：BSのCT加速 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "残HPが低い味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPが低い味方3体HP32%回復"
+     "item_text_filled": "残HPが低い味方3体HP32%回復",
+     "normalized": {
+      "label": "3体(残HP低)：HP回復 32%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "32%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "味方2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方2体を12.0秒間無敵(受ける攻撃を1回まで無効)"
+     "item_text_filled": "味方2体を12.0秒間無敵(受ける攻撃を1回まで無効)",
+     "normalized": {
+      "label": "2体：無敵 1回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "1回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "残HPが低い味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPが低い味方3体HP40%回復"
+     "item_text_filled": "残HPが低い味方3体HP40%回復",
+     "normalized": {
+      "label": "3体(残HP低)：HP回復 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "味方2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方2体を12.0秒間無敵(受ける攻撃を2回まで無効)"
+     "item_text_filled": "味方2体を12.0秒間無敵(受ける攻撃を2回まで無効)",
+     "normalized": {
+      "label": "2体：無敵 2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "2回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の状態異常回復"
+     "item_text_filled": "味方全体の状態異常回復",
+     "normalized": {
+      "label": "全体：状態異常回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "状態異常回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -146,7 +272,28 @@
      "target": "攻撃力の高い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い敵3体の攻撃力を7.0秒間51%減少"
+     "item_text_filled": "攻撃力の高い敵3体の攻撃力を7.0秒間51%減少",
+     "normalized": {
+      "label": "敵3体(攻撃力高)：攻撃力減少（7s）51%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "51%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +318,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の状態異常回復"
+     "item_text_filled": "味方全体の状態異常回復",
+     "normalized": {
+      "label": "全体：状態異常回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "状態異常回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -181,7 +349,28 @@
      "target": "攻撃力の高い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い敵3体の攻撃力を7.0秒間54%減少"
+     "item_text_filled": "攻撃力の高い敵3体の攻撃力を7.0秒間54%減少",
+     "normalized": {
+      "label": "敵3体(攻撃力高)：攻撃力減少（7s）54%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "54%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +395,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常になる確率を10%減少"
+     "item_text_filled": "状態異常になる確率を10%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -231,7 +441,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常になる確率を18%減少"
+     "item_text_filled": "状態異常になる確率を18%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 18%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "18%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -256,7 +487,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ヒートゲージ5以上の時スキルクールタイムを9%加速"
+     "item_text_filled": "ヒートゲージ5以上の時スキルクールタイムを9%加速",
+     "normalized": {
+      "label": "〔ヒートゲージ5以上時〕自身：BSのCT加速 9%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ヒートゲージ5以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "9%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -281,7 +535,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ヒートゲージ4以上の時スキルクールタイムを13%加速"
+     "item_text_filled": "ヒートゲージ4以上の時スキルクールタイムを13%加速",
+     "normalized": {
+      "label": "〔ヒートゲージ4以上時〕自身：BSのCT加速 13%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ヒートゲージ4以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "13%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

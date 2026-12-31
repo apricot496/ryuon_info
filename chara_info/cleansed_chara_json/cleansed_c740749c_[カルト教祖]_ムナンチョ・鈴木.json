@@ -41,7 +41,28 @@
      "target": "補助タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方へ50％の防御力上昇"
+     "item_text_filled": "補助タイプの味方へ50％の防御力上昇",
+     "normalized": {
+      "label": "補助タイプ：（未対応）補助タイプの味方へ50%の防御力上昇",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,28 @@
      "target": "補助タイプの味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方へ特殊効果にする確率を20%上昇"
+     "item_text_filled": "補助タイプの味方へ特殊効果にする確率を20%上昇",
+     "normalized": {
+      "label": "補助タイプ：特殊効果付与確率上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "特殊効果付与確率上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -61,7 +103,28 @@
      "target": "特殊効果中の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "特殊効果中の敵の攻撃力を20%減少"
+     "item_text_filled": "特殊効果中の敵の攻撃力を20%減少",
+     "normalized": {
+      "label": "敵[特殊効果中]：攻撃力減少 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "特殊効果中",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -86,7 +149,28 @@
      "target": "補助タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方の防御力が50%上昇"
+     "item_text_filled": "補助タイプの味方の防御力が50%上昇",
+     "normalized": {
+      "label": "補助タイプ：防御力上昇 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -96,7 +180,28 @@
      "target": "補助タイプの味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方の特殊効果の付与確率を20%上昇"
+     "item_text_filled": "補助タイプの味方の特殊効果の付与確率を20%上昇",
+     "normalized": {
+      "label": "補助タイプ：（未対応）補助タイプの味方の特殊効果の付与確率を20%上昇",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -121,7 +226,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵全体へ6.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)"
+     "item_text_filled": "ドンパチ・タイマン時に敵全体へ6.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵全体：阻害（6s）（BS・HAのステータス上昇効果を無効化）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "阻害",
+      "amount": "（BS・HAのステータス上昇効果を無効化）",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -131,7 +257,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ6.0秒間の暗闇(攻撃が当たる確率を50%減少)"
+     "item_text_filled": "敵3体へ6.0秒間の暗闇(攻撃が当たる確率を50%減少)",
+     "normalized": {
+      "label": "敵3体：暗闇（6s）（攻撃が当たる確率を50%減少）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "暗闇",
+      "amount": "（攻撃が当たる確率を50%減少）",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -156,7 +303,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵全体へ5.0秒間の阻害(BS・HACTのCT進行や加速を無効化)"
+     "item_text_filled": "ドンパチ・タイマン時に敵全体へ5.0秒間の阻害(BS・HACTのCT進行や加速を無効化)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵全体：阻害（5s）（BS・HAのCT進行や加速を無効化）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "阻害",
+      "amount": "（BS・HAのCT進行や加速を無効化）",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -166,7 +334,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体のバトルスキルCTを6.0秒間40%減速"
+     "item_text_filled": "敵3体のバトルスキルCTを6.0秒間40%減速",
+     "normalized": {
+      "label": "敵3体：BSのCT減速（6s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "40%",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -191,7 +380,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体のプラス効果解除"
+     "item_text_filled": "敵全体のプラス効果解除",
+     "normalized": {
+      "label": "敵全体：プラス効果解除",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "プラス効果解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -201,7 +411,28 @@
      "target": "敵全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵全体に5.0秒間の阻害(BS・HACTのCT進行や加速を無効化)"
+     "item_text_filled": "ドンパチ・タイマン時に敵全体に5.0秒間の阻害(BS・HACTのCT進行や加速を無効化)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵全体：阻害（5s）（BS・HAのCT進行や加速を無効化）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "阻害",
+      "amount": "（BS・HAのCT進行や加速を無効化）",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -211,7 +442,28 @@
      "target": "敵全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体のバトルスキルCTを6.0秒間40%減速"
+     "item_text_filled": "敵全体のバトルスキルCTを6.0秒間40%減速",
+     "normalized": {
+      "label": "敵全体：BSのCT減速（6s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "40%",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -236,7 +488,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマンで通常攻撃時60%の確率で4秒間の阻害(BS・HACTのステータス上昇効果を無効化)"
+     "item_text_filled": "ドンパチ・タイマンで通常攻撃時60%の確率で4秒間の阻害(BS・HACTのステータス上昇効果を無効化)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕〔通常攻撃時(60%)〕自身：阻害（4s）（BS・HAのステータス上昇効果を無効化）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [
+       "通常攻撃時"
+      ],
+      "cond_prob": "60",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "阻害",
+      "amount": "（BS・HAのステータス上昇効果を無効化）",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -261,7 +536,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の特殊効果になる確率を100%減少"
+     "item_text_filled": "自身の特殊効果になる確率を100%減少",
+     "normalized": {
+      "label": "自身：被特殊効果確率減少 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被特殊効果確率減少",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -271,7 +567,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵のバトルスキルCTを12%減速"
+     "item_text_filled": "ドンパチ・タイマン時に敵のバトルスキルCTを12%減速",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵：BSのCT減速 12%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -296,7 +613,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のバトルスキルCTを特殊効果中の敵人数×7%加速"
+     "item_text_filled": "自身のバトルスキルCTを特殊効果中の敵人数×7%加速",
+     "normalized": {
+      "label": "自身：BSのCT加速 7%×特殊効果中の敵人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "7%×特殊効果中の敵人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -306,7 +644,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "被ダメージを×7%の確率で自身の無効化"
+     "item_text_filled": "被ダメージを特殊効果中の敵人数×7%の確率で自身の無効化",
+     "normalized": {
+      "label": "自身：（未対応）被ダメージを特殊効果中の敵人数×7%の確率で自身の無効化",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

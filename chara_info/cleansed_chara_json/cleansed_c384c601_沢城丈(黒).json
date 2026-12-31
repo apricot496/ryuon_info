@@ -41,7 +41,30 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ボスがプラス効果のスキルの対象になるたび敵ヒートゲージ200減少"
+     "item_text_filled": "ボスがプラス効果のスキルの対象になるたび敵ヒートゲージ200減少",
+     "normalized": {
+      "label": "〔ボスがプラス効果のスキルの対象になるたび〕敵全体：ヒートゲージ減少 200",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ボスがプラス効果のスキルの対象になるたび"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ減少",
+      "amount": "200",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +74,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体の攻撃力10%減少"
+     "item_text_filled": "敵全体の攻撃力10%減少",
+     "normalized": {
+      "label": "敵全体：攻撃力減少 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +120,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の攻撃力を15%上昇"
+     "item_text_filled": "全味方の攻撃力を15%上昇",
+     "normalized": {
+      "label": "全体：攻撃力上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +166,28 @@
      "target": "敵4体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵4体へ攻撃力250%で回避不可の2連打と味方全体のマイナス効果解除"
+     "item_text_filled": "敵4体へ攻撃力250%で回避不可の2連打と味方全体のマイナス効果解除",
+     "normalized": {
+      "label": "敵4体：マイナス効果解除",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "4体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "マイナス効果解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +212,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力1000%攻撃"
+     "item_text_filled": "敵単体へ攻撃力1000%攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 1000%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "1000%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -136,7 +243,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の状態異常を回復"
+     "item_text_filled": "味方全体の状態異常を回復",
+     "normalized": {
+      "label": "全体：状態異常回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "状態異常回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +289,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常になる確率を24%減少"
+     "item_text_filled": "状態異常になる確率を24%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 24%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "24%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +335,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "通常攻撃時20%の確率で4.0秒間の麻痺付与"
+     "item_text_filled": "通常攻撃時20%の確率で4.0秒間の麻痺付与",
+     "normalized": {
+      "label": "〔通常攻撃時(20%)〕敵1体：麻痺（4s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "通常攻撃時"
+      ],
+      "cond_prob": "20",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "1体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "麻痺",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

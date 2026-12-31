@@ -41,7 +41,28 @@
      "target": "近江の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "近江の特性を持つ味方のヒートアクションCTを20%加速"
+     "item_text_filled": "近江の特性を持つ味方のヒートアクションCTを20%加速",
+     "normalized": {
+      "label": "近江：HAのCT加速 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "近江",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "HAのCT加速",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ再起(致死ダメージ時HP50%復帰)"
+     "item_text_filled": "自身へ再起(致死ダメージ時HP50%復帰)",
+     "normalized": {
+      "label": "自身：再起 HP50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "再起",
+      "amount": "HP50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ25000の固定ダメージ(タイマン時は更に25000の追加固定ダメージ)"
+     "item_text_filled": "自身へ25000の固定ダメージ(タイマン時は更に25000の追加固定ダメージ)",
+     "normalized": {
+      "label": "自身：固定ダメージ 25000",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "固定ダメージ",
+      "amount": "25000",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -86,7 +149,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ30.0秒間の無敵(受ける攻撃を5回まで無効)"
+     "item_text_filled": "自身へ30.0秒間の無敵(受ける攻撃を5回まで無効)",
+     "normalized": {
+      "label": "自身：無敵（30s）5回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "5回",
+      "duration_s": "30",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -111,7 +195,30 @@
      "target": "敵4体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い敵1体へ攻撃力800%で回避不可攻撃、さらに自身の残HP50％以下のとき敵4体へ攻撃力200%で4回の回避不可連打攻撃"
+     "item_text_filled": "攻撃力の高い敵1体へ攻撃力800%で回避不可攻撃、さらに自身の残HP50％以下のとき敵4体へ攻撃力200%で4回の回避不可連打攻撃",
+     "normalized": {
+      "label": "〔攻撃力の高い〕敵4体：回避不可攻撃 800%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "攻撃力の高い"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "4体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "回避不可攻撃",
+      "amount": "800%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +243,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HP50%以下のとき自身の回避率70.0%上昇・状態異常になる確率を100%減少"
+     "item_text_filled": "残HP50%以下のとき自身の回避率70.0%上昇・状態異常になる確率を100%減少",
+     "normalized": {
+      "label": "〔残HP50%以下のとき自身の回避率70.0%上昇・〕自身：被状態異常確率減少 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以下のとき自身の回避率70.0%上昇・"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +291,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HP50%以下のとき自身の攻撃力・会心率を50%上昇"
+     "item_text_filled": "残HP50%以下のとき自身の攻撃力・会心率を50%上昇",
+     "normalized": {
+      "label": "〔残HP50%以下時〕自身：攻撃力・会心率上昇 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以下時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力・会心率上昇",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の速度が100%上昇"
+     "item_text_filled": "全味方の速度が100%上昇",
+     "normalized": {
+      "label": "全体：速度上昇 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度上昇",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,30 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に味方のヒートゲージ200増加"
+     "item_text_filled": "バトル開始時に味方のヒートゲージ200増加",
+     "normalized": {
+      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "200",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +120,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体のバトルスキルCTを6.0秒間30%加速"
+     "item_text_filled": "味方全体のバトルスキルCTを6.0秒間30%加速",
+     "normalized": {
+      "label": "全体：BSのCT加速（6s）30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "30%",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -86,7 +151,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵3体へ5.0秒間の魅了"
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ5.0秒間の魅了",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：魅了（5s）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "魅了",
+      "amount": "",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -111,7 +197,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に再起(致死ダメージ時にHP30%で復帰)"
+     "item_text_filled": "味方全体に再起(致死ダメージ時にHP30%で復帰)",
+     "normalized": {
+      "label": "全体：再起 HP30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "再起",
+      "amount": "HP30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +243,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "通常攻撃の連撃数を3加算"
+     "item_text_filled": "通常攻撃の連撃数を3加算",
+     "normalized": {
+      "label": "自身：通常攻撃の連撃数加算 +3",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "連撃",
+      "effect": "通常攻撃の連撃数加算",
+      "amount": "+3",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -146,7 +274,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の特殊効果になる確率を70%減少"
+     "item_text_filled": "自身の特殊効果になる確率を70%減少",
+     "normalized": {
+      "label": "自身：被特殊効果確率減少 70%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被特殊効果確率減少",
+      "amount": "70%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -156,7 +305,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の魅了を無効"
+     "item_text_filled": "自身の魅了を無効",
+     "normalized": {
+      "label": "自身：魅了無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "魅了無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -181,7 +351,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマンの通常攻撃時30%の確率で3.0秒間の魅了付与"
+     "item_text_filled": "ドンパチ・タイマンの通常攻撃時30%の確率で3.0秒間の魅了付与",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕〔通常攻撃時(30%)〕敵1体：魅了（3s）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [
+       "通常攻撃時"
+      ],
+      "cond_prob": "30",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "1体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "魅了",
+      "amount": "",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +399,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマンで自身が再起するたび自身へ10秒間の通常攻撃の連撃数を2増加"
+     "item_text_filled": "ドンパチ・タイマンで自身が再起するたび自身へ10秒間の通常攻撃の連撃数を2増加",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕〔自身再起するたび自身へ10秒間〕自身：通常攻撃の連撃数加算 +2",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [
+       "自身再起するたび自身へ10秒間"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "連撃",
+      "effect": "通常攻撃の連撃数加算",
+      "amount": "+2",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -216,7 +432,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へバトルスキルCTを30%加速"
+     "item_text_filled": "自身へバトルスキルCTを30%加速",
+     "normalized": {
+      "label": "自身：BSのCT加速 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

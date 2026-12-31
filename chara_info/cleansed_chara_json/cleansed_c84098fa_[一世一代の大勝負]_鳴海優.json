@@ -41,7 +41,28 @@
      "target": "男性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "男性の味方の回避率が5.0%上昇"
+     "item_text_filled": "男性の味方の回避率が5.0%上昇",
+     "normalized": {
+      "label": "男性：回避率上昇 5%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "男性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率上昇",
+      "amount": "5%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ70%で6.0秒間の混乱"
+     "item_text_filled": "敵3体へ70%で6.0秒間の混乱",
+     "normalized": {
+      "label": "敵3体：混乱（6s） (70%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "混乱",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "70",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵2体へ攻撃力400%攻撃"
+     "item_text_filled": "敵2体へ攻撃力400%攻撃",
+     "normalized": {
+      "label": "敵2体：攻撃 400%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "400%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -101,7 +164,28 @@
      "target": "敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵2体へ56%で6.0秒間の混乱"
+     "item_text_filled": "敵2体へ56%で6.0秒間の混乱",
+     "normalized": {
+      "label": "敵2体：混乱（6s） (56%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "混乱",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "56",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "速度が7%上昇（ドンパチで敵陣営よりも連合Ptの割合が少ない場合は更に11%上昇）"
+     "item_text_filled": "速度が7%上昇（ドンパチで敵陣営よりも連合Ptの割合が少ない場合は更に11%上昇）",
+     "normalized": {
+      "label": "自身：速度上昇 7%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度上昇",
+      "amount": "7%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

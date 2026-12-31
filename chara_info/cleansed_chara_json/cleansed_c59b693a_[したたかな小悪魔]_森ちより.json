@@ -41,7 +41,30 @@
      "target": "ボス",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方生存者1人毎にボスの回避率・スキルCTを20%上昇・加速"
+     "item_text_filled": "防御タイプの味方生存者1人毎にボスの回避率・スキルCTを20%上昇・加速",
+     "normalized": {
+      "label": "〔防御タイプの味方生存者1人毎〕ボス：（未対応）防御タイプの味方生存者1人毎にボスの回避率・BSCTを20%上昇・加速",
+      "unresolved": true,
+      "mode": "",
+      "cond": [
+       "防御タイプの味方生存者1人毎"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "ボス",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +89,28 @@
      "target": "陽属性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "陽属性の味方の攻撃力が10%上昇"
+     "item_text_filled": "陽属性の味方の攻撃力が10%上昇",
+     "normalized": {
+      "label": "陽属性：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "陽属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +135,28 @@
      "target": "状態異常中の味方優先で3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常中の味方優先で3体のHPを28%回復"
+     "item_text_filled": "状態異常中の味方優先で3体のHPを28%回復",
+     "normalized": {
+      "label": "状態異常中：HP回復 28%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "状態異常中",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "28%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -101,7 +166,28 @@
      "target": "状態異常中の味方優先で3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常中の味方優先で3体の状態異常回復"
+     "item_text_filled": "状態異常中の味方優先で3体の状態異常回復",
+     "normalized": {
+      "label": "状態異常中：状態異常回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "状態異常中",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "状態異常回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +212,28 @@
      "target": "状態異常中の味方優先で3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常中の味方優先で3体のHPを38%回復"
+     "item_text_filled": "状態異常中の味方優先で3体のHPを38%回復",
+     "normalized": {
+      "label": "状態異常中：HP回復 38%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "状態異常中",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "38%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -136,7 +243,28 @@
      "target": "状態異常中の味方優先で3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常中の味方優先で3体の状態異常回復"
+     "item_text_filled": "状態異常中の味方優先で3体の状態異常回復",
+     "normalized": {
+      "label": "状態異常中：状態異常回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "状態異常中",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "状態異常回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +289,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体のHPを8.0秒間1秒毎に5%継続回復"
+     "item_text_filled": "味方全体のHPを8.0秒間1秒毎に5%継続回復",
+     "normalized": {
+      "label": "全体：継続回復（8s）5%/1s",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "継続回復",
+      "amount": "5%/1s",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +335,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体のHPを8.0秒間1秒毎に5%継続回復"
+     "item_text_filled": "味方全体のHPを8.0秒間1秒毎に5%継続回復",
+     "normalized": {
+      "label": "全体：継続回復（8s）5%/1s",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "継続回復",
+      "amount": "5%/1s",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -211,7 +381,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ヒートゲージ5以上のとき防御力が9%上昇"
+     "item_text_filled": "ヒートゲージ5以上のとき防御力が9%上昇",
+     "normalized": {
+      "label": "〔ヒートゲージ5以上時〕自身：防御力上昇 9%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ヒートゲージ5以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "9%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -236,7 +429,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ヒートゲージ5以上のとき防御力が20%上昇"
+     "item_text_filled": "ヒートゲージ5以上のとき防御力が20%上昇",
+     "normalized": {
+      "label": "〔ヒートゲージ5以上時〕自身：防御力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ヒートゲージ5以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -261,7 +477,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身が状態異常時に回避率が12.0%上昇"
+     "item_text_filled": "自身が状態異常時に回避率が12.0%上昇",
+     "normalized": {
+      "label": "〔自身状態異常時〕自身：回避率上昇 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身状態異常時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率上昇",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -286,7 +525,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身が状態異常時に回避率が15.0%上昇"
+     "item_text_filled": "自身が状態異常時に回避率が15.0%上昇",
+     "normalized": {
+      "label": "〔自身状態異常時〕自身：回避率上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身状態異常時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,28 @@
      "target": "攻撃タイプ以外の敵味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプ以外の敵味方全体のスキルCTを80%減速"
+     "item_text_filled": "攻撃タイプ以外の敵味方全体のスキルCTを80%減速",
+     "normalized": {
+      "label": "敵味方[攻撃タイプ以外]全体：BSのCT減速 80%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵味方",
+       "filter": "攻撃タイプ以外",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "80%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,28 @@
      "target": "攻撃タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの味方の防御力を40%上昇"
+     "item_text_filled": "攻撃タイプの味方の防御力を40%上昇",
+     "normalized": {
+      "label": "攻撃タイプ：防御力上昇 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "攻撃タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +118,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に不死(20%で致死ダメージをHP1で耐える)"
+     "item_text_filled": "味方全体に不死(20%で致死ダメージをHP1で耐える)",
+     "normalized": {
+      "label": "全体：不死 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "不死",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "攻撃タイプ優先で敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプ優先で敵単体へ攻撃力800%で回避不可攻撃"
+     "item_text_filled": "攻撃タイプ優先で敵単体へ攻撃力800%で回避不可攻撃",
+     "normalized": {
+      "label": "敵単体(攻撃タイプ優先)：回避不可攻撃 800%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "攻撃タイプ優先",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "回避不可攻撃",
+      "amount": "800%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体に攻撃力300%で3回の連打攻撃"
+     "item_text_filled": "敵単体に攻撃力300%で3回の連打攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 300%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "300%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -136,7 +241,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の攻撃力を10秒間40%上昇"
+     "item_text_filled": "自身の攻撃力を10秒間40%上昇",
+     "normalized": {
+      "label": "自身：攻撃力上昇（10s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "40%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +287,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常になる確率を100%減少"
+     "item_text_filled": "状態異常になる確率を100%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +333,28 @@
      "target": "攻撃タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの敵の人数×8%攻撃力上昇"
+     "item_text_filled": "攻撃タイプの敵の人数×8%攻撃力上昇",
+     "normalized": {
+      "label": "自身：攻撃力上昇 8%×攻撃タイプの敵の人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "8%×攻撃タイプの敵の人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

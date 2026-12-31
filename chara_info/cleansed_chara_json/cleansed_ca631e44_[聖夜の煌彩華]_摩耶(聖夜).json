@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の攻撃力を40%上昇"
+     "item_text_filled": "全味方の攻撃力を40%上昇",
+     "normalized": {
+      "label": "全体：攻撃力上昇 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,30 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "ボス襲撃時の獲得Ptが15%上昇"
+     "item_text_filled": "ボス襲撃時の獲得Ptが15%上昇",
+     "normalized": {
+      "label": "〔ボス襲撃時〕（戦闘外）：獲得Pt上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ボス襲撃時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "獲得Pt上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -61,7 +105,30 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に全味方に8.0秒間の無敵(受ける攻撃を2回まで無効)"
+     "item_text_filled": "バトル開始時に全味方に8.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "normalized": {
+      "label": "〔バトル開始時〕全体：無敵（8s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "2回",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
@@ -71,7 +138,30 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に味方のヒートゲージを200増加"
+     "item_text_filled": "バトル開始時に味方のヒートゲージを200増加",
+     "normalized": {
+      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "200",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -96,7 +186,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力1300%で強壮貫通攻撃"
+     "item_text_filled": "敵3体へ攻撃力1300%で強壮貫通攻撃",
+     "normalized": {
+      "label": "敵3体：強壮貫通攻撃 1300%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "強壮貫通攻撃",
+      "amount": "1300%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -106,7 +217,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の状態異常回復"
+     "item_text_filled": "味方全体の状態異常回復",
+     "normalized": {
+      "label": "全体：状態異常回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "状態異常回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -116,7 +248,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に7.0秒間の無敵(受ける攻撃を2回まで無効)"
+     "item_text_filled": "味方全体に7.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "normalized": {
+      "label": "全体：無敵（7s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "2回",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -141,7 +294,28 @@
      "target": "敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵2体へ攻撃力1400%で回避不可攻撃"
+     "item_text_filled": "敵2体へ攻撃力1400%で回避不可攻撃",
+     "normalized": {
+      "label": "敵2体：回避不可攻撃 1400%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "回避不可攻撃",
+      "amount": "1400%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -151,7 +325,28 @@
      "target": "敵2体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵2体へ3.0秒間の魅了"
+     "item_text_filled": "ドンパチ・タイマン時に敵2体へ3.0秒間の魅了",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵2体：魅了（3s）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "魅了",
+      "amount": "",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -161,7 +356,28 @@
      "target": "敵2体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵2体へ5.0秒間の回復不可"
+     "item_text_filled": "敵2体へ5.0秒間の回復不可",
+     "normalized": {
+      "label": "敵2体：回復不可（5s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "回復不可",
+      "amount": "",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +402,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力1400%で回避不可攻撃"
+     "item_text_filled": "敵3体へ攻撃力1400%で回避不可攻撃",
+     "normalized": {
+      "label": "敵3体：回避不可攻撃 1400%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "回避不可攻撃",
+      "amount": "1400%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -196,7 +433,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵3体へ3.0秒間の魅了"
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ3.0秒間の魅了",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：魅了（3s）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "魅了",
+      "amount": "",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -206,7 +464,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ5.0秒間の回復不可"
+     "item_text_filled": "敵3体へ5.0秒間の回復不可",
+     "normalized": {
+      "label": "敵3体：回復不可（5s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "回復不可",
+      "amount": "",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -231,7 +510,28 @@
      "target": "聖夜の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "聖夜の特性を持つ味方の状態異常になる確率を140%減少"
+     "item_text_filled": "聖夜の特性を持つ味方の状態異常になる確率を140%減少",
+     "normalized": {
+      "label": "聖夜：被状態異常確率減少 140%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "聖夜",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "140%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -241,7 +541,28 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得"
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得",
+     "normalized": {
+      "label": "〔ドンパチ襲撃時〕（戦闘外）：奥義pt獲得 +1/撃破",
+      "unresolved": false,
+      "mode": "ドンパチ襲撃時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "奥義pt獲得",
+      "amount": "+1/撃破",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -266,7 +587,28 @@
      "target": "街の住人と水商売と聖夜の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "街の住人と水商売と聖夜の特性を持つ味方の攻撃力を15%上昇"
+     "item_text_filled": "街の住人と水商売と聖夜の特性を持つ味方の攻撃力を15%上昇",
+     "normalized": {
+      "label": "街の住人と水商売と聖夜：攻撃力上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人と水商売と聖夜",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -276,7 +618,28 @@
      "target": "聖夜の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "聖夜の特性を持つ味方への魅了を無効"
+     "item_text_filled": "聖夜の特性を持つ味方への魅了を無効",
+     "normalized": {
+      "label": "聖夜：魅了無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "聖夜",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "魅了無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -301,7 +664,30 @@
      "target": "聖夜の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの襲撃部隊編成のBS・HACTで味方の状態異常解除時に聖夜の特性を持つ味方のHACTの消費ゲージを2減少"
+     "item_text_filled": "ドンパチの襲撃部隊編成のBS・HACTで味方の状態異常解除時に聖夜の特性を持つ味方のHACTの消費ゲージを2減少",
+     "normalized": {
+      "label": "〔ドンパチ襲撃時〕〔BS・HAで味方の状態異常解除時〕聖夜：HAコスト減少 2",
+      "unresolved": false,
+      "mode": "ドンパチ襲撃時",
+      "cond": [
+       "BS・HAで味方の状態異常解除時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "聖夜",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "HA",
+      "effect": "HAコスト減少",
+      "amount": "2",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -311,7 +697,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の会心率を6秒間100%上昇"
+     "item_text_filled": "自身の会心率を6秒間100%上昇",
+     "normalized": {
+      "label": "自身：会心率上昇（6s）100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "100%",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -336,7 +743,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のBS・HACTのヒートゲージ減少を100低減"
+     "item_text_filled": "敵のBS・HACTのヒートゲージ減少を100低減",
+     "normalized": {
+      "label": "全体：被ヒートゲージ減少（敵BS・HA）の軽減 100",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "被ヒートゲージ減少（敵BS・HA）の軽減",
+      "amount": "100",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -346,7 +774,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT加速を15%低減"
+     "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT加速を15%低減",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵全体：BSのCT加速（BS・HA）の低減 15%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "BSのCT加速（BS・HA）の低減",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -371,7 +820,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のヒートアクションの威力に300%加算"
+     "item_text_filled": "自身のヒートアクションの威力に300%加算",
+     "normalized": {
+      "label": "自身：HA威力加算 300%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "HA威力加算",
+      "amount": "300%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -381,7 +851,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のヒートアクションCTを3秒減少"
+     "item_text_filled": "自身のヒートアクションCTを3秒減少",
+     "normalized": {
+      "label": "自身：HAのCT短縮 3s",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "HAのCT短縮",
+      "amount": "3s",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -406,7 +897,28 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得"
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得",
+     "normalized": {
+      "label": "〔ドンパチ襲撃時〕（戦闘外）：奥義pt獲得 +1/撃破",
+      "unresolved": false,
+      "mode": "ドンパチ襲撃時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "奥義pt獲得",
+      "amount": "+1/撃破",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -416,7 +928,30 @@
      "target": "残HPの低い敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身がヒートアクション発動時に残HPの低い敵単体へ攻撃力700%で回避不可攻撃"
+     "item_text_filled": "自身がヒートアクション発動時に残HPの低い敵単体へ攻撃力700%で回避不可攻撃",
+     "normalized": {
+      "label": "〔自身HA発動時〕敵単体(残HP低)：回避不可攻撃 700%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身HA発動時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "回避不可攻撃",
+      "amount": "700%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -441,7 +976,30 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "ボス襲撃時の獲得Ptが18%上昇"
+     "item_text_filled": "ボス襲撃時の獲得Ptが18%上昇",
+     "normalized": {
+      "label": "〔ボス襲撃時〕（戦闘外）：獲得Pt上昇 18%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ボス襲撃時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "獲得Pt上昇",
+      "amount": "18%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -451,7 +1009,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の攻撃を不死無視攻撃(残HP70%以下の敵の不死を無効)にする"
+     "item_text_filled": "自身の攻撃を不死無視攻撃(残HP70%以下の敵の不死を無効)にする",
+     "normalized": {
+      "label": "自身：（未対応）自身の攻撃を不死無視攻撃(残HP70%以下の敵の不死を無効)にする",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

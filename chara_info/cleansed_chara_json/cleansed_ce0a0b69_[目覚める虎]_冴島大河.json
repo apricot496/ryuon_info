@@ -41,7 +41,28 @@
      "target": "攻撃タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの味方へ不死(35%で致死ダメージ時HP1耐久)"
+     "item_text_filled": "攻撃タイプの味方へ不死(35%で致死ダメージ時HP1耐久)",
+     "normalized": {
+      "label": "攻撃タイプ：（未対応）攻撃タイプの味方へ不死(35%で致死ダメージ時HP1耐久)",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "攻撃タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,28 @@
      "target": "HP50%以下の攻撃タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HP50%以下の攻撃タイプの味方へ貫通付与"
+     "item_text_filled": "HP50%以下の攻撃タイプの味方へ貫通付与",
+     "normalized": {
+      "label": "（戦闘外）：貫通付与",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃性能",
+      "effect": "貫通付与",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +118,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の会心率が5.0%上昇"
+     "item_text_filled": "全味方の会心率が5.0%上昇",
+     "normalized": {
+      "label": "全体：会心率上昇 5%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "5%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方3体へ14.0秒間の無敵（受ける攻撃を2回まで無効）"
+     "item_text_filled": "味方3体へ14.0秒間の無敵（受ける攻撃を2回まで無効）",
+     "normalized": {
+      "label": "3体：無敵（14s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "2回",
+      "duration_s": "14",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,28 @@
      "target": "味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方3体へ14.0秒間の無敵（受ける攻撃を3回まで無効）"
+     "item_text_filled": "味方3体へ14.0秒間の無敵（受ける攻撃を3回まで無効）",
+     "normalized": {
+      "label": "3体：無敵（14s）3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "3回",
+      "duration_s": "14",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +256,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力700%攻撃"
+     "item_text_filled": "敵単体へ攻撃力700%攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 700%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "700%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -161,7 +287,28 @@
      "target": "HPが低い味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HPが低い味方3体の防御力を8.0秒間46%上昇"
+     "item_text_filled": "HPが低い味方3体の防御力を8.0秒間46%上昇",
+     "normalized": {
+      "label": "3体(HP低)：防御力上昇（8s）46%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "HP低",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "46%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +333,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力710%攻撃"
+     "item_text_filled": "敵単体へ攻撃力710%攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 710%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "710%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -196,7 +364,28 @@
      "target": "HPが低い味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HPが低い味方3体の防御力を8.0秒間66%上昇"
+     "item_text_filled": "HPが低い味方3体の防御力を8.0秒間66%上昇",
+     "normalized": {
+      "label": "3体(HP低)：防御力上昇（8s）66%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "HP低",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "66%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -221,7 +410,30 @@
      "target": "心属性の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "心属性の敵に対して攻撃力が14%上昇"
+     "item_text_filled": "心属性の敵に対して攻撃力が14%上昇",
+     "normalized": {
+      "label": "〔心属性の敵に対して〕自身：攻撃力上昇 14%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "心属性の敵に対して"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "14%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -246,7 +458,28 @@
      "target": "敵味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵味方全体の攻撃タイプ人数×5%防御力上昇"
+     "item_text_filled": "敵味方全体の攻撃タイプ人数×5%防御力上昇",
+     "normalized": {
+      "label": "自身：防御力上昇 5%×敵味方全体の攻撃タイプ人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "5%×敵味方全体の攻撃タイプ人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -271,7 +504,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身が状態異常時に回避率が12.0%上昇"
+     "item_text_filled": "自身が状態異常時に回避率が12.0%上昇",
+     "normalized": {
+      "label": "〔自身状態異常時〕自身：回避率上昇 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身状態異常時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率上昇",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

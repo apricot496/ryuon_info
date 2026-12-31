@@ -41,7 +41,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方の防御力が40%上昇"
+     "item_text_filled": "防御タイプの味方の防御力が40%上昇",
+     "normalized": {
+      "label": "防御タイプ：防御力上昇 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,30 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマンのバトル開始時に敵のヒートゲージ500減少"
+     "item_text_filled": "ドンパチ・タイマンのバトル開始時に敵のヒートゲージ500減少",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵全体：ヒートゲージ減少 500",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ減少",
+      "amount": "500",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -61,7 +105,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身通常攻撃時60%の確率で自身に3.0秒間の挑発"
+     "item_text_filled": "自身通常攻撃時60%の確率で自身に3.0秒間の挑発",
+     "normalized": {
+      "label": "〔自身通常攻撃時(60%)〕自身：挑発（3s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身通常攻撃時"
+      ],
+      "cond_prob": "60",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発",
+      "amount": "",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
@@ -71,7 +138,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に防御力が20%上昇"
+     "item_text_filled": "自身に防御力が20%上昇",
+     "normalized": {
+      "label": "自身：防御力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -96,7 +184,28 @@
      "target": "敵ランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに5回防御力600%攻撃"
+     "item_text_filled": "敵ランダムに5回防御力600%攻撃",
+     "normalized": {
+      "label": "敵：防御力攻撃 600%×5回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "防御力攻撃",
+      "amount": "600%×5回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -106,7 +215,28 @@
      "target": "敵ランダム",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに3.0秒間の封印"
+     "item_text_filled": "敵ランダムに3.0秒間の封印",
+     "normalized": {
+      "label": "敵：封印（3s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -131,7 +261,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体の攻撃力を6.0秒間40%減少"
+     "item_text_filled": "敵全体の攻撃力を6.0秒間40%減少",
+     "normalized": {
+      "label": "敵全体：攻撃力減少（6s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "40%",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -141,7 +292,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方に再起(致死ダメージ時にHP40%で復帰)"
+     "item_text_filled": "防御タイプの味方に再起(致死ダメージ時にHP40%で復帰)",
+     "normalized": {
+      "label": "防御タイプ：再起 HP40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "再起",
+      "amount": "HP40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -166,7 +338,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体の攻撃力を6.0秒間40%減少"
+     "item_text_filled": "敵全体の攻撃力を6.0秒間40%減少",
+     "normalized": {
+      "label": "敵全体：攻撃力減少（6s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "40%",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -176,7 +369,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方に再起(致死ダメージ時にHP40%で復帰)"
+     "item_text_filled": "防御タイプの味方に再起(致死ダメージ時にHP40%で復帰)",
+     "normalized": {
+      "label": "防御タイプ：再起 HP40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "再起",
+      "amount": "HP40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -186,7 +400,28 @@
      "target": "防御タイプの味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方に6.0秒間の状態異常予防(状態異常を2回まで無効)"
+     "item_text_filled": "防御タイプの味方に6.0秒間の状態異常予防(状態異常を2回まで無効)",
+     "normalized": {
+      "label": "防御タイプ：状態異常予防（6s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "状態異常予防",
+      "amount": "2回",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -211,7 +446,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の回避率を防御タイプの味方人数×7%上昇"
+     "item_text_filled": "自身の回避率を防御タイプの味方人数×7%上昇",
+     "normalized": {
+      "label": "自身：回避率上昇 7%×防御タイプの味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率上昇",
+      "amount": "7%×防御タイプの味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -221,7 +477,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方へ被貫通攻撃の防御力無視効果を防御タイプの味方人数×10%低減(重複可能)"
+     "item_text_filled": "防御タイプの味方へ被貫通攻撃の防御力無視効果を防御タイプの味方人数×10%低減(重複可能)",
+     "normalized": {
+      "label": "防御タイプ：被貫通攻撃の防御力無視の軽減 10%×防御タイプの味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被貫通攻撃の防御力無視の軽減",
+      "amount": "10%×防御タイプの味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "重複可能",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -246,7 +523,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の状態異常になる確率を100%減少"
+     "item_text_filled": "自身の状態異常になる確率を100%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -256,7 +554,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方へ12%分状態異常を除く全ダメージカット"
+     "item_text_filled": "防御タイプの味方へ12%分状態異常を除く全ダメージカット",
+     "normalized": {
+      "label": "防御タイプ：ダメージカット 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -281,7 +600,30 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身回避時に敵単体へ4.0秒間の封印付与"
+     "item_text_filled": "自身回避時に敵単体へ4.0秒間の封印付与",
+     "normalized": {
+      "label": "〔自身回避時〕敵単体：封印（4s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身回避時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -291,7 +633,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の防御力を4.0秒間15%上昇"
+     "item_text_filled": "自身の防御力を4.0秒間15%上昇",
+     "normalized": {
+      "label": "自身：防御力上昇（4s）15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "15%",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

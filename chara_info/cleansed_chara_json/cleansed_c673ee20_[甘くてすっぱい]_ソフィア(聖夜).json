@@ -41,7 +41,28 @@
      "target": "男性の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "男性の敵の攻撃力を10%減少(ドンパチ・救援時)"
+     "item_text_filled": "男性の敵の攻撃力を10%減少(ドンパチ・救援時)",
+     "normalized": {
+      "label": "敵[男性]：攻撃力減少 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "男性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "男性の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "男性の敵へ46%で4秒間の麻痺"
+     "item_text_filled": "男性の敵へ46%で4秒間の麻痺",
+     "normalized": {
+      "label": "敵[男性]：麻痺（4s） (46%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "男性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "麻痺",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "46",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "男性の敵",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "男性の敵へ確定で出血(5秒後にHP12%減少)"
+     "item_text_filled": "男性の敵へ確定で出血(5秒後にHP12%減少)",
+     "normalized": {
+      "label": "敵[男性]：出血 （5秒後にHP12%減少）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "男性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "出血",
+      "amount": "（5秒後にHP12%減少）",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体のHPを28%回復"
+     "item_text_filled": "味方全体のHPを28%回復",
+     "normalized": {
+      "label": "全体：HP回復 28%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "28%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "男性の敵人数×5%防御力上昇"
+     "item_text_filled": "男性の敵人数×5%防御力上昇",
+     "normalized": {
+      "label": "自身：防御力上昇 5%×男性の敵人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "5%×男性の敵人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +256,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "男性の敵人数×5%麻痺確率上昇"
+     "item_text_filled": "男性の敵人数×5%麻痺確率上昇",
+     "normalized": {
+      "label": "自身：（未対応）男性の敵人数×5%麻痺確率上昇",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

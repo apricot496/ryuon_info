@@ -41,7 +41,28 @@
      "target": "女性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "女性の味方の攻撃力が10%上昇"
+     "item_text_filled": "女性の味方の攻撃力が10%上昇",
+     "normalized": {
+      "label": "女性：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "女性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,30 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に味方のヒートゲージ300増加"
+     "item_text_filled": "バトル開始時に味方のヒートゲージ300増加",
+     "normalized": {
+      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 300",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "300",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +120,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力750%で反射無視攻撃"
+     "item_text_filled": "敵3体へ攻撃力750%で反射無視攻撃",
+     "normalized": {
+      "label": "敵3体：反射無視攻撃 750%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "反射無視攻撃",
+      "amount": "750%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -86,7 +151,28 @@
      "target": "補助タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの敵へ攻撃力250%の反射無視追撃"
+     "item_text_filled": "補助タイプの敵へ攻撃力250%の反射無視追撃",
+     "normalized": {
+      "label": "敵[補助タイプ]：反射無視追撃 250%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "反射無視追撃",
+      "amount": "250%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -111,7 +197,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力600%で貫通攻撃"
+     "item_text_filled": "敵単体へ攻撃力600%で貫通攻撃",
+     "normalized": {
+      "label": "敵単体：貫通攻撃 600%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "貫通攻撃",
+      "amount": "600%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -121,7 +228,28 @@
      "target": "敵単体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵単体へ3.0秒間の魅了"
+     "item_text_filled": "ドンパチ・タイマン時に敵単体へ3.0秒間の魅了",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵単体：魅了（3s）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "魅了",
+      "amount": "",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -146,7 +274,28 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt1獲得"
+     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt1獲得",
+     "normalized": {
+      "label": "〔襲撃時〕（戦闘外）：奥義pt獲得 +1/撃破",
+      "unresolved": false,
+      "mode": "襲撃時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "奥義pt獲得",
+      "amount": "+1/撃破",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -156,7 +305,28 @@
      "target": "女性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "女性の味方の状態異常を除く相手へのダメージを12%増幅"
+     "item_text_filled": "女性の味方の状態異常を除く相手へのダメージを12%増幅",
+     "normalized": {
+      "label": "女性：ダメージ増幅 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "女性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "ダメージ増幅",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -181,7 +351,28 @@
      "target": "街の住人の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "街の住人の特性を持つ味方の攻撃力を12%上昇"
+     "item_text_filled": "街の住人の特性を持つ味方の攻撃力を12%上昇",
+     "normalized": {
+      "label": "街の住人：攻撃力上昇 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +397,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の状態異常になる確率を100%減少"
+     "item_text_filled": "自身の状態異常になる確率を100%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -216,7 +428,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の魅了を無効"
+     "item_text_filled": "自身の魅了を無効",
+     "normalized": {
+      "label": "自身：魅了無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "魅了無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

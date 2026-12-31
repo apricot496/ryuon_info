@@ -41,7 +41,30 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方が被ダメージ毎に25%の確率で全味方のHPを10%回復"
+     "item_text_filled": "防御タイプの味方が被ダメージ毎に25%の確率で全味方のHPを10%回復",
+     "normalized": {
+      "label": "〔防御タイプの味方が被ダメージ毎(25%)〕全体：HP回復 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "防御タイプの味方が被ダメージ毎"
+      ],
+      "cond_prob": "25",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +74,28 @@
      "target": "全味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の速度を10%上昇"
+     "item_text_filled": "全味方の速度を10%上昇",
+     "normalized": {
+      "label": "全体：速度上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +120,28 @@
      "target": "技属性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "技属性の味方の防御力が15%上昇"
+     "item_text_filled": "技属性の味方の防御力が15%上昇",
+     "normalized": {
+      "label": "技属性：防御力上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "技属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +166,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の防御力を8.0秒間55%上昇"
+     "item_text_filled": "味方全体の防御力を8.0秒間55%上昇",
+     "normalized": {
+      "label": "全体：防御力上昇（8s）55%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "55%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +212,28 @@
      "target": "攻撃力が高い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力が高い敵3体へ攻撃力280%攻撃"
+     "item_text_filled": "攻撃力が高い敵3体へ攻撃力280%攻撃",
+     "normalized": {
+      "label": "敵3体(攻撃力高)：攻撃 280%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "280%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -136,7 +243,28 @@
      "target": "攻撃力が高い敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力が高い敵3体へ攻撃力を8.0秒間46%低下"
+     "item_text_filled": "攻撃力が高い敵3体へ攻撃力を8.0秒間46%低下",
+     "normalized": {
+      "label": "敵3体(攻撃力高)：攻撃力減少（8s）46%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "46%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +289,28 @@
      "target": "攻撃力が高い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力が高い敵3体へ攻撃力320%攻撃"
+     "item_text_filled": "攻撃力が高い敵3体へ攻撃力320%攻撃",
+     "normalized": {
+      "label": "敵3体(攻撃力高)：攻撃 320%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "320%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -171,7 +320,28 @@
      "target": "攻撃力が高い敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力が高い敵3体へ攻撃力を8.0秒間46%低下"
+     "item_text_filled": "攻撃力が高い敵3体へ攻撃力を8.0秒間46%低下",
+     "normalized": {
+      "label": "敵3体(攻撃力高)：攻撃力減少（8s）46%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "46%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -196,7 +366,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HP50%以上のとき防御力が9%上昇"
+     "item_text_filled": "HP50%以上のとき防御力が9%上昇",
+     "normalized": {
+      "label": "〔残HP50%以上時〕自身：防御力上昇 9%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "9%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -221,7 +414,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "通常攻撃時12%の確率で6.0秒間の封印付与"
+     "item_text_filled": "通常攻撃時12%の確率で6.0秒間の封印付与",
+     "normalized": {
+      "label": "〔通常攻撃時(12%)〕敵1体：封印（6s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "通常攻撃時"
+      ],
+      "cond_prob": "12",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "1体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -246,7 +462,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "速度が7%上昇（ドンパチ・救援イベント時は更に6%上昇）"
+     "item_text_filled": "速度が7%上昇（ドンパチ・救援イベント時は更に6%上昇）",
+     "normalized": {
+      "label": "自身：速度上昇 7%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度上昇",
+      "amount": "7%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -271,7 +508,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常になる確率を16%減少"
+     "item_text_filled": "状態異常になる確率を16%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 16%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "16%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

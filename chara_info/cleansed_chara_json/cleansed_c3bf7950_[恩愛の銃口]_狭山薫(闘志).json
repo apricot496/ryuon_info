@@ -41,7 +41,28 @@
      "target": "公務員の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "公務員の特性を持つ味方の攻撃力・会心率が40%上昇"
+     "item_text_filled": "公務員の特性を持つ味方の攻撃力・会心率が40%上昇",
+     "normalized": {
+      "label": "公務員：攻撃力・会心率上昇 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "公務員",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力・会心率上昇",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵4体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵4体へ攻撃力300%で2回の連打攻撃"
+     "item_text_filled": "敵4体へ攻撃力300%で2回の連打攻撃",
+     "normalized": {
+      "label": "敵4体：攻撃 300%×2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "4体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "300%×2回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "敵4体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵4体へ出血(10.0秒間でHP10%減少)"
+     "item_text_filled": "敵4体へ出血(10.0秒間でHP10%減少)",
+     "normalized": {
+      "label": "敵4体：出血（10s）HP10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "4体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "出血",
+      "amount": "HP10%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力700%の攻撃"
+     "item_text_filled": "敵単体へ攻撃力700%の攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 700%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "700%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "敵単体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ出血(10.0秒間でHP20%減少)"
+     "item_text_filled": "敵単体へ出血(10.0秒間でHP20%減少)",
+     "normalized": {
+      "label": "敵単体：出血（10s）HP20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "出血",
+      "amount": "HP20%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -121,7 +226,28 @@
      "target": "敵単体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵単体へ拘束"
+     "item_text_filled": "ドンパチ・タイマン時に敵単体へ拘束",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵単体：拘束",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "拘束",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -146,7 +272,28 @@
      "target": "公務員の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "公務員の特性を持つ味方の状態異常を除く相手へのダメージを10%増幅"
+     "item_text_filled": "公務員の特性を持つ味方の状態異常を除く相手へのダメージを10%増幅",
+     "normalized": {
+      "label": "公務員：ダメージ増幅 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "公務員",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "ダメージ増幅",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +318,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のバトルスキル・ヒートアクションで発動した不死の発動確率を10%低減"
+     "item_text_filled": "敵のバトルスキル・ヒートアクションで発動した不死の発動確率を10%低減",
+     "normalized": {
+      "label": "敵：（未対応）敵のBS・HAで発動した不死の発動確率を10%低減",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -196,7 +364,28 @@
      "target": "状態異常中の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常中の敵の防御力を20%減少"
+     "item_text_filled": "状態異常中の敵の防御力を20%減少",
+     "normalized": {
+      "label": "敵[状態異常中]：防御力減少 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "状態異常中",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力減少",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

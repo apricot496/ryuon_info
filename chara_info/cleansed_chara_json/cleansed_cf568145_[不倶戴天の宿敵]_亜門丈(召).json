@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の攻撃力が30%上昇"
+     "item_text_filled": "全味方の攻撃力が30%上昇",
+     "normalized": {
+      "label": "全体：攻撃力上昇 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,30 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に味方のヒートゲージ300増加"
+     "item_text_filled": "バトル開始時に味方のヒートゲージ300増加",
+     "normalized": {
+      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 300",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "300",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +120,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力1100%で反射無視攻撃"
+     "item_text_filled": "敵3体へ攻撃力1100%で反射無視攻撃",
+     "normalized": {
+      "label": "敵3体：反射無視攻撃 1100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "反射無視攻撃",
+      "amount": "1100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -86,7 +151,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵3体へ伝染(6.0秒間でHP10%減少と行動毎70%で移る)"
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ伝染(6.0秒間でHP10%減少と行動毎70%で移る)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：伝染（6s）HP10%（行動毎70%で移る）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "伝染",
+      "amount": "HP10%（行動毎70%で移る）",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -111,7 +197,28 @@
      "target": "敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵2体へ攻撃力700%で反射無視攻撃"
+     "item_text_filled": "敵2体へ攻撃力700%で反射無視攻撃",
+     "normalized": {
+      "label": "敵2体：反射無視攻撃 700%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "反射無視攻撃",
+      "amount": "700%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +243,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力700%で反射無視攻撃"
+     "item_text_filled": "敵3体へ攻撃力700%で反射無視攻撃",
+     "normalized": {
+      "label": "敵3体：反射無視攻撃 700%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "反射無視攻撃",
+      "amount": "700%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -146,7 +274,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のバトルスキルCTを40%進行"
+     "item_text_filled": "自身のバトルスキルCTを40%進行",
+     "normalized": {
+      "label": "自身：BSのCT進行 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +320,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HP50%以上のとき自身の会心率を50%上昇"
+     "item_text_filled": "残HP50%以上のとき自身の会心率を50%上昇",
+     "normalized": {
+      "label": "〔残HP50%以上時〕自身：会心率上昇 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -181,7 +353,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の攻撃を回避不可にする"
+     "item_text_filled": "自身の攻撃を回避不可にする",
+     "normalized": {
+      "label": "自身：回避不可付与",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃性能",
+      "effect": "回避不可付与",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +399,28 @@
      "target": "補助タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に補助タイプの敵のバトルスキルCTを12%減速"
+     "item_text_filled": "ドンパチ・タイマン時に補助タイプの敵のバトルスキルCTを12%減速",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[補助タイプ]：BSのCT減速 12%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -216,7 +430,28 @@
      "target": "補助タイプの敵",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの敵のBS・HACTのバトルスキルCT加速を15%低減"
+     "item_text_filled": "補助タイプの敵のBS・HACTのバトルスキルCT加速を15%低減",
+     "normalized": {
+      "label": "敵[補助タイプ]全体：BSのCT加速（BS・HA）の低減 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "補助タイプ",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "BSのCT加速（BS・HA）の低減",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -241,7 +476,30 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "ボス襲撃時の獲得Ptが13%上昇"
+     "item_text_filled": "ボス襲撃時の獲得Ptが13%上昇",
+     "normalized": {
+      "label": "〔ボス襲撃時〕（戦闘外）：獲得Pt上昇 13%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ボス襲撃時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "獲得Pt上昇",
+      "amount": "13%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -251,7 +509,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の攻撃力を10%上昇"
+     "item_text_filled": "全味方の攻撃力を10%上昇",
+     "normalized": {
+      "label": "全体：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

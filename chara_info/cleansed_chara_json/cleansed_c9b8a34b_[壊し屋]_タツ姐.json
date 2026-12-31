@@ -41,7 +41,28 @@
      "target": "攻撃タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの味方の会心時の攻撃力が10%上昇"
+     "item_text_filled": "攻撃タイプの味方の会心時の攻撃力が10%上昇",
+     "normalized": {
+      "label": "攻撃タイプ：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "攻撃タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "攻撃タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの味方の会心時の攻撃力が20%上昇"
+     "item_text_filled": "攻撃タイプの味方の会心時の攻撃力が20%上昇",
+     "normalized": {
+      "label": "攻撃タイプ：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "攻撃タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "攻撃力が高い敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力が高い敵2体へ攻撃力310%攻撃"
+     "item_text_filled": "攻撃力が高い敵2体へ攻撃力310%攻撃",
+     "normalized": {
+      "label": "敵2体(攻撃力高)：攻撃 310%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "310%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -101,7 +164,28 @@
      "target": "攻撃力が高い敵2体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力が高い敵2体へ70%で10秒間骨折(行動毎1000ダメージ)"
+     "item_text_filled": "攻撃力が高い敵2体へ70%で10秒間骨折(行動毎1000ダメージ)",
+     "normalized": {
+      "label": "敵2体(攻撃力高)：骨折 1000/行動",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "骨折",
+      "amount": "1000/行動",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力310%攻撃"
+     "item_text_filled": "敵単体へ攻撃力310%攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 310%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "310%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -136,7 +241,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ70%で10秒間の骨折(行動毎6000ダメージ)"
+     "item_text_filled": "敵3体へ70%で10秒間の骨折(行動毎6000ダメージ)",
+     "normalized": {
+      "label": "敵3体：骨折（10s）6000/行動 (70%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "骨折",
+      "amount": "6000/行動",
+      "duration_s": "10",
+      "prob": "70",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +287,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力420%攻撃"
+     "item_text_filled": "敵単体へ攻撃力420%攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 420%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "420%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +333,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力436%攻撃"
+     "item_text_filled": "敵単体へ攻撃力436%攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 436%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "436%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -211,7 +379,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ヒートゲージ5以下のときスキルクールタイムを9%加速"
+     "item_text_filled": "ヒートゲージ5以下のときスキルクールタイムを9%加速",
+     "normalized": {
+      "label": "〔ヒートゲージ5以下時〕自身：BSのCT加速 9%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ヒートゲージ5以下時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "9%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -236,7 +427,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃時100%の確率でHPが25%回復"
+     "item_text_filled": "攻撃時100%の確率でHPが25%回復",
+     "normalized": {
+      "label": "〔攻撃時(100%)〕自身：HP回復 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "攻撃時"
+      ],
+      "cond_prob": "100",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -261,7 +475,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HP50%以下のとき防御力が9%上昇"
+     "item_text_filled": "HP50%以下のとき防御力が9%上昇",
+     "normalized": {
+      "label": "〔残HP50%以下時〕自身：防御力上昇 9%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以下時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "9%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -286,7 +523,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に不死(20%で致死ダメージをHP1で耐える)"
+     "item_text_filled": "自身に不死(20%で致死ダメージをHP1で耐える)",
+     "normalized": {
+      "label": "自身：不死 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "不死",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

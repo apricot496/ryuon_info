@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方へ女性の味方人数×7%防御力を上昇"
+     "item_text_filled": "全味方へ女性の味方人数×7%防御力を上昇",
+     "normalized": {
+      "label": "自身：防御力上昇 7%×全味方へ女性の味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "7%×全味方へ女性の味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ8.0秒間の挑発"
+     "item_text_filled": "自身へ8.0秒間の挑発",
+     "normalized": {
+      "label": "自身：挑発（8s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発",
+      "amount": "",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "攻撃力の高い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い敵3体の攻撃力を8.0秒間42%減少"
+     "item_text_filled": "攻撃力の高い敵3体の攻撃力を8.0秒間42%減少",
+     "normalized": {
+      "label": "敵3体(攻撃力高)：攻撃力減少（8s）42%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "42%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の回避率を7.0秒間28.0%上昇"
+     "item_text_filled": "味方全体の回避率を7.0秒間28.0%上昇",
+     "normalized": {
+      "label": "全体：回避率上昇（7s）28%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率上昇",
+      "amount": "28%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "女性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "女性の味方へ7秒間の状態異常予防(状態異常を2回まで無効)"
+     "item_text_filled": "女性の味方へ7秒間の状態異常予防(状態異常を2回まで無効)",
+     "normalized": {
+      "label": "女性：状態異常予防（7s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "女性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "状態異常予防",
+      "amount": "2回",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "男性の敵人数×5.0%回避率を上昇"
+     "item_text_filled": "男性の敵人数×5.0%回避率を上昇",
+     "normalized": {
+      "label": "自身：回避率上昇 5%×男性の敵人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率上昇",
+      "amount": "5%×男性の敵人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +287,28 @@
      "target": "男性の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "男性の敵へ女性の味方人数×5%攻撃力を減少"
+     "item_text_filled": "男性の敵へ女性の味方人数×5%攻撃力を減少",
+     "normalized": {
+      "label": "自身：攻撃力減少 5%×男性の敵へ女性の味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "5%×男性の敵へ女性の味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

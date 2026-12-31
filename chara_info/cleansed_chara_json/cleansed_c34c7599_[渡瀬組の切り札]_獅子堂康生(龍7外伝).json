@@ -41,7 +41,28 @@
      "target": "近江と組長の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "近江と組長の特性を持つ味方の攻撃力が20%上昇"
+     "item_text_filled": "近江と組長の特性を持つ味方の攻撃力が20%上昇",
+     "normalized": {
+      "label": "近江と組長：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "近江と組長",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,30 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に味方のヒートゲージ300増加"
+     "item_text_filled": "バトル開始時に味方のヒートゲージ300増加",
+     "normalized": {
+      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 300",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "300",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +120,28 @@
      "target": "敵ランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに5回防御力無視で攻撃力600%攻撃"
+     "item_text_filled": "敵ランダムに5回防御力無視で攻撃力600%攻撃",
+     "normalized": {
+      "label": "敵：攻撃 600%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "600%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +166,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体へ攻撃力50%で2回の連打攻撃"
+     "item_text_filled": "敵全体へ攻撃力50%で2回の連打攻撃",
+     "normalized": {
+      "label": "敵全体：攻撃 50%×2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "50%×2回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +197,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力900%追撃"
+     "item_text_filled": "敵3体へ攻撃力900%追撃",
+     "normalized": {
+      "label": "敵3体：追撃 900%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "追撃",
+      "amount": "900%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -121,7 +228,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵3体へ60%で5.0秒間の恐怖(行動が70%の確率で失敗)"
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ60%で5.0秒間の恐怖(行動が70%の確率で失敗)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：恐怖（5s）（行動が70%の確率で失敗） (60%)",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "恐怖",
+      "amount": "（行動が70%の確率で失敗）",
+      "duration_s": "5",
+      "prob": "60",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -146,7 +274,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に不死(30%で致死ダメージをHP1で耐える)"
+     "item_text_filled": "自身に不死(30%で致死ダメージをHP1で耐える)",
+     "normalized": {
+      "label": "自身：不死 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "不死",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -156,7 +305,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に状態異常になる確率を100%減少"
+     "item_text_filled": "自身に状態異常になる確率を100%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -181,7 +351,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HP50%以下のとき自身の攻撃力を50%上昇"
+     "item_text_filled": "残HP50%以下のとき自身の攻撃力を50%上昇",
+     "normalized": {
+      "label": "〔残HP50%以下時〕自身：攻撃力上昇 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以下時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -191,7 +384,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の回避率を70.0%上昇"
+     "item_text_filled": "自身の回避率を70.0%上昇",
+     "normalized": {
+      "label": "自身：回避率上昇 70%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率上昇",
+      "amount": "70%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -216,7 +430,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身が一度のBS・HACTで与える敵への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より与えるダメージを20%上昇(最高値のみ適用)"
+     "item_text_filled": "自身が一度のBS・HACTで与える敵への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より与えるダメージを20%上昇(最高値のみ適用)",
+     "normalized": {
+      "label": "自身：多段攻撃の与ダメージ逓増 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃性能",
+      "effect": "多段攻撃の与ダメージ逓増",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "最高値のみ適用",
+      "rule_note": ""
+     }
     }
    ]
   },

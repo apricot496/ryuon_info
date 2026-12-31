@@ -41,7 +41,30 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵の混乱者1人毎に全味方の攻撃力・スキルCTを10%上昇・加速"
+     "item_text_filled": "敵の混乱者1人毎に全味方の攻撃力・スキルCTを10%上昇・加速",
+     "normalized": {
+      "label": "〔敵の混乱者1人毎〕全体：（未対応）敵の混乱者1人毎に全味方の攻撃力・BSCTを10%上昇・加速",
+      "unresolved": true,
+      "mode": "",
+      "cond": [
+       "敵の混乱者1人毎"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +89,28 @@
      "target": "技属性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "技属性の味方の防御力が10%上昇"
+     "item_text_filled": "技属性の味方の防御力が10%上昇",
+     "normalized": {
+      "label": "技属性：防御力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "技属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +135,28 @@
      "target": "技属性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "技属性の味方の防御力が15%上昇"
+     "item_text_filled": "技属性の味方の防御力が15%上昇",
+     "normalized": {
+      "label": "技属性：防御力上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "技属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -116,7 +181,28 @@
      "target": "HPが低い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HPが低い敵3体へ70%で7.0秒間の混乱"
+     "item_text_filled": "HPが低い敵3体へ70%で7.0秒間の混乱",
+     "normalized": {
+      "label": "敵3体(HP低)：混乱（7s） (70%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "HP低",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "混乱",
+      "amount": "",
+      "duration_s": "7",
+      "prob": "70",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -126,7 +212,28 @@
      "target": "HPが低い敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HPが低い敵3体へ防御力を7.0秒間51%低下"
+     "item_text_filled": "HPが低い敵3体へ防御力を7.0秒間51%低下",
+     "normalized": {
+      "label": "敵3体(HP低)：防御力減少（7s）51%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "HP低",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力減少",
+      "amount": "51%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +258,28 @@
      "target": "HPが低い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HPが低い敵3体へ70%で7.0秒間の混乱"
+     "item_text_filled": "HPが低い敵3体へ70%で7.0秒間の混乱",
+     "normalized": {
+      "label": "敵3体(HP低)：混乱（7s） (70%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "HP低",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "混乱",
+      "amount": "",
+      "duration_s": "7",
+      "prob": "70",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -161,7 +289,28 @@
      "target": "HPが低い敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HPが低い敵3体へ防御力を7.0秒間61%低下"
+     "item_text_filled": "HPが低い敵3体へ防御力を7.0秒間61%低下",
+     "normalized": {
+      "label": "敵3体(HP低)：防御力減少（7s）61%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "HP低",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力減少",
+      "amount": "61%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +335,28 @@
      "target": "攻撃力が高い敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力が高い敵2体へ攻撃力400%攻撃"
+     "item_text_filled": "攻撃力が高い敵2体へ攻撃力400%攻撃",
+     "normalized": {
+      "label": "敵2体(攻撃力高)：攻撃 400%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "400%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -196,7 +366,28 @@
      "target": "攻撃力が高い敵2体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力が高い敵2体へ56%で8.0秒間の混乱"
+     "item_text_filled": "攻撃力が高い敵2体へ56%で8.0秒間の混乱",
+     "normalized": {
+      "label": "敵2体(攻撃力高)：混乱（8s） (56%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "混乱",
+      "amount": "",
+      "duration_s": "8",
+      "prob": "56",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -221,7 +412,28 @@
      "target": "攻撃力が高い敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力が高い敵2体へ攻撃力400%攻撃"
+     "item_text_filled": "攻撃力が高い敵2体へ攻撃力400%攻撃",
+     "normalized": {
+      "label": "敵2体(攻撃力高)：攻撃 400%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "400%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -231,7 +443,28 @@
      "target": "攻撃力が高い敵2体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力が高い敵2体へ68%で8.0秒間の混乱"
+     "item_text_filled": "攻撃力が高い敵2体へ68%で8.0秒間の混乱",
+     "normalized": {
+      "label": "敵2体(攻撃力高)：混乱（8s） (68%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "混乱",
+      "amount": "",
+      "duration_s": "8",
+      "prob": "68",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -256,7 +489,30 @@
      "target": "混乱状態の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "混乱状態の敵に対して攻撃力が13%上昇"
+     "item_text_filled": "混乱状態の敵に対して攻撃力が13%上昇",
+     "normalized": {
+      "label": "〔混乱状態の敵に対して〕自身：攻撃力上昇 13%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "混乱状態の敵に対して"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "13%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -281,7 +537,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "通常攻撃時14%の確率で6.0秒間の混乱付与"
+     "item_text_filled": "通常攻撃時14%の確率で6.0秒間の混乱付与",
+     "normalized": {
+      "label": "〔通常攻撃時(14%)〕敵1体：混乱（6s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "通常攻撃時"
+      ],
+      "cond_prob": "14",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "1体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "混乱",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -306,7 +585,30 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "襲撃部隊の攻撃時、獲得Ptが9%上昇"
+     "item_text_filled": "襲撃部隊の攻撃時、獲得Ptが9%上昇",
+     "normalized": {
+      "label": "〔襲撃時〕〔攻撃時〕（戦闘外）：獲得Pt上昇 9%",
+      "unresolved": false,
+      "mode": "襲撃時",
+      "cond": [
+       "攻撃時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "獲得Pt上昇",
+      "amount": "9%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

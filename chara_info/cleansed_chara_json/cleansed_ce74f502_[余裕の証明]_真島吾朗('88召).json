@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の防御力が30%上昇"
+     "item_text_filled": "全味方の防御力が30%上昇",
+     "normalized": {
+      "label": "全体：防御力上昇 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,28 @@
      "target": "全味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の回復量固定ダメージを20%強化"
+     "item_text_filled": "全味方の回復量固定ダメージを20%強化",
+     "normalized": {
+      "label": "全体：総回復量固定ダメージ強化 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃性能",
+      "effect": "総回復量固定ダメージ強化",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -61,7 +103,30 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に味方のヒートゲージ100増加"
+     "item_text_filled": "バトル開始時に味方のヒートゲージ100増加",
+     "normalized": {
+      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 100",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "100",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -86,7 +151,28 @@
      "target": "残HPの低い味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPの低い味方3体のHPを30%回復"
+     "item_text_filled": "残HPの低い味方3体のHPを30%回復",
+     "normalized": {
+      "label": "3体(残HP低)：HP回復 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -96,7 +182,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ総回復量46%分の固定ダメージ"
+     "item_text_filled": "敵3体へ総回復量46%分の固定ダメージ",
+     "normalized": {
+      "label": "敵3体：総回復量固定ダメージ 46%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "総回復量固定ダメージ",
+      "amount": "46%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -106,7 +213,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の状態異常回復"
+     "item_text_filled": "味方全体の状態異常回復",
+     "normalized": {
+      "label": "全体：状態異常回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "状態異常回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -131,7 +259,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方のバトルスキルCTを30%進行"
+     "item_text_filled": "回復タイプの味方のバトルスキルCTを30%進行",
+     "normalized": {
+      "label": "回復タイプ：BSのCT進行 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -156,7 +305,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に強壮(60000ダメージまでHP減少無効)"
+     "item_text_filled": "味方全体に強壮(60000ダメージまでHP減少無効)",
+     "normalized": {
+      "label": "全体：強壮 60000",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "強壮",
+      "amount": "60000",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -166,7 +336,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方のバトルスキルCTを30%進行"
+     "item_text_filled": "回復タイプの味方のバトルスキルCTを30%進行",
+     "normalized": {
+      "label": "回復タイプ：BSのCT進行 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -191,7 +382,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方のバトルスキルCTを12%加速"
+     "item_text_filled": "回復タイプの味方のバトルスキルCTを12%加速",
+     "normalized": {
+      "label": "回復タイプ：BSのCT加速 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -201,7 +413,28 @@
      "target": "回復タイプの味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方の回復量固定ダメージを15%強化"
+     "item_text_filled": "回復タイプの味方の回復量固定ダメージを15%強化",
+     "normalized": {
+      "label": "回復タイプ：総回復量固定ダメージ強化 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃性能",
+      "effect": "総回復量固定ダメージ強化",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -226,7 +459,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の状態異常になる確率を100%減少"
+     "item_text_filled": "自身の状態異常になる確率を100%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -236,7 +490,28 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減"
+     "item_text_filled": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減",
+     "normalized": {
+      "label": "〔迎撃時〕（戦闘外）：敵の奥義pt獲得減少 1/被撃破",
+      "unresolved": false,
+      "mode": "迎撃時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "敵の奥義pt獲得減少",
+      "amount": "1/被撃破",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -261,7 +536,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のBS・HACTのバトルスキルCT減速を15%低減"
+     "item_text_filled": "敵のBS・HACTのバトルスキルCT減速を15%低減",
+     "normalized": {
+      "label": "全体：被BSのCT減速（敵BS・HA）の軽減 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "被BSのCT減速（敵BS・HA）の軽減",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -271,7 +567,28 @@
      "target": "敵",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT進行を15%低減"
+     "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT進行を15%低減",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵全体：BSのCT進行（BS・HA）の低減 15%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "BSのCT進行（BS・HA）の低減",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の防御力が20%上昇"
+     "item_text_filled": "全味方の防御力が20%上昇",
+     "normalized": {
+      "label": "全体：防御力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体へ8.0秒間防御力と会心率を40%上昇"
+     "item_text_filled": "味方全体へ8.0秒間防御力と会心率を40%上昇",
+     "normalized": {
+      "label": "全体：防御力・会心率上昇（8s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力・会心率上昇",
+      "amount": "40%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "最も攻撃力の高い敵1体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "最も攻撃力の高い敵1体へ6.0秒間の封印と回復不可"
+     "item_text_filled": "最も攻撃力の高い敵1体へ6.0秒間の封印と回復不可",
+     "normalized": {
+      "label": "敵1体(攻撃力最高)：封印（6s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "1体",
+       "select": "攻撃力最高",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -116,7 +179,28 @@
      "target": "男性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "男性の味方の防御力が15%上昇"
+     "item_text_filled": "男性の味方の防御力が15%上昇",
+     "normalized": {
+      "label": "男性：防御力上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "男性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -141,7 +225,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "通常攻撃時50%の確率で6秒間の封印付与"
+     "item_text_filled": "通常攻撃時50%の確率で6秒間の封印付与",
+     "normalized": {
+      "label": "〔通常攻撃時(50%)〕敵1体：封印（6s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "通常攻撃時"
+      ],
+      "cond_prob": "50",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "1体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,28 @@
      "target": "東城会の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "東城会の特性を持つ味方の防御力が25%上昇"
+     "item_text_filled": "東城会の特性を持つ味方の防御力が25%上昇",
+     "normalized": {
+      "label": "東城会：防御力上昇 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "東城会",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ10.0秒間の挑発とカウンターを付与(40%の確率で攻撃力400%反撃)"
+     "item_text_filled": "自身へ10.0秒間の挑発とカウンターを付与(40%の確率で攻撃力400%反撃)",
+     "normalized": {
+      "label": "自身：挑発・カウンター 40%（10s） 反撃400%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発・カウンター",
+      "amount": "40%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "敵4体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵4体へ10.0秒間の骨折(行動毎10000ダメージ)"
+     "item_text_filled": "敵4体へ10.0秒間の骨折(行動毎10000ダメージ)",
+     "normalized": {
+      "label": "敵4体：骨折（10s）10000/行動",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "4体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "骨折",
+      "amount": "10000/行動",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -101,7 +164,28 @@
      "target": "敵4体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵4体へ6.0秒間の回復不可"
+     "item_text_filled": "敵4体へ6.0秒間の回復不可",
+     "normalized": {
+      "label": "敵4体：回復不可（6s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "4体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "回復不可",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,28 @@
      "target": "街の住人の特性を持つ敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に街の住人の特性を持つ敵のバトルスキルCTを10%減速"
+     "item_text_filled": "ドンパチ・タイマン時に街の住人の特性を持つ敵のバトルスキルCTを10%減速",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[街の住人]：BSのCT減速 10%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "街の住人",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +256,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HP80%以上のとき自身へ被ダメージを40%の確率で無効化"
+     "item_text_filled": "残HP80%以上のとき自身へ被ダメージを40%の確率で無効化",
+     "normalized": {
+      "label": "〔残HP80%以上時(40%)〕自身：被ダメージ無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP80%以上時"
+      ],
+      "cond_prob": "40",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "被ダメージ無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -176,7 +304,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの敵人数×6%分状態異常を除く全ダメージカット"
+     "item_text_filled": "攻撃タイプの敵人数×6%分状態異常を除く全ダメージカット",
+     "normalized": {
+      "label": "自身：ダメージカット 6%×攻撃タイプの敵人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "6%×攻撃タイプの敵人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

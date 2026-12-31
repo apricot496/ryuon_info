@@ -41,7 +41,28 @@
      "target": "地方極道の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "地方極道の特性を持つ味方の攻撃力が20%上昇"
+     "item_text_filled": "地方極道の特性を持つ味方の攻撃力が20%上昇",
+     "normalized": {
+      "label": "地方極道：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "地方極道",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ70%で3秒間の麻痺"
+     "item_text_filled": "敵3体へ70%で3秒間の麻痺",
+     "normalized": {
+      "label": "敵3体：麻痺（3s） (70%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "麻痺",
+      "amount": "",
+      "duration_s": "3",
+      "prob": "70",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体へ10.0秒間の無敵(受ける攻撃を1回まで無効)"
+     "item_text_filled": "味方全体へ10.0秒間の無敵(受ける攻撃を1回まで無効)",
+     "normalized": {
+      "label": "全体：無敵（10s）1回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "1回",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "攻撃力の高い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い敵3体へ70%で4.0秒間の麻痺"
+     "item_text_filled": "攻撃力の高い敵3体へ70%で4.0秒間の麻痺",
+     "normalized": {
+      "label": "敵3体(攻撃力高)：麻痺（4s） (70%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "麻痺",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "70",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,28 @@
      "target": "状態異常中の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常中の敵のスキルクールタイムを10%減速"
+     "item_text_filled": "状態異常中の敵のスキルクールタイムを10%減速",
+     "normalized": {
+      "label": "敵[状態異常中]：BSのCT減速 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "状態異常中",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +256,28 @@
      "target": "地方極道の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "地方極道の特性を持つ味方の状態異常にする確率を10%上昇"
+     "item_text_filled": "地方極道の特性を持つ味方の状態異常にする確率を10%上昇",
+     "normalized": {
+      "label": "地方極道：状態異常付与確率上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "地方極道",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "状態異常付与確率上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,28 @@
      "target": "近江の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "近江の特性を持つ味方のバトルスキルCTが25%加速"
+     "item_text_filled": "近江の特性を持つ味方のバトルスキルCTが25%加速",
+     "normalized": {
+      "label": "近江：BSのCT加速 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "近江",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体へ10.0秒間の無敵(受ける攻撃を2回まで無効)"
+     "item_text_filled": "味方全体へ10.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "normalized": {
+      "label": "全体：無敵（10s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "2回",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "敵4体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵4体へ70%で6.0秒間の暗闇(攻撃が当たる確率を25%減少)"
+     "item_text_filled": "ドンパチ・タイマン時に敵4体へ70%で6.0秒間の暗闇(攻撃が当たる確率を25%減少)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵4体：暗闇（6s）（攻撃が当たる確率を25%減少） (70%)",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "4体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "暗闇",
+      "amount": "（攻撃が当たる確率を25%減少）",
+      "duration_s": "6",
+      "prob": "70",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の回避率を7.0秒間30%上昇"
+     "item_text_filled": "味方全体の回避率を7.0秒間30%上昇",
+     "normalized": {
+      "label": "全体：回避率上昇（7s）30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率上昇",
+      "amount": "30%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "攻撃力の高い敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に攻撃力の高い敵2体へ7.0秒間の暗闇(攻撃が当たる確率を50%減少)"
+     "item_text_filled": "ドンパチ・タイマン時に攻撃力の高い敵2体へ7.0秒間の暗闇(攻撃が当たる確率を50%減少)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵2体(攻撃力高)：暗闇（7s）（攻撃が当たる確率を50%減少）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "暗闇",
+      "amount": "（攻撃が当たる確率を50%減少）",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のBS・HACTの暗闇の攻撃が当たる確率の減少効果を10%強化"
+     "item_text_filled": "自身のBS・HACTの暗闇の攻撃が当たる確率の減少効果を10%強化",
+     "normalized": {
+      "label": "自身：（未対応）自身のBS・HAの暗闇の攻撃が当たる確率の減少効果を10%強化",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +287,30 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HP50%以上のとき敵の攻撃力を10%減少"
+     "item_text_filled": "残HP50%以上のとき敵の攻撃力を10%減少",
+     "normalized": {
+      "label": "〔残HP50%以上時〕敵：攻撃力減少 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +335,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に不死(28%で致死ダメージをHP1で耐える)"
+     "item_text_filled": "自身に不死(28%で致死ダメージをHP1で耐える)",
+     "normalized": {
+      "label": "自身：不死 28%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "不死",
+      "amount": "28%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

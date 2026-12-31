@@ -41,7 +41,28 @@
      "target": "公務員または街の住人の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "公務員または街の住人の特性を持つ味方のバトルスキルCTが15%加速"
+     "item_text_filled": "公務員または街の住人の特性を持つ味方のバトルスキルCTが15%加速",
+     "normalized": {
+      "label": "公務員または街の住人：BSのCT加速 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "公務員または街の住人",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "公務員または街の住人の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "公務員または街の住人の特性を持つ味方のバトルスキルCTが25%加速"
+     "item_text_filled": "公務員または街の住人の特性を持つ味方のバトルスキルCTが25%加速",
+     "normalized": {
+      "label": "公務員または街の住人：BSのCT加速 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "公務員または街の住人",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "敵をランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵をランダムに5回攻撃力200%攻撃"
+     "item_text_filled": "敵をランダムに5回攻撃力200%攻撃",
+     "normalized": {
+      "label": "敵：攻撃 200%×5回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "200%×5回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -101,7 +164,28 @@
      "target": "敵をランダム",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵をランダムに4.0秒間の封印"
+     "item_text_filled": "敵をランダムに4.0秒間の封印",
+     "normalized": {
+      "label": "敵：封印（4s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,28 @@
      "target": "敵をランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵をランダムに5回攻撃力420%攻撃"
+     "item_text_filled": "敵をランダムに5回攻撃力420%攻撃",
+     "normalized": {
+      "label": "敵：攻撃 420%×5回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "420%×5回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -136,7 +241,28 @@
      "target": "敵をランダム",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵をランダムに4.0秒間の封印"
+     "item_text_filled": "敵をランダムに4.0秒間の封印",
+     "normalized": {
+      "label": "敵：封印（4s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +287,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体に攻撃力200%で3回の連打攻撃"
+     "item_text_filled": "敵3体に攻撃力200%で3回の連打攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 200%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "200%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -171,7 +318,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体に3.0秒間の封印"
+     "item_text_filled": "敵3体に3.0秒間の封印",
+     "normalized": {
+      "label": "敵3体：封印（3s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -181,7 +349,30 @@
      "target": "東城会と近江と地方極道の特性を持つ敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "、ドンパチ・タイマン時に東城会と近江と地方極道の特性を持つ敵へ攻撃力450%追撃"
+     "item_text_filled": "、ドンパチ・タイマン時に東城会と近江と地方極道の特性を持つ敵へ攻撃力450%追撃",
+     "normalized": {
+      "label": "〔、ドンパチ・タイマン時〕敵[東城会と近江と地方極道]：追撃 450%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "、ドンパチ・タイマン時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "東城会と近江と地方極道",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "追撃",
+      "amount": "450%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +397,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体に攻撃力250%で3回の連打攻撃"
+     "item_text_filled": "敵3体に攻撃力250%で3回の連打攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 250%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "250%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -216,7 +428,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体に5.0秒間の封印"
+     "item_text_filled": "敵3体に5.0秒間の封印",
+     "normalized": {
+      "label": "敵3体：封印（5s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -226,7 +459,30 @@
      "target": "東城会と近江と地方極道の特性を持つ敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "、ドンパチ・タイマン時に東城会と近江と地方極道の特性を持つ敵へ攻撃力450%追撃"
+     "item_text_filled": "、ドンパチ・タイマン時に東城会と近江と地方極道の特性を持つ敵へ攻撃力450%追撃",
+     "normalized": {
+      "label": "〔、ドンパチ・タイマン時〕敵[東城会と近江と地方極道]：追撃 450%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "、ドンパチ・タイマン時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "東城会と近江と地方極道",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "追撃",
+      "amount": "450%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -251,7 +507,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に東城会と近江と地方極道の特性を持つ敵人数×10%攻撃力を上昇"
+     "item_text_filled": "ドンパチ・タイマン時に東城会と近江と地方極道の特性を持つ敵人数×10%攻撃力を上昇",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕〔東城〕自身：攻撃力上昇 10%×会と近江と地方極道の特性を持つ敵人数",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [
+       "東城"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%×会と近江と地方極道の特性を持つ敵人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -276,7 +555,28 @@
      "target": "封印状態の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "封印状態の敵の防御力を20%減少"
+     "item_text_filled": "封印状態の敵の防御力を20%減少",
+     "normalized": {
+      "label": "敵[封印状態]：防御力減少 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "封印状態",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力減少",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -301,7 +601,28 @@
      "target": "封印状態の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "封印状態の敵の防御力を25%減少"
+     "item_text_filled": "封印状態の敵の防御力を25%減少",
+     "normalized": {
+      "label": "敵[封印状態]：防御力減少 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "封印状態",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力減少",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -311,7 +632,28 @@
      "target": "封印状態の敵",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に封印状態の敵のバトルスキルCTを10%減速"
+     "item_text_filled": "ドンパチ・タイマン時に封印状態の敵のバトルスキルCTを10%減速",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[封印状態]：BSのCT減速 10%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "封印状態",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -336,7 +678,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "公務員または街の住人の特性を持つ味方人数×20%状態異常になる確率を減少"
+     "item_text_filled": "公務員または街の住人の特性を持つ味方人数×20%状態異常になる確率を減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 20%×公務員または街の住人の特性を持つ味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "20%×公務員または街の住人の特性を持つ味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

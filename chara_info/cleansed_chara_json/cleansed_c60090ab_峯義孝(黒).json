@@ -41,7 +41,28 @@
      "target": "ボス",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ボスの状態異常になる確率を100%減少"
+     "item_text_filled": "ボスの状態異常になる確率を100%減少",
+     "normalized": {
+      "label": "ボス：被状態異常確率減少 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "ボス",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,28 @@
      "target": "東城会の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "東城会の特性を持つ味方へ40%分状態異常除く全ダメージカット"
+     "item_text_filled": "東城会の特性を持つ味方へ40%分状態異常除く全ダメージカット",
+     "normalized": {
+      "label": "東城会：ダメージカット 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "東城会",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +118,28 @@
      "target": "攻撃タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの味方の攻撃力が25%上昇"
+     "item_text_filled": "攻撃タイプの味方の攻撃力が25%上昇",
+     "normalized": {
+      "label": "攻撃タイプ：攻撃力上昇 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "攻撃タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "敵ランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに5回攻撃力450%攻撃"
+     "item_text_filled": "敵ランダムに5回攻撃力450%攻撃",
+     "normalized": {
+      "label": "敵：攻撃 450%×5回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "450%×5回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "敵ランダム",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに3.0秒間の麻痺"
+     "item_text_filled": "敵ランダムに3.0秒間の麻痺",
+     "normalized": {
+      "label": "敵：麻痺（3s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "麻痺",
+      "amount": "",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,28 @@
      "target": "敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵2体へ攻撃力400%攻撃"
+     "item_text_filled": "敵2体へ攻撃力400%攻撃",
+     "normalized": {
+      "label": "敵2体：攻撃 400%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "400%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -146,7 +272,28 @@
      "target": "敵2体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵2体へ4.0秒間の麻痺"
+     "item_text_filled": "敵2体へ4.0秒間の麻痺",
+     "normalized": {
+      "label": "敵2体：麻痺（4s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "麻痺",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +318,30 @@
      "target": "状態異常中の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常中の敵に対して攻撃力が25%上昇"
+     "item_text_filled": "状態異常中の敵に対して攻撃力が25%上昇",
+     "normalized": {
+      "label": "〔状態異常中の敵に対して〕自身：攻撃力上昇 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "状態異常中の敵に対して"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -196,7 +366,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HP50%以上のとき会心率が100%上昇"
+     "item_text_filled": "HP50%以上のとき会心率が100%上昇",
+     "normalized": {
+      "label": "〔残HP50%以上時〕自身：会心率上昇 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

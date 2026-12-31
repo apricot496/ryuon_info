@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の攻撃力を40%上昇(和服の特性を持つ味方はさらに+30%上昇)"
+     "item_text_filled": "全味方の攻撃力を40%上昇(和服の特性を持つ味方はさらに+30%上昇)",
+     "normalized": {
+      "label": "全体：攻撃力上昇 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,28 @@
      "target": "和服の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "和服の特性を持つ味方への恐怖を無効"
+     "item_text_filled": "和服の特性を持つ味方への恐怖を無効",
+     "normalized": {
+      "label": "和服：恐怖無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "和服",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "恐怖無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -61,7 +103,28 @@
      "target": "和服の特性を持つ味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "和服の特性を持つ味方へ攻撃をカウンター無視にする"
+     "item_text_filled": "和服の特性を持つ味方へ攻撃をカウンター無視にする",
+     "normalized": {
+      "label": "和服：カウンター無視付与",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "和服",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃性能",
+      "effect": "カウンター無視付与",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
@@ -71,7 +134,30 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)"
+     "item_text_filled": "バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "normalized": {
+      "label": "〔バトル開始時〕全体：無敵（6s）3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "3回",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -96,7 +182,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力500%で3回の連打攻撃"
+     "item_text_filled": "敵3体へ攻撃力500%で3回の連打攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 500%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "500%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -106,7 +213,28 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方のヒートゲージを300増加"
+     "item_text_filled": "味方のヒートゲージを300増加",
+     "normalized": {
+      "label": "全体：ヒートゲージ上昇 300",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "300",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -116,7 +244,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵3体へ5.0秒間の泥酔(行動毎30000ダメージ)"
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ5.0秒間の泥酔(行動毎30000ダメージ)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：泥酔（5s）30000/行動",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "泥酔",
+      "amount": "30000/行動",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -141,7 +290,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力700%の貫通攻撃"
+     "item_text_filled": "敵単体へ攻撃力700%の貫通攻撃",
+     "normalized": {
+      "label": "敵単体：貫通攻撃 700%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "貫通攻撃",
+      "amount": "700%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -151,7 +321,28 @@
      "target": "敵単体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵単体へ5.0秒間の泥酔(行動毎30000ダメージ)"
+     "item_text_filled": "ドンパチ・タイマン時に敵単体へ5.0秒間の泥酔(行動毎30000ダメージ)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵単体：泥酔（5s）30000/行動",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "泥酔",
+      "amount": "30000/行動",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -176,7 +367,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力750%の貫通攻撃"
+     "item_text_filled": "敵単体へ攻撃力750%の貫通攻撃",
+     "normalized": {
+      "label": "敵単体：貫通攻撃 750%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "貫通攻撃",
+      "amount": "750%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -186,7 +398,28 @@
      "target": "敵単体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵単体へ5.0秒間の泥酔(行動毎35000ダメージ)"
+     "item_text_filled": "ドンパチ・タイマン時に敵単体へ5.0秒間の泥酔(行動毎35000ダメージ)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵単体：泥酔（5s）35000/行動",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "泥酔",
+      "amount": "35000/行動",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -211,7 +444,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力750%の貫通攻撃"
+     "item_text_filled": "敵3体へ攻撃力750%の貫通攻撃",
+     "normalized": {
+      "label": "敵3体：貫通攻撃 750%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "貫通攻撃",
+      "amount": "750%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -221,7 +475,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵3体へ5.0秒間の泥酔(行動毎30000ダメージ)"
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ5.0秒間の泥酔(行動毎30000ダメージ)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：泥酔（5s）30000/行動",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "泥酔",
+      "amount": "30000/行動",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -246,7 +521,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力800%の貫通攻撃"
+     "item_text_filled": "敵3体へ攻撃力800%の貫通攻撃",
+     "normalized": {
+      "label": "敵3体：貫通攻撃 800%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "貫通攻撃",
+      "amount": "800%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -256,7 +552,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵3体へ5.0秒間の泥酔(行動毎35000ダメージ)"
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ5.0秒間の泥酔(行動毎35000ダメージ)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：泥酔（5s）35000/行動",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "泥酔",
+      "amount": "35000/行動",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -281,7 +598,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の状態異常になる確率を140%減少"
+     "item_text_filled": "自身の状態異常になる確率を140%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 140%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "140%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -291,7 +629,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のBS・HACTの消費ゲージ増加を1低減"
+     "item_text_filled": "敵のBS・HACTの消費ゲージ増加を1低減",
+     "normalized": {
+      "label": "全体：被HAコスト増加（敵BS・HA）の軽減 1",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "被HAコスト増加（敵BS・HA）の軽減",
+      "amount": "1",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -316,7 +675,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の状態異常になる確率を150%減少"
+     "item_text_filled": "自身の状態異常になる確率を150%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 150%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "150%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -326,7 +706,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のBS・HACTの消費ゲージ増加を1低減"
+     "item_text_filled": "敵のBS・HACTの消費ゲージ増加を1低減",
+     "normalized": {
+      "label": "全体：被HAコスト増加（敵BS・HA）の軽減 1",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "被HAコスト増加（敵BS・HA）の軽減",
+      "amount": "1",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -351,7 +752,28 @@
      "target": "街の住人・水商売・和服の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "街の住人・水商売・和服の特性を持つ味方のバトルスキルCTを12%加速"
+     "item_text_filled": "街の住人・水商売・和服の特性を持つ味方のバトルスキルCTを12%加速",
+     "normalized": {
+      "label": "街の住人・水商売・和服：BSのCT加速 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人・水商売・和服",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -361,7 +783,28 @@
      "target": "和服の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "和服の特性を持つ味方への魅了を無効"
+     "item_text_filled": "和服の特性を持つ味方への魅了を無効",
+     "normalized": {
+      "label": "和服：魅了無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "和服",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "魅了無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -386,7 +829,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージを2減少"
+     "item_text_filled": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージを2減少",
+     "normalized": {
+      "label": "〔ドンパチ襲撃時〕〔自身被状態異常時〕自身：HAコスト減少 2",
+      "unresolved": false,
+      "mode": "ドンパチ襲撃時",
+      "cond": [
+       "自身被状態異常時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "HA",
+      "effect": "HAコスト減少",
+      "amount": "2",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -396,7 +862,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の会心率を5秒間100%上昇"
+     "item_text_filled": "自身の会心率を5秒間100%上昇",
+     "normalized": {
+      "label": "自身：会心率上昇（5s）100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "100%",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -421,7 +908,28 @@
      "target": "街の住人・水商売・和服の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "街の住人・水商売・和服の特性を持つ味方の攻撃力を20%上昇"
+     "item_text_filled": "街の住人・水商売・和服の特性を持つ味方の攻撃力を20%上昇",
+     "normalized": {
+      "label": "街の住人・水商売・和服：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人・水商売・和服",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -431,7 +939,28 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得"
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得",
+     "normalized": {
+      "label": "〔ドンパチ襲撃時〕（戦闘外）：奥義pt獲得 +2/撃破",
+      "unresolved": false,
+      "mode": "ドンパチ襲撃時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "奥義pt獲得",
+      "amount": "+2/撃破",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -456,7 +985,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のヒートアクションCTを3秒減少"
+     "item_text_filled": "自身のヒートアクションCTを3秒減少",
+     "normalized": {
+      "label": "自身：HAのCT短縮 3s",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "HAのCT短縮",
+      "amount": "3s",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -466,7 +1016,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のヒートアクションコストを2減少"
+     "item_text_filled": "自身のヒートアクションコストを2減少",
+     "normalized": {
+      "label": "自身：HAコスト減少 2",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "HA",
+      "effect": "HAコスト減少",
+      "amount": "2",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -488,20 +1059,64 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "ドンパチ・タイマンで自身がヒートアクション発動時敵ランダムに3回攻撃力250%の貫通攻撃",
-     "target": "ドンパチ・タイマンで自身",
+     "target": "敵ランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマンで自身がヒートアクション発動時敵ランダムに3回攻撃力250%の貫通攻撃"
+     "item_text_filled": "ドンパチ・タイマンで自身がヒートアクション発動時敵ランダムに3回攻撃力250%の貫通攻撃",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕〔自身HA発動時〕敵：貫通攻撃 250%×3回",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [
+       "自身HA発動時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "貫通攻撃",
+      "amount": "250%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
      "group_no": "1",
      "depends_on": "",
      "item_text": "3.0秒間の魅了",
-     "target": "ドンパチ・タイマンで自身",
+     "target": "敵ランダム",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマンで自身が3.0秒間の魅了"
+     "item_text_filled": "敵ランダムに3.0秒間の魅了",
+     "normalized": {
+      "label": "敵：魅了（3s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "魅了",
+      "amount": "",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -526,7 +1141,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージ増加効果を解除"
+     "item_text_filled": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージ増加効果を解除",
+     "normalized": {
+      "label": "〔ドンパチ襲撃時〕〔自身被状態異常時〕自身：HAコスト増加解除",
+      "unresolved": false,
+      "mode": "ドンパチ襲撃時",
+      "cond": [
+       "自身被状態異常時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "HAコスト増加解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -536,7 +1174,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のバトルスキルCTを25%特殊進行"
+     "item_text_filled": "自身のバトルスキルCTを25%特殊進行",
+     "normalized": {
+      "label": "自身：BSのCT特殊進行 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT特殊進行",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

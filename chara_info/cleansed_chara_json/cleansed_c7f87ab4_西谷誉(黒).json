@@ -41,7 +41,28 @@
      "target": "ボス",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ボスへ近江の特性を持つ味方人数×10%のダメージカット"
+     "item_text_filled": "ボスへ近江の特性を持つ味方人数×10%のダメージカット",
+     "normalized": {
+      "label": "ボス：（未対応）ボスへ近江の特性を持つ味方人数×10%のダメージカット",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "ボス",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,30 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵の状態異常者1人毎に味方の攻撃力10%上昇"
+     "item_text_filled": "敵の状態異常者1人毎に味方の攻撃力10%上昇",
+     "normalized": {
+      "label": "〔敵の状態異常者1人毎〕味方：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "敵の状態異常者1人毎"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -61,7 +105,28 @@
      "target": "味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方に10%のダメージカット"
+     "item_text_filled": "味方に10%のダメージカット",
+     "normalized": {
+      "label": "味方：（未対応）味方に10%のダメージカット",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -86,7 +151,28 @@
      "target": "近江の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "近江の特性を持つ味方の攻撃力が20%上昇"
+     "item_text_filled": "近江の特性を持つ味方の攻撃力が20%上昇",
+     "normalized": {
+      "label": "近江：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "近江",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -111,7 +197,28 @@
      "target": "敵ランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに6回攻撃力230%の回避不可攻撃"
+     "item_text_filled": "敵ランダムに6回攻撃力230%の回避不可攻撃",
+     "normalized": {
+      "label": "敵：回避不可攻撃 230%×6回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "回避不可攻撃",
+      "amount": "230%×6回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -121,7 +228,28 @@
      "target": "敵ランダム",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに4秒間の混乱"
+     "item_text_filled": "敵ランダムに4秒間の混乱",
+     "normalized": {
+      "label": "敵：混乱（4s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "混乱",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -146,7 +274,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体のスキルクールタイムを9秒間50%減速(タイマン・ドンパチ時)"
+     "item_text_filled": "敵全体のスキルクールタイムを9秒間50%減速(タイマン・ドンパチ時)",
+     "normalized": {
+      "label": "敵全体：BSのCT減速（9s）50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "50%",
+      "duration_s": "9",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -156,7 +305,28 @@
      "target": "混乱状態の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "混乱状態の敵の攻撃力・防御力を7秒間25%減少"
+     "item_text_filled": "混乱状態の敵の攻撃力・防御力を7秒間25%減少",
+     "normalized": {
+      "label": "敵[混乱状態]：攻撃力・防御力減少（7s）25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "混乱状態",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力・防御力減少",
+      "amount": "25%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -181,7 +351,28 @@
      "target": "状態異常中の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常中の敵のスキルクールタイムを10%減速(ドンパチ・タイマン時)"
+     "item_text_filled": "状態異常中の敵のスキルクールタイムを10%減速(ドンパチ・タイマン時)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[状態異常中]：BSのCT減速 10%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "状態異常中",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +397,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のバトルスキルの攻撃力が10%減少(ドンパチ・タイマン時)"
+     "item_text_filled": "敵のバトルスキルの攻撃力が10%減少(ドンパチ・タイマン時)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵：攻撃力減少 10%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

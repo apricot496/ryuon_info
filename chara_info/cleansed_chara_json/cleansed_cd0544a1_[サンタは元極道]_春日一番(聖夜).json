@@ -41,7 +41,28 @@
      "target": "補助タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方の状態異常にする確率を10%上昇"
+     "item_text_filled": "補助タイプの味方の状態異常にする確率を10%上昇",
+     "normalized": {
+      "label": "補助タイプ：状態異常付与確率上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "状態異常付与確率上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵ランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに5回攻撃力120%攻撃"
+     "item_text_filled": "敵ランダムに5回攻撃力120%攻撃",
+     "normalized": {
+      "label": "敵：攻撃 120%×5回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "120%×5回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "敵ランダム",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに50%で3.0秒間の麻痺"
+     "item_text_filled": "敵ランダムに50%で3.0秒間の麻痺",
+     "normalized": {
+      "label": "敵：麻痺（3s） (50%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "麻痺",
+      "amount": "",
+      "duration_s": "3",
+      "prob": "50",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "敵ランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに5回攻撃力180%攻撃"
+     "item_text_filled": "敵ランダムに5回攻撃力180%攻撃",
+     "normalized": {
+      "label": "敵：攻撃 180%×5回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "180%×5回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "敵ランダム",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに60%で3.0秒間の麻痺"
+     "item_text_filled": "敵ランダムに60%で3.0秒間の麻痺",
+     "normalized": {
+      "label": "敵：麻痺（3s） (60%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "麻痺",
+      "amount": "",
+      "duration_s": "3",
+      "prob": "60",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵のヒートゲージを200減少"
+     "item_text_filled": "ドンパチ・タイマン時に敵のヒートゲージを200減少",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵全体：ヒートゲージ減少 200",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ減少",
+      "amount": "200",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -146,7 +272,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へヒートアクションCTを7.0秒間10%減速"
+     "item_text_filled": "敵3体へヒートアクションCTを7.0秒間10%減速",
+     "normalized": {
+      "label": "敵3体：HAのCT減速（7s）10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "HAのCT減速",
+      "amount": "10%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +318,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵のヒートゲージを300減少"
+     "item_text_filled": "ドンパチ・タイマン時に敵のヒートゲージを300減少",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵全体：ヒートゲージ減少 300",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ減少",
+      "amount": "300",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -181,7 +349,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へヒートアクションCTを7.0秒間30%減速"
+     "item_text_filled": "敵3体へヒートアクションCTを7.0秒間30%減速",
+     "normalized": {
+      "label": "敵3体：HAのCT減速（7s）30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "HAのCT減速",
+      "amount": "30%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +395,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方生存数3人以上のとき自身の回避率を20.0%上昇"
+     "item_text_filled": "味方生存数3人以上のとき自身の回避率を20.0%上昇",
+     "normalized": {
+      "label": "〔味方生存数3人以上時〕自身：回避率上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "味方生存数3人以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -231,7 +443,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方生存数3人以上のとき自身の回避率を25.0%上昇"
+     "item_text_filled": "味方生存数3人以上のとき自身の回避率を25.0%上昇",
+     "normalized": {
+      "label": "〔味方生存数3人以上時〕自身：回避率上昇 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "味方生存数3人以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率上昇",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -256,7 +491,28 @@
      "target": "聖夜の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "聖夜の特性を持つ味方の状態異常にする確率を10%上昇"
+     "item_text_filled": "聖夜の特性を持つ味方の状態異常にする確率を10%上昇",
+     "normalized": {
+      "label": "聖夜：状態異常付与確率上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "聖夜",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "状態異常付与確率上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -281,7 +537,28 @@
      "target": "聖夜の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "聖夜の特性を持つ味方のヒートアクションCTを10%加速"
+     "item_text_filled": "聖夜の特性を持つ味方のヒートアクションCTを10%加速",
+     "normalized": {
+      "label": "聖夜：HAのCT加速 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "聖夜",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "HAのCT加速",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -306,7 +583,28 @@
      "target": "聖夜の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "聖夜の特性を持つ味方のヒートアクションCTを20%加速"
+     "item_text_filled": "聖夜の特性を持つ味方のヒートアクションCTを20%加速",
+     "normalized": {
+      "label": "聖夜：HAのCT加速 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "聖夜",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "HAのCT加速",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

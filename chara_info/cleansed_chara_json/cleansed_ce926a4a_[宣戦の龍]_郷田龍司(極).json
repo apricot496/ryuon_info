@@ -41,7 +41,28 @@
      "target": "近江または組長の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "近江または組長の特性を持つ味方の防御力が25%上昇"
+     "item_text_filled": "近江または組長の特性を持つ味方の防御力が25%上昇",
+     "normalized": {
+      "label": "近江または組長：防御力上昇 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "近江または組長",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ防御力900%攻撃"
+     "item_text_filled": "敵3体へ防御力900%攻撃",
+     "normalized": {
+      "label": "敵3体：防御力攻撃 900%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "防御力攻撃",
+      "amount": "900%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に10.0秒間の挑発"
+     "item_text_filled": "自身に10.0秒間の挑発",
+     "normalized": {
+      "label": "自身：挑発（10s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発",
+      "amount": "",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の防御力を8.0秒間80%上昇"
+     "item_text_filled": "自身の防御力を8.0秒間80%上昇",
+     "normalized": {
+      "label": "自身：防御力上昇（8s）80%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "80%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,28 @@
      "target": "一度のBSやHACTで受ける自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "一度のBSやHACTで受ける自身への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より受けるダメージが80%減少(最高値のみ適用)"
+     "item_text_filled": "一度のBSやHACTで受ける自身への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より受けるダメージが80%減少(最高値のみ適用)",
+     "normalized": {
+      "label": "自身：多段攻撃の被ダメージ逓減 80%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "多段攻撃の被ダメージ逓減",
+      "amount": "80%",
+      "duration_s": "",
+      "prob": "",
+      "note": "最高値のみ適用",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +256,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の防御力を攻撃タイプの敵人数×5%上昇"
+     "item_text_filled": "自身の防御力を攻撃タイプの敵人数×5%上昇",
+     "normalized": {
+      "label": "自身：防御力上昇 5%×攻撃タイプの敵人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "5%×攻撃タイプの敵人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -176,7 +302,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のバトルスキルCTを補助タイプの敵人数×5%加速"
+     "item_text_filled": "自身のバトルスキルCTを補助タイプの敵人数×5%加速",
+     "normalized": {
+      "label": "自身：BSのCT加速 5%×補助タイプの敵人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "5%×補助タイプの敵人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

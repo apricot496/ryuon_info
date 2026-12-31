@@ -41,7 +41,28 @@
      "target": "東城会と組長と和服の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "東城会と組長と和服の特性を持つ味方の攻撃力が40%上昇"
+     "item_text_filled": "東城会と組長と和服の特性を持つ味方の攻撃力が40%上昇",
+     "normalized": {
+      "label": "東城会と組長と和服：攻撃力上昇 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "東城会と組長と和服",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の特殊効果回復"
+     "item_text_filled": "味方全体の特殊効果回復",
+     "normalized": {
+      "label": "全体：特殊効果回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "特殊効果回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体のバトルスキルCTを7.0秒間30%加速"
+     "item_text_filled": "味方全体のバトルスキルCTを7.0秒間30%加速",
+     "normalized": {
+      "label": "全体：BSのCT加速（7s）30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "30%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の攻撃力を7.0秒間30%上昇"
+     "item_text_filled": "味方全体の攻撃力を7.0秒間30%上昇",
+     "normalized": {
+      "label": "全体：攻撃力上昇（7s）30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "30%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵単体へ4.0秒間の睡眠(BS・HACTのダメージ2回まで有効)"
+     "item_text_filled": "ドンパチ・タイマン時に敵単体へ4.0秒間の睡眠(BS・HACTのダメージ2回まで有効)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵単体：睡眠（4s）（BS・HAのダメージ2回まで有効）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "睡眠",
+      "amount": "（BS・HAのダメージ2回まで有効）",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "通常攻撃の連撃数を3加算"
+     "item_text_filled": "通常攻撃の連撃数を3加算",
+     "normalized": {
+      "label": "自身：通常攻撃の連撃数加算 +3",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "連撃",
+      "effect": "通常攻撃の連撃数加算",
+      "amount": "+3",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -146,7 +272,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の攻撃力を10%上昇(和服の特性を持つ味方は+8%上昇)"
+     "item_text_filled": "全味方の攻撃力を10%上昇(和服の特性を持つ味方は+8%上昇)",
+     "normalized": {
+      "label": "全体：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +318,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "組長と和服の特性を持つ味方人数×5%バトルスキルCTを加速"
+     "item_text_filled": "組長と和服の特性を持つ味方人数×5%バトルスキルCTを加速",
+     "normalized": {
+      "label": "自身：BSのCT加速 5%×組長と和服の特性を持つ味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "5%×組長と和服の特性を持つ味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -181,7 +349,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "×3%BSのヒートゲージ上昇量を上昇"
+     "item_text_filled": "持つ味方人数×3%BSのヒートゲージ上昇量を上昇",
+     "normalized": {
+      "label": "自身：（未対応）持つ味方人数×3%BSのヒートゲージ上昇量を上昇",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +395,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のBS・HACTの防御力上昇を10%低減"
+     "item_text_filled": "敵のBS・HACTの防御力上昇を10%低減",
+     "normalized": {
+      "label": "敵全体：防御力上昇（BS・HA）の低減 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "防御力上昇（BS・HA）の低減",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -216,7 +426,28 @@
      "target": "敵",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のヒートゲージ減少を100低減"
+     "item_text_filled": "敵のヒートゲージ減少を100低減",
+     "normalized": {
+      "label": "敵：（未対応）敵のヒートゲージ減少を100低減",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

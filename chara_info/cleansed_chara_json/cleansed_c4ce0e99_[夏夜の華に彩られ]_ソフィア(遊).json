@@ -41,7 +41,28 @@
      "target": "女性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "【タイマン専用】女性の味方の攻撃力が30%上昇"
+     "item_text_filled": "【タイマン専用】女性の味方の攻撃力が30%上昇",
+     "normalized": {
+      "label": "〔タイマン時〕女性：攻撃力上昇 30%",
+      "unresolved": false,
+      "mode": "タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "女性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,28 @@
      "target": "女性の味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "女性の味方の魅了を無効"
+     "item_text_filled": "女性の味方の魅了を無効",
+     "normalized": {
+      "label": "女性：魅了無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "女性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "魅了無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +118,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の特殊効果回復"
+     "item_text_filled": "味方全体の特殊効果回復",
+     "normalized": {
+      "label": "全体：特殊効果回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "特殊効果回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -86,7 +149,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に8.0秒間の特殊効果予防(特殊効果を1回無効)"
+     "item_text_filled": "味方全体に8.0秒間の特殊効果予防(特殊効果を1回無効)",
+     "normalized": {
+      "label": "全体：特殊効果予防（8s）1回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "特殊効果予防",
+      "amount": "1回",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -96,7 +180,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体の防御力を6.0秒間20%減少"
+     "item_text_filled": "敵全体の防御力を6.0秒間20%減少",
+     "normalized": {
+      "label": "敵全体：防御力減少（6s）20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力減少",
+      "amount": "20%",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -121,7 +226,28 @@
      "target": "攻撃タイプ優先で味方1体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプ優先で味方1体の攻撃力を7.0秒間40%上昇"
+     "item_text_filled": "攻撃タイプ優先で味方1体の攻撃力を7.0秒間40%上昇",
+     "normalized": {
+      "label": "1体(攻撃タイプ優先)：攻撃力上昇（7s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "1体",
+       "select": "攻撃タイプ優先",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "40%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -131,7 +257,28 @@
      "target": "攻撃タイプ優先で味方1体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプ優先で味方1体のヒートアクションの消費ゲージを1減少"
+     "item_text_filled": "攻撃タイプ優先で味方1体のヒートアクションの消費ゲージを1減少",
+     "normalized": {
+      "label": "1体(攻撃タイプ優先)：HAコスト減少 1",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "1体",
+       "select": "攻撃タイプ優先",
+       "exclude_self": false
+      },
+      "category": "HA",
+      "effect": "HAコスト減少",
+      "amount": "1",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -156,7 +303,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の状態異常になる確率を100%減少"
+     "item_text_filled": "自身の状態異常になる確率を100%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -166,7 +334,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の魅了を無効"
+     "item_text_filled": "自身の魅了を無効",
+     "normalized": {
+      "label": "自身：魅了無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "魅了無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -191,7 +380,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の状態異常を除く相手へのダメージを8%増幅(女性の味方は+7%増幅)"
+     "item_text_filled": "全味方の状態異常を除く相手へのダメージを8%増幅(女性の味方は+7%増幅)",
+     "normalized": {
+      "label": "全体：ダメージ増幅 8%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "ダメージ増幅",
+      "amount": "8%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -216,7 +426,28 @@
      "target": "女性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "女性の味方の特殊効果になる確率を15%減少"
+     "item_text_filled": "女性の味方の特殊効果になる確率を15%減少",
+     "normalized": {
+      "label": "女性：被特殊効果確率減少 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "女性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被特殊効果確率減少",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -226,7 +457,28 @@
      "target": "補助タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に補助タイプの敵のバトルスキルCTを10%減速"
+     "item_text_filled": "ドンパチ・タイマン時に補助タイプの敵のバトルスキルCTを10%減速",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[補助タイプ]：BSのCT減速 10%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

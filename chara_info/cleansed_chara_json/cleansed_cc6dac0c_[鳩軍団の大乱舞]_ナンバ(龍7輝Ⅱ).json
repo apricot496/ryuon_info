@@ -41,7 +41,28 @@
      "target": "街の住人の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "街の住人の特性を持つ味方の攻撃力を50%上昇"
+     "item_text_filled": "街の住人の特性を持つ味方の攻撃力を50%上昇",
+     "normalized": {
+      "label": "街の住人：攻撃力上昇 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,28 @@
      "target": "街の住人の特性を持つ味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "街の住人の特性を持つ味方の麻痺を無効"
+     "item_text_filled": "街の住人の特性を持つ味方の麻痺を無効",
+     "normalized": {
+      "label": "街の住人：麻痺無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "麻痺無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -61,7 +103,30 @@
      "target": "街の住人の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に街の住人の特性を持つ味方に8.0秒間の無敵(受ける攻撃を3回まで無効)"
+     "item_text_filled": "バトル開始時に街の住人の特性を持つ味方に8.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "normalized": {
+      "label": "〔バトル開始時〕街の住人：無敵（8s）3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "3回",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
@@ -71,7 +136,30 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に味方のヒートゲージを200増加"
+     "item_text_filled": "バトル開始時に味方のヒートゲージを200増加",
+     "normalized": {
+      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "200",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 5,
@@ -81,7 +169,28 @@
      "target": "回復タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に回復タイプの敵のアビリティのバトルスキルCT後退を14%低減(最高値のみ適用)"
+     "item_text_filled": "ドンパチ・タイマン時に回復タイプの敵のアビリティのバトルスキルCT後退を14%低減(最高値のみ適用)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕全体：被BSのCT後退（敵[回復タイプ]アビリティ）の軽減 14%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "被BSのCT後退（敵[回復タイプ]アビリティ）の軽減",
+      "amount": "14%",
+      "duration_s": "",
+      "prob": "",
+      "note": "最高値のみ適用",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -106,7 +215,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の状態異常回復"
+     "item_text_filled": "味方全体の状態異常回復",
+     "normalized": {
+      "label": "全体：状態異常回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "状態異常回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -116,7 +246,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に7.0秒間の状態異常予防(状態異常を3回まで無効)"
+     "item_text_filled": "味方全体に7.0秒間の状態異常予防(状態異常を3回まで無効)",
+     "normalized": {
+      "label": "全体：状態異常予防（7s）3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "状態異常予防",
+      "amount": "3回",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -126,7 +277,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体へ4.0秒間の回復不可"
+     "item_text_filled": "敵全体へ4.0秒間の回復不可",
+     "normalized": {
+      "label": "敵全体：回復不可（4s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "回復不可",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
@@ -136,7 +308,28 @@
      "target": "敵全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "90%の確率で敵全体へ4.0秒間の混乱"
+     "item_text_filled": "90%の確率で敵全体へ4.0秒間の混乱",
+     "normalized": {
+      "label": "敵全体：混乱（4s） (90%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "混乱",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "90",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +354,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体のプラス効果解除"
+     "item_text_filled": "敵全体のプラス効果解除",
+     "normalized": {
+      "label": "敵全体：プラス効果解除",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "プラス効果解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -171,7 +385,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ4.0秒間の封印"
+     "item_text_filled": "敵単体へ4.0秒間の封印",
+     "normalized": {
+      "label": "敵単体：封印（4s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -196,7 +431,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体の無敵・強壮・再起解除"
+     "item_text_filled": "敵全体の無敵・強壮・再起解除",
+     "normalized": {
+      "label": "敵全体：再起解除",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "再起解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -206,7 +462,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に8.0秒間のマイナス効果予防(BS・HACTのマイナス効果を1回まで無効)"
+     "item_text_filled": "味方全体に8.0秒間のマイナス効果予防(BS・HACTのマイナス効果を1回まで無効)",
+     "normalized": {
+      "label": "全体：マイナス効果予防（8s）1回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "マイナス効果予防",
+      "amount": "1回",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -231,7 +508,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の混乱成功確率を50%上昇"
+     "item_text_filled": "自身の混乱成功確率を50%上昇",
+     "normalized": {
+      "label": "自身：混乱付与確率上昇 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "混乱付与確率上昇",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -241,7 +539,28 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得"
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得",
+     "normalized": {
+      "label": "〔ドンパチ襲撃時〕（戦闘外）：奥義pt獲得 +2/撃破",
+      "unresolved": false,
+      "mode": "ドンパチ襲撃時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "奥義pt獲得",
+      "amount": "+2/撃破",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -266,7 +585,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の状態異常と特殊効果になる確率を130%減少"
+     "item_text_filled": "自身の状態異常と特殊効果になる確率を130%減少",
+     "normalized": {
+      "label": "自身：被状態異常・特殊効果確率減少 130%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常・特殊効果確率減少",
+      "amount": "130%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -276,7 +616,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のBS・HACTの状態異常予防回数を1低減"
+     "item_text_filled": "敵のBS・HACTの状態異常予防回数を1低減",
+     "normalized": {
+      "label": "敵全体：状態異常予防回数（BS・HA）の低減 1",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "状態異常予防回数（BS・HA）の低減",
+      "amount": "1",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -301,7 +662,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージを2減少"
+     "item_text_filled": "自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージを2減少",
+     "normalized": {
+      "label": "〔自身被状態異常時〕自身：HAコスト減少 2",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身被状態異常時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "HA",
+      "effect": "HAコスト減少",
+      "amount": "2",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -311,7 +695,28 @@
      "target": "街の住人の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "街の住人の特性を持つ味方の攻撃力を5秒間25%上昇"
+     "item_text_filled": "街の住人の特性を持つ味方の攻撃力を5秒間25%上昇",
+     "normalized": {
+      "label": "街の住人：攻撃力上昇（5s）25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "25%",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に全味方の再起はプラス効果解除の効果を受けない"
+     "item_text_filled": "ドンパチ・タイマン時に全味方の再起はプラス効果解除の効果を受けない",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕全体：プラス効果解除",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "プラス効果解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "攻撃タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの敵の攻撃力を8.0秒間60%減少"
+     "item_text_filled": "攻撃タイプの敵の攻撃力を8.0秒間60%減少",
+     "normalized": {
+      "label": "敵[攻撃タイプ]：攻撃力減少（8s）60%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "攻撃タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "60%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に再起(致死ダメージ時HP50%復帰)"
+     "item_text_filled": "自身に再起(致死ダメージ時HP50%復帰)",
+     "normalized": {
+      "label": "自身：再起 HP50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "再起",
+      "amount": "HP50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へHP30%回復"
+     "item_text_filled": "自身へHP30%回復",
+     "normalized": {
+      "label": "自身：HP回復 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ10.0秒間の挑発とカウンターを付与(40%の確率で攻撃力200%反撃)"
+     "item_text_filled": "自身へ10.0秒間の挑発とカウンターを付与(40%の確率で攻撃力200%反撃)",
+     "normalized": {
+      "label": "自身：挑発・カウンター 40%（10s） 反撃200%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発・カウンター",
+      "amount": "40%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方へ防御タイプの味方人数×5%分状態異常を除く全てのダメージをカット"
+     "item_text_filled": "全味方へ防御タイプの味方人数×5%分状態異常を除く全てのダメージをカット",
+     "normalized": {
+      "label": "全体：ダメージカット 5%×防御タイプの味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "5%×防御タイプの味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +287,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に不死(30%で致死ダメージをHP1で耐える)"
+     "item_text_filled": "自身に不死(30%で致死ダメージをHP1で耐える)",
+     "normalized": {
+      "label": "自身：不死 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "不死",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -171,7 +318,30 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "忍耐の陣発動時にボス襲撃を受けた際の獲得Ptをさらに1%減少(本効果による1連合毎の減少値の合計は最大20%まで)"
+     "item_text_filled": "忍耐の陣発動時にボス襲撃を受けた際の獲得Ptをさらに1%減少(本効果による1連合毎の減少値の合計は最大20%まで)",
+     "normalized": {
+      "label": "〔忍耐の陣発動時〕（戦闘外）：被ボス襲撃時の獲得Pt減少 1%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "忍耐の陣発動時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "被ボス襲撃時の獲得Pt減少",
+      "amount": "1%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": "1連合毎の減少値の合計は最大20%まで"
+     }
     }
    ]
   },
@@ -196,7 +366,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ防御力無視の無効付与"
+     "item_text_filled": "自身へ防御力無視の無効付与",
+     "normalized": {
+      "label": "自身：防御力無視無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "防御力無視無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -206,7 +397,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ防御力を10%上昇"
+     "item_text_filled": "自身へ防御力を10%上昇",
+     "normalized": {
+      "label": "自身：防御力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,28 @@
      "target": "技属性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "技属性の味方の命中率が10%上昇"
+     "item_text_filled": "技属性の味方の命中率が10%上昇",
+     "normalized": {
+      "label": "技属性：命中率上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "技属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "命中率上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "技属性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "技属性の味方の命中率と状態異常にする確率が10%上昇"
+     "item_text_filled": "技属性の味方の命中率と状態異常にする確率が10%上昇",
+     "normalized": {
+      "label": "技属性：状態異常付与確率上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "技属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "状態異常付与確率上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "敵4体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵4体へ攻撃力265%攻撃"
+     "item_text_filled": "敵4体へ攻撃力265%攻撃",
+     "normalized": {
+      "label": "敵4体：攻撃 265%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "4体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "265%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -101,7 +164,28 @@
      "target": "敵4体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵4体へ75%で出血(12秒でHP7％減少)"
+     "item_text_filled": "敵4体へ75%で出血(12秒でHP7％減少)",
+     "normalized": {
+      "label": "敵4体：出血（12s）HP7% (75%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "4体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "出血",
+      "amount": "HP7%",
+      "duration_s": "12",
+      "prob": "75",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,28 @@
      "target": "敵4体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵4体へ攻撃力278%攻撃"
+     "item_text_filled": "敵4体へ攻撃力278%攻撃",
+     "normalized": {
+      "label": "敵4体：攻撃 278%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "4体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "278%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -136,7 +241,28 @@
      "target": "敵4体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵4体へ75%で出血(12秒でHP7％減少)"
+     "item_text_filled": "敵4体へ75%で出血(12秒でHP7％減少)",
+     "normalized": {
+      "label": "敵4体：出血（12s）HP7% (75%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "4体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "出血",
+      "amount": "HP7%",
+      "duration_s": "12",
+      "prob": "75",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +287,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体に攻撃力200%で3回の連打攻撃"
+     "item_text_filled": "敵単体に攻撃力200%で3回の連打攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 200%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "200%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +333,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体に攻撃力300%で3回の連打攻撃"
+     "item_text_filled": "敵単体に攻撃力300%で3回の連打攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 300%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "300%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -211,7 +379,30 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "ボス襲撃時の獲得Ptが9%上昇"
+     "item_text_filled": "ボス襲撃時の獲得Ptが9%上昇",
+     "normalized": {
+      "label": "〔ボス襲撃時〕（戦闘外）：獲得Pt上昇 9%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ボス襲撃時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "獲得Pt上昇",
+      "amount": "9%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -236,7 +427,30 @@
      "target": "出血状態の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "出血状態の敵に対して攻撃力が18%上昇"
+     "item_text_filled": "出血状態の敵に対して攻撃力が18%上昇",
+     "normalized": {
+      "label": "〔出血状態の敵に対して〕自身：攻撃力上昇 18%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "出血状態の敵に対して"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "18%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -261,7 +475,30 @@
      "target": "出血状態の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "出血状態の敵に対して攻撃力が34%上昇"
+     "item_text_filled": "出血状態の敵に対して攻撃力が34%上昇",
+     "normalized": {
+      "label": "〔出血状態の敵に対して〕自身：攻撃力上昇 34%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "出血状態の敵に対して"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "34%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

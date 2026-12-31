@@ -24,7 +24,11 @@
     「と」でつながる項目で対象が省略されていれば直前の対象を引き継ぐ（「/」の後は引き継がない）。
     対象が書かれていなければ自身。
   - group_no: 同じスキル内で対象が同じ項目のまとまり（例: 敵3体へ固定ダメージ＋封印）。表示でまとめる用
-  - depends_on: 前の項目の結果に依存する効果（総回復量分の固定ダメージ→回復、与ダメージ分の回復→攻撃）の依存先 item_no獲得Pt・奥義ptはドンパチの戦闘外効果（battle_scope=戦闘外）
+  - depends_on: 前の項目の結果に依存する効果（総回復量分の固定ダメージ→回復、与ダメージ分の回復→攻撃）の依存先 item_no
+  - 獲得Pt・奥義ptはドンパチの戦闘外効果（battle_scope=戦闘外）
+  - 二択（70%で｢A｣または30%で｢B｣）は 1 項目にし、枝ごとの箇条を or_branches に持つ
+
+正規化: 各項目の "normalized" に c_cleansing_02_normalize.to_json の結果を入れる（奥義・ゲージ上昇の枠は除く）
 """
 from __future__ import annotations
 
@@ -34,6 +38,10 @@ import json
 import re
 from datetime import date
 from pathlib import Path
+
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from c_cleansing_02_normalize import SKIP_GROUPS as NORMALIZE_SKIP, to_json as normalize  # noqa: E402
 
 BASE = Path(__file__).resolve().parent
 RAW_DIR = BASE / "raw_chara_json"
@@ -51,7 +59,7 @@ VARIANT_PREFIX = ("絶技", "極み")
 ITEM_KEYS = ["item_no", "group_no", "depends_on", "item_text", "target", "target_source",
              "battle_scope", "item_text_filled"]
 
-OPEN, CLOSE = "(（【「", ")）】」"
+OPEN, CLOSE = "(（【「｢", ")）】」｣"
 LEVEL_RE = re.compile(r"[（(]([^（）()]*レベル最大時)[）)]")
 NOTE_RE = re.compile(r"※[^※]*?(?:可能|有効|無効|不可|まで|のみ|含む)(?=[^（(]|$)|※[^※（(]*$")
 # 直前がこれで終わる「と」は効果の区切り
@@ -136,7 +144,7 @@ def split_points(s: str) -> list[int]:
 
 # 対象: 条件（〜時に／〜とき／〜たび）の後ろで、最初に出てくる「〇〇敵／味方／自身…」＋助詞
 # 強い条件（〜時に／〜とき／〜たび…）: これより前の「味方の戦闘不能時に」等は対象にしない
-STRONG_COND_RE = re.compile(r"(?:部隊時[に、]?|の時(?![間にはの、])|時に|時、|時は(?:さらに)?|(?:以上|以下|未満)で|とき、?|場合、?|たび|(?<!秒)度に|(?<!秒)毎に)")
+STRONG_COND_RE = re.compile(r"(?:部隊時[に、]?|時(?=全味方|味方|敵|自身)|の時(?![間にはの、])|時に|時、|時は(?:さらに)?|(?:以上|以下|未満)で|とき、?|場合、?|たび|(?<!秒)度に|(?<!秒)毎に)")
 # 弱い区切り（n%の確率で／n秒毎に／n分間、）: 対象の前にも後ろにも来るので、後ろから順に対象を探す
 WEAK_COND_RE = re.compile(r"(?:確率で|秒毎に|秒度に|分間、)")
 TARGET_RES = [
@@ -202,12 +210,16 @@ def fill_targets(items: list[tuple[str, str]]) -> list[dict[str, str]]:
       既定   対象が書かれていない → 自身
       戦闘外 ドンパチの戦闘外効果（獲得Pt・奥義pt）。対象なし
     """
-    out, prev = [], None
+    out, prev, prev_per = [], None, None
     for sep, it in items:
         if sep == "/":
-            prev = None
+            prev, prev_per = None, None
         row = {"item_text": it, "item_text_filled": it, "battle_scope": "戦闘内"}
         own = find_target(it)
+        if own and own[0][:1] in "にへで、":  # 「〜場合に自身」→「自身」
+            own = (own[0].lstrip("にへで、"), own[1])
+        if own and KEEP_RE.search(it) and own[0] in it.split("はプラス効果解除")[0][-12:]:
+            own = None  # 「無敵はプラス効果解除不可」の「無敵」は対象ではない → 前の項目の対象を引き継ぐ
         if SELF_HEAL_RE.search(it) and not own:
             row.update(target="自身", target_source="既定")  # 与ダメージ分の回復は攻撃した本人
         elif OUT_OF_BATTLE_RE.search(it):
@@ -221,8 +233,19 @@ def fill_targets(items: list[tuple[str, str]]) -> list[dict[str, str]]:
             row.update(target=prev[0], target_source="引継", item_text_filled=f"{it[:i]}{prev[0]}{particle}{it[i:]}")
         else:
             row.update(target="自身", target_source="既定")
+        # 「敵生存人数×5%回避率を上昇と×2%BSCTを加速」: 後ろの「×2%」は前の「〜人数」を引き継ぐ
+        pm = PER_RE.search(it)
+        if pm:
+            prev_per = pm.group(1)
+        elif prev_per and BARE_PER_RE.search(row["item_text_filled"]):
+            row["item_text_filled"] = BARE_PER_RE.sub(prev_per + "×", row["item_text_filled"], count=1)
         out.append(row)
     return out
+
+
+KEEP_RE = re.compile(r"(?:^|時に|で|、)[^はの、にで]{1,12}はプラス効果解除")
+PER_RE = re.compile(r"((?:[^\d×、をにへ]{0,12}の)?[^\d×、をにへの]{1,8}人数)×")
+BARE_PER_RE = re.compile(r"(?<![数回\d])×(?=[\d.]+%)")
 
 
 SELF_HEAL_RE = re.compile(r"与ダメージの?\d+%分?(HP)?回復")
@@ -273,7 +296,18 @@ def to_items(text: str) -> tuple[list[dict[str, str]], str, str]:
         prev = p + 1
     rows = fill_targets(items)
     add_group_and_depends(rows)
+    for row in rows:
+        # 二択: 70%で｢A｣または30%で｢B｣(どちらかの効果が発動) → 枝ごとに箇条化して or_branches に持つ
+        om = OR_RE.search(row["item_text"])
+        if om:
+            row["or_branches"] = [
+                {"prob": prob, "items": to_items(om.group(part))[0]}
+                for prob, part in ((om.group("p1"), "a"), (om.group("p2"), "b"))
+            ]
     return rows, "／".join(levels), "／".join(notes)
+
+
+OR_RE = re.compile(r"(?P<p1>[\d.]+)%で｢(?P<a>[^｣]+)｣または(?P<p2>[\d.]+)%で｢(?P<b>[^｣]+)｣")
 
 
 def lf_bytes(path: Path) -> bytes:
@@ -293,12 +327,19 @@ def cleanse(d: dict) -> list[dict]:
         group, variant, no = split_slot(key)
         text = (v.get("effect") or "").strip()
         items, level_note, note = to_items(text) if text else ([], "", "")
+        rows = [{"item_no": n, **{k: it.get(k, "") for k in ITEM_KEYS[1:]},
+                 **({"or_branches": [{"prob": b["prob"], "items": [{k: x.get(k, "") for k in ITEM_KEYS[1:]} for x in b["items"]]}
+                                     for b in it["or_branches"]]} if "or_branches" in it else {})}
+                for n, it in enumerate(items, 1)]
+        if group not in NORMALIZE_SKIP:
+            for r in rows:
+                r["normalized"] = normalize(r)
         skills.append({
             "slot": key, "slot_group": group, "variant": variant, "slot_no": no,
             "skill_name": v.get("name", ""), "cool_time": v.get("クールタイム", ""),
             "heat_gauge": v.get("消費ゲージ", ""), "level": v.get("Lv", ""),
             "text_raw": text, "level_note": level_note, "note": note,
-            "items": [{"item_no": n, **{k: it.get(k, "") for k in ITEM_KEYS[1:]}} for n, it in enumerate(items, 1)],
+            "items": rows,
         })
     return skills
 

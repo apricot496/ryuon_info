@@ -41,7 +41,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の攻撃力を東城会と暗殺者の特性を持つ味方人数×5%上昇"
+     "item_text_filled": "自身の攻撃力を東城会と暗殺者の特性を持つ味方人数×5%上昇",
+     "normalized": {
+      "label": "自身：攻撃力上昇 5%×東城会と暗殺者の特性を持つ味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "5%×東城会と暗殺者の特性を持つ味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力400%攻撃"
+     "item_text_filled": "敵3体へ攻撃力400%攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 400%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "400%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ80%で出血(10.0秒間でHP10%減少)"
+     "item_text_filled": "敵3体へ80%で出血(10.0秒間でHP10%減少)",
+     "normalized": {
+      "label": "敵3体：出血（10s）HP10% (80%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "出血",
+      "amount": "HP10%",
+      "duration_s": "10",
+      "prob": "80",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力600%攻撃"
+     "item_text_filled": "敵3体へ攻撃力600%攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 600%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "600%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ出血(10.0秒間でHP15%減少)"
+     "item_text_filled": "敵3体へ出血(10.0秒間でHP15%減少)",
+     "normalized": {
+      "label": "敵3体：出血（10s）HP15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "出血",
+      "amount": "HP15%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,28 @@
      "target": "出血中の敵優先で敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "出血中の敵優先で敵2体へ攻撃力150%で2回の連打攻撃"
+     "item_text_filled": "出血中の敵優先で敵2体へ攻撃力150%で2回の連打攻撃",
+     "normalized": {
+      "label": "敵[出血中]：攻撃 150%×2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "出血中",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "150%×2回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -146,7 +272,28 @@
      "target": "出血状態の敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "出血状態の敵2体へ攻撃力700%追撃"
+     "item_text_filled": "出血状態の敵2体へ攻撃力700%追撃",
+     "normalized": {
+      "label": "敵[出血状態]2体：追撃 700%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "出血状態",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "追撃",
+      "amount": "700%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +318,28 @@
      "target": "出血中の敵優先で敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "出血中の敵優先で敵2体へ攻撃力200%で2回の連打攻撃"
+     "item_text_filled": "出血中の敵優先で敵2体へ攻撃力200%で2回の連打攻撃",
+     "normalized": {
+      "label": "敵[出血中]：攻撃 200%×2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "出血中",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "200%×2回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -181,7 +349,28 @@
      "target": "出血状態の敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "出血状態の敵2体へ攻撃力700%追撃"
+     "item_text_filled": "出血状態の敵2体へ攻撃力700%追撃",
+     "normalized": {
+      "label": "敵[出血状態]2体：追撃 700%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "出血状態",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "追撃",
+      "amount": "700%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +395,30 @@
      "target": "出血状態の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "出血状態の敵に対して攻撃力が20%上昇"
+     "item_text_filled": "出血状態の敵に対して攻撃力が20%上昇",
+     "normalized": {
+      "label": "〔出血状態の敵に対して〕自身：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "出血状態の敵に対して"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -231,7 +443,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の会心率と会心威力を状態異常の敵人数×5.0%上昇"
+     "item_text_filled": "自身の会心率と会心威力を状態異常の敵人数×5.0%上昇",
+     "normalized": {
+      "label": "自身：会心率・会心威力上昇 5%×状態異常の敵人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率・会心威力上昇",
+      "amount": "5%×状態異常の敵人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -256,7 +489,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の状態異常になる確率を東城会と暗殺者の特性を持つ味方人数×10%減少"
+     "item_text_filled": "自身の状態異常になる確率を東城会と暗殺者の特性を持つ味方人数×10%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 10%×東城会と暗殺者の特性を持つ味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "10%×東城会と暗殺者の特性を持つ味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -281,7 +535,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の状態異常になる確率を東城会と暗殺者の特性を持つ味方人数×20%減少"
+     "item_text_filled": "自身の状態異常になる確率を東城会と暗殺者の特性を持つ味方人数×20%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 20%×東城会と暗殺者の特性を持つ味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "20%×東城会と暗殺者の特性を持つ味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

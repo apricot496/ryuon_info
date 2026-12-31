@@ -41,7 +41,30 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ヒートゲージ5以上の時全味方の攻撃力を10%上昇"
+     "item_text_filled": "ヒートゲージ5以上の時全味方の攻撃力を10%上昇",
+     "normalized": {
+      "label": "〔ヒートゲージ5以上時〕全体：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ヒートゲージ5以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +89,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "【タイマン専用】自身がプラス効果の対象になるたび自身のHP40%回復"
+     "item_text_filled": "【タイマン専用】自身がプラス効果の対象になるたび自身のHP40%回復",
+     "normalized": {
+      "label": "〔タイマン時〕〔自身プラス効果の対象になるたび〕自身：HP回復 40%",
+      "unresolved": false,
+      "mode": "タイマン時",
+      "cond": [
+       "自身プラス効果の対象になるたび"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +122,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の攻撃力20%上昇"
+     "item_text_filled": "自身の攻撃力20%上昇",
+     "normalized": {
+      "label": "自身：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +168,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体に攻撃力190%で3回の連打攻撃"
+     "item_text_filled": "敵単体に攻撃力190%で3回の連打攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 190%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "190%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +214,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体に攻撃力300%で3回の連打攻撃"
+     "item_text_filled": "敵単体に攻撃力300%で3回の連打攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 300%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "300%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +260,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ10秒間会心率40.0%上昇"
+     "item_text_filled": "自身へ10秒間会心率40.0%上昇",
+     "normalized": {
+      "label": "自身：会心率上昇（10s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "40%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -161,7 +291,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へスキルクールタイム60%加速"
+     "item_text_filled": "自身へスキルクールタイム60%加速",
+     "normalized": {
+      "label": "自身：（未対応）自身へBSCT60%加速",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +337,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ10秒間会心率80.0%上昇"
+     "item_text_filled": "自身へ10秒間会心率80.0%上昇",
+     "normalized": {
+      "label": "自身：会心率上昇（10s）80%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "80%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -196,7 +368,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へスキルクールタイム80%加速"
+     "item_text_filled": "自身へスキルクールタイム80%加速",
+     "normalized": {
+      "label": "自身：（未対応）自身へBSCT80%加速",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -221,7 +414,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ヒートゲージ5以上のとき攻撃力が9%上昇"
+     "item_text_filled": "ヒートゲージ5以上のとき攻撃力が9%上昇",
+     "normalized": {
+      "label": "〔ヒートゲージ5以上時〕自身：攻撃力上昇 9%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ヒートゲージ5以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "9%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -246,7 +462,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ヒートゲージ5以上のとき攻撃力が30%上昇"
+     "item_text_filled": "ヒートゲージ5以上のとき攻撃力が30%上昇",
+     "normalized": {
+      "label": "〔ヒートゲージ5以上時〕自身：攻撃力上昇 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ヒートゲージ5以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -271,7 +510,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自パーティの体属性キャラクター1体につき会心時の攻撃力を6%上昇"
+     "item_text_filled": "自パーティの体属性キャラクター1体につき会心時の攻撃力を6%上昇",
+     "normalized": {
+      "label": "〔自パーティの体属性キャラクター1体につき会心時〕自身：攻撃力上昇 6%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自パーティの体属性キャラクター1体につき会心時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "6%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -296,7 +558,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自パーティの体属性キャラクター1体につき会心時の攻撃力を10%上昇"
+     "item_text_filled": "自パーティの体属性キャラクター1体につき会心時の攻撃力を10%上昇",
+     "normalized": {
+      "label": "〔自パーティの体属性キャラクター1体につき会心時〕自身：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自パーティの体属性キャラクター1体につき会心時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

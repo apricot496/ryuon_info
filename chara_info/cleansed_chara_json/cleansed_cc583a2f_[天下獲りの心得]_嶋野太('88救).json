@@ -41,37 +41,121 @@
      "target": "補助タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方の防御力を50%上昇"
+     "item_text_filled": "補助タイプの味方の防御力を50%上昇",
+     "normalized": {
+      "label": "補助タイプ：防御力上昇 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
-     "group_no": "2",
+     "group_no": "1",
      "depends_on": "",
      "item_text": "無敵はプラス効果解除の影響を受けない",
-     "target": "無敵",
-     "target_source": "明記",
+     "target": "補助タイプの味方",
+     "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "無敵はプラス効果解除の影響を受けない"
+     "item_text_filled": "補助タイプの味方の無敵はプラス効果解除の影響を受けない",
+     "normalized": {
+      "label": "補助タイプ：プラス効果解除無効（無敵）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（無敵）",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
-     "group_no": "3",
+     "group_no": "2",
      "depends_on": "",
      "item_text": "敵部隊の開幕BSが3人以上・味方部隊の開幕BSが4人以上の部隊に対して全体のバトルスキルCTを30%後退",
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵部隊の開幕BSが3人以上・味方部隊の開幕BSが4人以上の部隊に対して全体のバトルスキルCTを30%後退"
+     "item_text_filled": "敵部隊の開幕BSが3人以上・味方部隊の開幕BSが4人以上の部隊に対して全体のバトルスキルCTを30%後退",
+     "normalized": {
+      "label": "敵味方[開幕BS 敵3人以上・味方4人以上]全体：BSのCT後退 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵味方",
+       "filter": "開幕BS 敵3人以上・味方4人以上",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT後退",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
-     "group_no": "3",
+     "group_no": "2",
      "depends_on": "",
      "item_text": "ヒートゲージを500減少",
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ヒートゲージを500減少"
+     "item_text_filled": "ヒートゲージを500減少",
+     "normalized": {
+      "label": "全体：ヒートゲージ減少 500",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ減少",
+      "amount": "500",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -96,37 +180,121 @@
      "target": "補助タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方の防御力を50%上昇"
+     "item_text_filled": "補助タイプの味方の防御力を50%上昇",
+     "normalized": {
+      "label": "補助タイプ：防御力上昇 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
-     "group_no": "2",
+     "group_no": "1",
      "depends_on": "",
      "item_text": "無敵はプラス効果解除の影響を受けない",
-     "target": "無敵",
-     "target_source": "明記",
+     "target": "補助タイプの味方",
+     "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "無敵はプラス効果解除の影響を受けない"
+     "item_text_filled": "補助タイプの味方の無敵はプラス効果解除の影響を受けない",
+     "normalized": {
+      "label": "補助タイプ：プラス効果解除無効（無敵）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（無敵）",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
-     "group_no": "3",
+     "group_no": "2",
      "depends_on": "",
      "item_text": "ドンパチ・タイマン時に敵部隊の開幕BSが3人以上・味方部隊の開幕BSが4人以上の部隊に対して全体のバトルスキルCTを30%後退",
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵部隊の開幕BSが3人以上・味方部隊の開幕BSが4人以上の部隊に対して全体のバトルスキルCTを30%後退"
+     "item_text_filled": "ドンパチ・タイマン時に敵部隊の開幕BSが3人以上・味方部隊の開幕BSが4人以上の部隊に対して全体のバトルスキルCTを30%後退",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵味方[開幕BS 敵3人以上・味方4人以上]全体：BSのCT後退 30%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵味方",
+       "filter": "開幕BS 敵3人以上・味方4人以上",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT後退",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
-     "group_no": "3",
+     "group_no": "2",
      "depends_on": "",
      "item_text": "ヒートゲージを500減少",
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ヒートゲージを500減少"
+     "item_text_filled": "ヒートゲージを500減少",
+     "normalized": {
+      "label": "全体：ヒートゲージ減少 500",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ減少",
+      "amount": "500",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +319,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ防御力1000%攻撃"
+     "item_text_filled": "敵3体へ防御力1000%攻撃",
+     "normalized": {
+      "label": "敵3体：防御力攻撃 1000%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "防御力攻撃",
+      "amount": "1000%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -161,7 +350,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵3体へ4.0秒間の恐怖(行動が70%の確率で失敗)"
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ4.0秒間の恐怖(行動が70%の確率で失敗)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：恐怖（4s）（行動が70%の確率で失敗）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "恐怖",
+      "amount": "（行動が70%の確率で失敗）",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +396,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体の無敵解除"
+     "item_text_filled": "敵全体の無敵解除",
+     "normalized": {
+      "label": "敵全体：無敵解除",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "無敵解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -196,7 +427,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のバトルスキルCTを30%進行"
+     "item_text_filled": "自身のバトルスキルCTを30%進行",
+     "normalized": {
+      "label": "自身：BSのCT進行 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -221,7 +473,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体の無敵解除"
+     "item_text_filled": "敵全体の無敵解除",
+     "normalized": {
+      "label": "敵全体：無敵解除",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "無敵解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -231,7 +504,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に6.0秒間の無敵(受ける攻撃を2回まで無効)"
+     "item_text_filled": "味方全体に6.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "normalized": {
+      "label": "全体：無敵（6s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "2回",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -241,7 +535,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のバトルスキルCTを50%進行"
+     "item_text_filled": "自身のバトルスキルCTを50%進行",
+     "normalized": {
+      "label": "自身：BSのCT進行 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
@@ -251,7 +566,28 @@
      "target": "バトルスキルCTの高い敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時にバトルスキルCTの高い敵2体のバトルスキルCTを30%後退"
+     "item_text_filled": "ドンパチ・タイマン時にバトルスキルCTの高い敵2体のバトルスキルCTを30%後退",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵2体(BSのCT高)：BSのCT後退 30%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "BSのCT高",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT後退",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -276,7 +612,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の特殊効果になる確率を130%減少"
+     "item_text_filled": "自身の特殊効果になる確率を130%減少",
+     "normalized": {
+      "label": "自身：被特殊効果確率減少 130%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被特殊効果確率減少",
+      "amount": "130%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -286,7 +643,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の恐怖を無効"
+     "item_text_filled": "自身の恐怖を無効",
+     "normalized": {
+      "label": "自身：恐怖無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "恐怖無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -311,7 +689,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の防御力を補助タイプの味方人数×7%上昇"
+     "item_text_filled": "自身の防御力を補助タイプの味方人数×7%上昇",
+     "normalized": {
+      "label": "自身：防御力上昇 7%×補助タイプの味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "7%×補助タイプの味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -321,7 +720,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のバトルスキルCTを補助タイプの味方人数×3%加速"
+     "item_text_filled": "自身のバトルスキルCTを補助タイプの味方人数×3%加速",
+     "normalized": {
+      "label": "自身：BSのCT加速 3%×補助タイプの味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "3%×補助タイプの味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -346,7 +766,28 @@
      "target": "補助タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方へ12%分状態異常を除く全ダメージカット"
+     "item_text_filled": "補助タイプの味方へ12%分状態異常を除く全ダメージカット",
+     "normalized": {
+      "label": "補助タイプ：ダメージカット 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -356,7 +797,28 @@
      "target": "補助タイプの味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方へ防御力を15%上昇"
+     "item_text_filled": "補助タイプの味方へ防御力を15%上昇",
+     "normalized": {
+      "label": "補助タイプ：防御力上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -381,7 +843,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に不死(35%で致死ダメージをHP1で耐える)"
+     "item_text_filled": "自身に不死(35%で致死ダメージをHP1で耐える)",
+     "normalized": {
+      "label": "自身：不死 35%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "不死",
+      "amount": "35%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -391,7 +874,30 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "ボス闇討でボス襲撃を受けた際の獲得Ptを3%減少(本効果による1連合毎の減少値の合計は最大30%)"
+     "item_text_filled": "ボス闇討でボス襲撃を受けた際の獲得Ptを3%減少(本効果による1連合毎の減少値の合計は最大30%)",
+     "normalized": {
+      "label": "〔ボス闇討〕（戦闘外）：被ボス襲撃時の獲得Pt減少 3%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ボス闇討"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "被ボス襲撃時の獲得Pt減少",
+      "amount": "3%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": "1連合毎の減少値の合計は最大30%"
+     }
     }
    ]
   },
@@ -416,7 +922,30 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの迎撃部隊編成で敵のバトルスキルCT進行時に味方のヒートゲージを500増加"
+     "item_text_filled": "ドンパチの迎撃部隊編成で敵のバトルスキルCT進行時に味方のヒートゲージを500増加",
+     "normalized": {
+      "label": "〔ドンパチ迎撃時〕〔敵のBSのCT進行時〕全体：ヒートゲージ上昇 500",
+      "unresolved": false,
+      "mode": "ドンパチ迎撃時",
+      "cond": [
+       "敵のBSのCT進行時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "500",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -426,7 +955,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のヒートアクション2を発動"
+     "item_text_filled": "自身のヒートアクション2を発動",
+     "normalized": {
+      "label": "自身：HA2を発動",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "行動",
+      "effect": "HA2を発動",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -451,7 +1001,28 @@
      "target": "攻撃タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの敵のバトルスキルの威力を100%低減"
+     "item_text_filled": "攻撃タイプの敵のバトルスキルの威力を100%低減",
+     "normalized": {
+      "label": "敵[攻撃タイプ]：BS威力低減 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "攻撃タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "BS威力低減",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -461,7 +1032,28 @@
      "target": "補助タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方のバトルスキルCTを10%加速"
+     "item_text_filled": "補助タイプの味方のバトルスキルCTを10%加速",
+     "normalized": {
+      "label": "補助タイプ：BSのCT加速 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -486,7 +1078,30 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの迎撃部隊編成で敵がヒートアクション発動時25%の確率で味方のヒートゲージを500増加"
+     "item_text_filled": "ドンパチの迎撃部隊編成で敵がヒートアクション発動時25%の確率で味方のヒートゲージを500増加",
+     "normalized": {
+      "label": "〔ドンパチ迎撃時〕〔敵がHA発動時(25%)〕全体：ヒートゲージ上昇 500",
+      "unresolved": false,
+      "mode": "ドンパチ迎撃時",
+      "cond": [
+       "敵がHA発動時"
+      ],
+      "cond_prob": "25",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "500",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -496,7 +1111,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のヒートアクション2を発動"
+     "item_text_filled": "自身のヒートアクション2を発動",
+     "normalized": {
+      "label": "自身：HA2を発動",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "行動",
+      "effect": "HA2を発動",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

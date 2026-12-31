@@ -41,7 +41,28 @@
      "target": "補助タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方の防御力が30%上昇"
+     "item_text_filled": "補助タイプの味方の防御力が30%上昇",
+     "normalized": {
+      "label": "補助タイプ：防御力上昇 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,31 @@
      "target": "補助タイプの味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの迎撃部隊時補助タイプの味方の敵から受ける通常攻撃の連撃数増加数を2減少"
+     "item_text_filled": "ドンパチの迎撃部隊時補助タイプの味方の敵から受ける通常攻撃の連撃数増加数を2減少",
+     "normalized": {
+      "label": "〔ドンパチ迎撃時〕〔補助タイプの味〕〔被攻撃時〕補助タイプ：連撃数増加の軽減 2",
+      "unresolved": false,
+      "mode": "ドンパチ迎撃時",
+      "cond": [
+       "補助タイプの味",
+       "被攻撃時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "連撃",
+      "effect": "連撃数増加の軽減",
+      "amount": "2",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +121,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に8.0秒間の挑発"
+     "item_text_filled": "自身に8.0秒間の挑発",
+     "normalized": {
+      "label": "自身：挑発（8s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発",
+      "amount": "",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -86,7 +152,28 @@
      "target": "速度の高い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に速度の高い敵3体へ6.0秒間の暗闇(攻撃が当たる確率を50%減少)"
+     "item_text_filled": "ドンパチ・タイマン時に速度の高い敵3体へ6.0秒間の暗闇(攻撃が当たる確率を50%減少)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体(速度高)：暗闇（6s）（攻撃が当たる確率を50%減少）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "速度高",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "暗闇",
+      "amount": "（攻撃が当たる確率を50%減少）",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -111,7 +198,28 @@
      "target": "速度の高い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "速度の高い敵3体へ6.0秒間の封印"
+     "item_text_filled": "速度の高い敵3体へ6.0秒間の封印",
+     "normalized": {
+      "label": "敵3体(速度高)：封印（6s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "速度高",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -121,7 +229,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵全体のバトルスキルCTを6.0秒間30%減速"
+     "item_text_filled": "ドンパチ・タイマン時に敵全体のバトルスキルCTを6.0秒間30%減速",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵全体：BSのCT減速（6s）30%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "30%",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -146,7 +275,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のBS・HACTのカウンター発動確率を20%低減"
+     "item_text_filled": "敵のBS・HACTのカウンター発動確率を20%低減",
+     "normalized": {
+      "label": "敵全体：カウンター発動確率（BS・HA）の低減 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "カウンター発動確率（BS・HA）の低減",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -156,7 +306,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマンの迎撃部隊時自身が敵から受ける通常攻撃の連撃数増加数を2減少(※カウンター低減は重複不可)"
+     "item_text_filled": "ドンパチ・タイマンの迎撃部隊時自身が敵から受ける通常攻撃の連撃数増加数を2減少(※カウンター低減は重複不可)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン迎撃時〕〔自身被攻撃時〕自身：連撃数増加の軽減 2",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン迎撃時",
+      "cond": [
+       "自身被攻撃時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "連撃",
+      "effect": "連撃数増加の軽減",
+      "amount": "2",
+      "duration_s": "",
+      "prob": "",
+      "note": "カウンター低減は重複不可",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -181,7 +354,30 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマンの被ダメージ時40%の確率で敵単体へ4秒間の封印付与"
+     "item_text_filled": "ドンパチ・タイマンの被ダメージ時40%の確率で敵単体へ4秒間の封印付与",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕〔被ダメージ時(40%)〕敵単体：封印（4s）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [
+       "被ダメージ時"
+      ],
+      "cond_prob": "40",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -191,7 +387,28 @@
      "target": "敵単体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ速度を100%減少"
+     "item_text_filled": "敵単体へ速度を100%減少",
+     "normalized": {
+      "label": "敵単体：速度減少 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度減少",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -216,7 +433,28 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を2低減"
+     "item_text_filled": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を2低減",
+     "normalized": {
+      "label": "〔迎撃時〕（戦闘外）：敵の奥義pt獲得減少 2/被撃破",
+      "unresolved": false,
+      "mode": "迎撃時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "敵の奥義pt獲得減少",
+      "amount": "2/被撃破",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -226,7 +464,28 @@
      "target": "補助タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方へ12%分状態異常を除く全ダメージカット"
+     "item_text_filled": "補助タイプの味方へ12%分状態異常を除く全ダメージカット",
+     "normalized": {
+      "label": "補助タイプ：ダメージカット 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

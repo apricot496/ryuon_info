@@ -41,7 +41,28 @@
      "target": "街の住人と水商売の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "街の住人と水商売の特性を持つ味方の攻撃力が10%上昇"
+     "item_text_filled": "街の住人と水商売の特性を持つ味方の攻撃力が10%上昇",
+     "normalized": {
+      "label": "街の住人と水商売：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人と水商売",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,30 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に味方のヒートゲージ300増加"
+     "item_text_filled": "バトル開始時に味方のヒートゲージ300増加",
+     "normalized": {
+      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 300",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "300",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +120,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体の防御力を7.0秒間30%減少"
+     "item_text_filled": "敵全体の防御力を7.0秒間30%減少",
+     "normalized": {
+      "label": "敵全体：防御力減少（7s）30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力減少",
+      "amount": "30%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -86,7 +151,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵3体へ70%で3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)"
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ70%で3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：睡眠（3s）（BS・HAのダメージ2回まで有効） (70%)",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "睡眠",
+      "amount": "（BS・HAのダメージ2回まで有効）",
+      "duration_s": "3",
+      "prob": "70",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -111,7 +197,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体のマイナス効果解除"
+     "item_text_filled": "味方全体のマイナス効果解除",
+     "normalized": {
+      "label": "全体：マイナス効果解除",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "マイナス効果解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -121,7 +228,28 @@
      "target": "攻撃タイプ優先で味方1体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプ優先で味方1体のヒートアクションの消費ゲージを2減少"
+     "item_text_filled": "攻撃タイプ優先で味方1体のヒートアクションの消費ゲージを2減少",
+     "normalized": {
+      "label": "1体(攻撃タイプ優先)：HAコスト減少 2",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "1体",
+       "select": "攻撃タイプ優先",
+       "exclude_self": false
+      },
+      "category": "HA",
+      "effect": "HAコスト減少",
+      "amount": "2",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -131,7 +259,28 @@
      "target": "攻撃タイプ優先で味方1体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプ優先で味方1体の攻撃力を5.0秒間20%上昇"
+     "item_text_filled": "攻撃タイプ優先で味方1体の攻撃力を5.0秒間20%上昇",
+     "normalized": {
+      "label": "1体(攻撃タイプ優先)：攻撃力上昇（5s）20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "1体",
+       "select": "攻撃タイプ優先",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -156,7 +305,28 @@
      "target": "街の住人と水商売の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "街の住人と水商売の特性を持つ味方の状態異常を除く相手へのダメージを12%増幅"
+     "item_text_filled": "街の住人と水商売の特性を持つ味方の状態異常を除く相手へのダメージを12%増幅",
+     "normalized": {
+      "label": "街の住人と水商売：ダメージ増幅 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人と水商売",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "ダメージ増幅",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -166,7 +336,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のBS・HACTの消費ゲージ増加を1低減"
+     "item_text_filled": "敵のBS・HACTの消費ゲージ増加を1低減",
+     "normalized": {
+      "label": "全体：被HAコスト増加（敵BS・HA）の軽減 1",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "被HAコスト増加（敵BS・HA）の軽減",
+      "amount": "1",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -191,7 +382,28 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt1獲得"
+     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt1獲得",
+     "normalized": {
+      "label": "〔襲撃時〕（戦闘外）：奥義pt獲得 +1/撃破",
+      "unresolved": false,
+      "mode": "襲撃時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "奥義pt獲得",
+      "amount": "+1/撃破",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -201,7 +413,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の特殊効果成功率を15%上昇"
+     "item_text_filled": "自身の特殊効果成功率を15%上昇",
+     "normalized": {
+      "label": "自身：（未対応）自身の特殊効果成功率を15%上昇",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -226,7 +459,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の攻撃力を10%上昇(水商売の特性を持つ味方は+10%上昇)"
+     "item_text_filled": "全味方の攻撃力を10%上昇(水商売の特性を持つ味方は+10%上昇)",
+     "normalized": {
+      "label": "全体：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

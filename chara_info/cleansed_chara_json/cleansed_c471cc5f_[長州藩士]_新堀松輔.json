@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の状態異常になる確率が10%減少"
+     "item_text_filled": "全味方の状態異常になる確率が10%減少",
+     "normalized": {
+      "label": "全体：被状態異常確率減少 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体に攻撃力145%攻撃"
+     "item_text_filled": "敵全体に攻撃力145%攻撃",
+     "normalized": {
+      "label": "敵全体：攻撃 145%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "145%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "敵全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体に42%で5秒間の麻痺を付与"
+     "item_text_filled": "敵全体に42%で5秒間の麻痺を付与",
+     "normalized": {
+      "label": "敵全体：麻痺（5s） (42%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "麻痺",
+      "amount": "",
+      "duration_s": "5",
+      "prob": "42",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "攻撃力の高い味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い味方3体へ9.0秒間カウンターを付与(20％の確率で攻撃力120％反撃)"
+     "item_text_filled": "攻撃力の高い味方3体へ9.0秒間カウンターを付与(20％の確率で攻撃力120％反撃)",
+     "normalized": {
+      "label": "3体(攻撃力高)：カウンター 20%（9s） 反撃120%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "カウンター",
+      "amount": "20%",
+      "duration_s": "9",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃時15%の確率でHPが20%回復"
+     "item_text_filled": "攻撃時15%の確率でHPが20%回復",
+     "normalized": {
+      "label": "〔攻撃時(15%)〕自身：HP回復 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "攻撃時"
+      ],
+      "cond_prob": "15",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +258,30 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "通常攻撃時10%の確率で敵の攻撃力を8秒間20%減少"
+     "item_text_filled": "通常攻撃時10%の確率で敵の攻撃力を8秒間20%減少",
+     "normalized": {
+      "label": "〔通常攻撃時(10%)〕敵：攻撃力減少（8s）20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "通常攻撃時"
+      ],
+      "cond_prob": "10",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "20%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

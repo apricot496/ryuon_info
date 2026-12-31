@@ -38,20 +38,64 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "ボスが回復するたびに敵のヒートゲージ50減少",
-     "target": "に敵",
+     "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ボスが回復するたびに敵のヒートゲージ50減少"
+     "item_text_filled": "ボスが回復するたびに敵のヒートゲージ50減少",
+     "normalized": {
+      "label": "〔ボスが回復するたび〕敵全体：ヒートゲージ減少 50",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ボスが回復するたび"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ減少",
+      "amount": "50",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
      "group_no": "1",
      "depends_on": "",
      "item_text": "攻撃力を3秒間10%減少",
-     "target": "に敵",
+     "target": "敵",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "に敵の攻撃力を3秒間10%減少"
+     "item_text_filled": "敵の攻撃力を3秒間10%減少",
+     "normalized": {
+      "label": "敵：攻撃力減少（3s）10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "10%",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -61,7 +105,28 @@
      "target": "ボス",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ボスに不死(味方生存数×10%で致死ダメージをHP1で耐える)"
+     "item_text_filled": "ボスに不死(味方生存数×10%で致死ダメージをHP1で耐える)",
+     "normalized": {
+      "label": "ボス：（未対応）ボスに不死(味方生存数×10%で致死ダメージをHP1で耐える)",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "ボス",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -86,7 +151,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方の防御力が20%上昇"
+     "item_text_filled": "回復タイプの味方の防御力が20%上昇",
+     "normalized": {
+      "label": "回復タイプ：防御力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -96,7 +182,28 @@
      "target": "回復タイプの味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に回復タイプの味方の再起はプラス効果解除の効果を受けない"
+     "item_text_filled": "ドンパチ・タイマン時に回復タイプの味方の再起はプラス効果解除の効果を受けない",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕回復タイプ：プラス効果解除",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "プラス効果解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -121,7 +228,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に再起(致死ダメージ時にHP40%で復帰)"
+     "item_text_filled": "味方全体に再起(致死ダメージ時にHP40%で復帰)",
+     "normalized": {
+      "label": "全体：再起 HP40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "再起",
+      "amount": "HP40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -131,7 +259,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に7.0秒間のカウンターを付与(40%の確率で攻撃力200%反撃)"
+     "item_text_filled": "味方全体に7.0秒間のカウンターを付与(40%の確率で攻撃力200%反撃)",
+     "normalized": {
+      "label": "全体：カウンター 40%（7s） 反撃200%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "カウンター",
+      "amount": "40%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -156,7 +305,28 @@
      "target": "残HPの低い味方1体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPの低い味方1体のHPを100%回復"
+     "item_text_filled": "残HPの低い味方1体のHPを100%回復",
+     "normalized": {
+      "label": "1体(残HP低)：HP回復 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "1体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -166,7 +336,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体のバトルスキルCTを上裸の特性を持つ味方人数×8%進行"
+     "item_text_filled": "味方全体のバトルスキルCTを上裸の特性を持つ味方人数×8%進行",
+     "normalized": {
+      "label": "全体：BSのCT進行 8%×上裸の特性を持つ味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "8%×上裸の特性を持つ味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -191,7 +382,28 @@
      "target": "上裸の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "上裸の特性を持つ味方の状態異常になる確率を100%減少"
+     "item_text_filled": "上裸の特性を持つ味方の状態異常になる確率を100%減少",
+     "normalized": {
+      "label": "上裸：被状態異常確率減少 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "上裸",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -201,7 +413,28 @@
      "target": "上裸の特性を持つ味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "上裸の特性を持つ味方の防御力を12%上昇"
+     "item_text_filled": "上裸の特性を持つ味方の防御力を12%上昇",
+     "normalized": {
+      "label": "上裸：防御力上昇 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "上裸",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -226,7 +459,30 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマンで自身回復時に敵全体のバトルスキルCTを3秒間8%減速"
+     "item_text_filled": "ドンパチ・タイマンで自身回復時に敵全体のバトルスキルCTを3秒間8%減速",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕〔自身回復時〕敵全体：BSのCT減速（3s）8%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [
+       "自身回復時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "8%",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -251,7 +507,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の被ダメージを女性の敵人数×8%の確率で無効化"
+     "item_text_filled": "自身の被ダメージを女性の敵人数×8%の確率で無効化",
+     "normalized": {
+      "label": "自身：被ダメージ無効 (8%×女性の敵人数)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "被ダメージ無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "8%×女性の敵人数",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -261,7 +538,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のバトルスキルCTを女性の敵人数×3%加速"
+     "item_text_filled": "自身のバトルスキルCTを女性の敵人数×3%加速",
+     "normalized": {
+      "label": "自身：BSのCT加速 3%×女性の敵人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "3%×女性の敵人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

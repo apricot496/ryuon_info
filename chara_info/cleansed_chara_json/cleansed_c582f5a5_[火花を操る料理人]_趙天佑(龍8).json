@@ -41,7 +41,28 @@
      "target": "街の住人と龍8の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "街の住人と龍8の特性を持つ味方の攻撃力を50%上昇"
+     "item_text_filled": "街の住人と龍8の特性を持つ味方の攻撃力を50%上昇",
+     "normalized": {
+      "label": "街の住人と龍8：攻撃力上昇 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人と龍8",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,28 @@
      "target": "街の住人と龍8の特性を持つ味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "街の住人と龍8の特性を持つ味方の会心威力を50%上昇"
+     "item_text_filled": "街の住人と龍8の特性を持つ味方の会心威力を50%上昇",
+     "normalized": {
+      "label": "街の住人と龍8：会心威力上昇 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人と龍8",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心威力上昇",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -61,7 +103,30 @@
      "target": "街の住人と龍8の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に街の住人と龍8の特性を持つ味方に8.0秒間の無敵(3回)"
+     "item_text_filled": "バトル開始時に街の住人と龍8の特性を持つ味方に8.0秒間の無敵(3回)",
+     "normalized": {
+      "label": "〔バトル開始時〕街の住人と龍8：無敵（8s）3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人と龍8",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "3回",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
@@ -71,7 +136,28 @@
      "target": "龍8の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "龍8の特性を持つ味方の攻撃を回避不可にする"
+     "item_text_filled": "龍8の特性を持つ味方の攻撃を回避不可にする",
+     "normalized": {
+      "label": "龍8：回避不可付与",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "龍8",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃性能",
+      "effect": "回避不可付与",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 5,
@@ -81,7 +167,28 @@
      "target": "街の住人と龍8の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "街の住人と龍8の特性を持つ味方への麻痺を無効"
+     "item_text_filled": "街の住人と龍8の特性を持つ味方への麻痺を無効",
+     "normalized": {
+      "label": "街の住人と龍8：麻痺無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人と龍8",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "麻痺無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 6,
@@ -91,7 +198,28 @@
      "target": "回復タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に回復タイプの敵のアビリティのバトルスキルCT後退を14%低減(最高値のみ適用)"
+     "item_text_filled": "ドンパチ・タイマン時に回復タイプの敵のアビリティのバトルスキルCT後退を14%低減(最高値のみ適用)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕全体：被BSのCT後退（敵[回復タイプ]アビリティ）の軽減 14%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "被BSのCT後退（敵[回復タイプ]アビリティ）の軽減",
+      "amount": "14%",
+      "duration_s": "",
+      "prob": "",
+      "note": "最高値のみ適用",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -116,7 +244,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の特殊効果回復"
+     "item_text_filled": "味方全体の特殊効果回復",
+     "normalized": {
+      "label": "全体：特殊効果回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "特殊効果回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -126,7 +275,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に7.0秒間の特殊効果予防(特殊効果を3回まで無効)"
+     "item_text_filled": "味方全体に7.0秒間の特殊効果予防(特殊効果を3回まで無効)",
+     "normalized": {
+      "label": "全体：特殊効果予防（7s）3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "特殊効果予防",
+      "amount": "3回",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -136,7 +306,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵全体へ3.0秒間の阻害(BS・HACTのCT進行や加速を無効化)"
+     "item_text_filled": "ドンパチ・タイマン時に敵全体へ3.0秒間の阻害(BS・HACTのCT進行や加速を無効化)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵全体：阻害（3s）（BS・HAのCT進行や加速を無効化）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "阻害",
+      "amount": "（BS・HAのCT進行や加速を無効化）",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
@@ -146,7 +337,28 @@
      "target": "敵全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "110%の確率で敵全体へ3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)"
+     "item_text_filled": "110%の確率で敵全体へ3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)",
+     "normalized": {
+      "label": "敵全体：睡眠（3s）（BS・HAのダメージ2回まで有効） (110%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "睡眠",
+      "amount": "（BS・HAのダメージ2回まで有効）",
+      "duration_s": "3",
+      "prob": "110",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +383,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力900%の貫通攻撃"
+     "item_text_filled": "敵単体へ攻撃力900%の貫通攻撃",
+     "normalized": {
+      "label": "敵単体：貫通攻撃 900%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "貫通攻撃",
+      "amount": "900%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -181,7 +414,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に7.0秒間の無敵(受ける攻撃を3回まで無効)"
+     "item_text_filled": "味方全体に7.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "normalized": {
+      "label": "全体：無敵（7s）3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "3回",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +460,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体の無敵・強壮・かばう解除"
+     "item_text_filled": "敵全体の無敵・強壮・かばう解除",
+     "normalized": {
+      "label": "敵全体：かばう解除",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "かばう解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -216,7 +491,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に7.0秒間の無敵(受ける攻撃を3回まで無効)"
+     "item_text_filled": "味方全体に7.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "normalized": {
+      "label": "全体：無敵（7s）3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "3回",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -241,7 +537,28 @@
      "target": "龍8の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "龍8の特性を持つ味方の特殊効果になる確率を140%減少"
+     "item_text_filled": "龍8の特性を持つ味方の特殊効果になる確率を140%減少",
+     "normalized": {
+      "label": "龍8：被特殊効果確率減少 140%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "龍8",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被特殊効果確率減少",
+      "amount": "140%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -251,7 +568,28 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得"
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得",
+     "normalized": {
+      "label": "〔ドンパチ襲撃時〕（戦闘外）：奥義pt獲得 +2/撃破",
+      "unresolved": false,
+      "mode": "ドンパチ襲撃時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "奥義pt獲得",
+      "amount": "+2/撃破",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -276,7 +614,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の睡眠の付与確率を50%上昇"
+     "item_text_filled": "自身の睡眠の付与確率を50%上昇",
+     "normalized": {
+      "label": "自身：睡眠付与確率上昇 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "睡眠付与確率上昇",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -286,7 +645,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT加速を15%低減"
+     "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT加速を15%低減",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵全体：BSのCT加速（BS・HA）の低減 15%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "BSのCT加速（BS・HA）の低減",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -311,7 +691,28 @@
      "target": "街の住人と龍8の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "街の住人と龍8の特性を持つ味方の攻撃力を20%上昇"
+     "item_text_filled": "街の住人と龍8の特性を持つ味方の攻撃力を20%上昇",
+     "normalized": {
+      "label": "街の住人と龍8：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人と龍8",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -321,7 +722,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のBS・HACTのヒートゲージ減少を100低減"
+     "item_text_filled": "敵のBS・HACTのヒートゲージ減少を100低減",
+     "normalized": {
+      "label": "全体：被ヒートゲージ減少（敵BS・HA）の軽減 100",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "被ヒートゲージ減少（敵BS・HA）の軽減",
+      "amount": "100",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -346,7 +768,30 @@
      "target": "龍8の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの襲撃部隊編成時に自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)龍8の特性を持つ味方のHACTの消費ゲージを1減少"
+     "item_text_filled": "ドンパチの襲撃部隊編成時に自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)龍8の特性を持つ味方のHACTの消費ゲージを1減少",
+     "normalized": {
+      "label": "〔ドンパチ襲撃時〕〔自身被特殊効果時〕龍8：HAコスト減少 1",
+      "unresolved": false,
+      "mode": "ドンパチ襲撃時",
+      "cond": [
+       "自身被特殊効果時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "龍8",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "HA",
+      "effect": "HAコスト減少",
+      "amount": "1",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -356,7 +801,28 @@
      "target": "龍8の特性を持つ味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "龍8の特性を持つ味方のバトルスキルCTを5秒間20%加速"
+     "item_text_filled": "龍8の特性を持つ味方のバトルスキルCTを5秒間20%加速",
+     "normalized": {
+      "label": "龍8：BSのCT加速（5s）20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "龍8",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "20%",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -381,7 +847,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のBS・HACTの特殊効果予防回数を1低減"
+     "item_text_filled": "敵のBS・HACTの特殊効果予防回数を1低減",
+     "normalized": {
+      "label": "敵全体：特殊効果予防回数（BS・HA）の低減 1",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "特殊効果予防回数（BS・HA）の低減",
+      "amount": "1",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -391,7 +878,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のヒートアクションコストを1減少"
+     "item_text_filled": "自身のヒートアクションコストを1減少",
+     "normalized": {
+      "label": "自身：HAコスト減少 1",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "HA",
+      "effect": "HAコスト減少",
+      "amount": "1",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -416,7 +924,28 @@
      "target": "街の住人と龍8の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "街の住人と龍8の特性を持つ味方のバトルスキルCTを15%加速"
+     "item_text_filled": "街の住人と龍8の特性を持つ味方のバトルスキルCTを15%加速",
+     "normalized": {
+      "label": "街の住人と龍8：BSのCT加速 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人と龍8",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -426,7 +955,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のバトルスキルCTを15%加速"
+     "item_text_filled": "自身のバトルスキルCTを15%加速",
+     "normalized": {
+      "label": "自身：BSのCT加速 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -451,7 +1001,30 @@
      "target": "ドンパチ・タイマンで自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマンで自身がヒートアクション発動時ヒートアクションCTの低い味方2体のヒートアクションCTを30%進行"
+     "item_text_filled": "ドンパチ・タイマンで自身がヒートアクション発動時ヒートアクションCTの低い味方2体のヒートアクションCTを30%進行",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕〔自身HA発動時HAのCTの低い味方2体〕自身：HAのCT進行 30%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [
+       "自身HA発動時HAのCTの低い味方2体"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "HAのCT進行",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -461,7 +1034,28 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方のヒートゲージを200増加"
+     "item_text_filled": "味方のヒートゲージを200増加",
+     "normalized": {
+      "label": "全体：ヒートゲージ上昇 200",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "200",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,28 @@
      "target": "和服と街の住人の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "和服と街の住人の特性を持つ味方の攻撃力を60%上昇"
+     "item_text_filled": "和服と街の住人の特性を持つ味方の攻撃力を60%上昇",
+     "normalized": {
+      "label": "和服と街の住人：攻撃力上昇 60%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "和服と街の住人",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "60%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,28 @@
      "target": "和服と街の住人の特性を持つ味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "和服と街の住人の特性を持つ味方の麻痺を無効"
+     "item_text_filled": "和服と街の住人の特性を持つ味方の麻痺を無効",
+     "normalized": {
+      "label": "和服と街の住人：麻痺無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "和服と街の住人",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "麻痺無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -61,7 +103,28 @@
      "target": "和服と街の住人の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "和服と街の住人の特性を持つ味方の再起はプラス効果解除の影響を受けない"
+     "item_text_filled": "和服と街の住人の特性を持つ味方の再起はプラス効果解除の影響を受けない",
+     "normalized": {
+      "label": "和服と街の住人：プラス効果解除無効（再起）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "和服と街の住人",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（再起）",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
@@ -71,7 +134,28 @@
      "target": "和服の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "和服の特性を持つ味方の攻撃をカウンター無視にする"
+     "item_text_filled": "和服の特性を持つ味方の攻撃をカウンター無視にする",
+     "normalized": {
+      "label": "和服：カウンター無視付与",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "和服",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃性能",
+      "effect": "カウンター無視付与",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 5,
@@ -81,7 +165,30 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に全味方に6.0秒間の無敵(3回)"
+     "item_text_filled": "バトル開始時に全味方に6.0秒間の無敵(3回)",
+     "normalized": {
+      "label": "〔バトル開始時〕全体：無敵（6s）3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "3回",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 6,
@@ -91,7 +198,28 @@
      "target": "回復タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に回復タイプの敵のアビリティのバトルスキルCT後退を14%低減(最高値のみ適用)"
+     "item_text_filled": "ドンパチ・タイマン時に回復タイプの敵のアビリティのバトルスキルCT後退を14%低減(最高値のみ適用)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕全体：被BSのCT後退（敵[回復タイプ]アビリティ）の軽減 14%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "被BSのCT後退（敵[回復タイプ]アビリティ）の軽減",
+      "amount": "14%",
+      "duration_s": "",
+      "prob": "",
+      "note": "最高値のみ適用",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -116,7 +244,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に7.0秒間の特殊効果予防(特殊効果を3回まで無効)"
+     "item_text_filled": "味方全体に7.0秒間の特殊効果予防(特殊効果を3回まで無効)",
+     "normalized": {
+      "label": "全体：特殊効果予防（7s）3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "特殊効果予防",
+      "amount": "3回",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -126,7 +275,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に7.0秒間の状態異常予防(状態異常を3回まで無効)"
+     "item_text_filled": "味方全体に7.0秒間の状態異常予防(状態異常を3回まで無効)",
+     "normalized": {
+      "label": "全体：状態異常予防（7s）3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "状態異常予防",
+      "amount": "3回",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -136,7 +306,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に7.0秒間のマイナス効果予防(BS・HACTのマイナス効果を2回まで無効)"
+     "item_text_filled": "味方全体に7.0秒間のマイナス効果予防(BS・HACTのマイナス効果を2回まで無効)",
+     "normalized": {
+      "label": "全体：マイナス効果予防（7s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "マイナス効果予防",
+      "amount": "2回",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
@@ -146,7 +337,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に再起(致死ダメージ時にHP40%で復帰)"
+     "item_text_filled": "味方全体に再起(致死ダメージ時にHP40%で復帰)",
+     "normalized": {
+      "label": "全体：再起 HP40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "再起",
+      "amount": "HP40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +383,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体のプラス効果解除"
+     "item_text_filled": "敵全体のプラス効果解除",
+     "normalized": {
+      "label": "敵全体：プラス効果解除",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "プラス効果解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -181,7 +414,28 @@
      "target": "敵全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体に7.0秒間の回復不可"
+     "item_text_filled": "敵全体に7.0秒間の回復不可",
+     "normalized": {
+      "label": "敵全体：回復不可（7s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "回復不可",
+      "amount": "",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -191,7 +445,28 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方のヒートゲージを300増加"
+     "item_text_filled": "味方のヒートゲージを300増加",
+     "normalized": {
+      "label": "全体：ヒートゲージ上昇 300",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "300",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -216,7 +491,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体の無敵・強壮・再起解除"
+     "item_text_filled": "敵全体の無敵・強壮・再起解除",
+     "normalized": {
+      "label": "敵全体：再起解除",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "再起解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -226,7 +522,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体の防御力を8.0秒間90%減少"
+     "item_text_filled": "敵全体の防御力を8.0秒間90%減少",
+     "normalized": {
+      "label": "敵全体：防御力減少（8s）90%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力減少",
+      "amount": "90%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -251,7 +568,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の状態異常と特殊効果になる確率を150%減少"
+     "item_text_filled": "自身の状態異常と特殊効果になる確率を150%減少",
+     "normalized": {
+      "label": "自身：被状態異常・特殊効果確率減少 150%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常・特殊効果確率減少",
+      "amount": "150%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -261,7 +599,28 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt3獲得"
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt3獲得",
+     "normalized": {
+      "label": "〔ドンパチ襲撃時〕（戦闘外）：奥義pt獲得 +3/撃破",
+      "unresolved": false,
+      "mode": "ドンパチ襲撃時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "奥義pt獲得",
+      "amount": "+3/撃破",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -286,7 +645,28 @@
      "target": "和服と街の住人の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "和服と街の住人の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅"
+     "item_text_filled": "和服と街の住人の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅",
+     "normalized": {
+      "label": "和服と街の住人：ダメージ増幅 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "和服と街の住人",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "ダメージ増幅",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -296,7 +676,28 @@
      "target": "和服の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "和服の特性を持つ味方の再起はプラス効果解除の影響を受けない"
+     "item_text_filled": "和服の特性を持つ味方の再起はプラス効果解除の影響を受けない",
+     "normalized": {
+      "label": "和服：プラス効果解除無効（再起）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "和服",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（再起）",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -321,7 +722,30 @@
      "target": "補助タイプ優先で味方2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常か特殊効果の対象になったとき(防いでも発動)補助タイプ優先で味方2体のHACTの消費ゲージ増加効果を解除"
+     "item_text_filled": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常か特殊効果の対象になったとき(防いでも発動)補助タイプ優先で味方2体のHACTの消費ゲージ増加効果を解除",
+     "normalized": {
+      "label": "〔ドンパチ襲撃時〕〔自身被状態異常・特殊効果時〕2体(補助タイプ優先)：HAコスト増加解除",
+      "unresolved": false,
+      "mode": "ドンパチ襲撃時",
+      "cond": [
+       "自身被状態異常・特殊効果時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "2体",
+       "select": "補助タイプ優先",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "HAコスト増加解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -331,7 +755,28 @@
      "target": "和服の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "和服の特性を持つ味方のバトルスキルCTを5秒間20%加速"
+     "item_text_filled": "和服の特性を持つ味方のバトルスキルCTを5秒間20%加速",
+     "normalized": {
+      "label": "和服：BSのCT加速（5s）20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "和服",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "20%",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -356,7 +801,30 @@
      "target": "和服と街の住人の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの襲撃部隊編成時に味方が再起する度に和服と街の住人の特性を持つ味方に5秒間の無敵(受ける攻撃を4回まで無効)"
+     "item_text_filled": "ドンパチの襲撃部隊編成時に味方が再起する度に和服と街の住人の特性を持つ味方に5秒間の無敵(受ける攻撃を4回まで無効)",
+     "normalized": {
+      "label": "〔ドンパチ襲撃時〕〔味方が再起するたび〕和服と街の住人：無敵（5s）4回",
+      "unresolved": false,
+      "mode": "ドンパチ襲撃時",
+      "cond": [
+       "味方が再起するたび"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "和服と街の住人",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "4回",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -366,7 +834,28 @@
      "target": "和服の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "和服の特性を持つ味方のバトルスキルCTを30%特殊進行"
+     "item_text_filled": "和服の特性を持つ味方のバトルスキルCTを30%特殊進行",
+     "normalized": {
+      "label": "和服：BSのCT特殊進行 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "和服",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT特殊進行",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -391,27 +880,92 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の極みバトルスキル(※ドンパチ専用)を解放"
+     "item_text_filled": "自身の極みバトルスキル(※ドンパチ専用)を解放",
+     "normalized": {
+      "label": "自身：極みBS解放",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "行動",
+      "effect": "極みBS解放",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
      "group_no": "2",
      "depends_on": "",
      "item_text": "ドンパチ・タイマンで味方がヒートアクション発動時全味方のHACTの消費ゲージを1減少",
-     "target": "ドンパチ・タイマンで味方",
+     "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマンで味方がヒートアクション発動時全味方のHACTの消費ゲージを1減少"
+     "item_text_filled": "ドンパチ・タイマンで味方がヒートアクション発動時全味方のHACTの消費ゲージを1減少",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕〔味方がHA発動時〕全体：HAコスト減少 1",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [
+       "味方がHA発動時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "HA",
+      "effect": "HAコスト減少",
+      "amount": "1",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
-     "group_no": "3",
+     "group_no": "2",
      "depends_on": "",
      "item_text": "全味方のバトルスキルCTを5秒間20%加速",
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方のバトルスキルCTを5秒間20%加速"
+     "item_text_filled": "全味方のバトルスキルCTを5秒間20%加速",
+     "normalized": {
+      "label": "全体：BSのCT加速（5s）20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "20%",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -436,7 +990,30 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの襲撃部隊編成時に味方のプラス効果がBS・HACTで解除されたとき全味方に4秒間の状態異常予防(状態異常を2回まで無効)"
+     "item_text_filled": "ドンパチの襲撃部隊編成時に味方のプラス効果がBS・HACTで解除されたとき全味方に4秒間の状態異常予防(状態異常を2回まで無効)",
+     "normalized": {
+      "label": "〔ドンパチ襲撃時〕〔味方のプラス効果がBS・HAで解除された時〕全体：状態異常予防（4s）2回",
+      "unresolved": false,
+      "mode": "ドンパチ襲撃時",
+      "cond": [
+       "味方のプラス効果がBS・HAで解除された時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "状態異常予防",
+      "amount": "2回",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -446,7 +1023,28 @@
      "target": "全味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方に4秒間の特殊効果予防(特殊効果を2回まで無効)"
+     "item_text_filled": "全味方に4秒間の特殊効果予防(特殊効果を2回まで無効)",
+     "normalized": {
+      "label": "全体：特殊効果予防（4s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "特殊効果予防",
+      "amount": "2回",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -485,7 +1083,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の状態異常回復"
+     "item_text_filled": "味方全体の状態異常回復",
+     "normalized": {
+      "label": "全体：状態異常回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "状態異常回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -495,7 +1114,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の特殊効果回復"
+     "item_text_filled": "味方全体の特殊効果回復",
+     "normalized": {
+      "label": "全体：特殊効果回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "特殊効果回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -505,7 +1145,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体のマイナス効果解除"
+     "item_text_filled": "味方全体のマイナス効果解除",
+     "normalized": {
+      "label": "全体：マイナス効果解除",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "マイナス効果解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
@@ -515,7 +1176,28 @@
      "target": "攻撃タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの味方のバトルスキルCTを50%特殊進行"
+     "item_text_filled": "攻撃タイプの味方のバトルスキルCTを50%特殊進行",
+     "normalized": {
+      "label": "攻撃タイプ：BSのCT特殊進行 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "攻撃タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT特殊進行",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

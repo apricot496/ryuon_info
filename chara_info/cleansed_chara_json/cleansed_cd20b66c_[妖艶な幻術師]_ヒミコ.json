@@ -41,7 +41,28 @@
      "target": "補助タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方の防御力が40%上昇"
+     "item_text_filled": "補助タイプの味方の防御力が40%上昇",
+     "normalized": {
+      "label": "補助タイプ：防御力上昇 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,31 @@
      "target": "補助タイプの味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの迎撃部隊時補助タイプの味方の敵から受ける通常攻撃の連撃数増加数を3減少"
+     "item_text_filled": "ドンパチの迎撃部隊時補助タイプの味方の敵から受ける通常攻撃の連撃数増加数を3減少",
+     "normalized": {
+      "label": "〔ドンパチ迎撃時〕〔補助タイプの味〕〔被攻撃時〕補助タイプ：連撃数増加の軽減 3",
+      "unresolved": false,
+      "mode": "ドンパチ迎撃時",
+      "cond": [
+       "補助タイプの味",
+       "被攻撃時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "連撃",
+      "effect": "連撃数増加の軽減",
+      "amount": "3",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -61,7 +106,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身通常攻撃時70%の確率で自身に4.0秒間の挑発"
+     "item_text_filled": "自身通常攻撃時70%の確率で自身に4.0秒間の挑発",
+     "normalized": {
+      "label": "〔自身通常攻撃時(70%)〕自身：挑発（4s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身通常攻撃時"
+      ],
+      "cond_prob": "70",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -86,7 +154,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の状態異常回復"
+     "item_text_filled": "味方全体の状態異常回復",
+     "normalized": {
+      "label": "全体：状態異常回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "状態異常回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -96,7 +185,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵3体へ5.0秒間の魅了"
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ5.0秒間の魅了",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：魅了（5s）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "魅了",
+      "amount": "",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -106,7 +216,28 @@
      "target": "補助タイプ優先で敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプ優先で敵単体のHACTの消費ゲージを2増加"
+     "item_text_filled": "補助タイプ優先で敵単体のHACTの消費ゲージを2増加",
+     "normalized": {
+      "label": "敵単体(補助タイプ優先)：HAコスト増加 2",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "補助タイプ優先",
+       "exclude_self": false
+      },
+      "category": "HA",
+      "effect": "HAコスト増加",
+      "amount": "2",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -131,7 +262,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体の速度を7.0秒間100%減少"
+     "item_text_filled": "敵全体の速度を7.0秒間100%減少",
+     "normalized": {
+      "label": "敵全体：速度減少（7s）100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度減少",
+      "amount": "100%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -141,7 +293,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵全体へ6.0秒間の暗闇(攻撃が当たる確率を50%減少)"
+     "item_text_filled": "ドンパチ・タイマン時に敵全体へ6.0秒間の暗闇(攻撃が当たる確率を50%減少)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵全体：暗闇（6s）（攻撃が当たる確率を50%減少）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "暗闇",
+      "amount": "（攻撃が当たる確率を50%減少）",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -151,7 +324,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のヒートゲージを100減少"
+     "item_text_filled": "敵のヒートゲージを100減少",
+     "normalized": {
+      "label": "敵全体：ヒートゲージ減少 100",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ減少",
+      "amount": "100",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -176,7 +370,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体の速度を7.0秒間100%減少"
+     "item_text_filled": "敵全体の速度を7.0秒間100%減少",
+     "normalized": {
+      "label": "敵全体：速度減少（7s）100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度減少",
+      "amount": "100%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -186,7 +401,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵全体へ6.0秒間の暗闇(攻撃が当たる確率を50%減少)"
+     "item_text_filled": "ドンパチ・タイマン時に敵全体へ6.0秒間の暗闇(攻撃が当たる確率を50%減少)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵全体：暗闇（6s）（攻撃が当たる確率を50%減少）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "暗闇",
+      "amount": "（攻撃が当たる確率を50%減少）",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -196,7 +432,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のヒートゲージを300減少"
+     "item_text_filled": "敵のヒートゲージを300減少",
+     "normalized": {
+      "label": "敵全体：ヒートゲージ減少 300",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ減少",
+      "amount": "300",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -221,7 +478,28 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を2低減"
+     "item_text_filled": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を2低減",
+     "normalized": {
+      "label": "〔迎撃時〕（戦闘外）：敵の奥義pt獲得減少 2/被撃破",
+      "unresolved": false,
+      "mode": "迎撃時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "敵の奥義pt獲得減少",
+      "amount": "2/被撃破",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -231,7 +509,28 @@
      "target": "補助タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方のバトルスキルCTを12%加速"
+     "item_text_filled": "補助タイプの味方のバトルスキルCTを12%加速",
+     "normalized": {
+      "label": "補助タイプ：BSのCT加速 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -256,7 +555,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のBS・HACTの速度上昇を210%低減"
+     "item_text_filled": "敵のBS・HACTの速度上昇を210%低減",
+     "normalized": {
+      "label": "敵全体：速度上昇（BS・HA）の低減 210%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "速度上昇（BS・HA）の低減",
+      "amount": "210%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -266,7 +586,28 @@
      "target": "敵",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のBS・HACTのカウンター発動確率を25%低減(※カウンター低減は重複不可)"
+     "item_text_filled": "敵のBS・HACTのカウンター発動確率を25%低減(※カウンター低減は重複不可)",
+     "normalized": {
+      "label": "敵全体：カウンター発動確率（BS・HA）の低減 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "カウンター発動確率（BS・HA）の低減",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "カウンター低減は重複不可",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -291,7 +632,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身被ダメージ時50%の確率で自身のバトルスキルCTを4.0秒間15%加速"
+     "item_text_filled": "自身被ダメージ時50%の確率で自身のバトルスキルCTを4.0秒間15%加速",
+     "normalized": {
+      "label": "〔自身被ダメージ時(50%)〕自身：BSのCT加速（4s）15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身被ダメージ時"
+      ],
+      "cond_prob": "50",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "15%",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -301,7 +665,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵単体へ4.0秒間の暗闇(攻撃が当たる確率を50%減少)"
+     "item_text_filled": "ドンパチ・タイマン時に敵単体へ4.0秒間の暗闇(攻撃が当たる確率を50%減少)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵単体：暗闇（4s）（攻撃が当たる確率を50%減少）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "暗闇",
+      "amount": "（攻撃が当たる確率を50%減少）",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

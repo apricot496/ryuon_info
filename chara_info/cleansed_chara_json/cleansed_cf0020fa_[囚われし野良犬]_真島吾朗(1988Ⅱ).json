@@ -41,7 +41,30 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "ボス襲撃時の獲得Ptが15％上昇"
+     "item_text_filled": "ボス襲撃時の獲得Ptが15％上昇",
+     "normalized": {
+      "label": "〔ボス襲撃時〕（戦闘外）：獲得Pt上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ボス襲撃時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "獲得Pt上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +89,28 @@
      "target": "敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵2体に攻撃力240%で回避不可の3連打"
+     "item_text_filled": "敵2体に攻撃力240%で回避不可の3連打",
+     "normalized": {
+      "label": "敵2体：（未対応）敵2体に攻撃力240%で回避不可の3連打",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +135,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ20秒間攻撃力を36%上昇"
+     "item_text_filled": "自身へ20秒間攻撃力を36%上昇",
+     "normalized": {
+      "label": "自身：攻撃力上昇（20s）36%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "36%",
+      "duration_s": "20",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -101,7 +166,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へスキルクールタイム32%減速"
+     "item_text_filled": "自身へスキルクールタイム32%減速",
+     "normalized": {
+      "label": "自身：（未対応）自身へBSCT32%減速",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +212,30 @@
      "target": "体属性の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ヒートゲージ5以上のとき体属性の敵に対して攻撃力が28%上昇"
+     "item_text_filled": "ヒートゲージ5以上のとき体属性の敵に対して攻撃力が28%上昇",
+     "normalized": {
+      "label": "〔ヒートゲージ5以上時〕敵[体属性]：攻撃力上昇 28%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ヒートゲージ5以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "体属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "28%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +260,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ヒートゲージ5以上のとき会心率が20.0%上昇"
+     "item_text_filled": "ヒートゲージ5以上のとき会心率が20.0%上昇",
+     "normalized": {
+      "label": "〔ヒートゲージ5以上時〕自身：会心率上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ヒートゲージ5以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

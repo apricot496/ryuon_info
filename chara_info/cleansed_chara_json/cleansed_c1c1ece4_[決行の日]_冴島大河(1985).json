@@ -41,7 +41,28 @@
      "target": "体属性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "体属性の味方の攻撃力が10%上昇"
+     "item_text_filled": "体属性の味方の攻撃力が10%上昇",
+     "normalized": {
+      "label": "体属性：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "体属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "体属性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "体属性の味方の攻撃力が15%上昇"
+     "item_text_filled": "体属性の味方の攻撃力が15%上昇",
+     "normalized": {
+      "label": "体属性：攻撃力上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "体属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "敵をランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵をランダムに3回攻撃力210%攻撃"
+     "item_text_filled": "敵をランダムに3回攻撃力210%攻撃",
+     "normalized": {
+      "label": "敵：攻撃 210%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "210%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -101,7 +164,28 @@
      "target": "敵をランダム",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵をランダムに56%で出血（8.0秒間でHP3%減少）"
+     "item_text_filled": "敵をランダムに56%で出血（8.0秒間でHP3%減少）",
+     "normalized": {
+      "label": "敵：出血（8s）HP3% (56%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "出血",
+      "amount": "HP3%",
+      "duration_s": "8",
+      "prob": "56",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,28 @@
      "target": "敵をランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵をランダムに3回攻撃力240%攻撃"
+     "item_text_filled": "敵をランダムに3回攻撃力240%攻撃",
+     "normalized": {
+      "label": "敵：攻撃 240%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "240%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -136,7 +241,28 @@
      "target": "敵をランダム",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵をランダムに60%で出血（8.0秒間でHP5%減少）"
+     "item_text_filled": "敵をランダムに60%で出血（8.0秒間でHP5%減少）",
+     "normalized": {
+      "label": "敵：出血（8s）HP5% (60%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "出血",
+      "amount": "HP5%",
+      "duration_s": "8",
+      "prob": "60",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +287,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力420%攻撃"
+     "item_text_filled": "敵単体へ攻撃力420%攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 420%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "420%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -171,7 +318,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体のヒートゲージ上昇量を8.0秒間50%上昇"
+     "item_text_filled": "味方全体のヒートゲージ上昇量を8.0秒間50%上昇",
+     "normalized": {
+      "label": "全体：ヒートゲージ獲得量上昇（8s）50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ量",
+      "effect": "ヒートゲージ獲得量上昇",
+      "amount": "50%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -196,7 +364,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力460%攻撃"
+     "item_text_filled": "敵単体へ攻撃力460%攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 460%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "460%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -206,7 +395,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体のヒートゲージ上昇量を8.0秒間50%上昇"
+     "item_text_filled": "味方全体のヒートゲージ上昇量を8.0秒間50%上昇",
+     "normalized": {
+      "label": "全体：ヒートゲージ獲得量上昇（8s）50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ量",
+      "effect": "ヒートゲージ獲得量上昇",
+      "amount": "50%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -231,7 +441,30 @@
      "target": "心属性の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "心属性の敵に対して攻撃力が14%上昇"
+     "item_text_filled": "心属性の敵に対して攻撃力が14%上昇",
+     "normalized": {
+      "label": "〔心属性の敵に対して〕自身：攻撃力上昇 14%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "心属性の敵に対して"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "14%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -256,7 +489,30 @@
      "target": "心属性の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "心属性の敵に対して攻撃力が20%上昇"
+     "item_text_filled": "心属性の敵に対して攻撃力が20%上昇",
+     "normalized": {
+      "label": "〔心属性の敵に対して〕自身：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "心属性の敵に対して"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -281,7 +537,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃時10%の確率で攻撃力が6%ずつ上昇"
+     "item_text_filled": "攻撃時10%の確率で攻撃力が6%ずつ上昇",
+     "normalized": {
+      "label": "〔攻撃時(10%)〕自身：攻撃力上昇 6%ずつ",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "攻撃時"
+      ],
+      "cond_prob": "10",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "6%ずつ",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

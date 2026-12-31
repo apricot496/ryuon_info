@@ -41,7 +41,28 @@
      "target": "異界の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "異界の特性を持つ味方の攻撃力を20%上昇"
+     "item_text_filled": "異界の特性を持つ味方の攻撃力を20%上昇",
+     "normalized": {
+      "label": "異界：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "異界",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵ランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに5回攻撃力300%攻撃"
+     "item_text_filled": "敵ランダムに5回攻撃力300%攻撃",
+     "normalized": {
+      "label": "敵：攻撃 300%×5回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "300%×5回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "東京卍會の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "東京卍會の特性を持つ味方へ強壮(20000ダメージまでHP減少無効)"
+     "item_text_filled": "東京卍會の特性を持つ味方へ強壮(20000ダメージまでHP減少無効)",
+     "normalized": {
+      "label": "東京卍會：強壮 20000",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "東京卍會",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "強壮",
+      "amount": "20000",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体へ攻撃力300%攻撃"
+     "item_text_filled": "敵全体へ攻撃力300%攻撃",
+     "normalized": {
+      "label": "敵全体：攻撃 300%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "300%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "残HPの低い敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPの低い敵2体へ強壮状態の味方人数×攻撃力100%追撃"
+     "item_text_filled": "残HPの低い敵2体へ強壮状態の味方人数×攻撃力100%追撃",
+     "normalized": {
+      "label": "敵2体(残HP低)：追撃 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "追撃",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,28 @@
      "target": "東京卍會の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "東京卍會の特性を持つ味方の攻撃力を10%上昇"
+     "item_text_filled": "東京卍會の特性を持つ味方の攻撃力を10%上昇",
+     "normalized": {
+      "label": "東京卍會：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "東京卍會",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +287,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の状態異常になる確率を東京卍會の特性を持つ味方人数×10%減少"
+     "item_text_filled": "自身の状態異常になる確率を東京卍會の特性を持つ味方人数×10%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 10%×東京卍會の特性を持つ味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "10%×東京卍會の特性を持つ味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +333,28 @@
      "target": "東京卍會の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "東京卍會の特性を持つ味方へ強壮状態の味方人数×10%状態異常になる確率を減少"
+     "item_text_filled": "東京卍會の特性を持つ味方へ強壮状態の味方人数×10%状態異常になる確率を減少",
+     "normalized": {
+      "label": "東京卍會：被状態異常確率減少 10%×強壮状態の味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "東京卍會",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "10%×強壮状態の味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -196,7 +364,30 @@
      "target": "東京卍會の特性を持つ味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "東京卍會の特性を持つ味方へ×1%攻撃力を上昇"
+     "item_text_filled": "東京卍會の特性を持つ味方へ強壮状態の味方人数×1%攻撃力を上昇",
+     "normalized": {
+      "label": "〔東京卍會〕東京卍會：攻撃力上昇 1%×の特性を持つ味方へ強壮状態の味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "東京卍會"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "東京卍會",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "1%×の特性を持つ味方へ強壮状態の味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

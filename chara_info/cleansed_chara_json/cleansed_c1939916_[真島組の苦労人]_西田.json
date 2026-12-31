@@ -41,7 +41,28 @@
      "target": "陽属性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "陽属性の味方の防御力が10%上昇"
+     "item_text_filled": "陽属性の味方の防御力が10%上昇",
+     "normalized": {
+      "label": "陽属性：防御力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "陽属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "最もHPが低い味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "最もHPが低い味方の防御力を8.0秒間51%上昇"
+     "item_text_filled": "最もHPが低い味方の防御力を8.0秒間51%上昇",
+     "normalized": {
+      "label": "味方(HP最低)：防御力上昇（8s）51%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "",
+       "select": "HP最低",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "51%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "防御力が低い味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御力が低い味方3体の防御力を8.0秒間32%上昇"
+     "item_text_filled": "防御力が低い味方3体の防御力を8.0秒間32%上昇",
+     "normalized": {
+      "label": "3体(防御力低)：防御力上昇（8s）32%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "防御力低",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "32%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   }

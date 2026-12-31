@@ -41,7 +41,30 @@
      "target": "ボス",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方生存者(ボス除く)1人毎にボスの会心率・会心威力を20%上昇"
+     "item_text_filled": "味方生存者(ボス除く)1人毎にボスの会心率・会心威力を20%上昇",
+     "normalized": {
+      "label": "〔味方生存者(ボス除く)1人毎〕ボス：会心率・会心威力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "味方生存者(ボス除く)1人毎"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "ボス",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率・会心威力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +74,28 @@
      "target": "公務員と異界と公安の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "公務員と異界と公安の特性を持つ味方へ40%分状態異常を除く全ダメ―ジカット"
+     "item_text_filled": "公務員と異界と公安の特性を持つ味方へ40%分状態異常を除く全ダメ―ジカット",
+     "normalized": {
+      "label": "公務員と異界と公安：（未対応）公務員と異界と公安の特性を持つ味方へ40%分状態異常を除く全ダメ―ジカット",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "公務員と異界と公安",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +120,28 @@
      "target": "公務員と異界と公安の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "公務員と異界と公安の特性を持つ味方のバトルスキルCTが25%加速"
+     "item_text_filled": "公務員と異界と公安の特性を持つ味方のバトルスキルCTが25%加速",
+     "normalized": {
+      "label": "公務員と異界と公安：BSのCT加速 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "公務員と異界と公安",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +166,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体に攻撃力300%で3回の連打攻撃"
+     "item_text_filled": "敵3体に攻撃力300%で3回の連打攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 300%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "300%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +197,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵3体のバトルスキルCTを15%後退"
+     "item_text_filled": "ドンパチ・タイマン時に敵3体のバトルスキルCTを15%後退",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：BSのCT後退 15%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT後退",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +243,28 @@
      "target": "敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵2体に攻撃力350%で回避不可の3回の連打攻撃"
+     "item_text_filled": "敵2体に攻撃力350%で回避不可の3回の連打攻撃",
+     "normalized": {
+      "label": "敵2体：（未対応）敵2体に攻撃力350%で回避不可の3回の連打攻撃",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -146,7 +274,28 @@
      "target": "敵2体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵2体に拘束"
+     "item_text_filled": "ドンパチ・タイマン時に敵2体に拘束",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵2体：拘束",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "拘束",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +320,28 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt1獲得"
+     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt1獲得",
+     "normalized": {
+      "label": "〔襲撃時〕（戦闘外）：奥義pt獲得 +1/撃破",
+      "unresolved": false,
+      "mode": "襲撃時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "奥義pt獲得",
+      "amount": "+1/撃破",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -181,7 +351,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "公務員の特性を持つ味方が2人以上のとき自身の攻撃力を15%上昇"
+     "item_text_filled": "公務員の特性を持つ味方が2人以上のとき自身の攻撃力を15%上昇",
+     "normalized": {
+      "label": "〔公務員の特性を持つ味方が2人以上時〕自身：攻撃力上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "公務員の特性を持つ味方が2人以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +399,28 @@
      "target": "公務員と異界と公安の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "公務員と異界と公安の特性を持つ味方へ状態異常を除く相手へのダメージを15%増幅"
+     "item_text_filled": "公務員と異界と公安の特性を持つ味方へ状態異常を除く相手へのダメージを15%増幅",
+     "normalized": {
+      "label": "公務員と異界と公安：ダメージ増幅 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "公務員と異界と公安",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "ダメージ増幅",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -231,7 +445,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の状態異常になる確率を100%減少"
+     "item_text_filled": "自身の状態異常になる確率を100%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,28 @@
      "target": "男性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "男性の味方の防御力が15%上昇"
+     "item_text_filled": "男性の味方の防御力が15%上昇",
+     "normalized": {
+      "label": "男性：防御力上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "男性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "防御力が低い味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御力が低い味方3体の防御力を8.0秒間58%上昇"
+     "item_text_filled": "防御力が低い味方3体の防御力を8.0秒間58%上昇",
+     "normalized": {
+      "label": "3体(防御力低)：防御力上昇（8s）58%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "防御力低",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "58%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "残HPが低い敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPが低い敵2体へ252%攻撃"
+     "item_text_filled": "残HPが低い敵2体へ252%攻撃",
+     "normalized": {
+      "label": "敵2体(残HP低)：（未対応）残HPが低い敵2体へ252%攻撃",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -101,7 +164,28 @@
      "target": "味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方3体の回避率を7.0秒間16.0%上昇"
+     "item_text_filled": "味方3体の回避率を7.0秒間16.0%上昇",
+     "normalized": {
+      "label": "3体：回避率上昇（7s）16%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率上昇",
+      "amount": "16%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HP50%以下のとき防御力が9%上昇"
+     "item_text_filled": "HP50%以下のとき防御力が9%上昇",
+     "normalized": {
+      "label": "〔残HP50%以下時〕自身：防御力上昇 9%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以下時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "9%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

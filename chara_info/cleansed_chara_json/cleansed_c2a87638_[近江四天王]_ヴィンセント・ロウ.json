@@ -41,7 +41,30 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "体属性の味方生存者(ボス除く)1人毎に全味方の防御力を25%上昇"
+     "item_text_filled": "体属性の味方生存者(ボス除く)1人毎に全味方の防御力を25%上昇",
+     "normalized": {
+      "label": "〔体属性の味方生存者(ボス除く)1人毎〕全体：防御力上昇 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "体属性の味方生存者(ボス除く)1人毎"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +74,30 @@
      "target": "敵味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵の骨折者1人毎に敵味方全体の速度を100%上昇"
+     "item_text_filled": "敵の骨折者1人毎に敵味方全体の速度を100%上昇",
+     "normalized": {
+      "label": "〔敵の骨折者1人毎〕敵味方全体：速度上昇 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "敵の骨折者1人毎"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "速度上昇",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +122,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の状態異常にする確率を15%上昇"
+     "item_text_filled": "全味方の状態異常にする確率を15%上昇",
+     "normalized": {
+      "label": "全体：状態異常付与確率上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "状態異常付与確率上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +168,28 @@
      "target": "体属性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "【タイマン専用】体属性の味方へ15%のダメ―ジカット"
+     "item_text_filled": "【タイマン専用】体属性の味方へ15%のダメ―ジカット",
+     "normalized": {
+      "label": "〔タイマン時〕体属性：（未対応）体属性の味方へ15%のダメ―ジカット",
+      "unresolved": true,
+      "mode": "タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "体属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +199,28 @@
      "target": "体属性の味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "体属性の味方へBS・HACTの骨折のダメージを6000強化"
+     "item_text_filled": "体属性の味方へBS・HACTの骨折のダメージを6000強化",
+     "normalized": {
+      "label": "体属性：（未対応）体属性の味方へBS・HAの骨折のダメージを6000強化",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "体属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +245,28 @@
      "target": "敵ランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに3回攻撃力140%攻撃"
+     "item_text_filled": "敵ランダムに3回攻撃力140%攻撃",
+     "normalized": {
+      "label": "敵：攻撃 140%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "140%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -146,7 +276,28 @@
      "target": "敵ランダム",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに70%で10秒間の骨折(行動毎3500ダメージ)"
+     "item_text_filled": "敵ランダムに70%で10秒間の骨折(行動毎3500ダメージ)",
+     "normalized": {
+      "label": "敵：骨折（10s）3500/行動 (70%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "骨折",
+      "amount": "3500/行動",
+      "duration_s": "10",
+      "prob": "70",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +322,28 @@
      "target": "敵ランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに3回攻撃力140%攻撃"
+     "item_text_filled": "敵ランダムに3回攻撃力140%攻撃",
+     "normalized": {
+      "label": "敵：攻撃 140%×3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "140%×3回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -181,7 +353,28 @@
      "target": "敵ランダム",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに70%で10秒間の骨折(行動毎6000ダメージ)"
+     "item_text_filled": "敵ランダムに70%で10秒間の骨折(行動毎6000ダメージ)",
+     "normalized": {
+      "label": "敵：骨折（10s）6000/行動 (70%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "骨折",
+      "amount": "6000/行動",
+      "duration_s": "10",
+      "prob": "70",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +399,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力200%攻撃"
+     "item_text_filled": "敵3体へ攻撃力200%攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 200%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "200%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -216,7 +430,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ防御力を8.0秒間45%低下"
+     "item_text_filled": "敵3体へ防御力を8.0秒間45%低下",
+     "normalized": {
+      "label": "敵3体：防御力減少（8s）45%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力減少",
+      "amount": "45%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -241,7 +476,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力300%攻撃"
+     "item_text_filled": "敵3体へ攻撃力300%攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 300%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "300%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -251,7 +507,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ防御力を8.0秒間50%低下"
+     "item_text_filled": "敵3体へ防御力を8.0秒間50%低下",
+     "normalized": {
+      "label": "敵3体：防御力減少（8s）50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力減少",
+      "amount": "50%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -276,7 +553,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃時10%の確率で攻撃力が6%ずつ上昇"
+     "item_text_filled": "攻撃時10%の確率で攻撃力が6%ずつ上昇",
+     "normalized": {
+      "label": "〔攻撃時(10%)〕自身：攻撃力上昇 6%ずつ",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "攻撃時"
+      ],
+      "cond_prob": "10",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "6%ずつ",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -301,7 +601,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃時15%の確率で攻撃力が12%ずつ上昇"
+     "item_text_filled": "攻撃時15%の確率で攻撃力が12%ずつ上昇",
+     "normalized": {
+      "label": "〔攻撃時(15%)〕自身：攻撃力上昇 12%ずつ",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "攻撃時"
+      ],
+      "cond_prob": "15",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "12%ずつ",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -326,7 +649,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自パーティの体属性キャラクター1体につき攻撃力が6%上昇"
+     "item_text_filled": "自パーティの体属性キャラクター1体につき攻撃力が6%上昇",
+     "normalized": {
+      "label": "自身：攻撃力上昇 6%×体属性の味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "6%×体属性の味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -351,7 +695,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自パーティの体属性キャラクター1体につき攻撃力が8%上昇"
+     "item_text_filled": "自パーティの体属性キャラクター1体につき攻撃力が8%上昇",
+     "normalized": {
+      "label": "自身：攻撃力上昇 8%×体属性の味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "8%×体属性の味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方の防御力を50%上昇"
+     "item_text_filled": "回復タイプの味方の防御力を50%上昇",
+     "normalized": {
+      "label": "回復タイプ：防御力上昇 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,30 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "バトル開始時に敵のヒートゲージを300減少"
+     "item_text_filled": "バトル開始時に敵のヒートゲージを300減少",
+     "normalized": {
+      "label": "〔バトル開始時〕敵全体：ヒートゲージ減少 300",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ減少",
+      "amount": "300",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -61,7 +105,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方の無敵はプラス効果解除の影響を受けない"
+     "item_text_filled": "回復タイプの味方の無敵はプラス効果解除の影響を受けない",
+     "normalized": {
+      "label": "回復タイプ：プラス効果解除無効（無敵）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（無敵）",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
@@ -71,7 +136,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方の無敵が無敵(治癒)に変化(無敵に攻撃を受けた際に自身のHPを10%回復)"
+     "item_text_filled": "回復タイプの味方の無敵が無敵(治癒)に変化(無敵に攻撃を受けた際に自身のHPを10%回復)",
+     "normalized": {
+      "label": "回復タイプ：HP回復 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 5,
@@ -81,7 +167,30 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身回復時に回復タイプの味方に5.0秒間の無敵(受ける攻撃を2回まで無効)"
+     "item_text_filled": "自身回復時に回復タイプの味方に5.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "normalized": {
+      "label": "〔自身回復時〕回復タイプ：無敵（5s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身回復時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "2回",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 6,
@@ -91,7 +200,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のヒートゲージを100減少"
+     "item_text_filled": "敵のヒートゲージを100減少",
+     "normalized": {
+      "label": "敵全体：ヒートゲージ減少 100",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ減少",
+      "amount": "100",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -116,7 +246,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方の防御力50%上昇"
+     "item_text_filled": "回復タイプの味方の防御力50%上昇",
+     "normalized": {
+      "label": "回復タイプ：防御力上昇 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -126,7 +277,30 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時バトル開始時に敵のヒートゲージ300減少"
+     "item_text_filled": "ドンパチ・タイマン時バトル開始時に敵のヒートゲージ300減少",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵全体：ヒートゲージ減少 300",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ減少",
+      "amount": "300",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -136,7 +310,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方の無敵はプラス効果解除不可"
+     "item_text_filled": "回復タイプの味方の無敵はプラス効果解除不可",
+     "normalized": {
+      "label": "回復タイプ：プラス効果解除無効（無敵）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（無敵）",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
@@ -146,7 +341,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの迎撃部隊時に回復タイプの味方の無敵が無敵(治癒)に変化(無敵に攻撃を受けた際に自身のHPを10%回復)"
+     "item_text_filled": "ドンパチの迎撃部隊時に回復タイプの味方の無敵が無敵(治癒)に変化(無敵に攻撃を受けた際に自身のHPを10%回復)",
+     "normalized": {
+      "label": "〔ドンパチ迎撃時〕回復タイプ：HP回復 10%",
+      "unresolved": false,
+      "mode": "ドンパチ迎撃時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 5,
@@ -156,7 +372,30 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチで自身回復時に回復タイプの味方に5.0秒間無敵(2回)"
+     "item_text_filled": "ドンパチで自身回復時に回復タイプの味方に5.0秒間無敵(2回)",
+     "normalized": {
+      "label": "〔ドンパチ時〕〔自身回復時〕回復タイプ：無敵 2回",
+      "unresolved": false,
+      "mode": "ドンパチ時",
+      "cond": [
+       "自身回復時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "2回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 6,
@@ -166,7 +405,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵のヒートゲージ100減少"
+     "item_text_filled": "敵のヒートゲージ100減少",
+     "normalized": {
+      "label": "敵全体：ヒートゲージ減少 100",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ減少",
+      "amount": "100",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -191,7 +451,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体のHPを30%回復"
+     "item_text_filled": "味方全体のHPを30%回復",
+     "normalized": {
+      "label": "全体：HP回復 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -201,7 +482,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵全体のバトルスキルCTを6.0秒間30%減速"
+     "item_text_filled": "ドンパチ・タイマン時に敵全体のバトルスキルCTを6.0秒間30%減速",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵全体：BSのCT減速（6s）30%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "30%",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -211,7 +513,28 @@
      "target": "敵全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体の攻撃力を6.0秒間70%減少"
+     "item_text_filled": "敵全体の攻撃力を6.0秒間70%減少",
+     "normalized": {
+      "label": "敵全体：攻撃力減少（6s）70%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "70%",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
@@ -221,7 +544,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ6.0秒間の泥酔(行動毎35000ダメージ)"
+     "item_text_filled": "敵3体へ6.0秒間の泥酔(行動毎35000ダメージ)",
+     "normalized": {
+      "label": "敵3体：泥酔（6s）35000/行動",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "泥酔",
+      "amount": "35000/行動",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -246,7 +590,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵3体へ6.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)"
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ6.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：阻害（6s）（BS・HAのステータス上昇効果を無効化）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "阻害",
+      "amount": "（BS・HAのステータス上昇効果を無効化）",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -256,7 +621,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)"
+     "item_text_filled": "敵3体へ3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)",
+     "normalized": {
+      "label": "敵3体：睡眠（3s）（BS・HAのダメージ2回まで有効）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "睡眠",
+      "amount": "（BS・HAのダメージ2回まで有効）",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -266,7 +652,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方のHPを4.0秒間0.5秒毎に80%継続回復"
+     "item_text_filled": "回復タイプの味方のHPを4.0秒間0.5秒毎に80%継続回復",
+     "normalized": {
+      "label": "回復タイプ：継続回復（4s）80%/0.5s",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "継続回復",
+      "amount": "80%/0.5s",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -291,7 +698,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵3体へ6.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)"
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ6.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：阻害（6s）（BS・HAのステータス上昇効果を無効化）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "阻害",
+      "amount": "（BS・HAのステータス上昇効果を無効化）",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -301,7 +729,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)"
+     "item_text_filled": "敵3体へ3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)",
+     "normalized": {
+      "label": "敵3体：睡眠（3s）（BS・HAのダメージ2回まで有効）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "睡眠",
+      "amount": "（BS・HAのダメージ2回まで有効）",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -311,7 +760,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体の攻撃力を7.0秒間70%減少"
+     "item_text_filled": "敵全体の攻撃力を7.0秒間70%減少",
+     "normalized": {
+      "label": "敵全体：攻撃力減少（7s）70%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "70%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
@@ -321,7 +791,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方のHPを4.0秒間0.5秒毎に80%継続回復"
+     "item_text_filled": "回復タイプの味方のHPを4.0秒間0.5秒毎に80%継続回復",
+     "normalized": {
+      "label": "回復タイプ：継続回復（4s）80%/0.5s",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "継続回復",
+      "amount": "80%/0.5s",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -346,7 +837,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方へ回復タイプの味方人数×5%分状態異常を除く全ダメージカット"
+     "item_text_filled": "回復タイプの味方へ回復タイプの味方人数×5%分状態異常を除く全ダメージカット",
+     "normalized": {
+      "label": "回復タイプ：ダメージカット 5%×回復タイプの味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "5%×回復タイプの味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -356,7 +868,28 @@
      "target": "回復タイプの味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方へ被貫通攻撃の防御力無視効果を回復タイプの味方人数×10%低減(重複可能)"
+     "item_text_filled": "回復タイプの味方へ被貫通攻撃の防御力無視効果を回復タイプの味方人数×10%低減(重複可能)",
+     "normalized": {
+      "label": "回復タイプ：被貫通攻撃の防御力無視の軽減 10%×回復タイプの味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被貫通攻撃の防御力無視の軽減",
+      "amount": "10%×回復タイプの味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "重複可能",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -381,7 +914,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の状態異常になる確率を140%減少"
+     "item_text_filled": "自身の状態異常になる確率を140%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 140%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "140%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -391,7 +945,28 @@
      "target": "自身",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の不死(35%で致死ダメージをHP1で耐える)"
+     "item_text_filled": "自身の不死(35%で致死ダメージをHP1で耐える)",
+     "normalized": {
+      "label": "自身：不死 35%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "不死",
+      "amount": "35%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -416,7 +991,30 @@
      "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの迎撃部隊編成時に味方の無敵がBS・HACTで解除されたとき味方のヒートゲージを500増加"
+     "item_text_filled": "ドンパチの迎撃部隊編成時に味方の無敵がBS・HACTで解除されたとき味方のヒートゲージを500増加",
+     "normalized": {
+      "label": "〔ドンパチ迎撃時〕〔味方の無敵がBS・HAで解除された時〕全体：ヒートゲージ上昇 500",
+      "unresolved": false,
+      "mode": "ドンパチ迎撃時",
+      "cond": [
+       "味方の無敵がBS・HAで解除された時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "500",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -426,7 +1024,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のヒートアクション2を発動"
+     "item_text_filled": "自身のヒートアクション2を発動",
+     "normalized": {
+      "label": "自身：HA2を発動",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "行動",
+      "effect": "HA2を発動",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -451,7 +1070,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの迎撃部隊編成で自身回復時に自身のバトルスキルCTを12%進行"
+     "item_text_filled": "ドンパチの迎撃部隊編成で自身回復時に自身のバトルスキルCTを12%進行",
+     "normalized": {
+      "label": "〔ドンパチ迎撃時〕〔自身回復時〕自身：BSのCT進行 12%",
+      "unresolved": false,
+      "mode": "ドンパチ迎撃時",
+      "cond": [
+       "自身回復時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -461,7 +1103,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の防御力を4秒間10%上昇"
+     "item_text_filled": "全味方の防御力を4秒間10%上昇",
+     "normalized": {
+      "label": "全体：防御力上昇（4s）10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "10%",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -486,7 +1149,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの迎撃部隊編成で残HP70%以上のとき自身に不死(90%で致死ダメージをHP1で耐える)"
+     "item_text_filled": "ドンパチの迎撃部隊編成で残HP70%以上のとき自身に不死(90%で致死ダメージをHP1で耐える)",
+     "normalized": {
+      "label": "〔ドンパチ迎撃時〕〔残HP70%以上時〕自身：不死 90%",
+      "unresolved": false,
+      "mode": "ドンパチ迎撃時",
+      "cond": [
+       "残HP70%以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "不死",
+      "amount": "90%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -496,7 +1182,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方の防御力を20%上昇"
+     "item_text_filled": "回復タイプの味方の防御力を20%上昇",
+     "normalized": {
+      "label": "回復タイプ：防御力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -521,7 +1228,30 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの迎撃部隊編成で自身回復時に敵全体のHACTの消費ゲージを1増加"
+     "item_text_filled": "ドンパチの迎撃部隊編成で自身回復時に敵全体のHACTの消費ゲージを1増加",
+     "normalized": {
+      "label": "〔ドンパチ迎撃時〕〔自身回復時〕敵全体：HAコスト増加 1",
+      "unresolved": false,
+      "mode": "ドンパチ迎撃時",
+      "cond": [
+       "自身回復時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "HA",
+      "effect": "HAコスト増加",
+      "amount": "1",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -531,7 +1261,28 @@
      "target": "補助タイプ優先で敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプ優先で敵2体のHACTの消費ゲージを1増加"
+     "item_text_filled": "補助タイプ優先で敵2体のHACTの消費ゲージを1増加",
+     "normalized": {
+      "label": "敵2体(補助タイプ優先)：HAコスト増加 1",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "補助タイプ優先",
+       "exclude_self": false
+      },
+      "category": "HA",
+      "effect": "HAコスト増加",
+      "amount": "1",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

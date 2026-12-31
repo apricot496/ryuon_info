@@ -41,7 +41,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方へ40%分状態異常を除く全ダメージカット"
+     "item_text_filled": "回復タイプの味方へ40%分状態異常を除く全ダメージカット",
+     "normalized": {
+      "label": "回復タイプ：ダメージカット 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,28 @@
      "target": "攻撃タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの敵の会心威力が50%減少"
+     "item_text_filled": "攻撃タイプの敵の会心威力が50%減少",
+     "normalized": {
+      "label": "敵[攻撃タイプ]：会心威力減少 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "攻撃タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心威力減少",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +118,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方の防御力が40%上昇"
+     "item_text_filled": "回復タイプの味方の防御力が40%上昇",
+     "normalized": {
+      "label": "回復タイプ：防御力上昇 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -86,7 +149,28 @@
      "target": "攻撃タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの敵の会心威力が40%減少"
+     "item_text_filled": "攻撃タイプの敵の会心威力が40%減少",
+     "normalized": {
+      "label": "敵[攻撃タイプ]：会心威力減少 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "攻撃タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心威力減少",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -111,7 +195,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の防御力を6.0秒間20%上昇"
+     "item_text_filled": "味方全体の防御力を6.0秒間20%上昇",
+     "normalized": {
+      "label": "全体：防御力上昇（6s）20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "20%",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -121,7 +226,28 @@
      "target": "補助タイプ優先で敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に補助タイプ優先で敵2体へ拘束"
+     "item_text_filled": "ドンパチ・タイマン時に補助タイプ優先で敵2体へ拘束",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵2体(補助タイプ優先)：拘束",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "補助タイプ優先",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "拘束",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -131,7 +257,28 @@
      "target": "補助タイプ優先で敵2体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプ優先で敵2体へヒートアクションの消費ゲージを3増加"
+     "item_text_filled": "補助タイプ優先で敵2体へヒートアクションの消費ゲージを3増加",
+     "normalized": {
+      "label": "敵2体(補助タイプ優先)：HAコスト増加 3",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "補助タイプ優先",
+       "exclude_self": false
+      },
+      "category": "HA",
+      "effect": "HAコスト増加",
+      "amount": "3",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -156,7 +303,28 @@
      "target": "残HPの低い味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPの低い味方3体のHPを30%回復"
+     "item_text_filled": "残HPの低い味方3体のHPを30%回復",
+     "normalized": {
+      "label": "3体(残HP低)：HP回復 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -166,7 +334,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ総回復量50%分の固定ダメージ"
+     "item_text_filled": "敵3体へ総回復量50%分の固定ダメージ",
+     "normalized": {
+      "label": "敵3体：総回復量固定ダメージ 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "総回復量固定ダメージ",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -176,7 +365,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵3体へ拘束"
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ拘束",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：拘束",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "拘束",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -201,7 +411,30 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマンの被ダメージ時40%の確率で敵単体へ4.0秒間の封印付与"
+     "item_text_filled": "ドンパチ・タイマンの被ダメージ時40%の確率で敵単体へ4.0秒間の封印付与",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕〔被ダメージ時(40%)〕敵単体：封印（4s）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [
+       "被ダメージ時"
+      ],
+      "cond_prob": "40",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -211,7 +444,28 @@
      "target": "敵単体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へバトルスキルCTを10%減速"
+     "item_text_filled": "敵単体へバトルスキルCTを10%減速",
+     "normalized": {
+      "label": "敵単体：BSのCT減速 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -236,7 +490,28 @@
      "target": "回復タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "回復タイプの味方へ回復量固定ダメージを12%強化"
+     "item_text_filled": "回復タイプの味方へ回復量固定ダメージを12%強化",
+     "normalized": {
+      "label": "回復タイプ：総回復量固定ダメージ強化 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "回復タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃性能",
+      "effect": "総回復量固定ダメージ強化",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -246,7 +521,28 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT進行を15%低減"
+     "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT進行を15%低減",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵全体：BSのCT進行（BS・HA）の低減 15%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "低減",
+      "effect": "BSのCT進行（BS・HA）の低減",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -271,7 +567,30 @@
      "target": "攻撃タイプの敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマンで自身回復時に攻撃タイプの敵単体の会心率を4秒間50%減少"
+     "item_text_filled": "ドンパチ・タイマンで自身回復時に攻撃タイプの敵単体の会心率を4秒間50%減少",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕〔自身回復時〕敵[攻撃タイプ]単体：会心率減少（4s）50%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [
+       "自身回復時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "攻撃タイプ",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率減少",
+      "amount": "50%",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

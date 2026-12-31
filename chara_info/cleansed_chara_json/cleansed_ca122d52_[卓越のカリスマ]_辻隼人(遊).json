@@ -41,7 +41,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方のバトルスキルCTが25%加速"
+     "item_text_filled": "防御タイプの味方のバトルスキルCTが25%加速",
+     "normalized": {
+      "label": "防御タイプ：BSのCT加速 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方の防御力を8.0秒間40%上昇"
+     "item_text_filled": "防御タイプの味方の防御力を8.0秒間40%上昇",
+     "normalized": {
+      "label": "防御タイプ：防御力上昇（8s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "40%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "攻撃力の高い敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に攻撃力の高い敵2体へ80%で5.0秒間の暗闇(攻撃が当たる確率を50%減少)"
+     "item_text_filled": "ドンパチ・タイマン時に攻撃力の高い敵2体へ80%で5.0秒間の暗闇(攻撃が当たる確率を50%減少)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵2体(攻撃力高)：暗闇（5s）（攻撃が当たる確率を50%減少） (80%)",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "暗闇",
+      "amount": "（攻撃が当たる確率を50%減少）",
+      "duration_s": "5",
+      "prob": "80",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "攻撃力の高い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い敵3体の会心率を7.0秒間80%減少"
+     "item_text_filled": "攻撃力の高い敵3体の会心率を7.0秒間80%減少",
+     "normalized": {
+      "label": "敵3体(攻撃力高)：会心率減少（7s）80%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率減少",
+      "amount": "80%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体に強壮(25000ダメージまでHP減少無効)"
+     "item_text_filled": "味方全体に強壮(25000ダメージまでHP減少無効)",
+     "normalized": {
+      "label": "全体：強壮 25000",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "強壮",
+      "amount": "25000",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,30 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HP50%以上のとき敵の会心率・会心威力を20%減少"
+     "item_text_filled": "残HP50%以上のとき敵の会心率・会心威力を20%減少",
+     "normalized": {
+      "label": "〔残HP50%以上時〕敵：会心率・会心威力減少 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率・会心威力減少",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +289,28 @@
      "target": "一度のBSやHACTで受ける自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "一度のBSやHACTで受ける自身への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より受けるダメージが60%減少(最高値のみ適用)"
+     "item_text_filled": "一度のBSやHACTで受ける自身への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より受けるダメージが60%減少(最高値のみ適用)",
+     "normalized": {
+      "label": "自身：多段攻撃の被ダメージ逓減 60%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "多段攻撃の被ダメージ逓減",
+      "amount": "60%",
+      "duration_s": "",
+      "prob": "",
+      "note": "最高値のみ適用",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +335,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の被ダメージを街の住人の特性を持つ味方人数×5%の確率で無効化"
+     "item_text_filled": "自身の被ダメージを街の住人の特性を持つ味方人数×5%の確率で無効化",
+     "normalized": {
+      "label": "自身：被ダメージ無効 (5%×街の住人の特性を持つ味方人数)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "被ダメージ無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "5%×街の住人の特性を持つ味方人数",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

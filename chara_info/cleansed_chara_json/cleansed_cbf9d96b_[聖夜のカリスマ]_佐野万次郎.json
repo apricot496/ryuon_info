@@ -41,7 +41,28 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプの味方へ10%分状態異常を除く全ダメージカット"
+     "item_text_filled": "防御タイプの味方へ10%分状態異常を除く全ダメージカット",
+     "normalized": {
+      "label": "防御タイプ：ダメージカット 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,28 @@
      "target": "組長の特性を持つ敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に組長の特性を持つ敵の会心率を60%減少"
+     "item_text_filled": "ドンパチ・タイマン時に組長の特性を持つ敵の会心率を60%減少",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[組長]：会心率減少 60%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "組長",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率減少",
+      "amount": "60%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +118,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体へ7.0秒間の防御力30%上昇"
+     "item_text_filled": "味方全体へ7.0秒間の防御力30%上昇",
+     "normalized": {
+      "label": "全体：防御力上昇（7s）30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "30%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -86,7 +149,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体へカウンター付与(30%の確率で攻撃力100%反撃)"
+     "item_text_filled": "味方全体へカウンター付与(30%の確率で攻撃力100%反撃)",
+     "normalized": {
+      "label": "全体：（未対応）味方全体へカウンター付与(30%の確率で攻撃力100%反撃)",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -111,7 +195,28 @@
      "target": "攻撃タイプ優先で敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプ優先で敵単体へ防御力800%で貫通攻撃"
+     "item_text_filled": "攻撃タイプ優先で敵単体へ防御力800%で貫通攻撃",
+     "normalized": {
+      "label": "敵単体(攻撃タイプ優先)：貫通・防御力攻撃 800%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "攻撃タイプ優先",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "貫通・防御力攻撃",
+      "amount": "800%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -121,7 +226,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のHPを30%回復"
+     "item_text_filled": "自身のHPを30%回復",
+     "normalized": {
+      "label": "自身：HP回復 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -146,7 +272,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "被ダメージ時70%の確率で自身へ8.0秒間の無敵(受ける攻撃を1回まで無効)"
+     "item_text_filled": "被ダメージ時70%の確率で自身へ8.0秒間の無敵(受ける攻撃を1回まで無効)",
+     "normalized": {
+      "label": "〔被ダメージ時(70%)〕自身：無敵（8s）1回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "被ダメージ時"
+      ],
+      "cond_prob": "70",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "1回",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +320,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に不死(30%で致死ダメージをHP1で耐える)"
+     "item_text_filled": "自身に不死(30%で致死ダメージをHP1で耐える)",
+     "normalized": {
+      "label": "自身：不死 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "不死",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -196,7 +366,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HP50%以下のとき自身の被ダメージを32%の確率で無効化"
+     "item_text_filled": "残HP50%以下のとき自身の被ダメージを32%の確率で無効化",
+     "normalized": {
+      "label": "〔残HP50%以下時(32%)〕自身：被ダメージ無効",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以下時"
+      ],
+      "cond_prob": "32",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "被ダメージ無効",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

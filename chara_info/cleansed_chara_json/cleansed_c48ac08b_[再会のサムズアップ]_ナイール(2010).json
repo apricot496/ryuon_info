@@ -41,7 +41,28 @@
      "target": "公務員の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "公務員の特性を持つ味方に不死(20%で致死ダメージをHP1で耐える)"
+     "item_text_filled": "公務員の特性を持つ味方に不死(20%で致死ダメージをHP1で耐える)",
+     "normalized": {
+      "label": "公務員：不死 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "公務員",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "不死",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "攻撃力の高い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い敵3体へ60%で4.0秒間の封印"
+     "item_text_filled": "攻撃力の高い敵3体へ60%で4.0秒間の封印",
+     "normalized": {
+      "label": "敵3体(攻撃力高)：封印（4s） (60%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "4",
+      "prob": "60",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の防御力を7.0秒間35%上昇"
+     "item_text_filled": "味方全体の防御力を7.0秒間35%上昇",
+     "normalized": {
+      "label": "全体：防御力上昇（7s）35%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "35%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "最も攻撃力の高い敵1体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "最も攻撃力の高い敵1体の攻撃力を7.0秒間80%減少"
+     "item_text_filled": "最も攻撃力の高い敵1体の攻撃力を7.0秒間80%減少",
+     "normalized": {
+      "label": "敵1体(攻撃力最高)：攻撃力減少（7s）80%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "1体",
+       "select": "攻撃力最高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "80%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,28 @@
      "target": "封印状態中の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "封印状態中の敵のスキルクールタイムを18%減速"
+     "item_text_filled": "封印状態中の敵のスキルクールタイムを18%減速",
+     "normalized": {
+      "label": "（戦闘外）：BSのCT減速 18%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "18%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +256,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の戦闘不能直後に敵全体へ6.00秒間の封印付与"
+     "item_text_filled": "自身の戦闘不能直後に敵全体へ6.00秒間の封印付与",
+     "normalized": {
+      "label": "〔自身の戦闘不能直後〕敵全体：封印（6.00s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身の戦闘不能直後"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "6.00",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

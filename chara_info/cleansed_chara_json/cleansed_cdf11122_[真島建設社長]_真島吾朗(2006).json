@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の攻撃力を10%上昇"
+     "item_text_filled": "全味方の攻撃力を10%上昇",
+     "normalized": {
+      "label": "全体：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,28 @@
      "target": "全味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の防御力を10%減少"
+     "item_text_filled": "全味方の防御力を10%減少",
+     "normalized": {
+      "label": "全体：防御力減少 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力減少",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +118,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の攻撃力が10%上昇"
+     "item_text_filled": "全味方の攻撃力が10%上昇",
+     "normalized": {
+      "label": "全体：攻撃力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "敵をランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵をランダムに4回攻撃力140%攻撃"
+     "item_text_filled": "敵をランダムに4回攻撃力140%攻撃",
+     "normalized": {
+      "label": "敵：攻撃 140%×4回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "140%×4回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の会心時の攻撃力を9.0秒間50%上昇"
+     "item_text_filled": "自身の会心時の攻撃力を9.0秒間50%上昇",
+     "normalized": {
+      "label": "〔自身の会心時〕自身：攻撃力上昇（9s）50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身の会心時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "50%",
+      "duration_s": "9",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +243,28 @@
      "target": "敵をランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵をランダムに4回攻撃力140%攻撃"
+     "item_text_filled": "敵をランダムに4回攻撃力140%攻撃",
+     "normalized": {
+      "label": "敵：攻撃 140%×4回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "140%×4回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -146,7 +274,30 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の会心時の攻撃力を14.0秒間70%上昇"
+     "item_text_filled": "自身の会心時の攻撃力を14.0秒間70%上昇",
+     "normalized": {
+      "label": "〔自身の会心時〕自身：攻撃力上昇（14s）70%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身の会心時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "70%",
+      "duration_s": "14",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +322,28 @@
      "target": "防御力の高い敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御力の高い敵へ攻撃力460%攻撃"
+     "item_text_filled": "防御力の高い敵へ攻撃力460%攻撃",
+     "normalized": {
+      "label": "敵(防御力高)：攻撃 460%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "防御力高",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "460%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -181,7 +353,28 @@
      "target": "8.0秒間自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "8.0秒間自身の会心率36%上昇"
+     "item_text_filled": "8.0秒間自身の会心率36%上昇",
+     "normalized": {
+      "label": "（戦闘外）：会心率上昇 36%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "36%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +399,28 @@
      "target": "防御力の高い敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御力の高い敵へ攻撃力460%攻撃"
+     "item_text_filled": "防御力の高い敵へ攻撃力460%攻撃",
+     "normalized": {
+      "label": "敵(防御力高)：攻撃 460%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "防御力高",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "460%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -216,7 +430,28 @@
      "target": "8.0秒間自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "8.0秒間自身の会心率46%上昇"
+     "item_text_filled": "8.0秒間自身の会心率46%上昇",
+     "normalized": {
+      "label": "（戦闘外）：会心率上昇 46%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "46%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -241,7 +476,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "会心率が7.0%上昇（ドンパチ・救援イベント時は更に6.0%上昇）"
+     "item_text_filled": "会心率が7.0%上昇（ドンパチ・救援イベント時は更に6.0%上昇）",
+     "normalized": {
+      "label": "自身：会心率上昇 7%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "7%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -266,7 +522,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃時10%の確率で攻撃力が6%ずつ上昇"
+     "item_text_filled": "攻撃時10%の確率で攻撃力が6%ずつ上昇",
+     "normalized": {
+      "label": "〔攻撃時(10%)〕自身：攻撃力上昇 6%ずつ",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "攻撃時"
+      ],
+      "cond_prob": "10",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "6%ずつ",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -291,7 +570,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃時15%の確率で攻撃力が10%ずつ上昇"
+     "item_text_filled": "攻撃時15%の確率で攻撃力が10%ずつ上昇",
+     "normalized": {
+      "label": "〔攻撃時(15%)〕自身：攻撃力上昇 10%ずつ",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "攻撃時"
+      ],
+      "cond_prob": "15",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "10%ずつ",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

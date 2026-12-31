@@ -41,7 +41,28 @@
      "target": "味方補助タイプ",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方補助タイプの防御力40%上昇"
+     "item_text_filled": "味方補助タイプの防御力40%上昇",
+     "normalized": {
+      "label": "補助タイプ：防御力上昇 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,37 +72,123 @@
      "target": "味方補助タイプ",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方補助タイプのバトル開始時6秒間の無敵(2回)"
+     "item_text_filled": "味方補助タイプのバトル開始時6秒間の無敵(2回)",
+     "normalized": {
+      "label": "補助タイプ：無敵（6s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "2回",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
-     "group_no": "2",
+     "group_no": "1",
      "depends_on": "",
      "item_text": "無敵はプラス効果解除不可",
-     "target": "無敵",
-     "target_source": "明記",
+     "target": "味方補助タイプ",
+     "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "無敵はプラス効果解除不可"
+     "item_text_filled": "味方補助タイプの無敵はプラス効果解除不可",
+     "normalized": {
+      "label": "補助タイプ：プラス効果解除無効（無敵）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（無敵）",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
-     "group_no": "3",
+     "group_no": "2",
      "depends_on": "",
      "item_text": "自身がBS・HACTで特殊効果の対象になった時(防いでも発動)味方補助タイプへ6秒間の無敵(3回)",
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身がBS・HACTで特殊効果の対象になった時(防いでも発動)味方補助タイプへ6秒間の無敵(3回)"
+     "item_text_filled": "自身がBS・HACTで特殊効果の対象になった時(防いでも発動)味方補助タイプへ6秒間の無敵(3回)",
+     "normalized": {
+      "label": "〔自身被特殊効果時〕補助タイプ：無敵（6s）3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "自身被特殊効果時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "3回",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 5,
-     "group_no": "4",
+     "group_no": "3",
      "depends_on": "",
      "item_text": "敵全体へ4秒間の暗闇(60%)",
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体へ4秒間の暗闇(60%)"
+     "item_text_filled": "敵全体へ4秒間の暗闇(60%)",
+     "normalized": {
+      "label": "敵全体：暗闇（4s）（60%）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "暗闇",
+      "amount": "（60%）",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -106,7 +213,28 @@
      "target": "味方補助タイプ",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方補助タイプの防御力40%上昇"
+     "item_text_filled": "味方補助タイプの防御力40%上昇",
+     "normalized": {
+      "label": "補助タイプ：防御力上昇 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -116,37 +244,123 @@
      "target": "味方補助タイプ",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方補助タイプのバトル開始時6秒間の無敵(2回)"
+     "item_text_filled": "味方補助タイプのバトル開始時6秒間の無敵(2回)",
+     "normalized": {
+      "label": "補助タイプ：無敵（6s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "2回",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
-     "group_no": "2",
+     "group_no": "1",
      "depends_on": "",
      "item_text": "無敵はプラス効果解除不可",
-     "target": "無敵",
-     "target_source": "明記",
+     "target": "味方補助タイプ",
+     "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "無敵はプラス効果解除不可"
+     "item_text_filled": "味方補助タイプの無敵はプラス効果解除不可",
+     "normalized": {
+      "label": "補助タイプ：プラス効果解除無効（無敵）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（無敵）",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 4,
-     "group_no": "3",
+     "group_no": "2",
      "depends_on": "",
      "item_text": "ドンパチ・タイマン時に自身がBS・HACTで特殊効果の対象になった時(防いでも発動)味方補助タイプへ6秒間の無敵(3回)",
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に自身がBS・HACTで特殊効果の対象になった時(防いでも発動)味方補助タイプへ6秒間の無敵(3回)"
+     "item_text_filled": "ドンパチ・タイマン時に自身がBS・HACTで特殊効果の対象になった時(防いでも発動)味方補助タイプへ6秒間の無敵(3回)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕〔自身被特殊効果時〕補助タイプ：無敵（6s）3回",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [
+       "自身被特殊効果時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "3回",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 5,
-     "group_no": "4",
+     "group_no": "3",
      "depends_on": "",
      "item_text": "敵全体へ4秒間の暗闇(60%)",
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体へ4秒間の暗闇(60%)"
+     "item_text_filled": "敵全体へ4秒間の暗闇(60%)",
+     "normalized": {
+      "label": "敵全体：暗闇（4s）（60%）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "特殊効果",
+      "effect": "暗闇",
+      "amount": "（60%）",
+      "duration_s": "4",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +385,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の特殊効果回復"
+     "item_text_filled": "味方全体の特殊効果回復",
+     "normalized": {
+      "label": "全体：特殊効果回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "特殊効果回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -181,7 +416,28 @@
      "target": "味方全体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体のバトルスキルCTを7.0秒間30%加速"
+     "item_text_filled": "味方全体のバトルスキルCTを7.0秒間30%加速",
+     "normalized": {
+      "label": "全体：BSのCT加速（7s）30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "30%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -191,7 +447,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に敵3体へ拘束"
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ拘束",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵3体：拘束",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "拘束",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -216,7 +493,28 @@
      "target": "敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵2体へ6.0秒間の封印"
+     "item_text_filled": "敵2体へ6.0秒間の封印",
+     "normalized": {
+      "label": "敵2体：封印（6s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -226,7 +524,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の特殊効果回復"
+     "item_text_filled": "味方全体の特殊効果回復",
+     "normalized": {
+      "label": "全体：特殊効果回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "特殊効果回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -236,7 +555,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に自身へ3.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)"
+     "item_text_filled": "ドンパチ・タイマン時に自身へ3.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕自身：阻害（3s）（BS・HAのステータス上昇効果を無効化）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "阻害",
+      "amount": "（BS・HAのステータス上昇効果を無効化）",
+      "duration_s": "3",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -261,7 +601,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ6.0秒間の封印"
+     "item_text_filled": "敵3体へ6.0秒間の封印",
+     "normalized": {
+      "label": "敵3体：封印（6s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -271,7 +632,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体の特殊効果回復"
+     "item_text_filled": "味方全体の特殊効果回復",
+     "normalized": {
+      "label": "全体：特殊効果回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "特殊効果回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 3,
@@ -281,7 +663,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチ・タイマン時に自身へ2.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)"
+     "item_text_filled": "ドンパチ・タイマン時に自身へ2.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕自身：阻害（2s）（BS・HAのステータス上昇効果を無効化）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "阻害",
+      "amount": "（BS・HAのステータス上昇効果を無効化）",
+      "duration_s": "2",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -306,7 +709,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の特殊効果になる確率を補助タイプの味方人数×25%減少"
+     "item_text_filled": "自身の特殊効果になる確率を補助タイプの味方人数×25%減少",
+     "normalized": {
+      "label": "自身：被特殊効果確率減少 25%×補助タイプの味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被特殊効果確率減少",
+      "amount": "25%×補助タイプの味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -316,7 +740,28 @@
      "target": "攻撃タイプの敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃タイプの敵のバトルスキルの威力を補助タイプの味方人数×12%低減"
+     "item_text_filled": "攻撃タイプの敵のバトルスキルの威力を補助タイプの味方人数×12%低減",
+     "normalized": {
+      "label": "敵[攻撃タイプ]：（未対応）攻撃タイプの敵のBSの威力を補助タイプの味方人数×12%低減",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "攻撃タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -341,7 +786,28 @@
      "target": "補助タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方へ15%分状態異常を除く全ダメージカット"
+     "item_text_filled": "補助タイプの味方へ15%分状態異常を除く全ダメージカット",
+     "normalized": {
+      "label": "補助タイプ：ダメージカット 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -351,7 +817,28 @@
      "target": "補助タイプの味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方へバトルスキルCTを12%加速"
+     "item_text_filled": "補助タイプの味方へバトルスキルCTを12%加速",
+     "normalized": {
+      "label": "補助タイプ：BSのCT加速 12%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "12%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -376,7 +863,30 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの迎撃部隊編成時に自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)敵の攻撃力を5.0秒間40%減少"
+     "item_text_filled": "ドンパチの迎撃部隊編成時に自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)敵の攻撃力を5.0秒間40%減少",
+     "normalized": {
+      "label": "〔ドンパチ迎撃時〕〔自身被特殊効果時〕敵：攻撃力減少（5s）40%",
+      "unresolved": false,
+      "mode": "ドンパチ迎撃時",
+      "cond": [
+       "自身被特殊効果時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "40%",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -386,7 +896,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身のバトルスキルCTを50%進行"
+     "item_text_filled": "自身のバトルスキルCTを50%進行",
+     "normalized": {
+      "label": "自身：BSのCT進行 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

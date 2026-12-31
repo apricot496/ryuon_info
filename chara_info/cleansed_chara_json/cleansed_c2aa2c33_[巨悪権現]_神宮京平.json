@@ -41,7 +41,28 @@
      "target": "味方戦闘不能直後に全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方戦闘不能直後に全味方のHP100%回復"
+     "item_text_filled": "味方戦闘不能直後に全味方のHP100%回復",
+     "normalized": {
+      "label": "味方：HP回復 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -51,7 +72,30 @@
      "target": "防御タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ボスのHP50%以上のとき防御タイプの味方へ40%分状態異常除く全ダメージカット"
+     "item_text_filled": "ボスのHP50%以上のとき防御タイプの味方へ40%分状態異常除く全ダメージカット",
+     "normalized": {
+      "label": "〔ボスのHP50%以上時〕防御タイプ：ダメージカット 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ボスのHP50%以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "防御タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -76,7 +120,28 @@
      "target": "補助タイプの味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "補助タイプの味方の状態異常にする確率を15%上昇"
+     "item_text_filled": "補助タイプの味方の状態異常にする確率を15%上昇",
+     "normalized": {
+      "label": "補助タイプ：状態異常付与確率上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "補助タイプ",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "状態異常付与確率上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +166,28 @@
      "target": "最も残HPの高い味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "最も残HPの高い味方へ10秒間の挑発と反射（被ダメージの45%を攻撃者へ反射）"
+     "item_text_filled": "最も残HPの高い味方へ10秒間の挑発と反射（被ダメージの45%を攻撃者へ反射）",
+     "normalized": {
+      "label": "味方(残HP最高)：挑発（10s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "",
+       "select": "残HP最高",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発",
+      "amount": "",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +212,28 @@
      "target": "最も残HPの高い味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "最も残HPの高い味方へ10秒間の挑発と反射（被ダメージの65%を攻撃者へ反射）"
+     "item_text_filled": "最も残HPの高い味方へ10秒間の挑発と反射（被ダメージの65%を攻撃者へ反射）",
+     "normalized": {
+      "label": "味方(残HP最高)：挑発（10s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "",
+       "select": "残HP最高",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発",
+      "amount": "",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +258,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力200%攻撃"
+     "item_text_filled": "敵単体へ攻撃力200%攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 200%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "200%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -161,7 +289,28 @@
      "target": "味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方3体のHPを8.0秒間1秒毎に4%継続回復"
+     "item_text_filled": "味方3体のHPを8.0秒間1秒毎に4%継続回復",
+     "normalized": {
+      "label": "3体：継続回復（8s）4%/1s",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "継続回復",
+      "amount": "4%/1s",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -186,7 +335,28 @@
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力200%攻撃"
+     "item_text_filled": "敵単体へ攻撃力200%攻撃",
+     "normalized": {
+      "label": "敵単体：攻撃 200%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "単体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "200%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -196,7 +366,28 @@
      "target": "味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方3体のHPを8.0秒間1秒毎に5%継続回復"
+     "item_text_filled": "味方3体のHPを8.0秒間1秒毎に5%継続回復",
+     "normalized": {
+      "label": "3体：継続回復（8s）5%/1s",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "継続回復",
+      "amount": "5%/1s",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -221,7 +412,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自パーティの心属性キャラクター1体につき防御力が6%上昇"
+     "item_text_filled": "自パーティの心属性キャラクター1体につき防御力が6%上昇",
+     "normalized": {
+      "label": "自身：防御力上昇 6%×心属性の味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "6%×心属性の味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -246,7 +458,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自パーティの心属性キャラクター1体につき防御力が12%上昇"
+     "item_text_filled": "自パーティの心属性キャラクター1体につき防御力が12%上昇",
+     "normalized": {
+      "label": "自身：防御力上昇 12%×心属性の味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "12%×心属性の味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -271,7 +504,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "封印状態になる確率を20%減少"
+     "item_text_filled": "封印状態になる確率を20%減少",
+     "normalized": {
+      "label": "自身：被封印確率減少 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被封印確率減少",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

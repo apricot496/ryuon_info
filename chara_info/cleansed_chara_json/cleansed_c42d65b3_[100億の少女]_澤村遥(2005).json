@@ -41,7 +41,30 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ヒートゲージ6以上の時全味方の防御力を10%上昇"
+     "item_text_filled": "ヒートゲージ6以上の時全味方の防御力を10%上昇",
+     "normalized": {
+      "label": "〔ヒートゲージ6以上時〕全体：防御力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ヒートゲージ6以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +89,28 @@
      "target": "残HPが低い味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPが低い味方3体のHP34%回復"
+     "item_text_filled": "残HPが低い味方3体のHP34%回復",
+     "normalized": {
+      "label": "3体(残HP低)：HP回復 34%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "34%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +120,28 @@
      "target": "残HPが低い味方3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPが低い味方3体に14.0秒間の状態異常予防(状態異常を1回まで無効化)"
+     "item_text_filled": "残HPが低い味方3体に14.0秒間の状態異常予防(状態異常を1回まで無効化)",
+     "normalized": {
+      "label": "3体(残HP低)：状態異常予防（14s）1回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "状態異常予防",
+      "amount": "1回",
+      "duration_s": "14",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +166,28 @@
      "target": "残HPが低い味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPが低い味方3体のHP46%回復"
+     "item_text_filled": "残HPが低い味方3体のHP46%回復",
+     "normalized": {
+      "label": "3体(残HP低)：HP回復 46%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "46%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +197,28 @@
      "target": "残HPが低い味方3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPが低い味方3体に14.0秒間の状態異常予防(状態異常を2回まで無効化)"
+     "item_text_filled": "残HPが低い味方3体に14.0秒間の状態異常予防(状態異常を2回まで無効化)",
+     "normalized": {
+      "label": "3体(残HP低)：状態異常予防（14s）2回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "状態異常予防",
+      "amount": "2回",
+      "duration_s": "14",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +243,28 @@
      "target": "残HPが最も低い味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPが最も低い味方のHP80%回復"
+     "item_text_filled": "残HPが最も低い味方のHP80%回復",
+     "normalized": {
+      "label": "味方(残HP最低)：HP回復 80%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "",
+       "select": "残HP最低",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "80%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -146,7 +274,28 @@
      "target": "攻撃力が最も高い味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力が最も高い味方の攻撃力7.0秒間70%上昇"
+     "item_text_filled": "攻撃力が最も高い味方の攻撃力7.0秒間70%上昇",
+     "normalized": {
+      "label": "味方(攻撃力最高)：攻撃力上昇（7s）70%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "",
+       "select": "攻撃力最高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "70%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +320,28 @@
      "target": "残HPが最も低い味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPが最も低い味方のHP90%回復"
+     "item_text_filled": "残HPが最も低い味方のHP90%回復",
+     "normalized": {
+      "label": "味方(残HP最低)：HP回復 90%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "",
+       "select": "残HP最低",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "90%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -181,7 +351,28 @@
      "target": "攻撃力が最も高い味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力が最も高い味方の攻撃力7.0秒間70%上昇"
+     "item_text_filled": "攻撃力が最も高い味方の攻撃力7.0秒間70%上昇",
+     "normalized": {
+      "label": "味方(攻撃力最高)：攻撃力上昇（7s）70%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "",
+       "select": "攻撃力最高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "70%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -206,7 +397,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御力が9%上昇（ドンパチで敵陣営よりも連合Ptの割合が少ない場合は更に9%上昇）"
+     "item_text_filled": "防御力が9%上昇（ドンパチで敵陣営よりも連合Ptの割合が少ない場合は更に9%上昇）",
+     "normalized": {
+      "label": "自身：防御力上昇 9%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "9%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -231,7 +443,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御力が15%上昇（ドンパチで敵陣営よりも連合Ptの割合が少ない場合は更に15%上昇）"
+     "item_text_filled": "防御力が15%上昇（ドンパチで敵陣営よりも連合Ptの割合が少ない場合は更に15%上昇）",
+     "normalized": {
+      "label": "自身：防御力上昇 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -256,7 +489,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HP50%以上のとき防御力が9%上昇"
+     "item_text_filled": "HP50%以上のとき防御力が9%上昇",
+     "normalized": {
+      "label": "〔残HP50%以上時〕自身：防御力上昇 9%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "9%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -281,7 +537,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常になる確率を18%減少"
+     "item_text_filled": "状態異常になる確率を18%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 18%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "18%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,28 @@
      "target": "街の住人の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "街の住人の特性を持つ味方の攻撃力を20%上昇"
+     "item_text_filled": "街の住人の特性を持つ味方の攻撃力を20%上昇",
+     "normalized": {
+      "label": "街の住人：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "街の住人",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "打撲状態の敵を優先で敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "打撲状態の敵を優先で敵3体へ攻撃力900%攻撃"
+     "item_text_filled": "打撲状態の敵を優先で敵3体へ攻撃力900%攻撃",
+     "normalized": {
+      "label": "敵3体(打撲状態を優先)：攻撃 900%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "打撲状態を優先",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "900%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "打撲状態の敵を優先で敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "打撲状態の敵を優先で敵3体へ遅効性の打撲(8秒後に8000ダメージ)"
+     "item_text_filled": "打撲状態の敵を優先で敵3体へ遅効性の打撲(8秒後に8000ダメージ)",
+     "normalized": {
+      "label": "敵3体(打撲状態を優先)：打撲 （8秒後に8000ダメージ）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "打撲状態を優先",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "打撲",
+      "amount": "（8秒後に8000ダメージ）",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "状態異常の味方優先で3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常の味方優先で3体の状態異常回復"
+     "item_text_filled": "状態異常の味方優先で3体の状態異常回復",
+     "normalized": {
+      "label": "状態異常：状態異常回復",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "状態異常",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "状態異常回復",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ打撲(10.0秒間で4000ダメージ)"
+     "item_text_filled": "敵3体へ打撲(10.0秒間で4000ダメージ)",
+     "normalized": {
+      "label": "敵3体：打撲（10s）4000",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "打撲",
+      "amount": "4000",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常になる確率を50%減少"
+     "item_text_filled": "状態異常になる確率を50%減少",
+     "normalized": {
+      "label": "自身：被状態異常確率減少 50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "耐性",
+      "effect": "被状態異常確率減少",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -146,7 +272,30 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "ボス襲撃時の獲得Ptが9%上昇"
+     "item_text_filled": "ボス襲撃時の獲得Ptが9%上昇",
+     "normalized": {
+      "label": "〔ボス襲撃時〕（戦闘外）：獲得Pt上昇 9%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "ボス襲撃時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "獲得Pt上昇",
+      "amount": "9%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +320,30 @@
      "target": "状態異常中の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "状態異常中の敵に対して攻撃力が30%上昇"
+     "item_text_filled": "状態異常中の敵に対して攻撃力が30%上昇",
+     "normalized": {
+      "label": "〔状態異常中の敵に対して〕自身：攻撃力上昇 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "状態異常中の敵に対して"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の無敵はプラス効果解除の効果を受けない(ドンパチ・タイマン時)"
+     "item_text_filled": "全味方の無敵はプラス効果解除の効果を受けない(ドンパチ・タイマン時)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕全体：プラス効果解除",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "解除",
+      "effect": "プラス効果解除",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵味方全体に10.0秒間の無敵(受ける攻撃を3回まで無効)"
+     "item_text_filled": "敵味方全体に10.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "normalized": {
+      "label": "敵味方全体：無敵（10s）3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "3回",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "攻撃力の高い味方2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い味方2体の攻撃力を8秒間、敵味方全体の無敵状態の人数×8%上昇"
+     "item_text_filled": "攻撃力の高い味方2体の攻撃力を8秒間、敵味方全体の無敵状態の人数×8%上昇",
+     "normalized": {
+      "label": "2体(攻撃力高)：（未対応）攻撃力の高い味方2体の攻撃力を8秒間、敵味方全体の無敵状態の人数×8%上昇",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -116,7 +179,28 @@
      "target": "敵味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵味方全体の無敵状態の人数×6%自身のスキルCT加速"
+     "item_text_filled": "敵味方全体の無敵状態の人数×6%自身のスキルCT加速",
+     "normalized": {
+      "label": "敵味方全体：（未対応）敵味方全体の無敵状態の人数×6%自身のBSCT加速",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -141,7 +225,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の回避率を10.0%上昇"
+     "item_text_filled": "自身の回避率を10.0%上昇",
+     "normalized": {
+      "label": "自身：回避率上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -166,7 +271,28 @@
      "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "味方全体が発動した味方へ適用するバトルスキル・ヒートアクションの無敵の効果を1回増加(ドンパチ・タイマン時)"
+     "item_text_filled": "味方全体が発動した味方へ適用するバトルスキル・ヒートアクションの無敵の効果を1回増加(ドンパチ・タイマン時)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕全体：（未対応）味方全体が発動した味方へ適用するBS・HAの無敵の効果を1回増加",
+      "unresolved": true,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

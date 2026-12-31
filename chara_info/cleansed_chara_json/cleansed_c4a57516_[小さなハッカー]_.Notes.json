@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の状態異常にする確率を5%上昇"
+     "item_text_filled": "全味方の状態異常にする確率を5%上昇",
+     "normalized": {
+      "label": "全体：状態異常付与確率上昇 5%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "状態異常付与確率上昇",
+      "amount": "5%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "残HPが最も低い味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPが最も低い味方のHP47%回復"
+     "item_text_filled": "残HPが最も低い味方のHP47%回復",
+     "normalized": {
+      "label": "味方(残HP最低)：HP回復 47%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "",
+       "select": "残HP最低",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "47%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "防御力の高い敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御力の高い敵2体の回避率8.0秒間36.0%減少"
+     "item_text_filled": "防御力の高い敵2体の回避率8.0秒間36.0%減少",
+     "normalized": {
+      "label": "敵2体(防御力高)：回避率減少（8s）36%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "防御力高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率減少",
+      "amount": "36%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "攻撃力の高い敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い敵2体の攻撃力と防御力を7.0秒間41%減少"
+     "item_text_filled": "攻撃力の高い敵2体の攻撃力と防御力を7.0秒間41%減少",
+     "normalized": {
+      "label": "敵2体(攻撃力高)：攻撃力・防御力減少（7s）41%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力・防御力減少",
+      "amount": "41%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃時10%の確率でHPが24%回復"
+     "item_text_filled": "攻撃時10%の確率でHPが24%回復",
+     "normalized": {
+      "label": "〔攻撃時(10%)〕自身：HP回復 24%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "攻撃時"
+      ],
+      "cond_prob": "10",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "24%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

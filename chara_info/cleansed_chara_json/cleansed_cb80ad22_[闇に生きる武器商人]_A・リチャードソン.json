@@ -41,7 +41,28 @@
      "target": "ボス",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ボスのHP50%以上のときボスの攻撃力・防御力・スキルCTを75%上昇・加速"
+     "item_text_filled": "ボスのHP50%以上のときボスの攻撃力・防御力・スキルCTを75%上昇・加速",
+     "normalized": {
+      "label": "ボス：（未対応）ボスのHP50%以上のときボスの攻撃力・防御力・BSCTを75%上昇・加速",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "ボス",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の回避率が5.0%上昇"
+     "item_text_filled": "全味方の回避率が5.0%上昇",
+     "normalized": {
+      "label": "全体：回避率上昇 5%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "回避率上昇",
+      "amount": "5%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体へ攻撃力210%攻撃"
+     "item_text_filled": "敵全体へ攻撃力210%攻撃",
+     "normalized": {
+      "label": "敵全体：攻撃 210%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "210%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -116,7 +179,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体へ攻撃力240%攻撃"
+     "item_text_filled": "敵全体へ攻撃力240%攻撃",
+     "normalized": {
+      "label": "敵全体：攻撃 240%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "240%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -141,7 +225,28 @@
      "target": "残HPが高い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPが高い敵3体へ攻撃力230%攻撃"
+     "item_text_filled": "残HPが高い敵3体へ攻撃力230%攻撃",
+     "normalized": {
+      "label": "敵3体(残HP高)：攻撃 230%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "残HP高",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "230%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -151,7 +256,28 @@
      "target": "残HPが高い敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPが高い敵3体へ42%で出血（8.0秒間でHP11%減少）"
+     "item_text_filled": "残HPが高い敵3体へ42%で出血（8.0秒間でHP11%減少）",
+     "normalized": {
+      "label": "敵3体(残HP高)：出血（8s）HP11% (42%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "残HP高",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "出血",
+      "amount": "HP11%",
+      "duration_s": "8",
+      "prob": "42",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -176,7 +302,28 @@
      "target": "残HPが高い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPが高い敵3体へ攻撃力300%攻撃"
+     "item_text_filled": "残HPが高い敵3体へ攻撃力300%攻撃",
+     "normalized": {
+      "label": "敵3体(残HP高)：攻撃 300%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "残HP高",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "300%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -186,7 +333,28 @@
      "target": "残HPが高い敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPが高い敵3体へ42%で出血（8.0秒間でHP11%減少）"
+     "item_text_filled": "残HPが高い敵3体へ42%で出血（8.0秒間でHP11%減少）",
+     "normalized": {
+      "label": "敵3体(残HP高)：出血（8s）HP11% (42%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "残HP高",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "出血",
+      "amount": "HP11%",
+      "duration_s": "8",
+      "prob": "42",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -211,7 +379,30 @@
      "target": "心属性の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "心属性の敵に対して攻撃力が14%上昇"
+     "item_text_filled": "心属性の敵に対して攻撃力が14%上昇",
+     "normalized": {
+      "label": "〔心属性の敵に対して〕自身：攻撃力上昇 14%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "心属性の敵に対して"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "14%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -236,7 +427,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃時15%の確率でHPが30%回復"
+     "item_text_filled": "攻撃時15%の確率でHPが30%回復",
+     "normalized": {
+      "label": "〔攻撃時(15%)〕自身：HP回復 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "攻撃時"
+      ],
+      "cond_prob": "15",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -261,7 +475,30 @@
      "target": "",
      "target_source": "戦闘外",
      "battle_scope": "戦闘外",
-     "item_text_filled": "襲撃部隊の攻撃時、獲得Ptが7%上昇"
+     "item_text_filled": "襲撃部隊の攻撃時、獲得Ptが7%上昇",
+     "normalized": {
+      "label": "〔襲撃時〕〔攻撃時〕（戦闘外）：獲得Pt上昇 7%",
+      "unresolved": false,
+      "mode": "襲撃時",
+      "cond": [
+       "攻撃時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "獲得Pt上昇",
+      "amount": "7%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

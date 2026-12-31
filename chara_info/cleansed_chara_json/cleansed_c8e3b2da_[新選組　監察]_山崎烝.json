@@ -41,7 +41,28 @@
      "target": "陰属性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "陰属性の味方の防御力が10％上昇"
+     "item_text_filled": "陰属性の味方の防御力が10％上昇",
+     "normalized": {
+      "label": "陰属性：防御力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "陰属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "最も攻撃力の高い敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "最も攻撃力の高い敵へ8秒間攻撃力40%減少"
+     "item_text_filled": "最も攻撃力の高い敵へ8秒間攻撃力40%減少",
+     "normalized": {
+      "label": "敵(攻撃力最高)：攻撃力減少（8s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "攻撃力最高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "40%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "最も攻撃力の高い敵",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "最も攻撃力の高い敵へスキルCTを50%減速(ドンパチ・タイマン時)"
+     "item_text_filled": "最も攻撃力の高い敵へスキルCTを50%減速(ドンパチ・タイマン時)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵(攻撃力最高)：BSのCT減速 50%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "攻撃力最高",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵全体へ50%で6.0秒間の封印"
+     "item_text_filled": "敵全体へ50%で6.0秒間の封印",
+     "normalized": {
+      "label": "敵全体：封印（6s） (50%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "50",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -126,7 +210,30 @@
      "target": "敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "通常攻撃時50%の確率で敵の攻撃力を7秒間20%減少"
+     "item_text_filled": "通常攻撃時50%の確率で敵の攻撃力を7秒間20%減少",
+     "normalized": {
+      "label": "〔通常攻撃時(50%)〕敵：攻撃力減少（7s）20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "通常攻撃時"
+      ],
+      "cond_prob": "50",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "20%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +258,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "20.0%の確率で攻撃を回避"
+     "item_text_filled": "20.0%の確率で攻撃を回避",
+     "normalized": {
+      "label": "自身：攻撃回避 (20%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "攻撃回避",
+      "amount": "",
+      "duration_s": "",
+      "prob": "20",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

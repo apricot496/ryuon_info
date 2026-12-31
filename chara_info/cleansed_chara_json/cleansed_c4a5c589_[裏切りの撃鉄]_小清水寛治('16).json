@@ -41,7 +41,28 @@
      "target": "地方極道の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "地方極道の特性を持つ味方の攻撃力を20%上昇"
+     "item_text_filled": "地方極道の特性を持つ味方の攻撃力を20%上昇",
+     "normalized": {
+      "label": "地方極道：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "地方極道",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵ランダム",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵ランダムに5回攻撃力400%攻撃"
+     "item_text_filled": "敵ランダムに5回攻撃力400%攻撃",
+     "normalized": {
+      "label": "敵：攻撃 400%×5回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "400%×5回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "地方極道の特性を持つ敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "地方極道の特性を持つ敵へ防御力無視で300%の追撃(ドンパチ・タイマン時)"
+     "item_text_filled": "地方極道の特性を持つ敵へ防御力無視で300%の追撃(ドンパチ・タイマン時)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[地方極道]：（未対応）地方極道の特性を持つ敵へ防御力無視で300%の追撃",
+      "unresolved": true,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "地方極道",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "防御タイプ優先で敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプ優先で敵2体へ攻撃力350%防御力無視攻撃"
+     "item_text_filled": "防御タイプ優先で敵2体へ攻撃力350%防御力無視攻撃",
+     "normalized": {
+      "label": "敵2体(防御タイプ優先)：防御力無視攻撃 350%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "防御タイプ優先",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "防御力無視攻撃",
+      "amount": "350%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "防御タイプ優先で敵2体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "防御タイプ優先で敵2体へスキルクールタイムを6.0秒間40%減速(ドンパチ・タイマン時)"
+     "item_text_filled": "防御タイプ優先で敵2体へスキルクールタイムを6.0秒間40%減速(ドンパチ・タイマン時)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵2体(防御タイプ優先)：BSのCT減速（6s）40%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "防御タイプ優先",
+       "exclude_self": false
+      },
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "40%",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +241,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の攻撃力を敵の防御タイプ人数×8%上昇"
+     "item_text_filled": "自身の攻撃力を敵の防御タイプ人数×8%上昇",
+     "normalized": {
+      "label": "自身：攻撃力上昇 8%×敵の防御タイプ人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "8%×敵の防御タイプ人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -161,7 +287,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の攻撃力を地方極道の特性をもつ味方人数×8%上昇"
+     "item_text_filled": "自身の攻撃力を地方極道の特性をもつ味方人数×8%上昇",
+     "normalized": {
+      "label": "自身：（未対応）自身の攻撃力を地方極道の特性をもつ味方人数×8%上昇",
+      "unresolved": true,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

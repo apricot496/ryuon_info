@@ -24,7 +24,7 @@
 
 **Not started / backlog**
 
-- 正規化（c_cleansing_02、c_cleansing_01 から呼ぶモジュール）: 表記統一・省略主語の補完・発動条件/対象/効果種別/値への分解
+- 正規化（c_cleansing_02）: 2027-01-01 に c_cleansing_01 へ組み込み済み（読めた割合 97%、未対応は unresolved=true）。残り: まれな言い回し約450件、表記ゆれの確認
 - アプリ（静的サイト / Cloudflare Pages）は正規化後
 
 - 出力HTMLの内容レビュー

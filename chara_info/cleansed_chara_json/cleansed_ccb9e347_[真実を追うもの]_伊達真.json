@@ -41,7 +41,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "クエストのアイテムドロップ率が5%上昇"
+     "item_text_filled": "クエストのアイテムドロップ率が5%上昇",
+     "normalized": {
+      "label": "〔クエスト〕（戦闘外）：アイテムドロップ率上昇 5%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "クエスト"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "戦闘外",
+      "effect": "アイテムドロップ率上昇",
+      "amount": "5%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +89,28 @@
      "target": "速度が高い敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "速度が高い敵2体へ33%で6.0秒間の麻痺"
+     "item_text_filled": "速度が高い敵2体へ33%で6.0秒間の麻痺",
+     "normalized": {
+      "label": "敵2体(速度高)：麻痺（6s） (33%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "速度高",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "麻痺",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "33",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +135,28 @@
      "target": "攻撃力が高い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力が高い敵3体へ33%で6.0秒間の麻痺"
+     "item_text_filled": "攻撃力が高い敵3体へ33%で6.0秒間の麻痺",
+     "normalized": {
+      "label": "敵3体(攻撃力高)：麻痺（6s） (33%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "麻痺",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "33",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -116,7 +181,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HP50%以上のとき防御力が9%上昇"
+     "item_text_filled": "HP50%以上のとき防御力が9%上昇",
+     "normalized": {
+      "label": "〔残HP50%以上時〕自身：防御力上昇 9%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "残HP50%以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "9%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   }

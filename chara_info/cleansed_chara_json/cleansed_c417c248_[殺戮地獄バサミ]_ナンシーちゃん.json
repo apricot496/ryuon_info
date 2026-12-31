@@ -41,7 +41,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の会心威力が40%上昇"
+     "item_text_filled": "自身の会心威力が40%上昇",
+     "normalized": {
+      "label": "自身：会心威力上昇 40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心威力上昇",
+      "amount": "40%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ防御力50%無視で攻撃力300%攻撃"
+     "item_text_filled": "敵3体へ防御力50%無視で攻撃力300%攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 300%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "300%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +118,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ出血(10.0秒間でHP10%減少)"
+     "item_text_filled": "敵3体へ出血(10.0秒間でHP10%減少)",
+     "normalized": {
+      "label": "敵3体：出血（10s）HP10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "出血",
+      "amount": "HP10%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +164,28 @@
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ攻撃力700%攻撃"
+     "item_text_filled": "敵3体へ攻撃力700%攻撃",
+     "normalized": {
+      "label": "敵3体：攻撃 700%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "700%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +195,28 @@
      "target": "敵3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ出血(10.0秒間でHP10%減少)"
+     "item_text_filled": "敵3体へ出血(10.0秒間でHP10%減少)",
+     "normalized": {
+      "label": "敵3体：出血（10s）HP10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "出血",
+      "amount": "HP10%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -132,31 +237,161 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "70%で｢敵2体へ攻撃力400%攻撃",
-     "target": "70%で｢敵2体",
-     "target_source": "明記",
+     "item_text": "70%で｢敵2体へ攻撃力400%攻撃と出血(10.0秒間でHP10%減少)｣または30%で｢敵2体へ攻撃力1500%攻撃と出血(10.0秒間でHP30%減少)｣(どちらかの効果が発動)",
+     "target": "自身",
+     "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "70%で｢敵2体へ攻撃力400%攻撃"
-    },
-    {
-     "item_no": 2,
-     "group_no": "2",
-     "depends_on": "",
-     "item_text": "出血(10.0秒間でHP10%減少)｣または30%で｢敵2体へ攻撃力1500%攻撃",
-     "target": "出血(10.0秒間でHP10%減少)｣または30%で｢敵2体",
-     "target_source": "明記",
-     "battle_scope": "戦闘内",
-     "item_text_filled": "出血(10.0秒間でHP10%減少)｣または30%で｢敵2体へ攻撃力1500%攻撃"
-    },
-    {
-     "item_no": 3,
-     "group_no": "2",
-     "depends_on": "",
-     "item_text": "出血(10.0秒間でHP30%減少)｣(どちらかの効果が発動)",
-     "target": "出血(10.0秒間でHP10%減少)｣または30%で｢敵2体",
-     "target_source": "引継",
-     "battle_scope": "戦闘内",
-     "item_text_filled": "出血(10.0秒間でHP10%減少)｣または30%で｢敵2体へ出血(10.0秒間でHP30%減少)｣(どちらかの効果が発動)"
+     "item_text_filled": "70%で｢敵2体へ攻撃力400%攻撃と出血(10.0秒間でHP10%減少)｣または30%で｢敵2体へ攻撃力1500%攻撃と出血(10.0秒間でHP30%減少)｣(どちらかの効果が発動)",
+     "or_branches": [
+      {
+       "prob": "70",
+       "items": [
+        {
+         "group_no": "1",
+         "depends_on": "",
+         "item_text": "敵2体へ攻撃力400%攻撃",
+         "target": "敵2体",
+         "target_source": "明記",
+         "battle_scope": "戦闘内",
+         "item_text_filled": "敵2体へ攻撃力400%攻撃"
+        },
+        {
+         "group_no": "1",
+         "depends_on": "",
+         "item_text": "出血(10.0秒間でHP10%減少)",
+         "target": "敵2体",
+         "target_source": "引継",
+         "battle_scope": "戦闘内",
+         "item_text_filled": "敵2体へ出血(10.0秒間でHP10%減少)"
+        }
+       ]
+      },
+      {
+       "prob": "30",
+       "items": [
+        {
+         "group_no": "1",
+         "depends_on": "",
+         "item_text": "敵2体へ攻撃力1500%攻撃",
+         "target": "敵2体",
+         "target_source": "明記",
+         "battle_scope": "戦闘内",
+         "item_text_filled": "敵2体へ攻撃力1500%攻撃"
+        },
+        {
+         "group_no": "1",
+         "depends_on": "",
+         "item_text": "出血(10.0秒間でHP30%減少)",
+         "target": "敵2体",
+         "target_source": "引継",
+         "battle_scope": "戦闘内",
+         "item_text_filled": "敵2体へ出血(10.0秒間でHP30%減少)"
+        }
+       ]
+      }
+     ],
+     "normalized": {
+      "label": "(70%)敵2体：攻撃 400%＋出血（10s）HP10% or (30%)敵2体：攻撃 1500%＋出血（10s）HP30%",
+      "unresolved": false,
+      "mode": "",
+      "category": "二択",
+      "or_branches": [
+       {
+        "prob": "70",
+        "items": [
+         {
+          "label": "敵2体：攻撃 400%",
+          "unresolved": false,
+          "mode": "",
+          "cond": [],
+          "cond_prob": "",
+          "target": {
+           "side": "敵",
+           "filter": "",
+           "count": "2体",
+           "select": "",
+           "exclude_self": false
+          },
+          "category": "攻撃",
+          "effect": "攻撃",
+          "amount": "400%",
+          "duration_s": "",
+          "prob": "",
+          "note": "",
+          "rule_note": ""
+         },
+         {
+          "label": "敵2体：出血（10s）HP10%",
+          "unresolved": false,
+          "mode": "",
+          "cond": [],
+          "cond_prob": "",
+          "target": {
+           "side": "敵",
+           "filter": "",
+           "count": "2体",
+           "select": "",
+           "exclude_self": false
+          },
+          "category": "状態異常",
+          "effect": "出血",
+          "amount": "HP10%",
+          "duration_s": "10",
+          "prob": "",
+          "note": "",
+          "rule_note": ""
+         }
+        ]
+       },
+       {
+        "prob": "30",
+        "items": [
+         {
+          "label": "敵2体：攻撃 1500%",
+          "unresolved": false,
+          "mode": "",
+          "cond": [],
+          "cond_prob": "",
+          "target": {
+           "side": "敵",
+           "filter": "",
+           "count": "2体",
+           "select": "",
+           "exclude_self": false
+          },
+          "category": "攻撃",
+          "effect": "攻撃",
+          "amount": "1500%",
+          "duration_s": "",
+          "prob": "",
+          "note": "",
+          "rule_note": ""
+         },
+         {
+          "label": "敵2体：出血（10s）HP30%",
+          "unresolved": false,
+          "mode": "",
+          "cond": [],
+          "cond_prob": "",
+          "target": {
+           "side": "敵",
+           "filter": "",
+           "count": "2体",
+           "select": "",
+           "exclude_self": false
+          },
+          "category": "状態異常",
+          "effect": "出血",
+          "amount": "HP30%",
+          "duration_s": "10",
+          "prob": "",
+          "note": "",
+          "rule_note": ""
+         }
+        ]
+       }
+      ]
+     }
     }
    ]
   },
@@ -177,31 +412,161 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "50%で｢敵2体へ攻撃力500%攻撃",
-     "target": "50%で｢敵2体",
-     "target_source": "明記",
+     "item_text": "50%で｢敵2体へ攻撃力500%攻撃と出血(10.0秒間でHP10%減少)｣または50%で｢敵2体へ攻撃力1500%攻撃と出血(10.0秒間でHP30%減少)｣(どちらかの効果が発動)",
+     "target": "自身",
+     "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "50%で｢敵2体へ攻撃力500%攻撃"
-    },
-    {
-     "item_no": 2,
-     "group_no": "2",
-     "depends_on": "",
-     "item_text": "出血(10.0秒間でHP10%減少)｣または50%で｢敵2体へ攻撃力1500%攻撃",
-     "target": "出血(10.0秒間でHP10%減少)｣または50%で｢敵2体",
-     "target_source": "明記",
-     "battle_scope": "戦闘内",
-     "item_text_filled": "出血(10.0秒間でHP10%減少)｣または50%で｢敵2体へ攻撃力1500%攻撃"
-    },
-    {
-     "item_no": 3,
-     "group_no": "2",
-     "depends_on": "",
-     "item_text": "出血(10.0秒間でHP30%減少)｣(どちらかの効果が発動)",
-     "target": "出血(10.0秒間でHP10%減少)｣または50%で｢敵2体",
-     "target_source": "引継",
-     "battle_scope": "戦闘内",
-     "item_text_filled": "出血(10.0秒間でHP10%減少)｣または50%で｢敵2体へ出血(10.0秒間でHP30%減少)｣(どちらかの効果が発動)"
+     "item_text_filled": "50%で｢敵2体へ攻撃力500%攻撃と出血(10.0秒間でHP10%減少)｣または50%で｢敵2体へ攻撃力1500%攻撃と出血(10.0秒間でHP30%減少)｣(どちらかの効果が発動)",
+     "or_branches": [
+      {
+       "prob": "50",
+       "items": [
+        {
+         "group_no": "1",
+         "depends_on": "",
+         "item_text": "敵2体へ攻撃力500%攻撃",
+         "target": "敵2体",
+         "target_source": "明記",
+         "battle_scope": "戦闘内",
+         "item_text_filled": "敵2体へ攻撃力500%攻撃"
+        },
+        {
+         "group_no": "1",
+         "depends_on": "",
+         "item_text": "出血(10.0秒間でHP10%減少)",
+         "target": "敵2体",
+         "target_source": "引継",
+         "battle_scope": "戦闘内",
+         "item_text_filled": "敵2体へ出血(10.0秒間でHP10%減少)"
+        }
+       ]
+      },
+      {
+       "prob": "50",
+       "items": [
+        {
+         "group_no": "1",
+         "depends_on": "",
+         "item_text": "敵2体へ攻撃力1500%攻撃",
+         "target": "敵2体",
+         "target_source": "明記",
+         "battle_scope": "戦闘内",
+         "item_text_filled": "敵2体へ攻撃力1500%攻撃"
+        },
+        {
+         "group_no": "1",
+         "depends_on": "",
+         "item_text": "出血(10.0秒間でHP30%減少)",
+         "target": "敵2体",
+         "target_source": "引継",
+         "battle_scope": "戦闘内",
+         "item_text_filled": "敵2体へ出血(10.0秒間でHP30%減少)"
+        }
+       ]
+      }
+     ],
+     "normalized": {
+      "label": "(50%)敵2体：攻撃 500%＋出血（10s）HP10% or (50%)敵2体：攻撃 1500%＋出血（10s）HP30%",
+      "unresolved": false,
+      "mode": "",
+      "category": "二択",
+      "or_branches": [
+       {
+        "prob": "50",
+        "items": [
+         {
+          "label": "敵2体：攻撃 500%",
+          "unresolved": false,
+          "mode": "",
+          "cond": [],
+          "cond_prob": "",
+          "target": {
+           "side": "敵",
+           "filter": "",
+           "count": "2体",
+           "select": "",
+           "exclude_self": false
+          },
+          "category": "攻撃",
+          "effect": "攻撃",
+          "amount": "500%",
+          "duration_s": "",
+          "prob": "",
+          "note": "",
+          "rule_note": ""
+         },
+         {
+          "label": "敵2体：出血（10s）HP10%",
+          "unresolved": false,
+          "mode": "",
+          "cond": [],
+          "cond_prob": "",
+          "target": {
+           "side": "敵",
+           "filter": "",
+           "count": "2体",
+           "select": "",
+           "exclude_self": false
+          },
+          "category": "状態異常",
+          "effect": "出血",
+          "amount": "HP10%",
+          "duration_s": "10",
+          "prob": "",
+          "note": "",
+          "rule_note": ""
+         }
+        ]
+       },
+       {
+        "prob": "50",
+        "items": [
+         {
+          "label": "敵2体：攻撃 1500%",
+          "unresolved": false,
+          "mode": "",
+          "cond": [],
+          "cond_prob": "",
+          "target": {
+           "side": "敵",
+           "filter": "",
+           "count": "2体",
+           "select": "",
+           "exclude_self": false
+          },
+          "category": "攻撃",
+          "effect": "攻撃",
+          "amount": "1500%",
+          "duration_s": "",
+          "prob": "",
+          "note": "",
+          "rule_note": ""
+         },
+         {
+          "label": "敵2体：出血（10s）HP30%",
+          "unresolved": false,
+          "mode": "",
+          "cond": [],
+          "cond_prob": "",
+          "target": {
+           "side": "敵",
+           "filter": "",
+           "count": "2体",
+           "select": "",
+           "exclude_self": false
+          },
+          "category": "状態異常",
+          "effect": "出血",
+          "amount": "HP30%",
+          "duration_s": "10",
+          "prob": "",
+          "note": "",
+          "rule_note": ""
+         }
+        ]
+       }
+      ]
+     }
     }
    ]
   },
@@ -226,7 +591,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の会心率を動物の特性を持つ味方人数×20%上昇"
+     "item_text_filled": "自身の会心率を動物の特性を持つ味方人数×20%上昇",
+     "normalized": {
+      "label": "自身：会心率上昇 20%×動物の特性を持つ味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "20%×動物の特性を持つ味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -251,7 +637,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の会心率を動物の特性を持つ味方人数×25%上昇"
+     "item_text_filled": "自身の会心率を動物の特性を持つ味方人数×25%上昇",
+     "normalized": {
+      "label": "自身：会心率上昇 25%×動物の特性を持つ味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "会心率上昇",
+      "amount": "25%×動物の特性を持つ味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -276,7 +683,30 @@
      "target": "出血状態の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "出血状態の敵に対して攻撃力が20%上昇"
+     "item_text_filled": "出血状態の敵に対して攻撃力が20%上昇",
+     "normalized": {
+      "label": "〔出血状態の敵に対して〕自身：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "出血状態の敵に対して"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -301,7 +731,30 @@
      "target": "出血状態の敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "出血状態の敵に対して攻撃力が25%上昇"
+     "item_text_filled": "出血状態の敵に対して攻撃力が25%上昇",
+     "normalized": {
+      "label": "〔出血状態の敵に対して〕自身：攻撃力上昇 25%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "出血状態の敵に対して"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "25%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -326,7 +779,28 @@
      "target": "動物の特性を持つ味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "動物の特性を持つ味方へ15%分状態異常を除く全ダメージカット"
+     "item_text_filled": "動物の特性を持つ味方へ15%分状態異常を除く全ダメージカット",
+     "normalized": {
+      "label": "動物：ダメージカット 15%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "動物",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "15%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

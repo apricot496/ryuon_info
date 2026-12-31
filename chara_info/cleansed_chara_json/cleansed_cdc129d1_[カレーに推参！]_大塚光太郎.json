@@ -41,7 +41,28 @@
      "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の防御力が10%上昇"
+     "item_text_filled": "全味方の防御力が10%上昇",
+     "normalized": {
+      "label": "全体：防御力上昇 10%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "10%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,30 @@
      "target": "心属性の味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "【タイマン専用】ヒートゲージ6以上のとき心属性の味方の攻撃力100%上昇"
+     "item_text_filled": "【タイマン専用】ヒートゲージ6以上のとき心属性の味方の攻撃力100%上昇",
+     "normalized": {
+      "label": "〔タイマン時〕〔ヒートゲージ6以上時〕心属性：攻撃力上昇 100%",
+      "unresolved": false,
+      "mode": "タイマン時",
+      "cond": [
+       "ヒートゲージ6以上時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "心属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -76,7 +120,28 @@
      "target": "心属性の味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "心属性の味方の防御力100%減少"
+     "item_text_filled": "心属性の味方の防御力100%減少",
+     "normalized": {
+      "label": "心属性：防御力減少 100%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "心属性",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力減少",
+      "amount": "100%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -101,7 +166,28 @@
      "target": "残HPの低い味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPの低い味方3体へ8秒間防御力45%上昇"
+     "item_text_filled": "残HPの低い味方3体へ8秒間防御力45%上昇",
+     "normalized": {
+      "label": "3体(残HP低)：防御力上昇（8s）45%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "45%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -111,7 +197,30 @@
      "target": "残HPの低い味方3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HPを1秒毎に残HPの低い味方3体へ4%継続回復"
+     "item_text_filled": "HPを1秒毎に残HPの低い味方3体へ4%継続回復",
+     "normalized": {
+      "label": "〔HPを1秒毎〕3体(残HP低)：（未対応）HPを1秒毎に残HPの低い味方3体へ4%継続回復",
+      "unresolved": true,
+      "mode": "",
+      "cond": [
+       "HPを1秒毎"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -136,7 +245,28 @@
      "target": "残HPの低い味方3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "残HPの低い味方3体へ8秒間防御力50%上昇"
+     "item_text_filled": "残HPの低い味方3体へ8秒間防御力50%上昇",
+     "normalized": {
+      "label": "3体(残HP低)：防御力上昇（8s）50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "50%",
+      "duration_s": "8",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -146,7 +276,30 @@
      "target": "残HPの低い味方3体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "HPを1秒毎に残HPの低い味方3体へ6%継続回復"
+     "item_text_filled": "HPを1秒毎に残HPの低い味方3体へ6%継続回復",
+     "normalized": {
+      "label": "〔HPを1秒毎〕3体(残HP低)：（未対応）HPを1秒毎に残HPの低い味方3体へ6%継続回復",
+      "unresolved": true,
+      "mode": "",
+      "cond": [
+       "HPを1秒毎"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "残HP低",
+       "exclude_self": false
+      },
+      "category": "",
+      "effect": "",
+      "amount": "",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -171,7 +324,28 @@
      "target": "攻撃力の高い敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い敵2体の攻撃力と防御力を7.0秒間60%減少"
+     "item_text_filled": "攻撃力の高い敵2体の攻撃力と防御力を7.0秒間60%減少",
+     "normalized": {
+      "label": "敵2体(攻撃力高)：攻撃力・防御力減少（7s）60%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力・防御力減少",
+      "amount": "60%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -196,7 +370,28 @@
      "target": "攻撃力の高い敵2体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い敵2体の攻撃力と防御力を7.0秒間60%減少"
+     "item_text_filled": "攻撃力の高い敵2体の攻撃力と防御力を7.0秒間60%減少",
+     "normalized": {
+      "label": "敵2体(攻撃力高)：攻撃力・防御力減少（7s）60%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "2体",
+       "select": "攻撃力高",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力・防御力減少",
+      "amount": "60%",
+      "duration_s": "7",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -221,7 +416,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃時10%の確率でHPが24%回復"
+     "item_text_filled": "攻撃時10%の確率でHPが24%回復",
+     "normalized": {
+      "label": "〔攻撃時(10%)〕自身：HP回復 24%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "攻撃時"
+      ],
+      "cond_prob": "10",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "24%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -246,7 +464,30 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃時10%の確率でHPが30%回復"
+     "item_text_filled": "攻撃時10%の確率でHPが30%回復",
+     "normalized": {
+      "label": "〔攻撃時(10%)〕自身：HP回復 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "攻撃時"
+      ],
+      "cond_prob": "10",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -271,7 +512,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自パーティの心属性キャラクター1体につき防御力が6%上昇"
+     "item_text_filled": "自パーティの心属性キャラクター1体につき防御力が6%上昇",
+     "normalized": {
+      "label": "自身：防御力上昇 6%×心属性の味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "6%×心属性の味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -296,7 +558,28 @@
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自パーティの心属性キャラクター1体につき防御力が11%上昇"
+     "item_text_filled": "自パーティの心属性キャラクター1体につき防御力が11%上昇",
+     "normalized": {
+      "label": "自身：防御力上昇 11%×心属性の味方人数",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "11%×心属性の味方人数",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },

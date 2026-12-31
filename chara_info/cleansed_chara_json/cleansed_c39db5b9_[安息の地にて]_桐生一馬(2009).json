@@ -41,7 +41,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身の防御力が30%上昇"
+     "item_text_filled": "自身の防御力が30%上昇",
+     "normalized": {
+      "label": "自身：防御力上昇 30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "防御力上昇",
+      "amount": "30%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -66,7 +87,28 @@
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に10秒間挑発とカウンターを付与(80%の確率で攻撃力300％反撃)"
+     "item_text_filled": "自身に10秒間挑発とカウンターを付与(80%の確率で攻撃力300％反撃)",
+     "normalized": {
+      "label": "自身：挑発・カウンター 80%（10s） 反撃300%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発・カウンター",
+      "amount": "80%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -91,7 +133,28 @@
      "target": "近江・東城会の特性を持つ敵",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "近江・東城会の特性を持つ敵へ5.0秒間の麻痺(ドンパチ・タイマン時)"
+     "item_text_filled": "近江・東城会の特性を持つ敵へ5.0秒間の麻痺(ドンパチ・タイマン時)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[近江・東城会]：麻痺（5s）",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "近江・東城会",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "麻痺",
+      "amount": "",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -116,7 +179,28 @@
      "target": "近江の特性を持つ敵1体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "近江の特性を持つ敵1体につき自身の攻撃力20%上昇"
+     "item_text_filled": "近江の特性を持つ敵1体につき自身の攻撃力20%上昇",
+     "normalized": {
+      "label": "敵[近江]1体：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "近江",
+       "count": "1体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -126,7 +210,28 @@
      "target": "近江の特性を持つ敵1体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "近江の特性を持つ敵1体に5%分状態異常を除く全ダメージカット(ドンパチ・タイマン時)"
+     "item_text_filled": "近江の特性を持つ敵1体に5%分状態異常を除く全ダメージカット(ドンパチ・タイマン時)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[近江]1体：ダメージカット 5%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "近江",
+       "count": "1体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "5%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
@@ -151,7 +256,28 @@
      "target": "東城会の特性を持つ敵1体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "東城会の特性を持つ敵1体につき自身の攻撃力20%上昇"
+     "item_text_filled": "東城会の特性を持つ敵1体につき自身の攻撃力20%上昇",
+     "normalized": {
+      "label": "敵[東城会]1体：攻撃力上昇 20%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "東城会",
+       "count": "1体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     },
     {
      "item_no": 2,
@@ -161,7 +287,28 @@
      "target": "東城会の特性を持つ敵1体",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "東城会の特性を持つ敵1体に5%分状態異常を除く全ダメージカット(ドンパチ・タイマン時)"
+     "item_text_filled": "東城会の特性を持つ敵1体に5%分状態異常を除く全ダメージカット(ドンパチ・タイマン時)",
+     "normalized": {
+      "label": "〔ドンパチ・タイマン時〕敵[東城会]1体：ダメージカット 5%",
+      "unresolved": false,
+      "mode": "ドンパチ・タイマン時",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "東城会",
+       "count": "1体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "ダメージカット",
+      "amount": "5%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
     }
    ]
   },
