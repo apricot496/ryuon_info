@@ -1,0 +1,294 @@
+{
+ "character_cd": "cd962e17",
+ "character_name": "西谷誉(真)",
+ "sub_name": "狂気の超武闘派極道",
+ "master": {
+  "zukan_no": "1151",
+  "zukan_no_status": "確定",
+  "epithet": "狂気の超武闘派極道",
+  "rarity": "UR",
+  "zokusei": "心",
+  "type": "攻",
+  "name_master": "西谷誉",
+  "yomi": "ニシタニホマレ",
+  "sex": "M",
+  "first_date": "2026-04-03",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cd962e17/",
+  "news_url": "https://ryu.sega-online.jp/news/5362/",
+  "news_title": "スクラッチで豪華報酬をゲットしよう！「桜痕の追跡」開催！"
+ },
+ "source_file": "raw_chara_json/raw_cd962e17_[狂気の超武闘派極道]_西谷誉(真).json",
+ "source_hash": "19d372197f81e59d",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "がっかりさせんなやぁ！！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "近江と組長の特性を持つ味方の攻撃力を35%上昇/バトル開始時に近江と組長の特性を持つ味方に6.0秒間の無敵(受ける攻撃を1回まで無効)/バトル開始時に味方のヒートゲージを200増加",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "近江と組長の特性を持つ味方の攻撃力を35%上昇",
+     "target": "近江と組長の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "近江と組長の特性を持つ味方の攻撃力を35%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に近江と組長の特性を持つ味方に6.0秒間の無敵(受ける攻撃を1回まで無効)",
+     "target": "近江と組長の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に近江と組長の特性を持つ味方に6.0秒間の無敵(受ける攻撃を1回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方のヒートゲージを200増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方のヒートゲージを200増加"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "強者の血祭",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ攻撃力630%で2回の連打攻撃と味方全体の状態異常回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力630%で2回の連打攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力630%で2回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常回復"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "迅雷風烈の極み",
+   "cool_time": 13,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "敵2体へ攻撃力1000%攻撃と出血(5.0秒間でHP15%減少)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵2体へ攻撃力1000%攻撃",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ攻撃力1000%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "出血(5.0秒間でHP15%減少)",
+     "target": "敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ出血(5.0秒間でHP15%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "迅雷風烈の極み",
+   "cool_time": 13,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "敵3体へ攻撃力1100%攻撃と出血(5.0秒間でHP15%減少)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力1100%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力1100%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "出血(5.0秒間でHP15%減少)",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ出血(5.0秒間でHP15%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "闘狂の愉悦",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得とバトル開始時に敵のヒートゲージを100減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトル開始時に敵のヒートゲージを100減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に敵のヒートゲージを100減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "狂気の死線",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "近江と組長の特性を持つ味方の攻撃力を12%上昇と状態異常になる確率を120%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "近江と組長の特性を持つ味方の攻撃力を12%上昇",
+     "target": "近江と組長の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "近江と組長の特性を持つ味方の攻撃力を12%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常になる確率を120%減少",
+     "target": "近江と組長の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "近江と組長の特性を持つ味方の状態異常になる確率を120%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "苛烈な暴れ鬼",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "敵のBS・HACTのバトルスキルCT加速を15%低減とドンパチ・タイマン時に回復量固定ダメージを15%低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTのバトルスキルCT加速を15%低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTのバトルスキルCT加速を15%低減"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に回復量固定ダメージを15%低減",
+     "target": "敵",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵の回復量固定ダメージを15%低減"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "撃破の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

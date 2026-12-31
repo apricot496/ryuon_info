@@ -1,0 +1,399 @@
+{
+ "character_cd": "c1712889",
+ "character_name": "桐生一馬(龍8Ⅱ)",
+ "sub_name": "運命が交差する龍",
+ "master": {
+  "zukan_no": "1221",
+  "zukan_no_status": "確定",
+  "epithet": "運命が交差する龍",
+  "rarity": "LR",
+  "zokusei": "体",
+  "type": "補",
+  "name_master": "桐生一馬",
+  "yomi": "キリュウカズマ",
+  "sex": "M",
+  "first_date": "2026-09-02",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c1712889/",
+  "news_url": "https://ryu.sega-online.jp/news/5575/",
+  "news_title": "スクラッチで豪華報酬をゲットしよう！「魅せられて」開催！"
+ },
+ "source_file": "raw_chara_json/raw_c1712889_[運命が交差する龍]_桐生一馬(龍8Ⅱ).json",
+ "source_hash": "252a7b351298c28b",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "逞しい人間は嫌いじゃないぜ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の攻撃力を40%上昇とバトル開始時に8.0秒間の無敵(受ける攻撃を1回まで無効)/ドンパチ・タイマンで開幕BSが3人以上の襲撃・迎撃部隊に対してCTの高い3体のバトルスキルCTを30%後退",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力を40%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力を40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に8.0秒間の無敵(受ける攻撃を1回まで無効)",
+     "target": "全味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に全味方に8.0秒間の無敵(受ける攻撃を1回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで開幕BSが3人以上の襲撃・迎撃部隊に対してCTの高い3体のバトルスキルCTを30%後退",
+     "target": "ドンパチ・タイマンで開幕BSが3人以上の襲撃・迎撃部隊",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで開幕BSが3人以上の襲撃・迎撃部隊に対してCTの高い3体のバトルスキルCTを30%後退"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "無名の侠義",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の状態異常回復と8.0秒間の無敵(受ける攻撃を2回まで無効)と強壮(80000ダメージまでHP減少無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "8.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "強壮(80000ダメージまでHP減少無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の強壮(80000ダメージまでHP減少無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "異郷護旅の極み",
+   "cool_time": 12,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵全体の無敵解除と攻撃力の高い味方1体のバトルスキルCTを30%進行（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の無敵解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の無敵解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃力の高い味方1体のバトルスキルCTを30%進行",
+     "target": "攻撃力の高い味方1体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方1体のバトルスキルCTを30%進行"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "異郷護旅の極み",
+   "cool_time": 12,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "敵全体の無敵・再起解除と攻撃力の高い味方1体のバトルスキルCTを30%進行（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の無敵・再起解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の無敵・再起解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃力の高い味方1体のバトルスキルCTを30%進行",
+     "target": "攻撃力の高い味方1体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方1体のバトルスキルCTを30%進行"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "威風の貫禄",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の状態異常になる確率を120%減少とドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の状態異常になる確率を120%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常になる確率を120%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "戦局の慧眼",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に敵のBS・HACTの攻撃力減少を15%低減とBS・HACTの消費ゲージ増加を1低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のBS・HACTの攻撃力減少を15%低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTの攻撃力減少を15%低減"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "BS・HACTの消費ゲージ増加を1低減",
+     "target": "敵",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTの消費ゲージ増加を1低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "常夏の指南",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマンのBS・HACTで味方の状態異常解除時に自身のHACTの消費ゲージを1減少とバトルスキルCTを5秒間20%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンのBS・HACTで味方の状態異常解除時に自身のHACTの消費ゲージを1減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンのBS・HACTで味方の状態異常解除時に自身のHACTの消費ゲージを1減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを5秒間20%加速",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のバトルスキルCTを5秒間20%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(4)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "4",
+   "skill_name": "乱戦の助陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "全味方の攻撃力を10%上昇(龍8の特性を持つ味方はさらに+10%上昇)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力を10%上昇(龍8の特性を持つ味方はさらに+10%上昇)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力を10%上昇(龍8の特性を持つ味方はさらに+10%上昇)"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(1)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "若き龍への助力",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 4,
+   "text_raw": "全味方のバトルスキルCTを10%加速とヒートアクションCTを10%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方のバトルスキルCTを10%加速",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方のバトルスキルCTを10%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートアクションCTを10%加速",
+     "target": "全味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方のヒートアクションCTを10%加速"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(2)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "旅路を護る背中",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "自身のヒートアクションCTを2秒減少とヒートアクションコストを1減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のヒートアクションCTを2秒減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクションCTを2秒減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートアクションコストを1減少",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクションコストを1減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "攻連撃破の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "character_cd": "c2f4dd50",
+ "character_name": "桐生一馬(3/14)",
+ "sub_name": "不慣れなプレゼント",
+ "master": {
+  "zukan_no": "1148",
+  "zukan_no_status": "確定",
+  "epithet": "不慣れなプレゼント",
+  "rarity": "UR",
+  "zokusei": "陽",
+  "type": "防",
+  "name_master": "桐生一馬",
+  "yomi": "キリュウカズマ",
+  "sex": "M",
+  "first_date": "2026-03-30",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c2f4dd50/",
+  "news_url": "https://ryu.sega-online.jp/news/5351/",
+  "news_title": "強化応援イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c2f4dd50_[不慣れなプレゼント]_桐生一馬(3／14).json",
+ "source_hash": "4dca71183842820f",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "気に入るといいが……",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "防御タイプの味方の防御力を40%上昇とドンパチ・タイマン時に強壮はプラス効果解除の影響を受けない/ドンパチのバトル開始時に敵のヒートゲージを300減少/ドンパチの迎撃部隊編成で敵部隊の女性が4人以上のとき敵のバトルスキルCTを30%後退",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御タイプの味方の防御力を40%上昇",
+     "target": "防御タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの味方の防御力を40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に強壮はプラス効果解除の影響を受けない",
+     "target": "防御タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に防御タイプの味方の強壮はプラス効果解除の影響を受けない"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチのバトル開始時に敵のヒートゲージを300減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチのバトル開始時に敵のヒートゲージを300減少"
+    },
+    {
+     "item_no": 4,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの迎撃部隊編成で敵部隊の女性が4人以上のとき敵のバトルスキルCTを30%後退",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの迎撃部隊編成で敵部隊の女性が4人以上のとき敵のバトルスキルCTを30%後退"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "不器用な真心",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の状態異常回復と強壮(60000ダメージまでHP減少無効)とドンパチ・タイマン時に敵2体のHACTの消費ゲージを2増加（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "強壮(60000ダメージまでHP減少無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の強壮(60000ダメージまでHP減少無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵2体のHACTの消費ゲージを2増加",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵2体のHACTの消費ゲージを2増加"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "真心一途の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "ドンパチ・タイマン時に敵3体へ5.0秒間の恐怖(行動が70%の確率で失敗)と女性の敵のバトルスキルCTを20%後退と攻撃力を5.0秒間50%減少（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵3体へ5.0秒間の恐怖(行動が70%の確率で失敗)",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ5.0秒間の恐怖(行動が70%の確率で失敗)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "女性の敵のバトルスキルCTを20%後退",
+     "target": "女性の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の敵のバトルスキルCTを20%後退"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃力を5.0秒間50%減少",
+     "target": "女性の敵",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の敵の攻撃力を5.0秒間50%減少"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "真心一途の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "味方全体のバトルスキルCTを7.0秒間30%加速とドンパチ・タイマン時に敵3体へ5.0秒間の恐怖(行動が70%の確率で失敗)と女性の敵のバトルスキルCTを20%後退と攻撃力を5.0秒間50%減少（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体のバトルスキルCTを7.0秒間30%加速",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のバトルスキルCTを7.0秒間30%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵3体へ5.0秒間の恐怖(行動が70%の確率で失敗)",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ5.0秒間の恐怖(行動が70%の確率で失敗)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "女性の敵のバトルスキルCTを20%後退",
+     "target": "女性の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の敵のバトルスキルCTを20%後退"
+    },
+    {
+     "item_no": 4,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "攻撃力を5.0秒間50%減少",
+     "target": "女性の敵",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の敵の攻撃力を5.0秒間50%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "漢気の返礼",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に女性の敵の攻撃力を20%減少とバトルスキルCTを20%減速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に女性の敵の攻撃力を20%減少",
+     "target": "女性の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に女性の敵の攻撃力を20%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを20%減速",
+     "target": "女性の敵",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の敵のバトルスキルCTを20%減速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "寡黙な想い",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の状態異常になる確率を120%減少と魅了を無効（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の状態異常になる確率を120%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常になる確率を120%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "魅了を無効",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の魅了を無効"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "無骨な贈り物",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマンで自身通常攻撃時60%の確率で敵単体へ3秒間の魅了と自身のHPを15%回復※3秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※3秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで自身通常攻撃時60%の確率で敵単体へ3秒間の魅了",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで自身通常攻撃時60%の確率で敵単体へ3秒間の魅了"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身のHPを15%回復",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のHPを15%回復"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防護の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

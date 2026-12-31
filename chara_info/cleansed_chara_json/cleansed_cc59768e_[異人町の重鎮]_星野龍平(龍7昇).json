@@ -1,0 +1,199 @@
+{
+ "character_cd": "cc59768e",
+ "character_name": "星野龍平(龍7昇)",
+ "sub_name": "異人町の重鎮",
+ "master": {
+  "zukan_no": "518",
+  "zukan_no_status": "確定",
+  "epithet": "異人町の重鎮",
+  "rarity": "KSR",
+  "zokusei": "陰",
+  "type": "回",
+  "name_master": "星野龍平",
+  "yomi": "ホシノリュウヘイ",
+  "sex": "M",
+  "first_date": "2022-05-13",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cc59768e/",
+  "news_url": "https://ryu.sega-online.jp/news/2843/",
+  "news_title": "タワーイベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_cc59768e_[異人町の重鎮]_星野龍平(龍7昇).json",
+ "source_hash": "7e18fd931b40e3cd",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "お前の好きにやれ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "ドンパチ・タイマン時に回復タイプの味方へ回復不可を無効",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に回復タイプの味方へ回復不可を無効",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に回復タイプの味方へ回復不可を無効"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "異人町の門番",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵全体の攻撃力を8.0秒間30%減少と味方全体へ強壮(20000ダメージまでHP減少無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の攻撃力を8.0秒間30%減少",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の攻撃力を8.0秒間30%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体へ強壮(20000ダメージまでHP減少無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ強壮(20000ダメージまでHP減少無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "重鎮支援の極み",
+   "cool_time": 15,
+   "heat_gauge": 1,
+   "level": "",
+   "text_raw": "残HPが低い味方3体のHPを20%回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPが低い味方3体のHPを20%回復",
+     "target": "残HPが低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPが低い味方3体のHPを20%回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "侵略阻止の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "回復タイプの味方へ12%分状態異常を除く全ダメージカット（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方へ12%分状態異常を除く全ダメージカット",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方へ12%分状態異常を除く全ダメージカット"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "異人町の防衛機能",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "一度のBSやHACTで受ける味方への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より受けるダメージが20%減少(最高値のみ適用)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "一度のBSやHACTで受ける味方への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より受けるダメージが20%減少(最高値のみ適用)",
+     "target": "一度のBSやHACTで受ける味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "一度のBSやHACTで受ける味方への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より受けるダメージが20%減少(最高値のみ適用)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "重鎮の佇まい",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "敵のバトルスキル・ヒートアクションのヒートゲージ減少を200低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵のバトルスキル・ヒートアクションのヒートゲージ減少を200低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のバトルスキル・ヒートアクションのヒートゲージ減少を200低減"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防御の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

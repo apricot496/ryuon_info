@@ -1,0 +1,429 @@
+{
+ "character_cd": "c6878dcf",
+ "character_name": "峯義孝(極3/3外伝Ⅱ)",
+ "sub_name": "この命のある限り",
+ "master": {
+  "zukan_no": "1199",
+  "zukan_no_status": "確定",
+  "epithet": "この命のある限り",
+  "rarity": "LR",
+  "zokusei": "体",
+  "type": "攻",
+  "name_master": "峯義孝",
+  "yomi": "ミネヨシタカ",
+  "sex": "M",
+  "first_date": "2026-07-16",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c6878dcf/",
+  "news_url": "https://ryu.sega-online.jp/news/5511/",
+  "news_title": "峯 義孝(極3/3外伝Ⅱ)、碇 新平(極3/3外伝)が登場！極3/3外伝スナイプガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c6878dcf_[この命のある限り]_峯義孝(極3／3外伝Ⅱ).json",
+ "source_hash": "6631c69aa61e9870",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "俺はあの人のために生きていく",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の攻撃力を40%上昇(極3/3外伝の特性を持つ味方はさらに+30%上昇)/極3/3外伝の特性を持つ味方への混乱を無効と攻撃を回避不可にする/バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)/襲撃部隊の攻撃時、獲得Ptが30%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力を40%上昇(極3/3外伝の特性を持つ味方はさらに+30%上昇)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力を40%上昇(極3/3外伝の特性を持つ味方はさらに+30%上昇)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "極3/3外伝の特性を持つ味方への混乱を無効",
+     "target": "極3/3外伝の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "極3/3外伝の特性を持つ味方への混乱を無効"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃を回避不可にする",
+     "target": "極3/3外伝の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "極3/3外伝の特性を持つ味方へ攻撃を回避不可にする"
+    },
+    {
+     "item_no": 4,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)"
+    },
+    {
+     "item_no": 5,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "襲撃部隊の攻撃時、獲得Ptが30%上昇",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "襲撃部隊の攻撃時、獲得Ptが30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "闇に芽吹く絆",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ攻撃力800%で2回の連打攻撃と味方のヒートゲージを300増加とドンパチ・タイマン時に敵3体へ3.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力800%で2回の連打攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力800%で2回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方のヒートゲージを300増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方のヒートゲージを300増加"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵3体へ3.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退)",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ3.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "信頼胎動の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵2体へ攻撃力800%の貫通攻撃と打撲(5.0秒間で80000ダメージ)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵2体へ攻撃力800%の貫通攻撃",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ攻撃力800%の貫通攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "打撲(5.0秒間で80000ダメージ)",
+     "target": "敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ打撲(5.0秒間で80000ダメージ)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "信頼胎動の極み",
+   "cool_time": 15,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "敵4体へ攻撃力800%の貫通攻撃と打撲(5.0秒間で80000ダメージ)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵4体へ攻撃力800%の貫通攻撃",
+     "target": "敵4体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵4体へ攻撃力800%の貫通攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "打撲(5.0秒間で80000ダメージ)",
+     "target": "敵4体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵4体へ打撲(5.0秒間で80000ダメージ)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "信頼の錯覚",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "極3/3外伝の特性を持つ味方の特殊効果になる確率を140%減少と恐怖を無効（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "極3/3外伝の特性を持つ味方の特殊効果になる確率を140%減少",
+     "target": "極3/3外伝の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "極3/3外伝の特性を持つ味方の特殊効果になる確率を140%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "恐怖を無効",
+     "target": "極3/3外伝の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "極3/3外伝の特性を持つ味方の恐怖を無効"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "火種の連帯",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "東城会と極3/3外伝の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅とドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "東城会と極3/3外伝の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅",
+     "target": "東城会と極3/3外伝の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会と極3/3外伝の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "野心の相棒",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に自身がBS・HACTによるプラス効果を受けるたび自身のHACTの消費ゲージを2減少とヒートアクションCTを4秒間20%加速※4秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※4秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に自身がBS・HACTによるプラス効果を受けるたび自身のHACTの消費ゲージを2減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に自身がBS・HACTによるプラス効果を受けるたび自身のHACTの消費ゲージを2減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートアクションCTを4秒間20%加速",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクションCTを4秒間20%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(4)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "4",
+   "skill_name": "闇路の結託",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "東城会と極3/3外伝の特性を持つ味方のバトルスキルCTを12%加速と敵のBS・HACTのバトルスキルCT加速を15%低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "東城会と極3/3外伝の特性を持つ味方のバトルスキルCTを12%加速",
+     "target": "東城会と極3/3外伝の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会と極3/3外伝の特性を持つ味方のバトルスキルCTを12%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTのバトルスキルCT加速を15%低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTのバトルスキルCT加速を15%低減"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(1)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "打算を越えた絆",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "自身のヒートアクションの威力に250%加算と自身のヒートアクションコストを2減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のヒートアクションの威力に250%加算",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクションの威力に250%加算"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のヒートアクションコストを2減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクションコストを2減少"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(2)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "共に堕ちる覚悟",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "ドンパチの襲撃部隊編成の自身攻撃時(BS・HACTも含む)自身のヒートアクションCTを15%進行と敵単体へ4秒間の恐怖(行動が70%の確率で失敗)※4秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※4秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成の自身攻撃時(BS・HACTも含む)自身のヒートアクションCTを15%進行",
+     "target": "ドンパチの襲撃部隊編成の自身攻撃時(BS・HACTも含む)自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの襲撃部隊編成の自身攻撃時(BS・HACTも含む)自身のヒートアクションCTを15%進行"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵単体へ4秒間の恐怖(行動が70%の確率で失敗)",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ4秒間の恐怖(行動が70%の確率で失敗)"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

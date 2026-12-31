@@ -1,0 +1,459 @@
+{
+ "character_cd": "ca658c82",
+ "character_name": "春日一番(龍7輝)",
+ "sub_name": "修羅場を呼ぶ一打",
+ "master": {
+  "zukan_no": "1176",
+  "zukan_no_status": "確定",
+  "epithet": "修羅場を呼ぶ一打",
+  "rarity": "LR",
+  "zokusei": "心",
+  "type": "攻",
+  "name_master": "春日一番",
+  "yomi": "カスガイチバン",
+  "sex": "M",
+  "first_date": "2026-05-31",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/ca658c82/",
+  "news_url": "https://ryu.sega-online.jp/news/5440/",
+  "news_title": "新LR春日 一番(龍7輝)、ナンバ(龍7輝)が登場！スナイプガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_ca658c82_[修羅場を呼ぶ一打]_春日一番(龍7輝).json",
+ "source_hash": "3fdd4ff8fe6d64f0",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "こいつに決めた！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "元極道と街の住人の特性を持つ味方の攻撃力を50%上昇と恐怖を無効/バトル開始時に元極道と街の住人の特性を持つ味方に8.0秒間の無敵(受ける攻撃を2回まで無効)/バトル開始時に味方のヒートゲージを200増加",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "元極道と街の住人の特性を持つ味方の攻撃力を50%上昇",
+     "target": "元極道と街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "元極道と街の住人の特性を持つ味方の攻撃力を50%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "恐怖を無効",
+     "target": "元極道と街の住人の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "元極道と街の住人の特性を持つ味方の恐怖を無効"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に元極道と街の住人の特性を持つ味方に8.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "元極道と街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に元極道と街の住人の特性を持つ味方に8.0秒間の無敵(受ける攻撃を2回まで無効)"
+    },
+    {
+     "item_no": 4,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方のヒートゲージを200増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方のヒートゲージを200増加"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "勇士の呼び声",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ攻撃力1500%で強壮貫通攻撃と攻撃タイプ優先で味方2体のHACTの消費ゲージを1減少とドンパチ・タイマン時に敵3体へ3.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力1500%で強壮貫通攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力1500%で強壮貫通攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃タイプ優先で味方2体のHACTの消費ゲージを1減少",
+     "target": "攻撃タイプ優先で味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプ優先で味方2体のHACTの消費ゲージを1減少"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵3体へ3.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退)",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ3.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "援軍到来の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "敵2体へ攻撃力550%で3回の連打攻撃と味方全体に8.0秒間の特殊効果予防(特殊効果を2回まで無効)と8.0秒間の無敵(受ける攻撃を1回まで無効)と敵全体のプラス効果解除（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵2体へ攻撃力550%で3回の連打攻撃",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ攻撃力550%で3回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間の特殊効果予防(特殊効果を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の特殊効果予防(特殊効果を2回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "8.0秒間の無敵(受ける攻撃を1回まで無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の無敵(受ける攻撃を1回まで無効)"
+    },
+    {
+     "item_no": 4,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "敵全体のプラス効果解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体のプラス効果解除"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "援軍到来の極み",
+   "cool_time": 15,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "敵3体へ攻撃力550%で3回の連打攻撃と味方全体に8.0秒間の特殊効果予防(特殊効果を2回まで無効)と8.0秒間の無敵(受ける攻撃を3回まで無効)と敵全体のプラス効果解除（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力550%で3回の連打攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力550%で3回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間の特殊効果予防(特殊効果を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の特殊効果予防(特殊効果を2回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "8.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の無敵(受ける攻撃を3回まで無効)"
+    },
+    {
+     "item_no": 4,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "敵全体のプラス効果解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体のプラス効果解除"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "必勝の救世",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の特殊効果になる確率を140%減少とドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の特殊効果になる確率を140%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の特殊効果になる確率を140%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "乱戦への招待",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "元極道と街の住人の特性を持つ味方のバトルスキルCTを12%加速と敵のBS・HACTの消費ゲージ増加を1低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "元極道と街の住人の特性を持つ味方のバトルスキルCTを12%加速",
+     "target": "元極道と街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "元極道と街の住人の特性を持つ味方のバトルスキルCTを12%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTの消費ゲージ増加を1低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTの消費ゲージ増加を1低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "勝利の着信",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチの襲撃部隊編成時に自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)自身のHACTの消費ゲージを2減少と攻撃力を5秒間30%上昇※5秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※5秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)自身のHACTの消費ゲージを2減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)自身のHACTの消費ゲージを2減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃力を5秒間30%上昇",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の攻撃力を5秒間30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(4)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "4",
+   "skill_name": "助太刀の号令",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "元極道と街の住人の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅と自身の会心率を100%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "元極道と街の住人の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅",
+     "target": "元極道と街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "元極道と街の住人の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身の会心率を100%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の会心率を100%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(1)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "難局の招来",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "敵のBS・HACTのカウンター発動確率を30%低減(※カウンター低減は重複不可)と自身の攻撃をカウンター無視にする（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTのカウンター発動確率を30%低減(※カウンター低減は重複不可)",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTのカウンター発動確率を30%低減(※カウンター低減は重複不可)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身の攻撃をカウンター無視にする",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の攻撃をカウンター無視にする"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(2)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "切札の狼煙",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "ドンパチの襲撃部隊編成時に敵のプラス効果がBS・HACTで解除されたとき元極道と街の住人の特性を持つ味方のHACTの消費ゲージを1減少とバトルスキルCTを5秒間15%加速※5秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※5秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に敵のプラス効果がBS・HACTで解除されたとき元極道と街の住人の特性を持つ味方のHACTの消費ゲージを1減少",
+     "target": "元極道と街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に敵のプラス効果がBS・HACTで解除されたとき元極道と街の住人の特性を持つ味方のHACTの消費ゲージを1減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを5秒間15%加速",
+     "target": "元極道と街の住人の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "元極道と街の住人の特性を持つ味方のバトルスキルCTを5秒間15%加速"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

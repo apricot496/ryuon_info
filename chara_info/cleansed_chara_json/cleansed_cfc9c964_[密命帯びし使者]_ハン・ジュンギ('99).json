@@ -1,0 +1,164 @@
+{
+ "character_cd": "cfc9c964",
+ "character_name": "ハン・ジュンギ('99)",
+ "sub_name": "密命帯びし使者",
+ "master": {
+  "zukan_no": "325",
+  "zukan_no_status": "確定",
+  "epithet": "密命帯びし使者",
+  "rarity": "SSR",
+  "zokusei": "技",
+  "type": "補",
+  "name_master": "ハン・ジュンギ",
+  "yomi": "ハン・ジュンギ",
+  "sex": "M",
+  "first_date": "2020-12-27",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cfc9c964/",
+  "news_url": "https://ryu.sega-online.jp/news/1761/",
+  "news_title": "12/28（月）久瀬、ハン・ジュンギが新登場！強化応援イベント特効のガチャが開催！"
+ },
+ "source_file": "raw_chara_json/raw_cfc9c964_[密命帯びし使者]_ハン・ジュンギ('99).json",
+ "source_hash": "b230dfb04a3a0b4a",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "私はこの生き方しか知らない",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自身のスキルクールタイムを30%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のスキルクールタイムを30%加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のスキルクールタイムを30%加速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "影なき来訪者",
+   "cool_time": 10,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体へ7秒間カウンターを付与(50%の確率で攻撃力200%反撃)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体へ7秒間カウンターを付与(50%の確率で攻撃力200%反撃)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ7秒間カウンターを付与(50%の確率で攻撃力200%反撃)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "疾走の極み",
+   "cool_time": 10,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "味方全体の速度を10秒間補助タイプの味方人数×16%分上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の速度を10秒間補助タイプの味方人数×16%分上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の速度を10秒間補助タイプの味方人数×16%分上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "ファントムドライブ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃時20%の確率で出血付与(10秒間でHP20%減少)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃時20%の確率で出血付与(10秒間でHP20%減少)",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃時20%の確率で出血付与(10秒間でHP20%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "ファントムシフト",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "味方のバトルスキル・ヒートアクションのカウンター発動確率を10%強化（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方のバトルスキル・ヒートアクションのカウンター発動確率を10%強化",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方のバトルスキル・ヒートアクションのカウンター発動確率を10%強化"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連鎖の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

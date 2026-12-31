@@ -1,0 +1,329 @@
+{
+ "character_cd": "c30884d1",
+ "character_name": "澤村遥(祭)",
+ "sub_name": "縁日の少女",
+ "master": {
+  "zukan_no": "1002",
+  "zukan_no_status": "確定",
+  "epithet": "縁日の少女",
+  "rarity": "UR",
+  "zokusei": "体",
+  "type": "補",
+  "name_master": "澤村遥",
+  "yomi": "サワムラハルカ",
+  "sex": "F",
+  "first_date": "2025-05-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c30884d1/",
+  "news_url": "https://ryu.sega-online.jp/news/4900/",
+  "news_title": "澤村 遥(祭)、桐生 一馬(祭)が登場！スナイプガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c30884d1_[縁日の少女]_澤村遥(祭).json",
+ "source_hash": "8722246e0c05d19f",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "ボススキル",
+   "slot_group": "ボススキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "補助タイプの味方の防御力が30%上昇と補助タイプの味方の再起と不死はプラス効果解除の影響を受けない/バトル開始時に敵のヒートゲージ500減少",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方の防御力が30%上昇",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の防御力が30%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方の再起と不死はプラス効果解除の影響を受けない",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の再起と不死はプラス効果解除の影響を受けない"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトル開始時に敵のヒートゲージ500減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に敵のヒートゲージ500減少"
+    }
+   ]
+  },
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ねぇ、次はあっちに行こ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "補助タイプの味方の防御力が30%上昇とドンパチ・タイマン時に補助タイプの味方の再起と不死はプラス効果解除の影響を受けない/ドンパチ・タイマンのバトル開始時に敵のヒートゲージ500減少",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方の防御力が30%上昇",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の防御力が30%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に補助タイプの味方の再起と不死はプラス効果解除の影響を受けない",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に補助タイプの味方の再起と不死はプラス効果解除の影響を受けない"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンのバトル開始時に敵のヒートゲージ500減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンのバトル開始時に敵のヒートゲージ500減少"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "あっという間の時間",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "補助タイプの味方に再起(致死ダメージ時にHP40%で復帰)と味方全体のバトルスキルCTを6.0秒間30%加速※迎撃優先でバトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※迎撃優先でバトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方に再起(致死ダメージ時にHP40%で復帰)",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方に再起(致死ダメージ時にHP40%で復帰)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体のバトルスキルCTを6.0秒間30%加速",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のバトルスキルCTを6.0秒間30%加速"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "喜色満面の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "味方全体のHPを50%回復とドンパチ・タイマン時に敵2体へ6.0秒間の魅了（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体のHPを50%回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のHPを50%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵2体へ6.0秒間の魅了",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵2体へ6.0秒間の魅了"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "喜色満面の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "味方全体のHPを70%回復とドンパチ・タイマン時に敵3体へ6.0秒間の回復不可と魅了（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体のHPを70%回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のHPを70%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵3体へ6.0秒間の回復不可と魅了",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ6.0秒間の回復不可と魅了"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "祭路の金灯",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "補助タイプの味方への麻痺を無効と自身の特殊効果になる確率を100%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方への麻痺を無効",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方への麻痺を無効"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身の特殊効果になる確率を100%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の特殊効果になる確率を100%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "笑顔ひとひら",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマンで味方が再起する度に全味方に5.0秒間の無敵(受ける攻撃を2回まで無効)と敵全体へ5.0秒間の暗闇(攻撃が当たる確率を50%減少)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで味方が再起する度に全味方に5.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで味方が再起する度に全味方に5.0秒間の無敵(受ける攻撃を2回まで無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体へ5.0秒間の暗闇(攻撃が当たる確率を50%減少)",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ5.0秒間の暗闇(攻撃が当たる確率を50%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "はやる心",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマンで自身を除く味方が一人以上生存しているとき自身の戦闘不能直後に敵全体へ6秒間の封印付与（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで自身を除く味方が一人以上生存しているとき自身の戦闘不能直後に敵全体へ6秒間の封印付与",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで自身を除く味方が一人以上生存しているとき自身の戦闘不能直後に敵全体へ6秒間の封印付与"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "忍耐の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "character_cd": "c357c18c",
+ "character_name": "ハン･ジュンギ(龍7撃)",
+ "sub_name": "生まれ変わる影",
+ "master": {
+  "zukan_no": "447",
+  "zukan_no_status": "確定",
+  "epithet": "生まれ変わる影",
+  "rarity": "SSR",
+  "zokusei": "体",
+  "type": "回",
+  "name_master": "ハン･ジュンギ",
+  "yomi": "ハン･ジュンギ",
+  "sex": "M",
+  "first_date": "2021-11-17",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c357c18c/",
+  "news_url": "https://ryu.sega-online.jp/news/2539/",
+  "news_title": "SSR\"ハン･ジュンギ\"登場！スナイプガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c357c18c_[生まれ変わる影]_ハン･ジュンギ(龍7撃).json",
+ "source_hash": "84b5ebb39ca655fc",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "あなた方はお強い。でも……",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "バトル開始時に味方全体のHPを30%回復(戦闘不能者除く)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方全体のHPを30%回復(戦闘不能者除く)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方全体のHPを30%回復(戦闘不能者除く)"
+    }
+   ]
+  },
+  {
+   "slot": "絶技リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "あなた方はお強い。でも……",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "バトル開始時に味方全体の防御力を10%上昇とHPを40%回復(戦闘不能者除く)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方全体の防御力を10%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方全体の防御力を10%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HPを40%回復(戦闘不能者除く)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のHPを40%回復(戦闘不能者除く)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "プライオリティタイム",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵全体の防御力を8.0秒間37%減少※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の防御力を8.0秒間37%減少",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の防御力を8.0秒間37%減少"
+    }
+   ]
+  },
+  {
+   "slot": "絶技バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "プライオリティタイム",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵全体の防御力を8.0秒間46%減少※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の防御力を8.0秒間46%減少",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の防御力を8.0秒間46%減少"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "戦備阻害の極み",
+   "cool_time": 20,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "ヒートゲージ100増加と自身に再起(致死ダメージ時HP50%復帰)とドンパチ・タイマン時に敵3体へ60%で4.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートゲージ100増加",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ヒートゲージ100増加"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身に再起(致死ダメージ時HP50%復帰)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に再起(致死ダメージ時HP50%復帰)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵3体へ60%で4.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ60%で4.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "常に平常心",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に自身が再起する度に敵全体のバトルスキルCTを10%後退（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に自身が再起する度に敵全体のバトルスキルCTを10%後退",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に自身が再起する度に敵全体のバトルスキルCTを10%後退"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "ヒット＆リカバリー",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身が再起する度に自身のヒートアクションCTを100%進行（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身が再起する度に自身のヒートアクションCTを100%進行",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身が再起する度に自身のヒートアクションCTを100%進行"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "超攻撃の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

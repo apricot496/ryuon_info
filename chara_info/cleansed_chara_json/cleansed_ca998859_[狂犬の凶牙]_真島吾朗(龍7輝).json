@@ -1,0 +1,604 @@
+{
+ "character_cd": "ca998859",
+ "character_name": "真島吾朗(龍7輝)",
+ "sub_name": "狂犬の凶牙",
+ "master": {
+  "zukan_no": "1162",
+  "zukan_no_status": "確定",
+  "epithet": "狂犬の凶牙",
+  "rarity": "LR",
+  "zokusei": "技",
+  "type": "攻",
+  "name_master": "真島吾朗",
+  "yomi": "マジマゴロウ",
+  "sex": "M",
+  "first_date": "2026-04-30",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/ca998859/",
+  "news_url": "https://ryu.sega-online.jp/news/5396/",
+  "news_title": "新LR真島 吾朗(龍7輝)、冴島 大河(龍7輝)が登場！スナイプガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_ca998859_[狂犬の凶牙]_真島吾朗(龍7輝).json",
+ "source_hash": "fc4bb35b92890436",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "力ずくで聞いてみろや",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "東城会と組長の特性を持つ味方の攻撃力を50%上昇と恐怖を無効/バトル開始時に東城会と組長の特性を持つ味方に8.0秒間の無敵(受ける攻撃を2回まで無効)/バトル開始時に味方のヒートゲージを200増加",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "東城会と組長の特性を持つ味方の攻撃力を50%上昇",
+     "target": "東城会と組長の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会と組長の特性を持つ味方の攻撃力を50%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "恐怖を無効",
+     "target": "東城会と組長の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会と組長の特性を持つ味方の恐怖を無効"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に東城会と組長の特性を持つ味方に8.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "東城会と組長の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に東城会と組長の特性を持つ味方に8.0秒間の無敵(受ける攻撃を2回まで無効)"
+    },
+    {
+     "item_no": 4,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方のヒートゲージを200増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方のヒートゲージを200増加"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "凶刃の歓喜",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体に攻撃力1500%でカウンター無視攻撃と味方全体の状態異常回復と攻撃タイプ優先で味方2体のHACTの消費ゲージを1減少とドンパチ・タイマン時に敵3体へ3.0秒間の恐怖(行動が70%の確率で失敗)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体に攻撃力1500%でカウンター無視攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体に攻撃力1500%でカウンター無視攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常回復"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "攻撃タイプ優先で味方2体のHACTの消費ゲージを1減少",
+     "target": "攻撃タイプ優先で味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプ優先で味方2体のHACTの消費ゲージを1減少"
+    },
+    {
+     "item_no": 4,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵3体へ3.0秒間の恐怖(行動が70%の確率で失敗)",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ3.0秒間の恐怖(行動が70%の確率で失敗)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "歓喜沸騰の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力750%の貫通攻撃とドンパチ・タイマン時に4.0秒間の恐怖(行動が70%の確率で失敗)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力750%の貫通攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力750%の貫通攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に4.0秒間の恐怖(行動が70%の確率で失敗)",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵単体へ4.0秒間の恐怖(行動が70%の確率で失敗)"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "1",
+   "skill_name": "歓喜沸騰の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力800%の貫通攻撃とドンパチ・タイマン時に4.0秒間の恐怖(行動が70%の確率で失敗)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力800%の貫通攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力800%の貫通攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に4.0秒間の恐怖(行動が70%の確率で失敗)",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵単体へ4.0秒間の恐怖(行動が70%の確率で失敗)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "歓喜沸騰の極み",
+   "cool_time": 15,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "敵3体へ攻撃力750%の貫通攻撃とドンパチ・タイマン時に4.0秒間の恐怖(行動が70%の確率で失敗)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力750%の貫通攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力750%の貫通攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に4.0秒間の恐怖(行動が70%の確率で失敗)",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ4.0秒間の恐怖(行動が70%の確率で失敗)"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "2",
+   "skill_name": "歓喜沸騰の極み",
+   "cool_time": 15,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "敵3体へ攻撃力800%の貫通攻撃とドンパチ・タイマン時に4.0秒間の恐怖(行動が70%の確率で失敗)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力800%の貫通攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力800%の貫通攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に4.0秒間の恐怖(行動が70%の確率で失敗)",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ4.0秒間の恐怖(行動が70%の確率で失敗)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "修羅の奇声",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の状態異常になる確率を140%減少とドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の状態異常になる確率を140%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常になる確率を140%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "1",
+   "skill_name": "修羅の奇声",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の状態異常になる確率を150%減少とドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の状態異常になる確率を150%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常になる確率を150%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "喧嘩の本能",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージを2減少とバトルスキルCTを5秒間20%加速※5秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※5秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージを2減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージを2減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを5秒間20%加速",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のバトルスキルCTを5秒間20%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "戦いの愉悦",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "東城会と組長の特性を持つ味方の攻撃力を20%上昇とバトルスキルCTを12%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "東城会と組長の特性を持つ味方の攻撃力を20%上昇",
+     "target": "東城会と組長の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会と組長の特性を持つ味方の攻撃力を20%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを12%加速",
+     "target": "東城会と組長の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会と組長の特性を持つ味方のバトルスキルCTを12%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(4)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "4",
+   "skill_name": "狂宴の咆哮",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "敵のBS・HACTの消費ゲージ増加を1低減とBS・HACTの攻撃力減少を20%低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTの消費ゲージ増加を1低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTの消費ゲージ増加を1低減"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "BS・HACTの攻撃力減少を20%低減",
+     "target": "敵",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTの攻撃力減少を20%低減"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(1)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "暴威の前触れ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "ドンパチ・タイマンで自身がヒートアクション発動時40%の確率で自身のヒートアクションCTを100%進行と直前で使用したヒートコストを回復※16秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※16秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで自身がヒートアクション発動時40%の確率で自身のヒートアクションCTを100%進行",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで自身がヒートアクション発動時40%の確率で自身のヒートアクションCTを100%進行"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "直前で使用したヒートコストを回復",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の直前で使用したヒートコストを回復"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(2)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "狂刃の衝迫",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "ドンパチ・タイマンで自身がヒートアクション発動時敵ランダムに3回攻撃力250%の貫通追撃と4.0秒間の恐怖(行動が70%の確率で失敗)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで自身がヒートアクション発動時敵ランダムに3回攻撃力250%の貫通追撃",
+     "target": "ドンパチ・タイマンで自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで自身がヒートアクション発動時敵ランダムに3回攻撃力250%の貫通追撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "4.0秒間の恐怖(行動が70%の確率で失敗)",
+     "target": "ドンパチ・タイマンで自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで自身が4.0秒間の恐怖(行動が70%の確率で失敗)"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(3)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "闘気の奔流",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージ増加効果を解除と会心率を5秒間100%上昇※5秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※5秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージ増加効果を解除",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージ増加効果を解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "会心率を5秒間100%上昇",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の会心率を5秒間100%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "絶技奥義",
+   "slot_group": "奥義",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "攻連撃破の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "5分間、自連合の襲撃部隊の攻撃力と獲得連撃数を8%上昇と敵連合の迎撃部隊キャラ撃破時の獲得pt上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "5分間、自連合の襲撃部隊の攻撃力と獲得連撃数を8%上昇",
+     "target": "自連合の襲撃部隊",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "5分間、自連合の襲撃部隊の攻撃力と獲得連撃数を8%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵連合の迎撃部隊キャラ撃破時の獲得pt上昇",
+     "target": "自連合の襲撃部隊",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自連合の襲撃部隊の敵連合の迎撃部隊キャラ撃破時の獲得pt上昇"
+    }
+   ]
+  }
+ ]
+}

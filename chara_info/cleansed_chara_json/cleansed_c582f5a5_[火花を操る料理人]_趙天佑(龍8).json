@@ -1,0 +1,484 @@
+{
+ "character_cd": "c582f5a5",
+ "character_name": "趙天佑(龍8)",
+ "sub_name": "火花を操る料理人",
+ "master": {
+  "zukan_no": "1228",
+  "zukan_no_status": "確定",
+  "epithet": "火花を操る料理人",
+  "rarity": "LR",
+  "zokusei": "技",
+  "type": "補",
+  "name_master": "趙天佑",
+  "yomi": "チョウテンユウ",
+  "sex": "M",
+  "first_date": "2026-09-12",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c582f5a5/",
+  "news_url": "https://ryu.sega-online.jp/news/5582/",
+  "news_title": "新LRソンヒ(龍8)、趙 天佑(龍8)が登場！龍8フェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c582f5a5_[火花を操る料理人]_趙天佑(龍8).json",
+ "source_hash": "30f55de665442a68",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "オッケー。なら俺も一緒に行くよ。",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "街の住人と龍8の特性を持つ味方の攻撃力を50%上昇と会心威力を50%上昇/バトル開始時に街の住人と龍8の特性を持つ味方に8.0秒間の無敵(3回)/龍8の特性を持つ味方の攻撃を回避不可にする/街の住人と龍8の特性を持つ味方への麻痺を無効/ドンパチ・タイマン時に回復タイプの敵のアビリティのバトルスキルCT後退を14%低減(最高値のみ適用)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人と龍8の特性を持つ味方の攻撃力を50%上昇",
+     "target": "街の住人と龍8の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人と龍8の特性を持つ味方の攻撃力を50%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "会心威力を50%上昇",
+     "target": "街の住人と龍8の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人と龍8の特性を持つ味方の会心威力を50%上昇"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に街の住人と龍8の特性を持つ味方に8.0秒間の無敵(3回)",
+     "target": "街の住人と龍8の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に街の住人と龍8の特性を持つ味方に8.0秒間の無敵(3回)"
+    },
+    {
+     "item_no": 4,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "龍8の特性を持つ味方の攻撃を回避不可にする",
+     "target": "龍8の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "龍8の特性を持つ味方の攻撃を回避不可にする"
+    },
+    {
+     "item_no": 5,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人と龍8の特性を持つ味方への麻痺を無効",
+     "target": "街の住人と龍8の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人と龍8の特性を持つ味方への麻痺を無効"
+    },
+    {
+     "item_no": 6,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に回復タイプの敵のアビリティのバトルスキルCT後退を14%低減(最高値のみ適用)",
+     "target": "回復タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に回復タイプの敵のアビリティのバトルスキルCT後退を14%低減(最高値のみ適用)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "余裕の随伴",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の特殊効果回復と7.0秒間の特殊効果予防(特殊効果を3回まで無効)とドンパチ・タイマン時に敵全体へ3.0秒間の阻害(BS・HACTのCT進行や加速を無効化)と110%の確率で3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の特殊効果回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の特殊効果回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "7.0秒間の特殊効果予防(特殊効果を3回まで無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に7.0秒間の特殊効果予防(特殊効果を3回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵全体へ3.0秒間の阻害(BS・HACTのCT進行や加速を無効化)",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵全体へ3.0秒間の阻害(BS・HACTのCT進行や加速を無効化)"
+    },
+    {
+     "item_no": 4,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "110%の確率で3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)",
+     "target": "敵全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "110%の確率で敵全体へ3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "料理一徹の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力900%の貫通攻撃と味方全体に7.0秒間の無敵(受ける攻撃を3回まで無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力900%の貫通攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力900%の貫通攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体に7.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に7.0秒間の無敵(受ける攻撃を3回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "料理一徹の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵全体の無敵・強壮・かばう解除と味方全体に7.0秒間の無敵(受ける攻撃を3回まで無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の無敵・強壮・かばう解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の無敵・強壮・かばう解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体に7.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に7.0秒間の無敵(受ける攻撃を3回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "共歩の決意",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "龍8の特性を持つ味方の特殊効果になる確率を140%減少とドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "龍8の特性を持つ味方の特殊効果になる確率を140%減少",
+     "target": "龍8の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "龍8の特性を持つ味方の特殊効果になる確率を140%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "修羅の残香",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の睡眠の付与確率を50%上昇とドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT加速を15%低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の睡眠の付与確率を50%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の睡眠の付与確率を50%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT加速を15%低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT加速を15%低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "悠然の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "街の住人と龍8の特性を持つ味方の攻撃力を20%上昇と敵のBS・HACTのヒートゲージ減少を100低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人と龍8の特性を持つ味方の攻撃力を20%上昇",
+     "target": "街の住人と龍8の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人と龍8の特性を持つ味方の攻撃力を20%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTのヒートゲージ減少を100低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTのヒートゲージ減少を100低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(4)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "4",
+   "skill_name": "旧縁の覚悟",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチの襲撃部隊編成時に自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)龍8の特性を持つ味方のHACTの消費ゲージを1減少とバトルスキルCTを5秒間20%加速※5秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※5秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)龍8の特性を持つ味方のHACTの消費ゲージを1減少",
+     "target": "龍8の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)龍8の特性を持つ味方のHACTの消費ゲージを1減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを5秒間20%加速",
+     "target": "龍8の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "龍8の特性を持つ味方のバトルスキルCTを5秒間20%加速"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(1)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "誘いに応じる鋭気",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "敵のBS・HACTの特殊効果予防回数を1低減と自身のヒートアクションコストを1減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTの特殊効果予防回数を1低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTの特殊効果予防回数を1低減"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身のヒートアクションコストを1減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクションコストを1減少"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(2)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "笑顔に紛れる眼光",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "街の住人と龍8の特性を持つ味方のバトルスキルCTを15%加速と自身のバトルスキルCTを15%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人と龍8の特性を持つ味方のバトルスキルCTを15%加速",
+     "target": "街の住人と龍8の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人と龍8の特性を持つ味方のバトルスキルCTを15%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身のバトルスキルCTを15%加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のバトルスキルCTを15%加速"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(3)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "異郷で魅せる腕前",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "ドンパチ・タイマンで自身がヒートアクション発動時ヒートアクションCTの低い味方2体のヒートアクションCTを30%進行と味方のヒートゲージを200増加（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで自身がヒートアクション発動時ヒートアクションCTの低い味方2体のヒートアクションCTを30%進行",
+     "target": "ドンパチ・タイマンで自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで自身がヒートアクション発動時ヒートアクションCTの低い味方2体のヒートアクションCTを30%進行"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方のヒートゲージを200増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方のヒートゲージを200増加"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス貫通強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "character_cd": "c014aad1",
+ "character_name": "摩耶(休日Ⅱ)",
+ "sub_name": "淡碧の涼風",
+ "master": {
+  "zukan_no": "715",
+  "zukan_no_status": "確定",
+  "epithet": "淡碧の涼風",
+  "rarity": "KSR",
+  "zokusei": "技",
+  "type": "補",
+  "name_master": "摩耶",
+  "yomi": "マヤ",
+  "sex": "F",
+  "first_date": "2023-08-10",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c014aad1/",
+  "news_url": "https://ryu.sega-online.jp/news/3783/",
+  "news_title": "KSR摩耶(休日Ⅱ)、ヒカル(休日Ⅱ)が登場！極フェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c014aad1_[淡碧の涼風]_摩耶(休日Ⅱ).json",
+ "source_hash": "f761636aadeee5a1",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "ボススキル",
+   "slot_group": "ボススキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "女性の味方へ40%分状態異常を除く全ダメージカットとバトルスキルCTを20%加速/ボスがプラス効果のスキルの対象になるたび敵ヒートゲージ100減少",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "女性の味方へ40%分状態異常を除く全ダメージカット",
+     "target": "女性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の味方へ40%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを20%加速",
+     "target": "女性の味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の味方へバトルスキルCTを20%加速"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ボスがプラス効果のスキルの対象になるたび敵ヒートゲージ100減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ボスがプラス効果のスキルの対象になるたび敵ヒートゲージ100減少"
+    }
+   ]
+  },
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "快適やね",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "街の住人と水商売の特性を持つ味方の攻撃力・会心威力が40%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人と水商売の特性を持つ味方の攻撃力・会心威力が40%上昇",
+     "target": "街の住人と水商売の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人と水商売の特性を持つ味方の攻撃力・会心威力が40%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "水涼風",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体のマイナス効果解除と攻撃力を7.0秒間30%上昇と女性の味方のバトルスキルCTを7.0秒間30%加速※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体のマイナス効果解除",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のマイナス効果解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃力を7.0秒間30%上昇",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の攻撃力を7.0秒間30%上昇"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "女性の味方のバトルスキルCTを7.0秒間30%加速",
+     "target": "女性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の味方のバトルスキルCTを7.0秒間30%加速"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "旋風波の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "攻撃力の高い味方2体の攻撃力を7.0秒間40%上昇とバトルスキルCTを16%進行（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃力の高い味方2体の攻撃力を7.0秒間40%上昇",
+     "target": "攻撃力の高い味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方2体の攻撃力を7.0秒間40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを16%進行",
+     "target": "攻撃力の高い味方2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方2体のバトルスキルCTを16%進行"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "究極の曲線美",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "街の住人と水商売の特性を持つ味方の攻撃力を10%上昇とバトルスキルCTを10%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人と水商売の特性を持つ味方の攻撃力を10%上昇",
+     "target": "街の住人と水商売の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人と水商売の特性を持つ味方の攻撃力を10%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを10%加速",
+     "target": "街の住人と水商売の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人と水商売の特性を持つ味方のバトルスキルCTを10%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "金魚模様の団扇",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "襲撃部隊時倒した敵人数分奥義pt2獲得とドンパチ・タイマン時に回復タイプの敵の回復量固定ダメージを10％低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "襲撃部隊時倒した敵人数分奥義pt2獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt2獲得"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に回復タイプの敵の回復量固定ダメージを10％低減",
+     "target": "回復タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に回復タイプの敵の回復量固定ダメージを10％低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "固い絆",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身のバトルスキルCTを15%加速と魅了を無効（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のバトルスキルCTを15%加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のバトルスキルCTを15%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "魅了を無効",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の魅了を無効"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

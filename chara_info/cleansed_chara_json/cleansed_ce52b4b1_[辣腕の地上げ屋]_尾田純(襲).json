@@ -1,0 +1,219 @@
+{
+ "character_cd": "ce52b4b1",
+ "character_name": "尾田純(襲)",
+ "sub_name": "辣腕の地上げ屋",
+ "master": {
+  "zukan_no": "635",
+  "zukan_no_status": "確定",
+  "epithet": "辣腕の地上げ屋",
+  "rarity": "KSR",
+  "zokusei": "陰",
+  "type": "回",
+  "name_master": "尾田純",
+  "yomi": "オダジュン",
+  "sex": "M",
+  "first_date": "2023-02-16",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/ce52b4b1/",
+  "news_url": "https://ryu.sega-online.jp/news/3377/",
+  "news_title": "強襲イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_ce52b4b1_[辣腕の地上げ屋]_尾田純(襲).json",
+ "source_hash": "5d161b2e91f16a3e",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "もうこれで手ぇ打ちましょうよ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "ドンパチ・タイマン時に防御タイプの敵のバトルスキルCTが30%減速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に防御タイプの敵のバトルスキルCTが30%減速",
+     "target": "防御タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に防御タイプの敵のバトルスキルCTが30%減速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "地上げの作法",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体のマイナス効果解除とヒートゲージを400増加（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体のマイナス効果解除",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のマイナス効果解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートゲージを400増加",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のヒートゲージを400増加"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "無理往生の極み",
+   "cool_time": 10,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "残HPの低い味方3体のHPを30%回復と攻撃タイプの味方へ6.0秒間の会心率・会心威力を20%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPの低い味方3体のHPを30%回復",
+     "target": "残HPの低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方3体のHPを30%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃タイプの味方へ6.0秒間の会心率・会心威力を20%上昇",
+     "target": "攻撃タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの味方へ6.0秒間の会心率・会心威力を20%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "張り巡らせた情報網",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃の連撃数を2加算※未開放時も有効残HP50%以上のとき自身のバトルスキルCTを15%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※未開放時も有効",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃の連撃数を2加算",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃の連撃数を2加算"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HP50%以上のとき自身のバトルスキルCTを15%加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HP50%以上のとき自身のバトルスキルCTを15%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "非情の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の状態異常になる確率を100%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の状態異常になる確率を100%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常になる確率を100%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "剛腕",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃タイプの味方の状態異常を除く相手へのダメージを10%増幅（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプの味方の状態異常を除く相手へのダメージを10%増幅",
+     "target": "攻撃タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの味方の状態異常を除く相手へのダメージを10%増幅"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "攻連の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

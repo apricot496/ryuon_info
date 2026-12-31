@@ -1,0 +1,184 @@
+{
+ "character_cd": "cdb27dbe",
+ "character_name": "藤堂平助",
+ "sub_name": "新選組八番隊隊長",
+ "master": {
+  "zukan_no": "204",
+  "zukan_no_status": "確定",
+  "epithet": "新選組八番隊隊長",
+  "rarity": "SSR",
+  "zokusei": "体",
+  "type": "攻",
+  "name_master": "藤堂平助",
+  "yomi": "トウドウヘイスケ",
+  "sex": "M",
+  "first_date": "2020-02-12",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cdb27dbe/",
+  "news_url": "https://ryu.sega-online.jp/news/929/",
+  "news_title": "2/10（月）沖田、井上、藤堂など新SSR7体登場！救援イベント特効のガチャ開催！（2/12 14:00更新）"
+ },
+ "source_file": "raw_chara_json/raw_cdb27dbe_[新選組八番隊隊長]_藤堂平助.json",
+ "source_hash": "fbbd735fb488b78c",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "殺しますよ……俺は",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "体属性の味方の攻撃力が10%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "体属性の味方の攻撃力が10%上昇",
+     "target": "体属性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "体属性の味方の攻撃力が10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "迷いなき一閃",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵4体に防御力無視で攻撃力180%攻撃と65%で8.0秒間の回復不可（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵4体に防御力無視で攻撃力180%攻撃",
+     "target": "敵4体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵4体に防御力無視で攻撃力180%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "65%で8.0秒間の回復不可",
+     "target": "敵4体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵4体に65%で8.0秒間の回復不可"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "一刀の極み",
+   "cool_time": 5,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "敵全体へ攻撃力180%攻撃と出血(12秒でHP10%減少)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体へ攻撃力180%攻撃",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ攻撃力180%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "出血(12秒でHP10%減少)",
+     "target": "敵全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ出血(12秒でHP10%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "不惑",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "混乱状態になる確率を16%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "混乱状態になる確率を16%減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "混乱状態になる確率を16%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "不怯",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "麻痺状態になる確率を14%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "麻痺状態になる確率を14%減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "麻痺状態になる確率を14%減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス闇討",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

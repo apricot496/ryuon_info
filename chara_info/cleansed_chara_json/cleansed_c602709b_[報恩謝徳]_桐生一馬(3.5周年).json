@@ -1,0 +1,209 @@
+{
+ "character_cd": "c602709b",
+ "character_name": "桐生一馬(3.5周年)",
+ "sub_name": "報恩謝徳",
+ "master": {
+  "zukan_no": "510",
+  "zukan_no_status": "確定",
+  "epithet": "報恩謝徳",
+  "rarity": "KSR",
+  "zokusei": "心",
+  "type": "攻",
+  "name_master": "桐生一馬",
+  "yomi": "キリュウカズマ",
+  "sex": "M",
+  "first_date": "2022-04-28",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c602709b/",
+  "news_url": "https://ryu.sega-online.jp/news/2817/",
+  "news_title": "3.5周年記念特別ログインボーナス開催！"
+ },
+ "source_file": "raw_chara_json/raw_c602709b_[報恩謝徳]_桐生一馬(3.5周年).json",
+ "source_hash": "618490936c2bc5cd",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "いつもありがとうな",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の攻撃力が15%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力が15%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力が15%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "龍の恩恵",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵全体へ攻撃力160%で2回の連打攻撃と味方全体の攻撃力を7.0秒間12%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体へ攻撃力160%で2回の連打攻撃",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ攻撃力160%で2回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の攻撃力を7.0秒間12%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の攻撃力を7.0秒間12%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "感謝龍撃の極み",
+   "cool_time": 15,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力700%攻撃と敵生存数×50%の攻撃力で追撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力700%攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力700%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵生存数×50%の攻撃力で追撃",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ敵生存数×50%の攻撃力で追撃"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "活性拳",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃時10%の確率でHPが20%回復（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃時10%の確率でHPが20%回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃時10%の確率でHPが20%回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "以心伝心の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自パーティの心属性キャラクター1体につき攻撃力が5%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自パーティの心属性キャラクター1体につき攻撃力が5%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自パーティの心属性キャラクター1体につき攻撃力が5%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "龍の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "全味方の攻撃力を8%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力を8%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力を8%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "攻撃の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

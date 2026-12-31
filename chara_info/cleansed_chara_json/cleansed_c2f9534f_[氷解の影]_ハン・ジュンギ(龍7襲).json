@@ -1,0 +1,234 @@
+{
+ "character_cd": "c2f9534f",
+ "character_name": "ハン・ジュンギ(龍7襲)",
+ "sub_name": "氷解の影",
+ "master": {
+  "zukan_no": "522",
+  "zukan_no_status": "確定",
+  "epithet": "氷解の影",
+  "rarity": "KSR",
+  "zokusei": "陽",
+  "type": "攻",
+  "name_master": "ハン・ジュンギ",
+  "yomi": "ハン・ジュンギ",
+  "sex": "M",
+  "first_date": "2022-05-22",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c2f9534f/",
+  "news_url": "https://ryu.sega-online.jp/news/2860/",
+  "news_title": "強襲イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c2f9534f_[氷解の影]_ハン・ジュンギ(龍7襲).json",
+ "source_hash": "8d5c62dbb8e95915",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "フッ、困ったものですね",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "街の住人と海外組織の特性を持つ味方の攻撃力が25%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人と海外組織の特性を持つ味方の攻撃力が25%上昇",
+     "target": "街の住人と海外組織の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人と海外組織の特性を持つ味方の攻撃力が25%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "影の暗殺拳",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵4体に攻撃力650%攻撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵4体に攻撃力650%攻撃",
+     "target": "敵4体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵4体に攻撃力650%攻撃"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "闇技解放の極み",
+   "cool_time": 16,
+   "heat_gauge": 1,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力500%攻撃と自身へ強壮(25000ダメージまでHP減少無効)と被ダメージの60%を8.0秒間蓄積(BS・HACTで攻撃時に蓄積量分を固定ダメージ追撃)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力500%攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力500%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身へ強壮(25000ダメージまでHP減少無効)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ強壮(25000ダメージまでHP減少無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "被ダメージの60%を8.0秒間蓄積(BS・HACTで攻撃時に蓄積量分を固定ダメージ追撃)",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ被ダメージの60%を8.0秒間蓄積(BS・HACTで攻撃時に蓄積量分を固定ダメージ追撃)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "影の恩恵",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "被ダメージ時20%の確率でHPを10%回復（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "被ダメージ時20%の確率でHPを10%回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "被ダメージ時20%の確率でHPを10%回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "組織の結束",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身に装備している海外組織の特性を持つサポートキャラクター人数×8%攻撃力を上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身に装備している海外組織の特性を持つサポートキャラクター人数×8%攻撃力を上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に装備している海外組織の特性を持つサポートキャラクター人数×8%攻撃力を上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "影の所以",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身に不死(30%で致死ダメージをHP1で耐える)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身に不死(30%で致死ダメージをHP1で耐える)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に不死(30%で致死ダメージをHP1で耐える)"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "攻撃の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "絶技奥義",
+   "slot_group": "奥義",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "攻撃の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "5分間、襲撃部隊の攻撃力15%上昇奥義Lvによりコスト変動",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "5分間、襲撃部隊の攻撃力15%上昇奥義Lvによりコスト変動",
+     "target": "襲撃部隊",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "5分間、襲撃部隊の攻撃力15%上昇奥義Lvによりコスト変動"
+    }
+   ]
+  }
+ ]
+}

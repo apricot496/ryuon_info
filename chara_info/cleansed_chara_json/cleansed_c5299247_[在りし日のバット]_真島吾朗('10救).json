@@ -1,0 +1,294 @@
+{
+ "character_cd": "c5299247",
+ "character_name": "真島吾朗('10救)",
+ "sub_name": "在りし日のバット",
+ "master": {
+  "zukan_no": "838",
+  "zukan_no_status": "確定",
+  "epithet": "在りし日のバット",
+  "rarity": "UR",
+  "zokusei": "体",
+  "type": "補",
+  "name_master": "真島吾朗",
+  "yomi": "マジマゴロウ",
+  "sex": "M",
+  "first_date": "2024-05-09",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c5299247/",
+  "news_url": "https://ryu.sega-online.jp/news/4346/",
+  "news_title": "救援イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c5299247_[在りし日のバット]_真島吾朗('10救).json",
+ "source_hash": "6f42198e38c9e6fe",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "……久しぶりに打たへんか？",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "東城会と組長の特性を持つ味方の攻撃力が25%上昇とバトル開始時に味方のヒートゲージ300増加",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "東城会と組長の特性を持つ味方の攻撃力が25%上昇",
+     "target": "東城会と組長の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会と組長の特性を持つ味方の攻撃力が25%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方のヒートゲージ300増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方のヒートゲージ300増加"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "呼び覚ます追憶",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体に7.0秒間の特殊効果予防(特殊効果を1回まで無効)と無敵(受ける攻撃を2回まで無効)※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体に7.0秒間の特殊効果予防(特殊効果を1回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に7.0秒間の特殊効果予防(特殊効果を1回まで無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "無敵(受ける攻撃を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に無敵(受ける攻撃を2回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "脚下照顧の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵全体の不死・再起解除と攻撃タイプの味方の攻撃力を7.0秒間40%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の不死・再起解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の不死・再起解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃タイプの味方の攻撃力を7.0秒間40%上昇",
+     "target": "攻撃タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの味方の攻撃力を7.0秒間40%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "脚下照顧の極み",
+   "cool_time": 15,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "敵全体へ攻撃力150%で2回の連打攻撃と不死・再起解除と味方全体の攻撃力を7.0秒間40%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体へ攻撃力150%で2回の連打攻撃",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ攻撃力150%で2回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "不死・再起解除",
+     "target": "敵全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ不死・再起解除"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の攻撃力を7.0秒間40%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の攻撃力を7.0秒間40%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "思い出の場所",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "襲撃部隊時倒した敵人数分奥義pt2獲得と状態異常になる確率を100%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "襲撃部隊時倒した敵人数分奥義pt2獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt2獲得"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "状態異常になる確率を100%減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常になる確率を100%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "変わらぬ意志",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "東城会と組長の特性を持つ味方の状態異常を除く相手へのダメージを12%増幅と全味方のBSのヒートゲージ上昇量を30%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "東城会と組長の特性を持つ味方の状態異常を除く相手へのダメージを12%増幅",
+     "target": "東城会と組長の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会と組長の特性を持つ味方の状態異常を除く相手へのダメージを12%増幅"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "全味方のBSのヒートゲージ上昇量を30%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方のBSのヒートゲージ上昇量を30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "何よりも重い約束",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "防御タイプの敵の防御力を10%減少と自身のバトルスキルCTを15%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御タイプの敵の防御力を10%減少",
+     "target": "防御タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの敵の防御力を10%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身のバトルスキルCTを15%加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のバトルスキルCTを15%加速"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "背水の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

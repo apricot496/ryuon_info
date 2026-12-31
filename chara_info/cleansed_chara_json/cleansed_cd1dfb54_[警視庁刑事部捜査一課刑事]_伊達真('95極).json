@@ -1,0 +1,294 @@
+{
+ "character_cd": "cd1dfb54",
+ "character_name": "伊達真('95極)",
+ "sub_name": "警視庁刑事部捜査一課刑事",
+ "master": {
+  "zukan_no": "718",
+  "zukan_no_status": "確定",
+  "epithet": "警視庁刑事部捜査一課刑事",
+  "rarity": "KSR",
+  "zokusei": "体",
+  "type": "回",
+  "name_master": "伊達真",
+  "yomi": "ダテマコト",
+  "sex": "M",
+  "first_date": "2023-08-19",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cd1dfb54/",
+  "news_url": "https://ryu.sega-online.jp/news/3798/",
+  "news_title": "KSR\"伊達 真('95極)\"登場！極フェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_cd1dfb54_[警視庁刑事部捜査一課刑事]_伊達真('95極).json",
+ "source_hash": "24c3b85efc7430d2",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "ボススキル",
+   "slot_group": "ボススキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "回復タイプの味方へ40%分状態異常を除く全ダメージカットと攻撃タイプの敵の会心威力が50%減少",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方へ40%分状態異常を除く全ダメージカット",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方へ40%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃タイプの敵の会心威力が50%減少",
+     "target": "攻撃タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの敵の会心威力が50%減少"
+    }
+   ]
+  },
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "約束はしねえぞ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "回復タイプの味方の防御力が40%上昇と攻撃タイプの敵の会心威力が40%減少",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方の防御力が40%上昇",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方の防御力が40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃タイプの敵の会心威力が40%減少",
+     "target": "攻撃タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの敵の会心威力が40%減少"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "取調べの極意",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の防御力を6.0秒間20%上昇とドンパチ・タイマン時に補助タイプ優先で敵2体へ拘束とヒートアクションの消費ゲージを3増加※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の防御力を6.0秒間20%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の防御力を6.0秒間20%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に補助タイプ優先で敵2体へ拘束",
+     "target": "補助タイプ優先で敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に補助タイプ優先で敵2体へ拘束"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ヒートアクションの消費ゲージを3増加",
+     "target": "補助タイプ優先で敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプ優先で敵2体へヒートアクションの消費ゲージを3増加"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "真相追及の極み",
+   "cool_time": 15,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "残HPの低い味方3体のHPを30%回復と敵3体へ総回復量50%分の固定ダメージとドンパチ・タイマン時に拘束（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPの低い味方3体のHPを30%回復",
+     "target": "残HPの低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方3体のHPを30%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "1",
+     "item_text": "敵3体へ総回復量50%分の固定ダメージ",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ総回復量50%分の固定ダメージ"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に拘束",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ拘束"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "捜査一課の誇り",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマンの被ダメージ時40%の確率で敵単体へ4.0秒間の封印付与とバトルスキルCTを10%減速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンの被ダメージ時40%の確率で敵単体へ4.0秒間の封印付与",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンの被ダメージ時40%の確率で敵単体へ4.0秒間の封印付与"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを10%減速",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へバトルスキルCTを10%減速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "追及の目",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "回復タイプの味方へ回復量固定ダメージを12%強化とドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT進行を15%低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方へ回復量固定ダメージを12%強化",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方へ回復量固定ダメージを12%強化"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT進行を15%低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT進行を15%低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "刑事の執念",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマンで自身回復時に攻撃タイプの敵単体の会心率を4秒間50%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで自身回復時に攻撃タイプの敵単体の会心率を4秒間50%減少",
+     "target": "攻撃タイプの敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで自身回復時に攻撃タイプの敵単体の会心率を4秒間50%減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防御の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

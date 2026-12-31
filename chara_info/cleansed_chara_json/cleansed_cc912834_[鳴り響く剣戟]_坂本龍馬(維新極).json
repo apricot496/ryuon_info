@@ -1,0 +1,354 @@
+{
+ "character_cd": "cc912834",
+ "character_name": "坂本龍馬(維新極)",
+ "sub_name": "鳴り響く剣戟",
+ "master": {
+  "zukan_no": "901",
+  "zukan_no_status": "確定",
+  "epithet": "鳴り響く剣戟",
+  "rarity": "UR",
+  "zokusei": "陰",
+  "type": "回",
+  "name_master": "坂本龍馬",
+  "yomi": "サカモトリョウマ",
+  "sex": "M",
+  "first_date": "2024-10-17",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cc912834/",
+  "news_url": "https://ryu.sega-online.jp/news/4569/",
+  "news_title": "救援イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_cc912834_[鳴り響く剣戟]_坂本龍馬(維新極).json",
+ "source_hash": "8e7147be1bf87ab4",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "手ぇ抜く必要はねえようだな",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の攻撃力が30%上昇とバトル開始時に味方のヒートゲージ300増加",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力が30%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力が30%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方のヒートゲージ300増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方のヒートゲージ300増加"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "万全の備え",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体に8.0秒間の無敵(受ける攻撃を1回まで無効)と敵全体へ80%の確率で4.0秒間の封印※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間の無敵(受ける攻撃を1回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の無敵(受ける攻撃を1回まで無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体へ80%の確率で4.0秒間の封印",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ80%の確率で4.0秒間の封印"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "忙中有閑の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵全体のカウンター・再起解除と攻撃力の高い味方1体の攻撃力を6.0秒間30%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体のカウンター・再起解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体のカウンター・再起解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃力の高い味方1体の攻撃力を6.0秒間30%上昇",
+     "target": "攻撃力の高い味方1体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方1体の攻撃力を6.0秒間30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "忙中有閑の極み",
+   "cool_time": 15,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "敵全体のカウンター・再起解除と味方全体の攻撃力を6.0秒間40%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体のカウンター・再起解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体のカウンター・再起解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の攻撃力を6.0秒間40%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の攻撃力を6.0秒間40%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "練気集中",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身のバトルスキルCTを状態異常中の敵人数×5%加速と全味方の状態異常を除く相手へのダメージを状態異常中の敵人数×2%増幅（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のバトルスキルCTを状態異常中の敵人数×5%加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のバトルスキルCTを状態異常中の敵人数×5%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "全味方の状態異常を除く相手へのダメージを状態異常中の敵人数×2%増幅",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の状態異常を除く相手へのダメージを状態異常中の敵人数×2%増幅"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "高級活力丹",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "襲撃部隊時倒した敵人数分奥義pt2獲得と自身の封印成功確率を30%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "襲撃部隊時倒した敵人数分奥義pt2獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt2獲得"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身の封印成功確率を30%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の封印成功確率を30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "2",
+   "skill_name": "高級活力丹",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "襲撃部隊時倒した敵人数分奥義pt2獲得と自身の封印成功確率を40%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "襲撃部隊時倒した敵人数分奥義pt2獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt2獲得"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身の封印成功確率を40%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の封印成功確率を40%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "焼酎による消毒",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の特殊効果になる確率を70%減少と麻痺を無効（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の特殊効果になる確率を70%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の特殊効果になる確率を70%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "麻痺を無効",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の麻痺を無効"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "3",
+   "skill_name": "焼酎による消毒",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の特殊効果になる確率を100%減少と麻痺を無効（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の特殊効果になる確率を100%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の特殊効果になる確率を100%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "麻痺を無効",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の麻痺を無効"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "背水の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

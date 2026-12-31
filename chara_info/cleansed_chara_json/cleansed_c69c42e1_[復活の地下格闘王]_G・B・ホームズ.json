@@ -1,0 +1,110 @@
+{
+ "character_cd": "c69c42e1",
+ "character_name": "G・B・ホームズ",
+ "sub_name": "復活の地下格闘王",
+ "master": {
+  "zukan_no": "35",
+  "zukan_no_status": "確定",
+  "epithet": "復活の地下格闘王",
+  "rarity": "N",
+  "zokusei": "体",
+  "type": "攻",
+  "name_master": "G・B・ホームズ",
+  "yomi": "G・B・ホームズ",
+  "sex": "M",
+  "first_date": "2018-11-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c69c42e1/",
+  "news_url": "",
+  "news_title": ""
+ },
+ "source_file": "raw_chara_json/raw_c69c42e1_[復活の地下格闘王]_G・B・ホームズ.json",
+ "source_hash": "93fed13c2b949168",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "即死と腹上死……お好みは？",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "クエストクリア時の資金獲得量が5%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "クエストクリア時の資金獲得量が5%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "クエストクリア時の資金獲得量が5%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "はじける筋肉",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵単体へ攻撃力196%攻撃と与ダメージの20%分HP回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力196%攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力196%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "1",
+     "item_text": "与ダメージの20%分HP回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "与ダメージの20%分HP回復"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "壁面殴打の極み",
+   "cool_time": 5,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵全体へ攻撃力84%攻撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体へ攻撃力84%攻撃",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ攻撃力84%攻撃"
+    }
+   ]
+  }
+ ]
+}

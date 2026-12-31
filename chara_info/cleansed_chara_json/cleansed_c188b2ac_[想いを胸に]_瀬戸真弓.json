@@ -1,0 +1,339 @@
+{
+ "character_cd": "c188b2ac",
+ "character_name": "瀬戸真弓",
+ "sub_name": "想いを胸に",
+ "master": {
+  "zukan_no": "150",
+  "zukan_no_status": "確定",
+  "epithet": "想いを胸に",
+  "rarity": "SSR",
+  "zokusei": "技",
+  "type": "補",
+  "name_master": "瀬戸真弓",
+  "yomi": "セトマユミ",
+  "sex": "F",
+  "first_date": "2019-09-27",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c188b2ac/",
+  "news_url": "https://ryu.sega-online.jp/news/603/",
+  "news_title": "9/27（金）春日一番、決戦SSRとして登場！ドラゴンフェス開催！（9/27 17:00更新）"
+ },
+ "source_file": "raw_chara_json/raw_c188b2ac_[想いを胸に]_瀬戸真弓.json",
+ "source_hash": "40fda02c8a909b77",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "ボススキル",
+   "slot_group": "ボススキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "女性の味方へ15%分状態異常を除く全ダメージカット/女性の味方が攻撃毎に全味方のHPを5%回復と速度を5%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "女性の味方へ15%分状態異常を除く全ダメージカット",
+     "target": "女性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の味方へ15%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "女性の味方が攻撃毎に全味方のHPを5%回復",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の味方が攻撃毎に全味方のHPを5%回復"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "速度を5%上昇",
+     "target": "全味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の速度を5%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "見ていて…お婆ちゃん！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "技属性の味方のスキルCT15%加速と速度を20%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "技属性の味方のスキルCT15%加速",
+     "target": "技属性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "技属性の味方のスキルCT15%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "速度を20%上昇",
+     "target": "技属性の味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "技属性の味方の速度を20%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "煌々たる才気",
+   "cool_time": 10,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の通常攻撃時のヒートゲージ上昇量8秒間50%上昇と味方3体の状態異常回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の通常攻撃時のヒートゲージ上昇量8秒間50%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の通常攻撃時のヒートゲージ上昇量8秒間50%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方3体の状態異常回復",
+     "target": "味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方3体の状態異常回復"
+    }
+   ]
+  },
+  {
+   "slot": "絶技バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "煌々たる才気",
+   "cool_time": 10,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の通常攻撃時のヒートゲージ上昇量8秒間60%上昇と味方3体の状態異常回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の通常攻撃時のヒートゲージ上昇量8秒間60%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の通常攻撃時のヒートゲージ上昇量8秒間60%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方3体の状態異常回復",
+     "target": "味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方3体の状態異常回復"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "一気呵成の極み",
+   "cool_time": 5,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "味方全体の速度を7秒間技属性の味方人数×16%分上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の速度を7秒間技属性の味方人数×16%分上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の速度を7秒間技属性の味方人数×16%分上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "一気呵成の極み",
+   "cool_time": 5,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "味方全体の速度を12.0秒間技属性の味方人数×16%分上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の速度を12.0秒間技属性の味方人数×16%分上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の速度を12.0秒間技属性の味方人数×16%分上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "「泥棒猫」の孫",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自パーティの技属性キャラクター1体につき速度を10%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自パーティの技属性キャラクター1体につき速度を10%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自パーティの技属性キャラクター1体につき速度を10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "1",
+   "skill_name": "「泥棒猫」の孫",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自パーティの技属性キャラクター1体につき速度と防御力を14%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自パーティの技属性キャラクター1体につき速度と防御力を14%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自パーティの技属性キャラクター1体につき速度と防御力を14%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "攪乱の兵法・真",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃時14%の確率で6.0秒間の混乱付与（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃時14%の確率で6.0秒間の混乱付与",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃時14%の確率で6.0秒間の混乱付与"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "2",
+   "skill_name": "攪乱の兵法・真",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "通常攻撃時18%の確率で6.0秒間の混乱付与（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃時18%の確率で6.0秒間の混乱付与",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃時18%の確率で6.0秒間の混乱付与"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連撃の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

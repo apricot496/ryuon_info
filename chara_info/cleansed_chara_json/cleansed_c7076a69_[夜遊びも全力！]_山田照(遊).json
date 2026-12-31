@@ -1,0 +1,254 @@
+{
+ "character_cd": "c7076a69",
+ "character_name": "山田照(遊)",
+ "sub_name": "夜遊びも全力！",
+ "master": {
+  "zukan_no": "488",
+  "zukan_no_status": "確定",
+  "epithet": "夜遊びも全力！",
+  "rarity": "KSR",
+  "zokusei": "技",
+  "type": "補",
+  "name_master": "山田照",
+  "yomi": "ヤマダテル",
+  "sex": "F",
+  "first_date": "2022-02-25",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c7076a69/",
+  "news_url": "https://ryu.sega-online.jp/news/2716/",
+  "news_title": "すごろくイベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c7076a69_[夜遊びも全力！]_山田照(遊).json",
+ "source_hash": "74fca8eb2fd04a6f",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "また一緒に遊ぼうよ！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "街の住人の特性を持つ味方の通常攻撃時のヒートゲージ上昇量を50%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人の特性を持つ味方の通常攻撃時のヒートゲージ上昇量を50%上昇",
+     "target": "街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人の特性を持つ味方の通常攻撃時のヒートゲージ上昇量を50%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "修行の成果",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "攻撃タイプ優先で敵3体へ攻撃力350%攻撃と6.0秒間の封印（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプ優先で敵3体へ攻撃力350%攻撃",
+     "target": "攻撃タイプ優先で敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプ優先で敵3体へ攻撃力350%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "6.0秒間の封印",
+     "target": "攻撃タイプ優先で敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプ優先で敵3体へ6.0秒間の封印"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "早駆牽引の極み",
+   "cool_time": 10,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "補助タイプの味方へ10.0秒間の攻撃力60%減少と速度を200%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方へ10.0秒間の攻撃力60%減少",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方へ10.0秒間の攻撃力60%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "速度を200%上昇",
+     "target": "補助タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方へ速度を200%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "追撃攪乱の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃の連撃数を2加算※未開放時も有効通常攻撃時40%の確率で3.0秒間の混乱付与（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※未開放時も有効",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃の連撃数を2加算",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃の連撃数を2加算"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃時40%の確率で3.0秒間の混乱付与",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃時40%の確率で3.0秒間の混乱付与"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "武道の精神",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "補助タイプの味方の人数×12%速度上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方の人数×12%速度上昇",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の人数×12%速度上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "開門秘薬の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "バトル開始時に補助タイプの味方のHPを50%回復(戦闘不能者除く)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に補助タイプの味方のHPを50%回復(戦闘不能者除く)",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に補助タイプの味方のHPを50%回復(戦闘不能者除く)"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連撃の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "絶技奥義",
+   "slot_group": "奥義",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "背水の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "5分間、自連合の襲撃部隊の攻撃力7%上昇と迎撃部隊の防御力2%減少※戦績により攻撃力を0~4%上昇",
+   "level_note": "",
+   "note": "※戦績により攻撃力を0~4%上昇",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "5分間、自連合の襲撃部隊の攻撃力7%上昇",
+     "target": "自連合の襲撃部隊",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "5分間、自連合の襲撃部隊の攻撃力7%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "迎撃部隊の防御力2%減少",
+     "target": "迎撃部隊",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "迎撃部隊の防御力2%減少"
+    }
+   ]
+  }
+ ]
+}

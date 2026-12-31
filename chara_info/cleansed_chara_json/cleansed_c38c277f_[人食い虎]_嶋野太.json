@@ -1,0 +1,174 @@
+{
+ "character_cd": "c38c277f",
+ "character_name": "嶋野太",
+ "sub_name": "人食い虎",
+ "master": {
+  "zukan_no": "174",
+  "zukan_no_status": "確定",
+  "epithet": "人食い虎",
+  "rarity": "SSR",
+  "zokusei": "体",
+  "type": "攻",
+  "name_master": "嶋野太",
+  "yomi": "シマノフトシ",
+  "sex": "M",
+  "first_date": "2019-12-02",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c38c277f/",
+  "news_url": "https://ryu.sega-online.jp/news/767/",
+  "news_title": "風間新太郎が強敵として登場！「強敵見参」開催！"
+ },
+ "source_file": "raw_chara_json/raw_c38c277f_[人食い虎]_嶋野太.json",
+ "source_hash": "0ac678ec3c4d013a",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "血の雨降らしたるわ！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "ボス襲撃時の獲得Ptが15％上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ボス襲撃時の獲得Ptが15％上昇",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ボス襲撃時の獲得Ptが15％上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "征服する暴刃",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "攻撃タイプ優先で敵3体へ攻撃力300%攻撃と6秒間の封印（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプ優先で敵3体へ攻撃力300%攻撃",
+     "target": "攻撃タイプ優先で敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプ優先で敵3体へ攻撃力300%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "6秒間の封印",
+     "target": "攻撃タイプ優先で敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプ優先で敵3体へ6秒間の封印"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "一発逆転の極み・絶",
+   "cool_time": 5,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "敵全体へ無属性で10000の固定ダメージ（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体へ無属性で10000の固定ダメージ",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ無属性で10000の固定ダメージ"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "桜花爛漫",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "状態異常になる確率を100%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常になる確率を100%減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常になる確率を100%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "剛毅果断の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "HP70％以上のとき攻撃力が20%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HP70％以上のとき攻撃力が20%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "HP70％以上のとき攻撃力が20%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス闇討",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

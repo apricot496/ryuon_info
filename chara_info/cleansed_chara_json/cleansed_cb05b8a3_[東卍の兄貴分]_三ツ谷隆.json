@@ -1,0 +1,219 @@
+{
+ "character_cd": "cb05b8a3",
+ "character_name": "三ツ谷隆",
+ "sub_name": "東卍の兄貴分",
+ "master": {
+  "zukan_no": "665",
+  "zukan_no_status": "確定",
+  "epithet": "東卍の兄貴分",
+  "rarity": "KSR",
+  "zokusei": "技",
+  "type": "攻",
+  "name_master": "三ツ谷隆",
+  "yomi": "ミツヤタカシ",
+  "sex": "M",
+  "first_date": "2023-04-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cb05b8a3/",
+  "news_url": "https://ryu.sega-online.jp/news/3514/",
+  "news_title": "救援イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_cb05b8a3_[東卍の兄貴分]_三ツ谷隆.json",
+ "source_hash": "ecab271c1b248e97",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "守るための暴力",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "街の住人と異界の特性を持つ味方の攻撃力が25%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人と異界の特性を持つ味方の攻撃力が25%上昇",
+     "target": "街の住人と異界の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人と異界の特性を持つ味方の攻撃力が25%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "オレが相手だ",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ攻撃力450%で2回の連打攻撃と敵単体へ東京卍會の特性を持つ味方人数×100%の攻撃力で追撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力450%で2回の連打攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力450%で2回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵単体へ東京卍會の特性を持つ味方人数×100%の攻撃力で追撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ東京卍會の特性を持つ味方人数×100%の攻撃力で追撃"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "今度はオレらの番だ",
+   "cool_time": 16,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵2体へ攻撃力700%攻撃とヒートゲージを100増加と東京卍會の特性を持つ味方に強壮(25000ダメージまでHP減少無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵2体へ攻撃力700%攻撃",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ攻撃力700%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートゲージを100増加",
+     "target": "敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へヒートゲージを100増加"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "東京卍會の特性を持つ味方に強壮(25000ダメージまでHP減少無効)",
+     "target": "東京卍會の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東京卍會の特性を持つ味方に強壮(25000ダメージまでHP減少無効)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "兄貴分の信念",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の攻撃力を防御タイプの敵人数×5%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の攻撃力を防御タイプの敵人数×5%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の攻撃力を防御タイプの敵人数×5%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "冷静な判断力",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "街の住人と異界の特性を持つ味方の攻撃力を12%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人と異界の特性を持つ味方の攻撃力を12%上昇",
+     "target": "街の住人と異界の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人と異界の特性を持つ味方の攻撃力を12%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "駆け引きの境地",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃時に40%の確率で打撲付与(5秒間で1000ダメージ)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃時に40%の確率で打撲付与(5秒間で1000ダメージ)",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃時に40%の確率で打撲付与(5秒間で1000ダメージ)"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "攻連の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

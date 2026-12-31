@@ -1,0 +1,304 @@
+{
+ "character_cd": "c18e99f3",
+ "character_name": "沖田総司(維新極Ⅱ)",
+ "sub_name": "狂犬の謀略",
+ "master": {
+  "zukan_no": "1072",
+  "zukan_no_status": "確定",
+  "epithet": "狂犬の謀略",
+  "rarity": "UR",
+  "zokusei": "心",
+  "type": "攻",
+  "name_master": "沖田総司",
+  "yomi": "オキタソウジ",
+  "sex": "M",
+  "first_date": "2025-10-20",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c18e99f3/",
+  "news_url": "https://ryu.sega-online.jp/news/5128/",
+  "news_title": "沖田 総司(維新極Ⅱ)、山崎 烝(維新極)が登場！維新極スナイプガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c18e99f3_[狂犬の謀略]_沖田総司(維新極Ⅱ).json",
+ "source_hash": "d8228090483cf7a9",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "鴨を語るべからず",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "和服の特性を持つ味方の攻撃力が50%上昇とバトル開始時に6.0秒間の無敵(受ける攻撃を2回まで無効)と和服の特性を持つ味方の攻撃を回避不可にする",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "和服の特性を持つ味方の攻撃力が50%上昇",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方の攻撃力が50%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に6.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "和服の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に和服の特性を持つ味方に6.0秒間の無敵(受ける攻撃を2回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "和服の特性を持つ味方の攻撃を回避不可にする",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方の攻撃を回避不可にする"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "冷笑の一閃",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方のヒートゲージを100増加と敵3体へ攻撃力700%で2回の連打攻撃とドンパチ・タイマン時に敵3体へ4.0秒間の恐怖(行動が70%の確率で失敗)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方のヒートゲージを100増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方のヒートゲージを100増加"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力700%で2回の連打攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力700%で2回の連打攻撃"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵3体へ4.0秒間の恐怖(行動が70%の確率で失敗)",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ4.0秒間の恐怖(行動が70%の確率で失敗)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "刀光剣影の極み",
+   "cool_time": 15,
+   "heat_gauge": 1,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力800%で2回の連打攻撃とドンパチ・タイマン時に敵単体へ5.0秒間行動毎30000ダメージの裂傷(BSとHACTの攻撃を受けたとき効果時間2秒延長)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力800%で2回の連打攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力800%で2回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵単体へ5.0秒間行動毎30000ダメージの裂傷(BSとHACTの攻撃を受けたとき効果時間2秒延長)",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵単体へ5.0秒間行動毎30000ダメージの裂傷(BSとHACTの攻撃を受けたとき効果時間2秒延長)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "刀光剣影の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵3体へ攻撃力800%で2回の連打攻撃とドンパチ・タイマン時に敵3体へ5.0秒間行動毎30000ダメージの裂傷(BSとHACTの攻撃を受けたとき効果時間2秒延長)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力800%で2回の連打攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力800%で2回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵3体へ5.0秒間行動毎30000ダメージの裂傷(BSとHACTの攻撃を受けたとき効果時間2秒延長)",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ5.0秒間行動毎30000ダメージの裂傷(BSとHACTの攻撃を受けたとき効果時間2秒延長)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "暗黙の掟",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "襲撃部隊時倒した敵人数分奥義pt1獲得とボス襲撃時の獲得Ptが8%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "襲撃部隊時倒した敵人数分奥義pt1獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt1獲得"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ボス襲撃時の獲得Ptが8%上昇",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ボス襲撃時の獲得Ptが8%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "慧眼の見切り",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマンで自身がヒートアクション発動時35%の確率で自身のヒートアクションCTを100%進行と直前で使用したヒートコストを回復　※16秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※16秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで自身がヒートアクション発動時35%の確率で自身のヒートアクションCTを100%進行",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで自身がヒートアクション発動時35%の確率で自身のヒートアクションCTを100%進行"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "直前で使用したヒートコストを回復",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の直前で使用したヒートコストを回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "快刀の一撃",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "和服の特性を持つ味方が3人以上のとき自身の攻撃力を15%上昇と会心率を100%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "和服の特性を持つ味方が3人以上のとき自身の攻撃力を15%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方が3人以上のとき自身の攻撃力を15%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "会心率を100%上昇",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の会心率を100%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス闇討",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

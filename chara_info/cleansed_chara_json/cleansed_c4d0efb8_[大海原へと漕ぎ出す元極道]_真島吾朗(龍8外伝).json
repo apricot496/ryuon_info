@@ -1,0 +1,409 @@
+{
+ "character_cd": "c4d0efb8",
+ "character_name": "真島吾朗(龍8外伝)",
+ "sub_name": "大海原へと漕ぎ出す元極道",
+ "master": {
+  "zukan_no": "1102",
+  "zukan_no_status": "確定",
+  "epithet": "大海原へと漕ぎ出す元極道",
+  "rarity": "UR",
+  "zokusei": "陽",
+  "type": "攻",
+  "name_master": "真島吾朗",
+  "yomi": "マジマゴロウ",
+  "sex": "M",
+  "first_date": "2025-12-18",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c4d0efb8/",
+  "news_url": "https://ryu.sega-online.jp/news/5215/",
+  "news_title": "真島 吾朗(龍8外伝)が登場！龍8外伝スナイプガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c4d0efb8_[大海原へと漕ぎ出す元極道]_真島吾朗(龍8外伝).json",
+ "source_hash": "952919665cb9e772",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "準備せえ！…取り舵いっぱーい！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の攻撃力を40%上昇(海賊の特性を持つ味方はさらに+30%上昇)/海賊の特性を持つ味方の攻撃を回避不可にする/バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力を40%上昇(海賊の特性を持つ味方はさらに+30%上昇)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力を40%上昇(海賊の特性を持つ味方はさらに+30%上昇)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "海賊の特性を持つ味方の攻撃を回避不可にする",
+     "target": "海賊の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "海賊の特性を持つ味方の攻撃を回避不可にする"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "大海のお宝を求めて",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ攻撃力700%で2回の連打攻撃と攻撃タイプ優先で味方1体のHACTの消費ゲージを1減少とドンパチ・タイマン時に敵3体へ3.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力700%で2回の連打攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力700%で2回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃タイプ優先で味方1体のHACTの消費ゲージを1減少",
+     "target": "攻撃タイプ優先で味方1体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプ優先で味方1体のHACTの消費ゲージを1減少"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵3体へ3.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退)",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ3.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "波乱万丈の極み",
+   "cool_time": 13,
+   "heat_gauge": 1,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力800%で2回の連打攻撃とドンパチ・タイマン時に3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力800%で2回の連打攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力800%で2回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵単体へ3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "1",
+   "skill_name": "波乱万丈の極み",
+   "cool_time": 13,
+   "heat_gauge": 1,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力850%で2回の連打攻撃とドンパチ・タイマン時に3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力850%で2回の連打攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力850%で2回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵単体へ3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "波乱万丈の極み",
+   "cool_time": 13,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵3体へ攻撃力800%で2回の連打攻撃とドンパチ・タイマン時に3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力800%で2回の連打攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力800%で2回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "2",
+   "skill_name": "波乱万丈の極み",
+   "cool_time": 13,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵3体へ攻撃力850%で2回の連打攻撃とドンパチ・タイマン時に3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力850%で2回の連打攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力850%で2回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "海賊船の船長",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "海賊の特性を持つ味方の状態異常になる確率を120%減少と恐怖を無効（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "海賊の特性を持つ味方の状態異常になる確率を120%減少",
+     "target": "海賊の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "海賊の特性を持つ味方の状態異常になる確率を120%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "恐怖を無効",
+     "target": "海賊の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "海賊の特性を持つ味方の恐怖を無効"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "1",
+   "skill_name": "海賊船の船長",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "海賊の特性を持つ味方の状態異常になる確率を125%減少と恐怖を無効（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "海賊の特性を持つ味方の状態異常になる確率を125%減少",
+     "target": "海賊の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "海賊の特性を持つ味方の状態異常になる確率を125%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "恐怖を無効",
+     "target": "海賊の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "海賊の特性を持つ味方の恐怖を無効"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "青海の修羅道",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "残HP50%以上のとき全味方の攻撃力を20%上昇と自身の攻撃を回避不可にする（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HP50%以上のとき全味方の攻撃力を20%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HP50%以上のとき全味方の攻撃力を20%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身の攻撃を回避不可にする",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の攻撃を回避不可にする"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "死線越えの仁義",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "襲撃部隊時倒した敵人数分奥義pt1獲得とボス襲撃時の獲得Ptが8%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "襲撃部隊時倒した敵人数分奥義pt1獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt1獲得"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ボス襲撃時の獲得Ptが8%上昇",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ボス襲撃時の獲得Ptが8%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

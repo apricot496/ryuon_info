@@ -1,0 +1,454 @@
+{
+ "character_cd": "caa79e0d",
+ "character_name": "真島吾朗(祭)",
+ "sub_name": "狂犬の祭道楽",
+ "master": {
+  "zukan_no": "1257",
+  "zukan_no_status": "確定",
+  "epithet": "狂犬の祭道楽",
+  "rarity": "LR",
+  "zokusei": "技",
+  "type": "攻",
+  "name_master": "真島吾朗",
+  "yomi": "マジマゴロウ",
+  "sex": "M",
+  "first_date": "2026-11-14",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/caa79e0d/",
+  "news_url": "https://ryu.sega-online.jp/news/5658/",
+  "news_title": "救援イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_caa79e0d_[狂犬の祭道楽]_真島吾朗(祭).json",
+ "source_hash": "7a29fe17031d8c31",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "この祭りで変な遠慮はいらへん",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の攻撃力を40%上昇(和服の特性を持つ味方はさらに+30%上昇)/和服の特性を持つ味方の攻撃をカウンター無視にする/バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)と味方のヒートゲージを200増加",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力を40%上昇(和服の特性を持つ味方はさらに+30%上昇)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力を40%上昇(和服の特性を持つ味方はさらに+30%上昇)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "和服の特性を持つ味方の攻撃をカウンター無視にする",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方の攻撃をカウンター無視にする"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)"
+    },
+    {
+     "item_no": 4,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "味方のヒートゲージを200増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方のヒートゲージを200増加"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "狂犬の道楽",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵ランダムに5回攻撃力700%で回避不可攻撃とドンパチ時に打撲(5.0秒間で50000ダメージ)/味方全体の状態異常回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵ランダムに5回攻撃力700%で回避不可攻撃",
+     "target": "敵ランダム",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵ランダムに5回攻撃力700%で回避不可攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ時に打撲(5.0秒間で50000ダメージ)",
+     "target": "敵ランダム",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ時に敵ランダムに打撲(5.0秒間で50000ダメージ)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常回復"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "狂犬祭騒の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "敵2体へ攻撃力1300%で再起無視攻撃と味方全体に8.0秒間の状態異常予防(状態異常を2回まで無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵2体へ攻撃力1300%で再起無視攻撃",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ攻撃力1300%で再起無視攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間の状態異常予防(状態異常を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の状態異常予防(状態異常を2回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "狂犬祭騒の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵3体へ攻撃力1300%で再起無視攻撃と味方全体に8.0秒間の状態異常予防(状態異常を3回まで無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力1300%で再起無視攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力1300%で再起無視攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間の状態異常予防(状態異常を3回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の状態異常予防(状態異常を3回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "祭宴の激昂",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の状態異常になる確率を140%減少とドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の状態異常になる確率を140%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常になる確率を140%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "狂宴の暴威",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "東城会・組長・和服の特性を持つ味方の状態異常を除く相手へのダメージを12%増幅と敵のBS・HACTのヒートゲージ減少を100低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "東城会・組長・和服の特性を持つ味方の状態異常を除く相手へのダメージを12%増幅",
+     "target": "東城会・組長・和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会・組長・和服の特性を持つ味方の状態異常を除く相手へのダメージを12%増幅"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTのヒートゲージ減少を100低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTのヒートゲージ減少を100低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "酔狂の真意",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージを2減少と和服の特性を持つ味方の攻撃力を5秒間25%上昇※5秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※5秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージを2減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージを2減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "和服の特性を持つ味方の攻撃力を5秒間25%上昇",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方の攻撃力を5秒間25%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(4)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "4",
+   "skill_name": "強引な先導",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT加速を15%低減とドンパチの襲撃部隊編成時の攻撃時、獲得Ptが12%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT加速を15%低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT加速を15%低減"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが12%上昇",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが12%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(1)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "狂犬流の祭り騒ぎ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 2,
+   "text_raw": "和服の特性を持つ味方のバトルスキルCTを15%加速とヒートアクションCTを15%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "和服の特性を持つ味方のバトルスキルCTを15%加速",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方のバトルスキルCTを15%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートアクションCTを15%加速",
+     "target": "和服の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方のヒートアクションCTを15%加速"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(2)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "喧騒に燃ゆる闘志",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "自身のヒートアクションの威力に300%加算と自身のヒートアクションCTを5秒減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のヒートアクションの威力に300%加算",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクションの威力に300%加算"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のヒートアクションCTを5秒減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクションCTを5秒減少"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(3)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "祭囃子に踊る血潮",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "ドンパチの襲撃部隊編成時に味方のプラス効果がBS・HACTで解除されたとき全味方に7秒間の無敵(受ける攻撃を2回まで無効)と自身を除く味方2体のHACTの消費ゲージ増加効果を解除※5秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※5秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に味方のプラス効果がBS・HACTで解除されたとき全味方に7秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に味方のプラス効果がBS・HACTで解除されたとき全味方に7秒間の無敵(受ける攻撃を2回まで無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身を除く味方2体のHACTの消費ゲージ増加効果を解除",
+     "target": "自身を除く味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身を除く味方2体のHACTの消費ゲージ増加効果を解除"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス貫通強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

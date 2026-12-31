@@ -1,0 +1,339 @@
+{
+ "character_cd": "c4f0f813",
+ "character_name": "真島吾朗('12決戦)",
+ "sub_name": "狂犬の覚悟",
+ "master": {
+  "zukan_no": "944",
+  "zukan_no_status": "確定",
+  "epithet": "狂犬の覚悟",
+  "rarity": "UR",
+  "zokusei": "心",
+  "type": "補",
+  "name_master": "真島吾朗",
+  "yomi": "マジマゴロウ",
+  "sex": "M",
+  "first_date": "2025-01-11",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c4f0f813/",
+  "news_url": "https://ryu.sega-online.jp/news/4706/",
+  "news_title": "新UR冴島 大河('12決戦)、真島 吾朗('12決戦)が登場！極フェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c4f0f813_[狂犬の覚悟]_真島吾朗('12決戦).json",
+ "source_hash": "9efea9ab39d006f4",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "ボススキル",
+   "slot_group": "ボススキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "補助タイプの味方の防御力が40%上昇と敵部隊の開幕BSが3人以上・味方部隊の開幕BSが4人以上の部隊に対して全体のバトルスキルCTを30%後退とヒートゲージを500減少",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方の防御力が40%上昇",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の防御力が40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵部隊の開幕BSが3人以上・味方部隊の開幕BSが4人以上の部隊に対して全体のバトルスキルCTを30%後退",
+     "target": "補助タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の敵部隊の開幕BSが3人以上・味方部隊の開幕BSが4人以上の部隊に対して全体のバトルスキルCTを30%後退"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートゲージを500減少",
+     "target": "補助タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方のヒートゲージを500減少"
+    }
+   ]
+  },
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "やるしかないんや。兄弟",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "補助タイプの味方の防御力が40%上昇とドンパチ・タイマン時に敵部隊の開幕BSが3人以上・味方部隊の開幕BSが4人以上の部隊に対して全体のバトルスキルCTを30%後退とヒートゲージを500減少",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方の防御力が40%上昇",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の防御力が40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵部隊の開幕BSが3人以上・味方部隊の開幕BSが4人以上の部隊に対して全体のバトルスキルCTを30%後退",
+     "target": "補助タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に補助タイプの味方の敵部隊の開幕BSが3人以上・味方部隊の開幕BSが4人以上の部隊に対して全体のバトルスキルCTを30%後退"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートゲージを500減少",
+     "target": "補助タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方のヒートゲージを500減少"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "狂犬は虎牙を恐れず",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ防御力1000%攻撃と4.0秒間の封印（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ防御力1000%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ防御力1000%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "4.0秒間の封印",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ4.0秒間の封印"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "犬牙相制の極み",
+   "cool_time": 15,
+   "heat_gauge": 0,
+   "level": "",
+   "text_raw": "味方全体のバトルスキルCTを6.0秒間30%加速とドンパチ・タイマン時に敵のヒートゲージを200減少（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体のバトルスキルCTを6.0秒間30%加速",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のバトルスキルCTを6.0秒間30%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のヒートゲージを200減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のヒートゲージを200減少"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "犬牙相制の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "味方全体のバトルスキルCTを6.0秒間40%加速とドンパチ・タイマン時に敵のヒートゲージを300減少（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体のバトルスキルCTを6.0秒間40%加速",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のバトルスキルCTを6.0秒間40%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のヒートゲージを300減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のヒートゲージを300減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "幻惑せし狂犬の舞",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の防御力を補助タイプの味方人数×7%上昇と×5%バトルスキルCTを加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の防御力を補助タイプの味方人数×7%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の防御力を補助タイプの味方人数×7%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "×5%バトルスキルCTを加速",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の×5%バトルスキルCTを加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "般若の情け",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に敵がBS・HACTでマイナス効果解除時に味方全体の防御力を6秒間15%上昇と迎撃部隊編成時に自身のヒートアクション1を発動（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵がBS・HACTでマイナス効果解除時に味方全体の防御力を6秒間15%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵がBS・HACTでマイナス効果解除時に味方全体の防御力を6秒間15%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "迎撃部隊編成時に自身のヒートアクション1を発動",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "迎撃部隊編成時に自身のヒートアクション1を発動"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "見極める牙",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "補助タイプの味方へ12%分状態異常を除く全ダメージカットと防御力を12%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方へ12%分状態異常を除く全ダメージカット",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方へ12%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御力を12%上昇",
+     "target": "補助タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方へ防御力を12%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防連の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

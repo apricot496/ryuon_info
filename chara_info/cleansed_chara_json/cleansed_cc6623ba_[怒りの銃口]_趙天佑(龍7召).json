@@ -1,0 +1,369 @@
+{
+ "character_cd": "cc6623ba",
+ "character_name": "趙天佑(龍7召)",
+ "sub_name": "怒りの銃口",
+ "master": {
+  "zukan_no": "1169",
+  "zukan_no_status": "確定",
+  "epithet": "怒りの銃口",
+  "rarity": "LR",
+  "zokusei": "体",
+  "type": "攻",
+  "name_master": "趙天佑",
+  "yomi": "チョウテンユウ",
+  "sex": "M",
+  "first_date": "2026-05-11",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cc6623ba/",
+  "news_url": "https://ryu.sega-online.jp/news/5416/",
+  "news_title": "アリーナイベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_cc6623ba_[怒りの銃口]_趙天佑(龍7召).json",
+ "source_hash": "448e8717683814d3",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ホントのこと言いなよ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の攻撃力を40%上昇/バトル開始時に全味方に8.0秒間の無敵(受ける攻撃を1回まで無効)/バトル開始時に味方のヒートゲージを200増加",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力を40%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力を40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に全味方に8.0秒間の無敵(受ける攻撃を1回まで無効)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に全味方に8.0秒間の無敵(受ける攻撃を1回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方のヒートゲージを200増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方のヒートゲージを200増加"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "報復の矜持",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ攻撃力500%で回避不可の3連打攻撃と3.0秒間の混乱（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力500%で回避不可の3連打攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力500%で回避不可の3連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "3.0秒間の混乱",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ3.0秒間の混乱"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "殺気騰騰の極み",
+   "cool_time": 15,
+   "heat_gauge": 1,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力1100%でかばう無視攻撃と4.0秒間の混乱（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力1100%でかばう無視攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力1100%でかばう無視攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "4.0秒間の混乱",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ4.0秒間の混乱"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "殺気騰騰の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵3体へ攻撃力1200%でかばう無視攻撃と4.0秒間の混乱（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力1200%でかばう無視攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力1200%でかばう無視攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "4.0秒間の混乱",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ4.0秒間の混乱"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "真実の照準",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の状態異常になる確率を130%減少とドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の状態異常になる確率を130%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常になる確率を130%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "執念の尋問",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "敵のBS・HACTの防御力上昇を15%低減とBS・HACTで発動したかばうの効果時間を1秒低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTの防御力上昇を15%低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTの防御力上昇を15%低減"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "BS・HACTで発動したかばうの効果時間を1秒低減",
+     "target": "敵",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTで発動したかばうの効果時間を1秒低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "脅しの眼光",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "街の住人と海外組織の特性を持つ味方の状態異常を除く相手へのダメージを12%増幅とドンパチ・タイマン時に敵のバトルスキルCTを10%減速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人と海外組織の特性を持つ味方の状態異常を除く相手へのダメージを12%増幅",
+     "target": "街の住人と海外組織の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人と海外組織の特性を持つ味方の状態異常を除く相手へのダメージを12%増幅"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のバトルスキルCTを10%減速",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のバトルスキルCTを10%減速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(4)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "4",
+   "skill_name": "沈着な威嚇",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身のバトルスキルCTを状態異常中の敵人数×6%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のバトルスキルCTを状態異常中の敵人数×6%加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のバトルスキルCTを状態異常中の敵人数×6%加速"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(1)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "冷然な構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 2,
+   "text_raw": "自身の会心率を状態異常中の敵人数×30%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の会心率を状態異常中の敵人数×30%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の会心率を状態異常中の敵人数×30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(2)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "決然の気配",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 2,
+   "text_raw": "脅しの眼光のダメージ増幅を20%に置換と敵のバトルスキルCT減速を20%に置換（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "脅しの眼光のダメージ増幅を20%に置換と敵のバトルスキルCT減速を20%に置換",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "脅しの眼光のダメージ増幅を20%に置換と敵のバトルスキルCT減速を20%に置換"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "撃破の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

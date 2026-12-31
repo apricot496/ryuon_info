@@ -1,0 +1,135 @@
+{
+ "character_cd": "cee179be",
+ "character_name": "花",
+ "sub_name": "頼れる秘書",
+ "master": {
+  "zukan_no": "24",
+  "zukan_no_status": "確定",
+  "epithet": "頼れる秘書",
+  "rarity": "R",
+  "zokusei": "陽",
+  "type": "補",
+  "name_master": "花",
+  "yomi": "ハナ",
+  "sex": "F",
+  "first_date": "2018-11-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cee179be/",
+  "news_url": "",
+  "news_title": ""
+ },
+ "source_file": "raw_chara_json/raw_cee179be_[頼れる秘書]_花.json",
+ "source_hash": "28478b1a1a4ec670",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "なんなら私が相手に……",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "クエストクリア時の資金獲得量が10%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "クエストクリア時の資金獲得量が10%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "クエストクリア時の資金獲得量が10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "有能秘書の手腕",
+   "cool_time": 9,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵単体のプラス効果解除と防御力を8.0秒間32%低下（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体のプラス効果解除",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体のプラス効果解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御力を8.0秒間32%低下",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体の防御力を8.0秒間32%低下"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "忍耐の極み",
+   "cool_time": 5,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "防御力が低い味方3体の防御力を8.0秒間50%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御力が低い味方3体の防御力を8.0秒間50%上昇",
+     "target": "防御力が低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御力が低い味方3体の防御力を8.0秒間50%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "攻戦協調の心得・陽",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自パーティの陽属性キャラクター1体につき攻撃力が5%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自パーティの陽属性キャラクター1体につき攻撃力が5%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自パーティの陽属性キャラクター1体につき攻撃力が5%上昇"
+    }
+   ]
+  }
+ ]
+}

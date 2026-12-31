@@ -1,0 +1,454 @@
+{
+ "character_cd": "c3b0186e",
+ "character_name": "風間新太郎('80救)",
+ "sub_name": "悔恨の残響",
+ "master": {
+  "zukan_no": "1272",
+  "zukan_no_status": "確定",
+  "epithet": "悔恨の残響",
+  "rarity": "LR",
+  "zokusei": "陰",
+  "type": "攻",
+  "name_master": "風間新太郎",
+  "yomi": "カザマシンタロウ",
+  "sex": "M",
+  "first_date": "2026-12-15",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c3b0186e/",
+  "news_url": "https://ryu.sega-online.jp/news/5693/",
+  "news_title": "救援イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c3b0186e_[悔恨の残響]_風間新太郎('80救).json",
+ "source_hash": "95c786ec5b830737",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "……生きろ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の攻撃力を40%上昇/ボス襲撃時の獲得Ptが15%上昇/バトル開始時に全味方に8.0秒間の無敵(受ける攻撃を2回まで無効)/バトル開始時に味方のヒートゲージを200増加",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力を40%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力を40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ボス襲撃時の獲得Ptが15%上昇",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ボス襲撃時の獲得Ptが15%上昇"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に全味方に8.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に全味方に8.0秒間の無敵(受ける攻撃を2回まで無効)"
+    },
+    {
+     "item_no": 4,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方のヒートゲージを200増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方のヒートゲージを200増加"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "悔恨の銃声",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵ランダムに5回攻撃力700%攻撃と味方のヒートゲージを陰属性の味方人数×80増加（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵ランダムに5回攻撃力700%攻撃",
+     "target": "敵ランダム",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵ランダムに5回攻撃力700%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方のヒートゲージを陰属性の味方人数×80増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方のヒートゲージを陰属性の味方人数×80増加"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "非情遂行の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "敵全体の無敵解除と味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の無敵解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の無敵解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "非情遂行の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵全体の無敵・カウンター解除と味方全体に8.0秒間の無敵(受ける攻撃を3回まで無効)と味方陰属性の攻撃力を7.0秒間30%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の無敵・カウンター解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の無敵・カウンター解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の無敵(受ける攻撃を3回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "味方陰属性の攻撃力を7.0秒間30%上昇",
+     "target": "味方陰属性",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方陰属性の攻撃力を7.0秒間30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "因縁の発端",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の特殊効果になる確率を130%減少とドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の特殊効果になる確率を130%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の特殊効果になる確率を130%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "因縁の火種",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "味方陰属性の状態異常を除く相手へのダメージを17%増幅と敵のBS・HACTの消費ゲージ増加を1低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方陰属性の状態異常を除く相手へのダメージを17%増幅",
+     "target": "味方陰属性",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方陰属性の状態異常を除く相手へのダメージを17%増幅"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTの消費ゲージ増加を1低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTの消費ゲージ増加を1低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "因縁の連鎖",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に敵のBS・HACTのカウンター発動確率を20%低減(※カウンター低減は重複不可)とBS・HACTの強壮による強壮値を60000低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のBS・HACTのカウンター発動確率を20%低減(※カウンター低減は重複不可)",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTのカウンター発動確率を20%低減(※カウンター低減は重複不可)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "BS・HACTの強壮による強壮値を60000低減",
+     "target": "敵",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTの強壮による強壮値を60000低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(4)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "4",
+   "skill_name": "因縁の行方",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチの襲撃部隊編成で味方が無敵状態の敵を攻撃した時に味方陰属性のHACTの消費ゲージを1減少と攻撃力を5秒間20%上昇※5秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※5秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成で味方が無敵状態の敵を攻撃した時に味方陰属性のHACTの消費ゲージを1減少",
+     "target": "味方陰属性",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの襲撃部隊編成で味方が無敵状態の敵を攻撃した時に味方陰属性のHACTの消費ゲージを1減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃力を5秒間20%上昇",
+     "target": "味方陰属性",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方陰属性の攻撃力を5秒間20%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(1)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "悔恨と血の記憶",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "自身のヒートアクションCTを5秒減少とヒートアクションコストを1減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のヒートアクションCTを5秒減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクションCTを5秒減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートアクションコストを1減少",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクションコストを1減少"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(2)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "宿命の引き金",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得とドンパチ・タイマンで自身がヒートアクション発動時に敵全体の再起解除（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt1獲得"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで自身がヒートアクション発動時に敵全体の再起解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで自身がヒートアクション発動時に敵全体の再起解除"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(3)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "断ち切れぬ因縁",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 2,
+   "text_raw": "ボス襲撃時の獲得Ptが18%上昇と自身の攻撃をカウンター無視にする（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ボス襲撃時の獲得Ptが18%上昇",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ボス襲撃時の獲得Ptが18%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身の攻撃をカウンター無視にする",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の攻撃をカウンター無視にする"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス闇討",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

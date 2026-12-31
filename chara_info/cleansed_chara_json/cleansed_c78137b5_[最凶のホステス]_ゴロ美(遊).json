@@ -1,0 +1,239 @@
+{
+ "character_cd": "c78137b5",
+ "character_name": "ゴロ美(遊)",
+ "sub_name": "最凶のホステス",
+ "master": {
+  "zukan_no": "725",
+  "zukan_no_status": "確定",
+  "epithet": "最凶のホステス",
+  "rarity": "KSR",
+  "zokusei": "陽",
+  "type": "攻",
+  "name_master": "ゴロ美",
+  "yomi": "ゴロミ",
+  "sex": "M",
+  "first_date": "2023-09-07",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c78137b5/",
+  "news_url": "https://ryu.sega-online.jp/news/3834/",
+  "news_title": "すごろくイベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c78137b5_[最凶のホステス]_ゴロ美(遊).json",
+ "source_hash": "200c1df3330a432f",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "腕が鳴るでぇ！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "水商売の特性を持つ味方の攻撃力が25%上昇と攻撃を回避不可にする",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "水商売の特性を持つ味方の攻撃力が25%上昇",
+     "target": "水商売の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "水商売の特性を持つ味方の攻撃力が25%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃を回避不可にする",
+     "target": "水商売の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "水商売の特性を持つ味方の攻撃を回避不可にする"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "理不尽なキャバ嬢？",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ攻撃力330%で3回の連打攻撃と水商売の特性を持つ味方のバトルスキルCTを5.0秒間30%加速（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力330%で3回の連打攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力330%で3回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "水商売の特性を持つ味方のバトルスキルCTを5.0秒間30%加速",
+     "target": "水商売の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "水商売の特性を持つ味方のバトルスキルCTを5.0秒間30%加速"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "極上接待の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力200%で5回の連打攻撃とドンパチ・タイマン時に4.0秒間の魅了（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力200%で5回の連打攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力200%で5回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に4.0秒間の魅了",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵単体へ4.0秒間の魅了"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "喧嘩の誘い",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "街の住人の特性を持つ味方3人以上のとき自身の状態異常を除く相手へのダメージを10%増幅と攻撃を回避不可にする（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人の特性を持つ味方3人以上のとき自身の状態異常を除く相手へのダメージを10%増幅",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人の特性を持つ味方3人以上のとき自身の状態異常を除く相手へのダメージを10%増幅"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃を回避不可にする",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の攻撃を回避不可にする"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "ご褒美ナックル",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の攻撃力を男性の敵人数×8%上昇とドンパチ・タイマン時に敵のバトルスキルCTを男性の敵人数×2%減速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の攻撃力を男性の敵人数×8%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の攻撃力を男性の敵人数×8%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のバトルスキルCTを男性の敵人数×2%減速",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のバトルスキルCTを男性の敵人数×2%減速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "貢ぎ物歓迎",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の会心率を水商売の特性を持つ味方人数×20%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の会心率を水商売の特性を持つ味方人数×20%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の会心率を水商売の特性を持つ味方人数×20%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "背水の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

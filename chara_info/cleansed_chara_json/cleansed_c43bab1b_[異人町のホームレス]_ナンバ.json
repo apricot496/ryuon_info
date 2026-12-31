@@ -1,0 +1,174 @@
+{
+ "character_cd": "c43bab1b",
+ "character_name": "ナンバ",
+ "sub_name": "異人町のホームレス",
+ "master": {
+  "zukan_no": "293",
+  "zukan_no_status": "確定",
+  "epithet": "異人町のホームレス",
+  "rarity": "SSR",
+  "zokusei": "技",
+  "type": "補",
+  "name_master": "ナンバ",
+  "yomi": "ナンバ",
+  "sex": "M",
+  "first_date": "2020-10-11",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c43bab1b/",
+  "news_url": "https://ryu.sega-online.jp/news/1553/",
+  "news_title": "10/12（月）趙、紗栄子、ナンバが新登場！強化応援イベント特効のガチャが開催！"
+ },
+ "source_file": "raw_chara_json/raw_c43bab1b_[異人町のホームレス]_ナンバ.json",
+ "source_hash": "f7b39f5e7db29f37",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "はりきっていこうぜ！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の状態異常になる確率が15%減少",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の状態異常になる確率が15%減少",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の状態異常になる確率が15%減少"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "とっておきの粉",
+   "cool_time": 11,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "残HPの低い味方2体のHP100%回復と敵3体に3秒間の麻痺（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPの低い味方2体のHP100%回復",
+     "target": "残HPの低い味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方2体のHP100%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵3体に3秒間の麻痺",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体に3秒間の麻痺"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ふしぎな舞",
+   "cool_time": 10,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "敵全体へ80%で6.0秒間の混乱（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体へ80%で6.0秒間の混乱",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ80%で6.0秒間の混乱"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "拾い喰い",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃時50%の確率でHPが12%回復（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃時50%の確率でHPが12%回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃時50%の確率でHPが12%回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "未知の悪臭",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃時16%の確率で5秒間の麻痺付与（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃時16%の確率で5秒間の麻痺付与",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃時16%の確率で5秒間の麻痺付与"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連撃の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

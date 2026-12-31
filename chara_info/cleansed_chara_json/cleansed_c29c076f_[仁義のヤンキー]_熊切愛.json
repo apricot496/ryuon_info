@@ -1,0 +1,145 @@
+{
+ "character_cd": "c29c076f",
+ "character_name": "熊切愛",
+ "sub_name": "仁義のヤンキー",
+ "master": {
+  "zukan_no": "54",
+  "zukan_no_status": "確定",
+  "epithet": "仁義のヤンキー",
+  "rarity": "R",
+  "zokusei": "体",
+  "type": "防",
+  "name_master": "熊切愛",
+  "yomi": "クマキリアイ",
+  "sex": "F",
+  "first_date": "2018-11-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c29c076f/",
+  "news_url": "",
+  "news_title": ""
+ },
+ "source_file": "raw_chara_json/raw_c29c076f_[仁義のヤンキー]_熊切愛.json",
+ "source_hash": "420277a714c52879",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "友達のためなら、無茶もするさ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "体属性の味方の回避率が5.0%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "体属性の味方の回避率が5.0%上昇",
+     "target": "体属性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "体属性の味方の回避率が5.0%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "マブダチとの誓い",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自身の防御力を6.0秒間60%上昇と8.0秒間の挑発（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の防御力を6.0秒間60%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の防御力を6.0秒間60%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "8.0秒間の挑発",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に8.0秒間の挑発"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "木刀の極み",
+   "cool_time": 5,
+   "heat_gauge": 6,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力420%攻撃と攻撃力が高い敵3体の攻撃力を8.0秒間23%低下（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力420%攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力420%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃力が高い敵3体の攻撃力を8.0秒間23%低下",
+     "target": "攻撃力が高い敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力が高い敵3体の攻撃力を8.0秒間23%低下"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "生気横溢の心得・攻",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "HP50%以上のとき攻撃力が9%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HP50%以上のとき攻撃力が9%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "HP50%以上のとき攻撃力が9%上昇"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "character_cd": "c05e1be4",
+ "character_name": "カムロップ(遊)",
+ "sub_name": "砂浜に輝く麗姿",
+ "master": {
+  "zukan_no": "1035",
+  "zukan_no_status": "確定",
+  "epithet": "砂浜に輝く麗姿",
+  "rarity": "UR",
+  "zokusei": "陽",
+  "type": "補",
+  "name_master": "カムロップ",
+  "yomi": "カムロップ",
+  "sex": "F",
+  "first_date": "2025-08-02",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c05e1be4/",
+  "news_url": "https://ryu.sega-online.jp/news/5011/",
+  "news_title": "スクラッチイベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c05e1be4_[砂浜に輝く麗姿]_カムロップ(遊).json",
+ "source_hash": "eb7a74c83b09169a",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "一緒に涼まんか？",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "街の住人の特性を持つ味方の攻撃力が50%上昇と会心威力が40%上昇とバトル開始時に6.0秒間の無敵(受ける攻撃を1回まで無効)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人の特性を持つ味方の攻撃力が50%上昇",
+     "target": "街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人の特性を持つ味方の攻撃力が50%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "会心威力が40%上昇",
+     "target": "街の住人の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人の特性を持つ味方の会心威力が40%上昇"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に6.0秒間の無敵(受ける攻撃を1回まで無効)",
+     "target": "街の住人の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に街の住人の特性を持つ味方に6.0秒間の無敵(受ける攻撃を1回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "波音が響く憩い",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の特殊効果回復と敵全体へ4.0秒間の回復不可と80%の確率で4.0秒間の混乱※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の特殊効果回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の特殊効果回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体へ4.0秒間の回復不可",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ4.0秒間の回復不可"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "80%の確率で4.0秒間の混乱",
+     "target": "敵全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "80%の確率で敵全体へ4.0秒間の混乱"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "白砂青松の極み",
+   "cool_time": 12,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "敵全体の再起解除と味方全体に8.0秒間の特殊効果予防(特殊効果を1回まで無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の再起解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の再起解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間の特殊効果予防(特殊効果を1回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の特殊効果予防(特殊効果を1回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "白砂青松の極み",
+   "cool_time": 12,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵全体の再起・反射解除と味方全体に8.0秒間の特殊効果予防(特殊効果を1回まで無効)と8.0秒間の無敵(受ける攻撃を2回まで無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の再起・反射解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の再起・反射解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間の特殊効果予防(特殊効果を1回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の特殊効果予防(特殊効果を1回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "8.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "潮浴の誘い",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の混乱成功確率を50%上昇と特殊効果になる確率を120%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の混乱成功確率を50%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の混乱成功確率を50%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "特殊効果になる確率を120%減少",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の特殊効果になる確率を120%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "砂浜にて海涼",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "街の住人の特性を持つ味方の攻撃力を状態異常中の敵人数×4%上昇と自身のバトルスキルCTを状態異常中の敵人数×5%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人の特性を持つ味方の攻撃力を状態異常中の敵人数×4%上昇",
+     "target": "街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人の特性を持つ味方の攻撃力を状態異常中の敵人数×4%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身のバトルスキルCTを状態異常中の敵人数×5%加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のバトルスキルCTを状態異常中の敵人数×5%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "夏陽の輝き",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "襲撃部隊時倒した敵人数分奥義pt2獲得と女性の味方の状態異常を除く相手へのダメージを12%増幅（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "襲撃部隊時倒した敵人数分奥義pt2獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt2獲得"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "女性の味方の状態異常を除く相手へのダメージを12%増幅",
+     "target": "女性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の味方の状態異常を除く相手へのダメージを12%増幅"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

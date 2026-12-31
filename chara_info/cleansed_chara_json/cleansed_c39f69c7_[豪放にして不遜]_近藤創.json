@@ -1,0 +1,304 @@
+{
+ "character_cd": "c39f69c7",
+ "character_name": "近藤創",
+ "sub_name": "豪放にして不遜",
+ "master": {
+  "zukan_no": "101",
+  "zukan_no_status": "確定",
+  "epithet": "豪放にして不遜",
+  "rarity": "SSR",
+  "zokusei": "体",
+  "type": "補",
+  "name_master": "近藤創",
+  "yomi": "コンドウハジメ",
+  "sex": "M",
+  "first_date": "2019-03-19",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c39f69c7/",
+  "news_url": "https://ryu.sega-online.jp/news/168/",
+  "news_title": "仲間と協力してボスを撃破しよう！「徒花の拳闘士」"
+ },
+ "source_file": "raw_chara_json/raw_c39f69c7_[豪放にして不遜]_近藤創.json",
+ "source_hash": "eb6b882048211a33",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "べた惚れっす！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "体属性の味方の防御力が10%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "体属性の味方の防御力が10%上昇",
+     "target": "体属性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "体属性の味方の防御力が10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "極限インファイト",
+   "cool_time": 11,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵単体へ攻撃力322%攻撃と回避率を8.0秒間60.0%低下（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力322%攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力322%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回避率を8.0秒間60.0%低下",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ回避率を8.0秒間60.0%低下"
+    }
+   ]
+  },
+  {
+   "slot": "絶技バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "極限インファイト",
+   "cool_time": 11,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵単体へ攻撃力350%攻撃と敵全体の回避率を8.0秒間60.0%低下（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力350%攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力350%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体の回避率を8.0秒間60.0%低下",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の回避率を8.0秒間60.0%低下"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "質実剛健の極み・真",
+   "cool_time": 5,
+   "heat_gauge": 7,
+   "level": "",
+   "text_raw": "敵2体へ攻撃力364%攻撃と攻撃力の高い味方2体の速度を8.0秒間37%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵2体へ攻撃力364%攻撃",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ攻撃力364%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃力の高い味方2体の速度を8.0秒間37%上昇",
+     "target": "攻撃力の高い味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方2体の速度を8.0秒間37%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "質実剛健の極み・真",
+   "cool_time": 5,
+   "heat_gauge": 6,
+   "level": "",
+   "text_raw": "敵2体へ攻撃力364%攻撃と攻撃力の高い味方2体の速度を8.0秒間48%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵2体へ攻撃力364%攻撃",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ攻撃力364%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃力の高い味方2体の速度を8.0秒間48%上昇",
+     "target": "攻撃力の高い味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方2体の速度を8.0秒間48%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "淑女協調の心得・攻",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自パーティの女性キャラクター1体につき自分の攻撃力が5%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自パーティの女性キャラクター1体につき自分の攻撃力が5%上昇",
+     "target": "自パーティの女性キャラクター1体につき自分",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自パーティの女性キャラクター1体につき自分の攻撃力が5%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "1",
+   "skill_name": "淑女協調の極意・攻",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自パーティの女性キャラクター1体につき自分の攻撃力が10%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自パーティの女性キャラクター1体につき自分の攻撃力が10%上昇",
+     "target": "自パーティの女性キャラクター1体につき自分",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自パーティの女性キャラクター1体につき自分の攻撃力が10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "属性得手の心得・心",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "心属性の敵に対して攻撃力が14%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "心属性の敵に対して攻撃力が14%上昇",
+     "target": "心属性の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "心属性の敵に対して攻撃力が14%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連射の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "絶技奥義",
+   "slot_group": "奥義",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "連撃の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "5分間、襲撃部隊の獲得連撃数が50%上昇(最高値のみ適用)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "5分間、襲撃部隊の獲得連撃数が50%上昇(最高値のみ適用)",
+     "target": "襲撃部隊",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "5分間、襲撃部隊の獲得連撃数が50%上昇(最高値のみ適用)"
+    }
+   ]
+  }
+ ]
+}

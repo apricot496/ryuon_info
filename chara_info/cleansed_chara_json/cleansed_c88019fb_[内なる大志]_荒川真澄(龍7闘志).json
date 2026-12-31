@@ -1,0 +1,304 @@
+{
+ "character_cd": "c88019fb",
+ "character_name": "荒川真澄(龍7闘志)",
+ "sub_name": "内なる大志",
+ "master": {
+  "zukan_no": "514",
+  "zukan_no_status": "確定",
+  "epithet": "内なる大志",
+  "rarity": "KSR",
+  "zokusei": "心",
+  "type": "回",
+  "name_master": "荒川真澄",
+  "yomi": "アラカワマスミ",
+  "sex": "M",
+  "first_date": "2022-05-05",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c88019fb/",
+  "news_url": "https://ryu.sega-online.jp/news/2828/",
+  "news_title": "救援イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c88019fb_[内なる大志]_荒川真澄(龍7闘志).json",
+ "source_hash": "f37c7401c2a6e3a8",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ヤクザは顔と看板で商売するんだ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "バトル開始時に味方のヒートゲージ300増加",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方のヒートゲージ300増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方のヒートゲージ300増加"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "殺しの荒川組",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の会心率を7.0秒間35%上昇と東城会の特性を持つ味方のバトルスキルCTを7.0秒間32%加速（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の会心率を7.0秒間35%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の会心率を7.0秒間35%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "東城会の特性を持つ味方のバトルスキルCTを7.0秒間32%加速",
+     "target": "東城会の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会の特性を持つ味方のバトルスキルCTを7.0秒間32%加速"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "起死回生の極み",
+   "cool_time": 10,
+   "heat_gauge": 1,
+   "level": "",
+   "text_raw": "ヒートゲージを300増加と自身のHPを50%回復(最大HPを15.0秒間、過剰回復分の50%上昇)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートゲージを300増加",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ヒートゲージを300増加"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のHPを50%回復(最大HPを15.0秒間、過剰回復分の50%上昇)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のHPを50%回復(最大HPを15.0秒間、過剰回復分の50%上昇)"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "起死回生の極み",
+   "cool_time": 10,
+   "heat_gauge": 1,
+   "level": "",
+   "text_raw": "ヒートゲージを300増加と残HPの低い味方1体のHPを40%回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートゲージを300増加",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ヒートゲージを300増加"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "残HPの低い味方1体のHPを40%回復",
+     "target": "残HPの低い味方1体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方1体のHPを40%回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "組の看板",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "東城会の特性を持つ味方の状態異常を除く相手へのダメージを10%増幅（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "東城会の特性を持つ味方の状態異常を除く相手へのダメージを10%増幅",
+     "target": "東城会の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会の特性を持つ味方の状態異常を除く相手へのダメージを10%増幅"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "1",
+   "skill_name": "組の看板",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "東城会と組長の特性を持つ味方の状態異常を除く相手へのダメージを10%増幅（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "東城会と組長の特性を持つ味方の状態異常を除く相手へのダメージを10%増幅",
+     "target": "東城会と組長の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会と組長の特性を持つ味方の状態異常を除く相手へのダメージを10%増幅"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "親父の眼光",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "敵のBS・HACTのヒートゲージ減少を200低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTのヒートゲージ減少を200低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTのヒートゲージ減少を200低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "武闘派の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃タイプの味方の会心威力を15%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプの味方の会心威力を15%上昇",
+     "target": "攻撃タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの味方の会心威力を15%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "絶技奥義",
+   "slot_group": "奥義",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "背水の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "5分間、自連合の襲撃部隊の攻撃力7%上昇と迎撃部隊の防御力2%減少※戦績により攻撃力を0~4%上昇",
+   "level_note": "",
+   "note": "※戦績により攻撃力を0~4%上昇",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "5分間、自連合の襲撃部隊の攻撃力7%上昇",
+     "target": "自連合の襲撃部隊",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "5分間、自連合の襲撃部隊の攻撃力7%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "迎撃部隊の防御力2%減少",
+     "target": "迎撃部隊",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "迎撃部隊の防御力2%減少"
+    }
+   ]
+  }
+ ]
+}

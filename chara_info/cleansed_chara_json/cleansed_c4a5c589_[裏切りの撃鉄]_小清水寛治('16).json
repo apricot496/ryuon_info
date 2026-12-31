@@ -1,0 +1,184 @@
+{
+ "character_cd": "c4a5c589",
+ "character_name": "小清水寛治('16)",
+ "sub_name": "裏切りの撃鉄",
+ "master": {
+  "zukan_no": "431",
+  "zukan_no_status": "確定",
+  "epithet": "裏切りの撃鉄",
+  "rarity": "SSR",
+  "zokusei": "技",
+  "type": "攻",
+  "name_master": "小清水寛治",
+  "yomi": "コシミズカンジ",
+  "sex": "M",
+  "first_date": "2021-10-12",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c4a5c589/",
+  "news_url": "https://ryu.sega-online.jp/news/2449/",
+  "news_title": "10/13『龍が如く６』の巌見、小清水、舛添が新SSRで登場！強襲イベント特効のガチャが開催！"
+ },
+ "source_file": "raw_chara_json/raw_c4a5c589_[裏切りの撃鉄]_小清水寛治('16).json",
+ "source_hash": "9e4364e75a496dfb",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "こん時を待っちょった",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "地方極道の特性を持つ味方の攻撃力を20%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "地方極道の特性を持つ味方の攻撃力を20%上昇",
+     "target": "地方極道の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "地方極道の特性を持つ味方の攻撃力を20%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "若頭のしごき",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵ランダムに5回攻撃力400%攻撃と地方極道の特性を持つ敵へ防御力無視で300%の追撃(ドンパチ・タイマン時)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵ランダムに5回攻撃力400%攻撃",
+     "target": "敵ランダム",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵ランダムに5回攻撃力400%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "地方極道の特性を持つ敵へ防御力無視で300%の追撃(ドンパチ・タイマン時)",
+     "target": "地方極道の特性を持つ敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "地方極道の特性を持つ敵へ防御力無視で300%の追撃(ドンパチ・タイマン時)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防御無効の極み",
+   "cool_time": 12,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "防御タイプ優先で敵2体へ攻撃力350%防御力無視攻撃とスキルクールタイムを6.0秒間40%減速(ドンパチ・タイマン時)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御タイプ優先で敵2体へ攻撃力350%防御力無視攻撃",
+     "target": "防御タイプ優先で敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプ優先で敵2体へ攻撃力350%防御力無視攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "スキルクールタイムを6.0秒間40%減速(ドンパチ・タイマン時)",
+     "target": "防御タイプ優先で敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプ優先で敵2体へスキルクールタイムを6.0秒間40%減速(ドンパチ・タイマン時)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "ワシを囲まんかい",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の攻撃力を敵の防御タイプ人数×8%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の攻撃力を敵の防御タイプ人数×8%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の攻撃力を敵の防御タイプ人数×8%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "誰が田舎者じゃ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の攻撃力を地方極道の特性をもつ味方人数×8%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の攻撃力を地方極道の特性をもつ味方人数×8%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の攻撃力を地方極道の特性をもつ味方人数×8%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

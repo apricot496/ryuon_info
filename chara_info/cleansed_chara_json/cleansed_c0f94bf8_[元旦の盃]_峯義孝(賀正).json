@@ -1,0 +1,199 @@
+{
+ "character_cd": "c0f94bf8",
+ "character_name": "峯義孝(賀正)",
+ "sub_name": "元旦の盃",
+ "master": {
+  "zukan_no": "618",
+  "zukan_no_status": "確定",
+  "epithet": "元旦の盃",
+  "rarity": "KSR",
+  "zokusei": "心",
+  "type": "防",
+  "name_master": "峯義孝",
+  "yomi": "ミネヨシタカ",
+  "sex": "M",
+  "first_date": "2023-01-06",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c0f94bf8/",
+  "news_url": "https://ryu.sega-online.jp/news/3306/",
+  "news_title": "キャンペーンショップ開設！KSR「峯 義孝(賀正)」をゲットしよう！"
+ },
+ "source_file": "raw_chara_json/raw_c0f94bf8_[元旦の盃]_峯義孝(賀正).json",
+ "source_hash": "1182f8da0588dcfe",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "いい年になりそうだ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "ドンパチ・タイマンのバトル開始時に敵ヒートゲージ300減少",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンのバトル開始時に敵ヒートゲージ300減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンのバトル開始時に敵ヒートゲージ300減少"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "新春の祝い酒",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体へ強壮(24000ダメージまでHP減少無効)と防御力を7.0秒間28%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体へ強壮(24000ダメージまでHP減少無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ強壮(24000ダメージまでHP減少無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御力を7.0秒間28%上昇",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ防御力を7.0秒間28%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "新春万福の極み",
+   "cool_time": 14,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "味方全体のHPを8.0秒間1秒毎に5%継続回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体のHPを8.0秒間1秒毎に5%継続回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のHPを8.0秒間1秒毎に5%継続回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "颯爽の笑み",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の回避率を東城会と組長と和服の特性を持つ味方人数×5%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の回避率を東城会と組長と和服の特性を持つ味方人数×5%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の回避率を東城会と組長と和服の特性を持つ味方人数×5%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "深紅の盃",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身へ攻撃タイプの敵人数×5%分状態異常を除く全ダメージカット（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身へ攻撃タイプの敵人数×5%分状態異常を除く全ダメージカット",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ攻撃タイプの敵人数×5%分状態異常を除く全ダメージカット"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "門松の恩恵",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃タイプの敵の攻撃力を5%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプの敵の攻撃力を5%減少",
+     "target": "攻撃タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの敵の攻撃力を5%減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防御の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

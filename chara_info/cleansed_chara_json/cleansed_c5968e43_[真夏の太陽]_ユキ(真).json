@@ -1,0 +1,274 @@
+{
+ "character_cd": "c5968e43",
+ "character_name": "ユキ(真)",
+ "sub_name": "真夏の太陽",
+ "master": {
+  "zukan_no": "861",
+  "zukan_no_status": "確定",
+  "epithet": "真夏の太陽",
+  "rarity": "UR",
+  "zokusei": "体",
+  "type": "回",
+  "name_master": "ユキ",
+  "yomi": "ユキ",
+  "sex": "F",
+  "first_date": "2024-07-02",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c5968e43/",
+  "news_url": "https://ryu.sega-online.jp/news/4414/",
+  "news_title": "スクラッチで豪華報酬をゲットしよう！「真夏の宝物」開催！"
+ },
+ "source_file": "raw_chara_json/raw_c5968e43_[真夏の太陽]_ユキ(真).json",
+ "source_hash": "6a730c14e9514781",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "よ、よよろしくお願いします！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "回復タイプの味方の防御力が30%上昇とドンパチ・タイマン時に男性の敵のバトルスキルCTが15%減速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方の防御力が30%上昇",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方の防御力が30%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に男性の敵のバトルスキルCTが15%減速",
+     "target": "男性の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に男性の敵のバトルスキルCTが15%減速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "天性の魅力",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "残HPの低い味方2体のHPを30%回復と敵3体へ総回復量60%分の固定ダメージと味方全体に強壮(40000ダメージまでHP減少無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPの低い味方2体のHPを30%回復",
+     "target": "残HPの低い味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方2体のHPを30%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "1",
+     "item_text": "敵3体へ総回復量60%分の固定ダメージ",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ総回復量60%分の固定ダメージ"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "味方全体に強壮(40000ダメージまでHP減少無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に強壮(40000ダメージまでHP減少無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "純情可憐の極み",
+   "cool_time": 13,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "ドンパチ・タイマン時に攻撃力の高い敵2体へ5.0秒間の魅了（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に攻撃力の高い敵2体へ5.0秒間の魅了",
+     "target": "攻撃力の高い敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に攻撃力の高い敵2体へ5.0秒間の魅了"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "純情可憐の極み",
+   "cool_time": 13,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "ドンパチ・タイマン時に攻撃力の高い敵3体へ5.0秒間の魅了（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に攻撃力の高い敵3体へ5.0秒間の魅了",
+     "target": "攻撃力の高い敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に攻撃力の高い敵3体へ5.0秒間の魅了"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "夏の魔力",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "回復タイプの味方へ10%分状態異常を除く全ダメージカットと回復量固定ダメージを10%強化（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方へ10%分状態異常を除く全ダメージカット",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方へ10%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復量固定ダメージを10%強化",
+     "target": "回復タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方へ回復量固定ダメージを10%強化"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "素朴な笑顔",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身への魅了を無効と防御力を10%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身への魅了を無効",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身への魅了を無効"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御力を10%上昇",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ防御力を10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "解放的な心",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身に不死(男性の敵人数×5%で致死ダメージをHP1で耐える)と被ダメージを男性の敵人数×3%の確率で無効化（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身に不死(男性の敵人数×5%で致死ダメージをHP1で耐える)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に不死(男性の敵人数×5%で致死ダメージをHP1で耐える)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "被ダメージを男性の敵人数×3%の確率で無効化",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "被ダメージを男性の敵人数×3%の確率で自身に無効化"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "忍耐の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

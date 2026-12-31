@@ -1,0 +1,184 @@
+{
+ "character_cd": "c4649cad",
+ "character_name": "冴島大河(決戦Ⅱ)",
+ "sub_name": "兄弟の対話",
+ "master": {
+  "zukan_no": "417",
+  "zukan_no_status": "確定",
+  "epithet": "兄弟の対話",
+  "rarity": "SSR",
+  "zokusei": "技",
+  "type": "防",
+  "name_master": "冴島大河",
+  "yomi": "サエジマタイガ",
+  "sex": "M",
+  "first_date": "2021-09-07",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c4649cad/",
+  "news_url": "https://ryu.sega-online.jp/news/2370/",
+  "news_title": "9/7　メンテナンス終了のお知らせ"
+ },
+ "source_file": "raw_chara_json/raw_c4649cad_[兄弟の対話]_冴島大河(決戦Ⅱ).json",
+ "source_hash": "749809c34c395beb",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ほな行くで、兄弟……",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の再起はプラス効果解除の効果を受けない(ドンパチ・タイマン時)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の再起はプラス効果解除の効果を受けない(ドンパチ・タイマン時)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の再起はプラス効果解除の効果を受けない(ドンパチ・タイマン時)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "踊りかかる猛虎",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵4体へ防御力680%攻撃と自身に再起(致死ダメージ時にHP42%で復帰)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵4体へ防御力680%攻撃",
+     "target": "敵4体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵4体へ防御力680%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身に再起(致死ダメージ時にHP42%で復帰)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に再起(致死ダメージ時にHP42%で復帰)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "廻天の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "味方全体へ再起(致死ダメージ時にHP36%で復帰)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体へ再起(致死ダメージ時にHP36%で復帰)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ再起(致死ダメージ時にHP36%で復帰)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "倒れた数だけ強くなる",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "味方が再起する度に自身の防御力を16%上昇と自身のスキルCTを10%進行（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方が再起する度に自身の防御力を16%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方が再起する度に自身の防御力を16%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のスキルCTを10%進行",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のスキルCTを10%進行"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "痛撃回避の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "近江または暗殺者の特性を持つ敵の攻撃力と会心率を12%減少(ドンパチ・タイマン時)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "近江または暗殺者の特性を持つ敵の攻撃力と会心率を12%減少(ドンパチ・タイマン時)",
+     "target": "近江または暗殺者の特性を持つ敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "近江または暗殺者の特性を持つ敵の攻撃力と会心率を12%減少(ドンパチ・タイマン時)"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防御の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "character_cd": "c3e7539a",
+ "character_name": "狭山薫(宮)",
+ "sub_name": "真実の足音",
+ "master": {
+  "zukan_no": "1089",
+  "zukan_no_status": "確定",
+  "epithet": "真実の足音",
+  "rarity": "UR",
+  "zokusei": "体",
+  "type": "防",
+  "name_master": "狭山薫",
+  "yomi": "サヤマカオル",
+  "sex": "F",
+  "first_date": "2025-11-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c3e7539a/",
+  "news_url": "https://ryu.sega-online.jp/news/5175/",
+  "news_title": "迷宮イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c3e7539a_[真実の足音]_狭山薫(宮).json",
+ "source_hash": "53eb8f1668ccb474",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "それが私が選んだ道だから……",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の防御力が40%上昇とバトル開始時に6.0秒間の無敵(受ける攻撃を3回まで無効)とドンパチの自身被ダメージ時80%の確率で防御タイプの味方に6.0秒間の無敵(受ける攻撃を3回まで無効)と敵単体へ拘束　※7秒毎に発動可能",
+   "level_note": "",
+   "note": "※7秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の防御力が40%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の防御力が40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に6.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "target": "全味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの自身被ダメージ時80%の確率で防御タイプの味方に6.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "target": "防御タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの自身被ダメージ時80%の確率で防御タイプの味方に6.0秒間の無敵(受ける攻撃を3回まで無効)"
+    },
+    {
+     "item_no": 4,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "敵単体へ拘束",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ拘束"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "真実の受容",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ防御力1000%攻撃と3.0秒間の封印と味方全体の特殊効果回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ防御力1000%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ防御力1000%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "3.0秒間の封印",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ3.0秒間の封印"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の特殊効果回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の特殊効果回復"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "逆来順受の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "敵全体の無敵解除と味方全体に6.0秒間の状態異常予防(状態異常を1回まで無効)とドンパチ・タイマン時に敵2体へ拘束（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の無敵解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の無敵解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体に6.0秒間の状態異常予防(状態異常を1回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に6.0秒間の状態異常予防(状態異常を1回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵2体へ拘束",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵2体へ拘束"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "逆来順受の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵全体の無敵解除と味方全体に6.0秒間の状態異常予防(状態異常を1回まで無効)とドンパチ・タイマン時に敵3体へ拘束（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の無敵解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の無敵解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体に6.0秒間の状態異常予防(状態異常を1回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に6.0秒間の状態異常予防(状態異常を1回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵3体へ拘束",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ拘束"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "公平の執行",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "防御タイプの味方へ12%分状態異常を除く全ダメージカットと防御力を15%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御タイプの味方へ12%分状態異常を除く全ダメージカット",
+     "target": "防御タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの味方へ12%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御力を15%上昇",
+     "target": "防御タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの味方へ防御力を15%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "誓いの護り",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "公務員の特性を持つ味方への拘束を無効とドンパチ・タイマン時に近江・東城会・組長の特性を持つ敵の攻撃力を15%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "公務員の特性を持つ味方への拘束を無効",
+     "target": "公務員の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "公務員の特性を持つ味方への拘束を無効"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に近江・東城会・組長の特性を持つ敵の攻撃力を15%減少",
+     "target": "近江・東城会・組長の特性を持つ敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に近江・東城会・組長の特性を持つ敵の攻撃力を15%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "覚悟の鎮撫",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ボス襲撃時の獲得Ptが15%上昇と迎撃部隊編成時倒された味方人数分敵の奥義pt上昇量を2低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ボス襲撃時の獲得Ptが15%上昇",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ボス襲撃時の獲得Ptが15%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "迎撃部隊編成時倒された味方人数分敵の奥義pt上昇量を2低減",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "迎撃部隊編成時倒された味方人数分敵の奥義pt上昇量を2低減"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス闇討",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

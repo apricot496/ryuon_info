@@ -1,0 +1,294 @@
+{
+ "character_cd": "c4cc7f0e",
+ "character_name": "ナンシーちゃん",
+ "sub_name": "赤きシザーハンド",
+ "master": {
+  "zukan_no": "909",
+  "zukan_no_status": "確定",
+  "epithet": "赤きシザーハンド",
+  "rarity": "UR",
+  "zokusei": "心",
+  "type": "補",
+  "name_master": "ナンシーちゃん",
+  "yomi": "ナンシーチャン",
+  "sex": "F",
+  "first_date": "2024-10-30",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c4cc7f0e/",
+  "news_url": "https://ryu.sega-online.jp/news/4594/",
+  "news_title": "強化応援イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c4cc7f0e_[赤きシザーハンド]_ナンシーちゃん.json",
+ "source_hash": "51ebe367c70f404f",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "シャー！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "補助タイプの味方の防御力が40%上昇とバトルスキルCTが15%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方の防御力が40%上昇",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の防御力が40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTが15%加速",
+     "target": "補助タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方のバトルスキルCTが15%加速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "永久痛苦の両腕",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)とバトルスキルCTを7.0秒間30%加速（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを7.0秒間30%加速",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体にバトルスキルCTを7.0秒間30%加速"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "群軽折軸の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵3体へ防御力700%攻撃とドンパチ時に出血(6.0秒でHP15%減少)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ防御力700%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ防御力700%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ時に出血(6.0秒でHP15%減少)",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ時に敵3体へ出血(6.0秒でHP15%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "群軽折軸の極み",
+   "cool_time": 15,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "敵3体へ回避不可で防御力800%攻撃とドンパチ時に攻撃力の高い敵単体へ防御力500%で回避不可追撃と出血(6.0秒でHP100%減少)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ回避不可で防御力800%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ回避不可で防御力800%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ時に攻撃力の高い敵単体へ防御力500%で回避不可追撃",
+     "target": "攻撃力の高い敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ時に攻撃力の高い敵単体へ防御力500%で回避不可追撃"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "出血(6.0秒でHP100%減少)",
+     "target": "攻撃力の高い敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い敵単体へ出血(6.0秒でHP100%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "なんでも掴めるハサミ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "補助タイプの味方へ12%分状態異常を除く全ダメージカットとバトルスキルCTを10%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方へ12%分状態異常を除く全ダメージカット",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方へ12%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを10%加速",
+     "target": "補助タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方へバトルスキルCTを10%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "振り撒く愛嬌",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身への出血を無効と敵のBS・HACTの攻撃力上昇を15%低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身への出血を無効",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身への出血を無効"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTの攻撃力上昇を15%低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTの攻撃力上昇を15%低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "献上するスルメ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身に不死(30%で致死ダメージをHP1で耐える)と忍耐の陣発動時にボス襲撃を受けた際の獲得Ptをさらに1%減少(本効果による1連合毎の減少値の合計は最大20%まで)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身に不死(30%で致死ダメージをHP1で耐える)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に不死(30%で致死ダメージをHP1で耐える)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "忍耐の陣発動時にボス襲撃を受けた際の獲得Ptをさらに1%減少(本効果による1連合毎の減少値の合計は最大20%まで)",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "忍耐の陣発動時にボス襲撃を受けた際の獲得Ptをさらに1%減少(本効果による1連合毎の減少値の合計は最大20%まで)"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "忍耐の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "character_cd": "c25da4da",
+ "character_name": "桐生一馬('05極)",
+ "sub_name": "東城会四代目会長",
+ "master": {
+  "zukan_no": "587",
+  "zukan_no_status": "確定",
+  "epithet": "東城会四代目会長",
+  "rarity": "KSR",
+  "zokusei": "体",
+  "type": "攻",
+  "name_master": "桐生一馬",
+  "yomi": "キリュウカズマ",
+  "sex": "M",
+  "first_date": "2022-10-31",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c25da4da/",
+  "news_url": "https://ryu.sega-online.jp/news/3146/",
+  "news_title": "KSR\"桐生 一馬(’05極)\"、\"錦山 彰(極)\"登場！極スナイプガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c25da4da_[東城会四代目会長]_桐生一馬('05極).json",
+ "source_hash": "72a19995a99ca831",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "ボススキル",
+   "slot_group": "ボススキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "攻撃タイプの味方生存者(ボス除く)1人毎に味方全体へ15%分状態異常を除く全ダメージカットとバトルスキルCTを6%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプの味方生存者(ボス除く)1人毎に味方全体へ15%分状態異常を除く全ダメージカット",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの味方生存者(ボス除く)1人毎に味方全体へ15%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを6%加速",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へバトルスキルCTを6%加速"
+    }
+   ]
+  },
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "俺は東城会四代目、桐生一馬だ！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "攻撃タイプの味方の攻撃力が30%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプの味方の攻撃力が30%上昇",
+     "target": "攻撃タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの味方の攻撃力が30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "龍の双爪",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ攻撃力500%で2回の連打攻撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力500%で2回の連打攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力500%で2回の連打攻撃"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "応龍戴冠の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵単体に攻撃力300%で4回の連打攻撃と自身のバトルスキルCTを50%進行（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体に攻撃力300%で4回の連打攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体に攻撃力300%で4回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身のバトルスキルCTを50%進行",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のバトルスキルCTを50%進行"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "畏敬の象徴",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の攻撃力を東城会と組長の特性を持つ味方人数×6%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の攻撃力を東城会と組長の特性を持つ味方人数×6%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の攻撃力を東城会と組長の特性を持つ味方人数×6%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "託された志",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ボス襲撃時の獲得Ptが10%上昇(敵陣営より連合Ptの割合が少ないとさらに5%上昇)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ボス襲撃時の獲得Ptが10%上昇(敵陣営より連合Ptの割合が少ないとさらに5%上昇)",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ボス襲撃時の獲得Ptが10%上昇(敵陣営より連合Ptの割合が少ないとさらに5%上昇)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "頂の龍",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "残HP50%以上のとき自身の会心率を100%上昇と状態異常になる確率を100%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HP50%以上のとき自身の会心率を100%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HP50%以上のとき自身の会心率を100%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常になる確率を100%減少",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常になる確率を100%減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

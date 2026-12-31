@@ -1,0 +1,304 @@
+{
+ "character_cd": "c985a562",
+ "character_name": "黒木清也",
+ "sub_name": "黒の弁護士",
+ "master": {
+  "zukan_no": "103",
+  "zukan_no_status": "確定",
+  "epithet": "黒の弁護士",
+  "rarity": "SSR",
+  "zokusei": "技",
+  "type": "回",
+  "name_master": "黒木清也",
+  "yomi": "クロキセイヤ",
+  "sex": "M",
+  "first_date": "2019-03-19",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c985a562/",
+  "news_url": "https://ryu.sega-online.jp/news/172/",
+  "news_title": "3/19 アップデートのお知らせ"
+ },
+ "source_file": "raw_chara_json/raw_c985a562_[黒の弁護士]_黒木清也.json",
+ "source_hash": "f68732b12d8d940f",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "法の下では誰もが平等だ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "技属性の味方の防御力が10%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "技属性の味方の防御力が10%上昇",
+     "target": "技属性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "技属性の味方の防御力が10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "法の下では誰もが平等だ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "技属性の味方の防御力が15%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "技属性の味方の防御力が15%上昇",
+     "target": "技属性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "技属性の味方の防御力が15%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "法の守護者",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "残HPが低い味方3体のHP32%回復と防御力が低い味方3体の防御力を8秒間36%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPが低い味方3体のHP32%回復",
+     "target": "残HPが低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPが低い味方3体のHP32%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "防御力が低い味方3体の防御力を8秒間36%上昇",
+     "target": "防御力が低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御力が低い味方3体の防御力を8秒間36%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "法の守護者",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "残HPが低い味方3体のHP40%回復と防御力が低い味方3体の防御力を8秒間40%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPが低い味方3体のHP40%回復",
+     "target": "残HPが低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPが低い味方3体のHP40%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "防御力が低い味方3体の防御力を8秒間40%上昇",
+     "target": "防御力が低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御力が低い味方3体の防御力を8秒間40%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "威嚇の極み",
+   "cool_time": 5,
+   "heat_gauge": 6,
+   "level": "",
+   "text_raw": "味方全体の状態異常回復と攻撃力の高い敵3体へ60%で6.0秒間の封印（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃力の高い敵3体へ60%で6.0秒間の封印",
+     "target": "攻撃力の高い敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い敵3体へ60%で6.0秒間の封印"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "威嚇の極み",
+   "cool_time": 5,
+   "heat_gauge": 6,
+   "level": "",
+   "text_raw": "味方全体の状態異常回復と攻撃力の高い敵3体へ70%で6.0秒間の封印（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃力の高い敵3体へ70%で6.0秒間の封印",
+     "target": "攻撃力の高い敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い敵3体へ70%で6.0秒間の封印"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "剛健の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "状態異常になる確率を10%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常になる確率を10%減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常になる確率を10%減少"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "1",
+   "skill_name": "剛健の極意",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "状態異常になる確率を18%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常になる確率を18%減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常になる確率を18%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "襲撃の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "襲撃部隊の攻撃時、獲得Ptが7%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "襲撃部隊の攻撃時、獲得Ptが7%上昇",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "襲撃部隊の攻撃時、獲得Ptが7%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "活性の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

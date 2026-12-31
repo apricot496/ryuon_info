@@ -1,0 +1,174 @@
+{
+ "character_cd": "cf73c3c7",
+ "character_name": "範馬刃牙",
+ "sub_name": "地下闘技場チャンピオン",
+ "master": {
+  "zukan_no": "257",
+  "zukan_no_status": "確定",
+  "epithet": "地下闘技場チャンピオン",
+  "rarity": "SSR",
+  "zokusei": "陽",
+  "type": "攻",
+  "name_master": "範馬刃牙",
+  "yomi": "ハンマバキ",
+  "sex": "M",
+  "first_date": "2020-07-12",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cf73c3c7/",
+  "news_url": "https://ryu.sega-online.jp/news/1316/",
+  "news_title": "7/13（月）範馬刃牙、花山薫が登場ッ！コラボフェスガチャ開催ッッ！"
+ },
+ "source_file": "raw_chara_json/raw_cf73c3c7_[地下闘技場チャンピオン]_範馬刃牙.json",
+ "source_hash": "86c5e832227f512c",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "勝たなくていい、守れりゃいい",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自身の状態異常になる確率が20%減少",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の状態異常になる確率が20%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常になる確率が20%減少"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "0.5秒の無意識",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵全体へ攻撃力300%で回避不可攻撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体へ攻撃力300%で回避不可攻撃",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ攻撃力300%で回避不可攻撃"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "地下王者の猛攻",
+   "cool_time": 15,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "敵ランダムに4回攻撃力140%攻撃とHP50%以上の時更にランダムで3回追撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵ランダムに4回攻撃力140%攻撃",
+     "target": "敵ランダム",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵ランダムに4回攻撃力140%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HP50%以上の時更にランダムで3回追撃",
+     "target": "敵ランダム",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "HP50%以上の時敵ランダムに更にランダムで3回追撃"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "エンドルフィン",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "HP50％以上のとき攻撃力・防御力が20%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HP50％以上のとき攻撃力・防御力が20%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "HP50％以上のとき攻撃力・防御力が20%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "範馬の血脈",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "HP80％以上のとき会心率が70%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HP80％以上のとき会心率が70%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "HP80％以上のとき会心率が70%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "攻撃の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

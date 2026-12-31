@@ -1,0 +1,304 @@
+{
+ "character_cd": "cad456aa",
+ "character_name": "西郷吉之助(維新極)",
+ "sub_name": "規格外の男",
+ "master": {
+  "zukan_no": "1068",
+  "zukan_no_status": "確定",
+  "epithet": "規格外の男",
+  "rarity": "UR",
+  "zokusei": "陽",
+  "type": "補",
+  "name_master": "西郷吉之助",
+  "yomi": "サイゴウキチノスケ",
+  "sex": "M",
+  "first_date": "2025-10-16",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cad456aa/",
+  "news_url": "https://ryu.sega-online.jp/news/5117/",
+  "news_title": "救援イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_cad456aa_[規格外の男]_西郷吉之助(維新極).json",
+ "source_hash": "9ccfb341ba014f98",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "喧嘩でこの件ケリつけようやないか",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "和服の特性を持つ味方の攻撃力が40%上昇とバトル開始時に和服の特性を持つ味方へ6.0秒間の無敵(受ける攻撃を2回まで無効)/和服の特性を持つ味方の再起はプラス効果解除の影響を受けない",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "和服の特性を持つ味方の攻撃力が40%上昇",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方の攻撃力が40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に和服の特性を持つ味方へ6.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に和服の特性を持つ味方へ6.0秒間の無敵(受ける攻撃を2回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "和服の特性を持つ味方の再起はプラス効果解除の影響を受けない",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方の再起はプラス効果解除の影響を受けない"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "鉄火散る豪胆の一振り",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の状態異常回復と6.0秒間の状態異常予防(状態異常を1回まで無効)とドンパチ・タイマン時に味方全体に再起(致死ダメージ時にHP40%で復帰)※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "6.0秒間の状態異常予防(状態異常を1回まで無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に6.0秒間の状態異常予防(状態異常を1回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に味方全体に再起(致死ダメージ時にHP40%で復帰)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に味方全体に再起(致死ダメージ時にHP40%で復帰)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "気骨稜稜の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "敵全体の無敵解除と味方全体のバトルスキルCTを6.0秒間30%加速（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の無敵解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の無敵解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体のバトルスキルCTを6.0秒間30%加速",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のバトルスキルCTを6.0秒間30%加速"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "気骨稜稜の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵全体の無敵・かばう解除と味方全体のバトルスキルCTを7.0秒間30%加速（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の無敵・かばう解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の無敵・かばう解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体のバトルスキルCTを7.0秒間30%加速",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のバトルスキルCTを7.0秒間30%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "烈火たる一閃",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の状態異常になる確率を120%減少と襲撃部隊時倒した敵人数分奥義pt2獲得（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の状態異常になる確率を120%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常になる確率を120%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "襲撃部隊時倒した敵人数分奥義pt2獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt2獲得"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "剛毅滾る咆哮",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "和服の特性を持つ味方への麻痺を無効とドンパチ・タイマン時に回復タイプの敵のアビリティのバトルスキルCT後退を12%低減(最高値のみ適用)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "和服の特性を持つ味方への麻痺を無効",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方への麻痺を無効"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に回復タイプの敵のアビリティのバトルスキルCT後退を12%低減(最高値のみ適用)",
+     "target": "回復タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に回復タイプの敵のアビリティのバトルスキルCT後退を12%低減(最高値のみ適用)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "豪傑の一撃",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "襲撃部隊編成時味方が再起する度に和服の特性を持つ味方に6秒間の無敵(受ける攻撃を2回まで無効)と味方のヒートゲージ100増加（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "襲撃部隊編成時味方が再起する度に和服の特性を持つ味方に6秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "襲撃部隊編成時味方が再起する度に和服の特性を持つ味方に6秒間の無敵(受ける攻撃を2回まで無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方のヒートゲージ100増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方のヒートゲージ100増加"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "背水の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "character_cd": "c76ca2cb",
+ "character_name": "瀬戸真弓(真)",
+ "sub_name": "頬染めの天使",
+ "master": {
+  "zukan_no": "1092",
+  "zukan_no_status": "確定",
+  "epithet": "頬染めの天使",
+  "rarity": "UR",
+  "zokusei": "技",
+  "type": "補",
+  "name_master": "瀬戸真弓",
+  "yomi": "セトマユミ",
+  "sex": "F",
+  "first_date": "2025-12-01",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c76ca2cb/",
+  "news_url": "https://ryu.sega-online.jp/news/5185/",
+  "news_title": "スクラッチで豪華報酬をゲットしよう！「奪われたプレゼント」開催！"
+ },
+ "source_file": "raw_chara_json/raw_c76ca2cb_[頬染めの天使]_瀬戸真弓(真).json",
+ "source_hash": "fb0600e743a5f34c",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "サンタの……お仕置き……！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の攻撃力が30%上昇(聖夜の特性を持つ味方はさらに＋15%上昇)とバトル開始時に味方全体へ8.0秒間の無敵(受ける攻撃を2回まで無効)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力が30%上昇(聖夜の特性を持つ味方はさらに＋15%上昇)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力が30%上昇(聖夜の特性を持つ味方はさらに＋15%上昇)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方全体へ8.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方全体へ8.0秒間の無敵(受ける攻撃を2回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "星灯のきらめき",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体に7.0秒間の無敵(受ける攻撃を2回まで無効)と強壮(40000ダメージまでHP減少無効)と敵3体へ5.0秒間の回復不可（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体に7.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に7.0秒間の無敵(受ける攻撃を2回まで無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "強壮(40000ダメージまでHP減少無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に強壮(40000ダメージまでHP減少無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵3体へ5.0秒間の回復不可",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ5.0秒間の回復不可"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "瑞雪豊年の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵全体の再起解除と攻撃タイプ優先で味方1体のバトルスキルCTを30%進行（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の再起解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の再起解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃タイプ優先で味方1体のバトルスキルCTを30%進行",
+     "target": "攻撃タイプ優先で味方1体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプ優先で味方1体のバトルスキルCTを30%進行"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "瑞雪豊年の極み",
+   "cool_time": 15,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "攻撃タイプ優先で味方1体のバトルスキルCTを30%進行と聖夜の特性を持つ味方のHACTの消費ゲージを2減少（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプ優先で味方1体のバトルスキルCTを30%進行",
+     "target": "攻撃タイプ優先で味方1体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプ優先で味方1体のバトルスキルCTを30%進行"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "聖夜の特性を持つ味方のHACTの消費ゲージを2減少",
+     "target": "聖夜の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "聖夜の特性を持つ味方のHACTの消費ゲージを2減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "鐘声の誘い",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "聖夜の特性を持つ味方の攻撃力を20%上昇と会心率を30%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "聖夜の特性を持つ味方の攻撃力を20%上昇",
+     "target": "聖夜の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "聖夜の特性を持つ味方の攻撃力を20%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "会心率を30%上昇",
+     "target": "聖夜の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "聖夜の特性を持つ味方の会心率を30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "粉雪の舞",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "襲撃部隊時倒した敵人数分奥義pt1獲得と街の住人の特性を持つ味方の状態異常を除く相手へのダメージを10%増幅（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "襲撃部隊時倒した敵人数分奥義pt1獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt1獲得"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "街の住人の特性を持つ味方の状態異常を除く相手へのダメージを10%増幅",
+     "target": "街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人の特性を持つ味方の状態異常を除く相手へのダメージを10%増幅"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "鈴音の微笑",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマンの自身通常攻撃時40%の確率で敵単体へ3秒間の魅了　※6秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※6秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンの自身通常攻撃時40%の確率で敵単体へ3秒間の魅了",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンの自身通常攻撃時40%の確率で敵単体へ3秒間の魅了"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "撃破の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

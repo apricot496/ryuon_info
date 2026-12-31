@@ -1,0 +1,194 @@
+{
+ "character_cd": "c3d2eb9e",
+ "character_name": "李文海",
+ "sub_name": "蒼天堀のゴッドハンド",
+ "master": {
+  "zukan_no": "363",
+  "zukan_no_status": "確定",
+  "epithet": "蒼天堀のゴッドハンド",
+  "rarity": "SSR",
+  "zokusei": "技",
+  "type": "攻",
+  "name_master": "李文海",
+  "yomi": "リーウェンハイ",
+  "sex": "M",
+  "first_date": "2021-04-08",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c3d2eb9e/",
+  "news_url": "https://ryu.sega-online.jp/news/2011/",
+  "news_title": "4/9（金）『龍が如く０』の李文海、マキムラマコトが新SSRで登場！すごろくイベント特効のガチャが開催！"
+ },
+ "source_file": "raw_chara_json/raw_c3d2eb9e_[蒼天堀のゴッドハンド]_李文海.json",
+ "source_hash": "27a7d0fff2121551",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "それがどないした？",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の攻撃力が10%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力が10%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力が10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ゴッドハンドプレス",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体に攻撃力700%攻撃と味方全体の状態異常を回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体に攻撃力700%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体に攻撃力700%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常を回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常を回復"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "黒く染まる投げ鍼",
+   "cool_time": 20,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "味方全体へHP44%回復と最もHPの高い敵1体へ攻撃力900%攻撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体へHP44%回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へHP44%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "最もHPの高い敵1体へ攻撃力900%攻撃",
+     "target": "最もHPの高い敵1体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "最もHPの高い敵1体へ攻撃力900%攻撃"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "鍼師の極意",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃の連撃数を1加算※未開放時も有効HP50％以上のとき味方全体の攻撃力が15%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※未開放時も有効",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃の連撃数を1加算",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃の連撃数を1加算"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "HP50％以上のとき味方全体の攻撃力が15%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "HP50％以上のとき味方全体の攻撃力が15%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "愉楽の施術",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "バトル開始時に味方全体のHPを20%回復(戦闘不能者除く)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方全体のHPを20%回復(戦闘不能者除く)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方全体のHPを20%回復(戦闘不能者除く)"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "攻撃の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

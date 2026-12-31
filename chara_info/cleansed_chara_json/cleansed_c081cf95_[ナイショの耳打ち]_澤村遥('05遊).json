@@ -1,0 +1,274 @@
+{
+ "character_cd": "c081cf95",
+ "character_name": "澤村遥('05遊)",
+ "sub_name": "ナイショの耳打ち",
+ "master": {
+  "zukan_no": "836",
+  "zukan_no_status": "確定",
+  "epithet": "ナイショの耳打ち",
+  "rarity": "UR",
+  "zokusei": "陰",
+  "type": "補",
+  "name_master": "澤村遥",
+  "yomi": "サワムラハルカ",
+  "sex": "F",
+  "first_date": "2024-05-02",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c081cf95/",
+  "news_url": "https://ryu.sega-online.jp/news/4288/",
+  "news_title": "スクラッチで豪華報酬をゲットしよう！「踏み出す勇気」開催！"
+ },
+ "source_file": "raw_chara_json/raw_c081cf95_[ナイショの耳打ち]_澤村遥('05遊).json",
+ "source_hash": "8819646f44c2d197",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "本当にこれで大丈夫なの！？",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "補助タイプの味方の防御力が40%上昇と補助タイプの味方は攻撃選択の対象にならない",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方の防御力が40%上昇",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の防御力が40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方は攻撃選択の対象にならない",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方は攻撃選択の対象にならない"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "しっかり者の矜持",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "ドンパチ・タイマン時に敵全体のバトルスキルCTを6.0秒間30%減速と5.0秒間の暗闇(攻撃が当たる確率を50%減少)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵全体のバトルスキルCTを6.0秒間30%減速",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵全体のバトルスキルCTを6.0秒間30%減速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "5.0秒間の暗闇(攻撃が当たる確率を50%減少)",
+     "target": "敵全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体に5.0秒間の暗闇(攻撃が当たる確率を50%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "作戦会議の極み",
+   "cool_time": 10,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "攻撃タイプの敵の攻撃力を6.0秒間40%減少とドンパチ・タイマン時にHACTの消費ゲージを1増加（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプの敵の攻撃力を6.0秒間40%減少",
+     "target": "攻撃タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの敵の攻撃力を6.0秒間40%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時にHACTの消費ゲージを1増加",
+     "target": "攻撃タイプの敵",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に攻撃タイプの敵のHACTの消費ゲージを1増加"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "作戦会議の極み",
+   "cool_time": 10,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "攻撃タイプの敵の攻撃力を6.0秒間50%減少とドンパチ・タイマン時にHACTの消費ゲージを2増加（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプの敵の攻撃力を6.0秒間50%減少",
+     "target": "攻撃タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの敵の攻撃力を6.0秒間50%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時にHACTの消費ゲージを2増加",
+     "target": "攻撃タイプの敵",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に攻撃タイプの敵のHACTの消費ゲージを2増加"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "子どもの直感",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "味方生存人数3人以上のとき自身のバトルスキルCTを15%加速と自身は攻撃選択の対象にならない（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方生存人数3人以上のとき自身のバトルスキルCTを15%加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方生存人数3人以上のとき自身のバトルスキルCTを15%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身は攻撃選択の対象にならない",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身は攻撃選択の対象にならない"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "さりげない抑止力",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマンの通常攻撃時50%の確率で3秒間の暗闇(攻撃が当たる確率を50%減少)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンの通常攻撃時50%の確率で3秒間の暗闇(攻撃が当たる確率を50%減少)",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンの通常攻撃時50%の確率で3秒間の暗闇(攻撃が当たる確率を50%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "物申す度胸",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "補助タイプの味方へ12%分状態異常を除く全ダメージカットと迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方へ12%分状態異常を除く全ダメージカット",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方へ12%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防御の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

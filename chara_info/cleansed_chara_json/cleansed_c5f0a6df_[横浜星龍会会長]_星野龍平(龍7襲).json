@@ -1,0 +1,219 @@
+{
+ "character_cd": "c5f0a6df",
+ "character_name": "星野龍平(龍7襲)",
+ "sub_name": "横浜星龍会会長",
+ "master": {
+  "zukan_no": "707",
+  "zukan_no_status": "確定",
+  "epithet": "横浜星龍会会長",
+  "rarity": "KSR",
+  "zokusei": "技",
+  "type": "防",
+  "name_master": "星野龍平",
+  "yomi": "ホシノリュウヘイ",
+  "sex": "M",
+  "first_date": "2023-07-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c5f0a6df/",
+  "news_url": "https://ryu.sega-online.jp/news/3733/",
+  "news_title": "強襲イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c5f0a6df_[横浜星龍会会長]_星野龍平(龍7襲).json",
+ "source_hash": "0a71cf777f2b924f",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "鉄砲玉に見えなくもないが……",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "防御タイプの味方の防御力を40%上昇とドンパチ・タイマン時に攻撃タイプの敵のバトルスキルCTを10%減速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御タイプの味方の防御力を40%上昇",
+     "target": "防御タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの味方の防御力を40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に攻撃タイプの敵のバトルスキルCTを10%減速",
+     "target": "攻撃タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に攻撃タイプの敵のバトルスキルCTを10%減速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "異人町の重鎮",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体に7.0秒間の無敵(受ける攻撃を2回まで無効)と回避率を30%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体に7.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に7.0秒間の無敵(受ける攻撃を2回まで無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回避率を30%上昇",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に回避率を30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "重鎮威風の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵3体へ5.0秒間の混乱と自身の防御力を7.0秒間50%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ5.0秒間の混乱",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ5.0秒間の混乱"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身の防御力を7.0秒間50%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の防御力を7.0秒間50%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "突出の大局観",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の回避率を防御タイプの味方人数×5%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の回避率を防御タイプの味方人数×5%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の回避率を防御タイプの味方人数×5%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "明達な心意気",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマンで自身回避時40%の確率で全味方に4.00秒間の無敵(受ける攻撃を1回まで無効)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで自身回避時40%の確率で全味方に4.00秒間の無敵(受ける攻撃を1回まで無効)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで自身回避時40%の確率で全味方に4.00秒間の無敵(受ける攻撃を1回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "底知れぬ度量",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "一度のBSやHACTで受ける味方への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より受けるダメージが20%減少(最高値のみ適用)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "一度のBSやHACTで受ける味方への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より受けるダメージが20%減少(最高値のみ適用)",
+     "target": "一度のBSやHACTで受ける味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "一度のBSやHACTで受ける味方への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より受けるダメージが20%減少(最高値のみ適用)"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防御の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

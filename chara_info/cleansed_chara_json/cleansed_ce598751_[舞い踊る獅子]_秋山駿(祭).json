@@ -1,0 +1,294 @@
+{
+ "character_cd": "ce598751",
+ "character_name": "秋山駿(祭)",
+ "sub_name": "舞い踊る獅子",
+ "master": {
+  "zukan_no": "911",
+  "zukan_no_status": "確定",
+  "epithet": "舞い踊る獅子",
+  "rarity": "UR",
+  "zokusei": "陽",
+  "type": "補",
+  "name_master": "秋山駿",
+  "yomi": "アキヤマシュン",
+  "sex": "M",
+  "first_date": "2024-10-31",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/ce598751/",
+  "news_url": "https://ryu.sega-online.jp/news/4596/",
+  "news_title": "春日 一番(祭)、秋山 駿(祭)が登場スナイプガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_ce598751_[舞い踊る獅子]_秋山駿(祭).json",
+ "source_hash": "11407d6785cd8b65",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "たまにはこういうのも悪くない",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "和服と街の住人の特性を持つ味方の攻撃力が35%上昇とバトル開始時に味方のヒートゲージ300増加",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "和服と街の住人の特性を持つ味方の攻撃力が35%上昇",
+     "target": "和服と街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服と街の住人の特性を持つ味方の攻撃力が35%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方のヒートゲージ300増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方のヒートゲージ300増加"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "粋な計らい",
+   "cool_time": 15,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体に8.0秒間の無敵(受ける攻撃を3回まで無効)と特殊効果回復※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の無敵(受ける攻撃を3回まで無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "特殊効果回復",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に特殊効果回復"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "獅子舞の極み",
+   "cool_time": 15,
+   "heat_gauge": 0,
+   "level": "",
+   "text_raw": "攻撃力の高い味方1体の攻撃力を6.0秒間40%上昇とバトルスキルCTを35%進行（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃力の高い味方1体の攻撃力を6.0秒間40%上昇",
+     "target": "攻撃力の高い味方1体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方1体の攻撃力を6.0秒間40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを35%進行",
+     "target": "攻撃力の高い味方1体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方1体のバトルスキルCTを35%進行"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "獅子舞の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "攻撃力の高い味方1体の攻撃力を6.0秒間40%上昇とバトルスキルCTを35%進行と敵全体へ5.0秒間の回復不可（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃力の高い味方1体の攻撃力を6.0秒間40%上昇",
+     "target": "攻撃力の高い味方1体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方1体の攻撃力を6.0秒間40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを35%進行",
+     "target": "攻撃力の高い味方1体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方1体のバトルスキルCTを35%進行"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体へ5.0秒間の回復不可",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ5.0秒間の回復不可"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "高揚する舞",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "襲撃部隊時倒した敵人数分奥義pt2獲得と敵のBS・HACTの攻撃力減少を15%低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "襲撃部隊時倒した敵人数分奥義pt2獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt2獲得"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTの攻撃力減少を15%低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTの攻撃力減少を15%低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "魔を祓う獅子",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "和服と街の住人の特性を持つ味方の状態異常を除く相手へのダメージを12%増幅とバトルスキルCTを12%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "和服と街の住人の特性を持つ味方の状態異常を除く相手へのダメージを12%増幅",
+     "target": "和服と街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服と街の住人の特性を持つ味方の状態異常を除く相手へのダメージを12%増幅"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを12%加速",
+     "target": "和服と街の住人の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服と街の住人の特性を持つ味方のバトルスキルCTを12%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "獅子の目覚め",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "敵のBS・HACTの消費ゲージ増加を1低減とドンパチ・タイマン時に回復量固定ダメージを15%低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTの消費ゲージ増加を1低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTの消費ゲージ増加を1低減"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に回復量固定ダメージを15%低減",
+     "target": "敵",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵の回復量固定ダメージを15%低減"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス闇討",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

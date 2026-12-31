@@ -1,0 +1,174 @@
+{
+ "character_cd": "c9d5b334",
+ "character_name": "近藤勇",
+ "sub_name": "新選組　局長",
+ "master": {
+  "zukan_no": "210",
+  "zukan_no_status": "確定",
+  "epithet": "新選組　局長",
+  "rarity": "SSR",
+  "zokusei": "体",
+  "type": "回",
+  "name_master": "近藤勇",
+  "yomi": "コンドウイサミ",
+  "sex": "M",
+  "first_date": "2020-02-16",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c9d5b334/",
+  "news_url": "https://ryu.sega-online.jp/news/953/",
+  "news_title": "2/17（月）近藤勇、伊東甲子太郎がSSRで登場！強襲イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c9d5b334_[新選組　局長]_近藤勇.json",
+ "source_hash": "835aae6de3bf4263",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "さぁ一年ぶりの実戦だ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の攻撃力・速度が25%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力・速度が25%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力・速度が25%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "真誠の国士",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "残HPが低い味方2体のHP38%回復と14.0秒間の状態異常予防(状態異常を2回まで無効化)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPが低い味方2体のHP38%回復",
+     "target": "残HPが低い味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPが低い味方2体のHP38%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "14.0秒間の状態異常予防(状態異常を2回まで無効化)",
+     "target": "残HPが低い味方2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPが低い味方2体に14.0秒間の状態異常予防(状態異常を2回まで無効化)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ふっ飛ばしの極み",
+   "cool_time": 30,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力320%の貫通攻撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力320%の貫通攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力320%の貫通攻撃"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "晦蔵の刃",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃タイプの敵の人数×5%攻撃力上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプの敵の人数×5%攻撃力上昇",
+     "target": "攻撃タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの敵の人数×5%攻撃力上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "壬生の巨魁",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "男性の味方の人数×5%スキルクールタイム加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "男性の味方の人数×5%スキルクールタイム加速",
+     "target": "男性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "男性の味方の人数×5%スキルクールタイム加速"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "攻撃の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

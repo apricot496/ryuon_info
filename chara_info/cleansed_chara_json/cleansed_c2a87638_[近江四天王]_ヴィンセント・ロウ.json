@@ -1,0 +1,374 @@
+{
+ "character_cd": "c2a87638",
+ "character_name": "ヴィンセント・ロウ",
+ "sub_name": "近江四天王",
+ "master": {
+  "zukan_no": "159",
+  "zukan_no_status": "確定",
+  "epithet": "近江四天王",
+  "rarity": "SSR",
+  "zokusei": "体",
+  "type": "攻",
+  "name_master": "ヴィンセント・ロウ",
+  "yomi": "ヴィンセント・ロウ",
+  "sex": "M",
+  "first_date": "2019-10-23",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c2a87638/",
+  "news_url": "https://ryu.sega-online.jp/news/672/",
+  "news_title": "10/24（木）ヴィンセント・ロウがSSRで降臨！四天王降臨ガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c2a87638_[近江四天王]_ヴィンセント・ロウ.json",
+ "source_hash": "a6d61f9dbb60ce38",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "ボススキル",
+   "slot_group": "ボススキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "体属性の味方生存者(ボス除く)1人毎に全味方の防御力を25%上昇/敵の骨折者1人毎に敵味方全体の速度を100%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "体属性の味方生存者(ボス除く)1人毎に全味方の防御力を25%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "体属性の味方生存者(ボス除く)1人毎に全味方の防御力を25%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵の骨折者1人毎に敵味方全体の速度を100%上昇",
+     "target": "敵味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵の骨折者1人毎に敵味方全体の速度を100%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "利用させてもらいますよ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の状態異常にする確率を15%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の状態異常にする確率を15%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の状態異常にする確率を15%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "利用させてもらいますよ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "【タイマン専用】体属性の味方へ15%のダメ―ジカットとBS・HACTの骨折のダメージを6000強化",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "【タイマン専用】体属性の味方へ15%のダメ―ジカット",
+     "target": "体属性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "【タイマン専用】体属性の味方へ15%のダメ―ジカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "BS・HACTの骨折のダメージを6000強化",
+     "target": "体属性の味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "体属性の味方へBS・HACTの骨折のダメージを6000強化"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "嗤うタランチュラ",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵ランダムに3回攻撃力140%攻撃と70%で10秒間の骨折(行動毎3500ダメージ)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵ランダムに3回攻撃力140%攻撃",
+     "target": "敵ランダム",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵ランダムに3回攻撃力140%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "70%で10秒間の骨折(行動毎3500ダメージ)",
+     "target": "敵ランダム",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵ランダムに70%で10秒間の骨折(行動毎3500ダメージ)"
+    }
+   ]
+  },
+  {
+   "slot": "絶技バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "嗤うタランチュラ",
+   "cool_time": 11,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵ランダムに3回攻撃力140%攻撃と70%で10秒間の骨折(行動毎6000ダメージ)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵ランダムに3回攻撃力140%攻撃",
+     "target": "敵ランダム",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵ランダムに3回攻撃力140%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "70%で10秒間の骨折(行動毎6000ダメージ)",
+     "target": "敵ランダム",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵ランダムに70%で10秒間の骨折(行動毎6000ダメージ)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "狙い撃ちの極み・真",
+   "cool_time": 5,
+   "heat_gauge": 6,
+   "level": "",
+   "text_raw": "敵3体へ攻撃力200%攻撃と防御力を8.0秒間45%低下（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力200%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力200%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御力を8.0秒間45%低下",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ防御力を8.0秒間45%低下"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "狙い撃ちの極み・真",
+   "cool_time": 5,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "敵3体へ攻撃力300%攻撃と防御力を8.0秒間50%低下（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力300%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力300%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御力を8.0秒間50%低下",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ防御力を8.0秒間50%低下"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "猛撃の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃時10%の確率で攻撃力が6%ずつ上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃時10%の確率で攻撃力が6%ずつ上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃時10%の確率で攻撃力が6%ずつ上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "1",
+   "skill_name": "猛撃の極意",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃時15%の確率で攻撃力が12%ずつ上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃時15%の確率で攻撃力が12%ずつ上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃時15%の確率で攻撃力が12%ずつ上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "攻戦協調の心得・体",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自パーティの体属性キャラクター1体につき攻撃力が6%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自パーティの体属性キャラクター1体につき攻撃力が6%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自パーティの体属性キャラクター1体につき攻撃力が6%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "2",
+   "skill_name": "攻戦協調の極意・体",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "自パーティの体属性キャラクター1体につき攻撃力が8%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自パーティの体属性キャラクター1体につき攻撃力が8%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自パーティの体属性キャラクター1体につき攻撃力が8%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

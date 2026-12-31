@@ -1,0 +1,309 @@
+{
+ "character_cd": "ce52a4cf",
+ "character_name": "澤村遥(2/14)",
+ "sub_name": "ありがとうの気持ち",
+ "master": {
+  "zukan_no": "482",
+  "zukan_no_status": "確定",
+  "epithet": "ありがとうの気持ち",
+  "rarity": "KSR",
+  "zokusei": "心",
+  "type": "回",
+  "name_master": "澤村遥",
+  "yomi": "サワムラハルカ",
+  "sex": "F",
+  "first_date": "2022-02-09",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/ce52a4cf/",
+  "news_url": "https://ryu.sega-online.jp/news/2683/",
+  "news_title": "KSR\"澤村 遥(2/14)\"登場！極スナイプガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_ce52a4cf_[ありがとうの気持ち]_澤村遥(2／14).json",
+ "source_hash": "b0498f354d2af7db",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "約束だよ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の最大HPを10%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の最大HPを10%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の最大HPを10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "庇護の御符",
+   "cool_time": 15,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "回復タイプ優先で敵3体へ6.0秒間の回復不可と味方全体に8.0秒間のマイナス効果予防(BS・HACTのマイナス効果を1回まで無効)※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプ優先で敵3体へ6.0秒間の回復不可",
+     "target": "回復タイプ優先で敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプ優先で敵3体へ6.0秒間の回復不可"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間のマイナス効果予防(BS・HACTのマイナス効果を1回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間のマイナス効果予防(BS・HACTのマイナス効果を1回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "絶技バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "庇護の御符",
+   "cool_time": 15,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体へHPを8.0秒間1秒毎に5%継続回復と12.0秒間のマイナス効果予防(BS・HACTのマイナス効果を2回まで無効)※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体へHPを8.0秒間1秒毎に5%継続回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へHPを8.0秒間1秒毎に5%継続回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "12.0秒間のマイナス効果予防(BS・HACTのマイナス効果を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ12.0秒間のマイナス効果予防(BS・HACTのマイナス効果を2回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "謝意共鳴の極み",
+   "cool_time": 16,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "残HPが低い味方2体のHP40%回復と敵全体の攻撃力を7.0秒間28%減少とドンパチ・タイマン時に敵のヒートゲージを100減少（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPが低い味方2体のHP40%回復",
+     "target": "残HPが低い味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPが低い味方2体のHP40%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体の攻撃力を7.0秒間28%減少",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の攻撃力を7.0秒間28%減少"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のヒートゲージを100減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のヒートゲージを100減少"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "謝意共鳴の極み",
+   "cool_time": 16,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "残HPが低い味方2体のHP40%回復と敵全体の攻撃力を7.0秒間38%減少とドンパチ・タイマン時に敵のヒートゲージを200減少（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPが低い味方2体のHP40%回復",
+     "target": "残HPが低い味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPが低い味方2体のHP40%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体の攻撃力を7.0秒間38%減少",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の攻撃力を7.0秒間38%減少"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のヒートゲージを200減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のヒートゲージを200減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "加加阿の安らぎ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身のバトルスキルCTを男性の味方人数×5%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のバトルスキルCTを男性の味方人数×5%加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のバトルスキルCTを男性の味方人数×5%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "ギフトラッピング",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "全味方へ10%分状態異常を除く全ダメージカット（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方へ10%分状態異常を除く全ダメージカット",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方へ10%分状態異常を除く全ダメージカット"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "飾らない気持ち",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "味方生存人数3人以上のとき自身のヒートアクションCT15%加速と自身が攻撃の選択対象にならない（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方生存人数3人以上のとき自身のヒートアクションCT15%加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方生存人数3人以上のとき自身のヒートアクションCT15%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身が攻撃の選択対象にならない",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身が攻撃の選択対象にならない"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防御の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

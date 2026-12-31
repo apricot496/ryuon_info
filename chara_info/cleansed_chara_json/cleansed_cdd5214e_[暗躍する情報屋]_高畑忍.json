@@ -1,0 +1,125 @@
+{
+ "character_cd": "cdd5214e",
+ "character_name": "高畑忍",
+ "sub_name": "暗躍する情報屋",
+ "master": {
+  "zukan_no": "56",
+  "zukan_no_status": "確定",
+  "epithet": "暗躍する情報屋",
+  "rarity": "R",
+  "zokusei": "体",
+  "type": "補",
+  "name_master": "高畑忍",
+  "yomi": "タカハタシノブ",
+  "sex": "F",
+  "first_date": "2018-11-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cdd5214e/",
+  "news_url": "",
+  "news_title": ""
+ },
+ "source_file": "raw_chara_json/raw_cdd5214e_[暗躍する情報屋]_高畑忍.json",
+ "source_hash": "5857fc977757859e",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "一緒にドライブしましょうか",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "体属性の味方の防御力が10%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "体属性の味方の防御力が10%上昇",
+     "target": "体属性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "体属性の味方の防御力が10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "オーバードライブ",
+   "cool_time": 10,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "最も防御力が高い敵の防御力を8.0秒間51%低下（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "最も防御力が高い敵の防御力を8.0秒間51%低下",
+     "target": "最も防御力が高い敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "最も防御力が高い敵の防御力を8.0秒間51%低下"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "凄みの極み",
+   "cool_time": 5,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "防御力が高い敵3体の防御力を8.0秒間50%低下（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御力が高い敵3体の防御力を8.0秒間50%低下",
+     "target": "防御力が高い敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御力が高い敵3体の防御力を8.0秒間50%低下"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "堅守協調の心得・体",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自パーティの体属性キャラクター1体につき防御力が5%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自パーティの体属性キャラクター1体につき防御力が5%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自パーティの体属性キャラクター1体につき防御力が5%上昇"
+    }
+   ]
+  }
+ ]
+}

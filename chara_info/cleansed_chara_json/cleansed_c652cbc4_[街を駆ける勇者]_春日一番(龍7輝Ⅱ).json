@@ -1,0 +1,524 @@
+{
+ "character_cd": "c652cbc4",
+ "character_name": "春日一番(龍7輝Ⅱ)",
+ "sub_name": "街を駆ける勇者",
+ "master": {
+  "zukan_no": "1249",
+  "zukan_no_status": "確定",
+  "epithet": "街を駆ける勇者",
+  "rarity": "LR",
+  "zokusei": "体",
+  "type": "攻",
+  "name_master": "春日一番",
+  "yomi": "カスガイチバン",
+  "sex": "M",
+  "first_date": "2026-10-31",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c652cbc4/",
+  "news_url": "https://ryu.sega-online.jp/news/5642/",
+  "news_title": "新LR春日 一番(龍7輝Ⅱ)、趙 天佑(龍7輝)が登場！スナイプガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c652cbc4_[街を駆ける勇者]_春日一番(龍7輝Ⅱ).json",
+ "source_hash": "d82ef967ce53d643",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "勇者のつもりで戦ってんだよ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "元極道と街の住人の特性を持つ味方の攻撃力を60%上昇と睡眠を無効/バトル開始時に元極道と街の住人の特性を持つ味方に8.0秒間の無敵(受ける攻撃を2回まで無効)/バトル開始時に味方のヒートゲージを200増加/ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが30%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "元極道と街の住人の特性を持つ味方の攻撃力を60%上昇",
+     "target": "元極道と街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "元極道と街の住人の特性を持つ味方の攻撃力を60%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "睡眠を無効",
+     "target": "元極道と街の住人の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "元極道と街の住人の特性を持つ味方の睡眠を無効"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に元極道と街の住人の特性を持つ味方に8.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "元極道と街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に元極道と街の住人の特性を持つ味方に8.0秒間の無敵(受ける攻撃を2回まで無効)"
+    },
+    {
+     "item_no": 4,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方のヒートゲージを200増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方のヒートゲージを200増加"
+    },
+    {
+     "item_no": 5,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが30%上昇",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "勇者の意地",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体に攻撃力1500%でカウンター無視攻撃と味方全体の状態異常回復とドンパチ・タイマン時に敵3体へ打撲(5.0秒間で80000ダメージ)と5.0秒間の骨折(行動毎50000ダメージ)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体に攻撃力1500%でカウンター無視攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体に攻撃力1500%でカウンター無視攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常回復"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵3体へ打撲(5.0秒間で80000ダメージ)",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ打撲(5.0秒間で80000ダメージ)"
+    },
+    {
+     "item_no": 4,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "5.0秒間の骨折(行動毎50000ダメージ)",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ5.0秒間の骨折(行動毎50000ダメージ)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "豪勇乱撃の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵2体へ攻撃力800%で強壮貫通＆貫通攻撃と3.0秒間の混乱（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵2体へ攻撃力800%で強壮貫通＆貫通攻撃",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ攻撃力800%で強壮貫通＆貫通攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "3.0秒間の混乱",
+     "target": "敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ3.0秒間の混乱"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "豪勇乱撃の極み",
+   "cool_time": 15,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "敵4体へ攻撃力800%で強壮貫通＆貫通攻撃と3.0秒間の混乱（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵4体へ攻撃力800%で強壮貫通＆貫通攻撃",
+     "target": "敵4体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵4体へ攻撃力800%で強壮貫通＆貫通攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "3.0秒間の混乱",
+     "target": "敵4体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵4体へ3.0秒間の混乱"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "不屈の気迫",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の状態異常になる確率を150%減少とドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の状態異常になる確率を150%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常になる確率を150%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "熱血の鼓動",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に自身がBS・HACTによるプラス効果を受けるたび自身のHACTの消費ゲージを2減少と元極道と街の住人の特性を持つ味方の攻撃力を5秒間25%上昇※5秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※5秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に自身がBS・HACTによるプラス効果を受けるたび自身のHACTの消費ゲージを2減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に自身がBS・HACTによるプラス効果を受けるたび自身のHACTの消費ゲージを2減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "元極道と街の住人の特性を持つ味方の攻撃力を5秒間25%上昇",
+     "target": "元極道と街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "元極道と街の住人の特性を持つ味方の攻撃力を5秒間25%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "豪勇の一閃",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージ増加効果を解除とバトルスキルCTを25%特殊進行※5秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※5秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージ増加効果を解除",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)自身のHACTの消費ゲージ増加効果を解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを25%特殊進行",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のバトルスキルCTを25%特殊進行"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(4)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "4",
+   "skill_name": "英雄の一撃",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の攻撃を回避不可にしてドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT進行を20%低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の攻撃を回避不可にしてドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT進行を20%低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の攻撃を回避不可にしてドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT進行を20%低減"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(1)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "逆光を裂く勇剣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "自身の極みバトルスキル(※ドンパチ専用)を解放/自身のヒートアクションの威力に300%加算とヒートアクションコストを2減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の極みバトルスキル(※ドンパチ専用)を解放",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の極みバトルスキル(※ドンパチ専用)を解放"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のヒートアクションの威力に300%加算",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクションの威力に300%加算"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートアクションコストを2減少",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクションコストを2減少"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(2)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "英雄譚の幕開け",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "ドンパチ・タイマンで自身がヒートアクション発動時40%の確率で自身のヒートアクションCTを100%進行と直前で使用したヒートコストを回復※16秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※16秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで自身がヒートアクション発動時40%の確率で自身のヒートアクションCTを100%進行",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで自身がヒートアクション発動時40%の確率で自身のヒートアクションCTを100%進行"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "直前で使用したヒートコストを回復",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の直前で使用したヒートコストを回復"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス貫通強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "極みバトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "極み",
+   "slot_no": "",
+   "skill_name": "勇者の証明（発動タイミング：即時）",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵単体へ攻撃力3000%で強壮貫通＆再起無視＆貫通攻撃と味方のヒートゲージを500増加",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力3000%で強壮貫通＆再起無視＆貫通攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力3000%で強壮貫通＆再起無視＆貫通攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方のヒートゲージを500増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方のヒートゲージを500増加"
+    }
+   ]
+  },
+  {
+   "slot": "ゲージ上昇条件",
+   "slot_group": "ゲージ上昇条件",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "【襲撃編成時】味方のプラス効果がBS・HACTで解除時　※5秒毎に上昇可能",
+   "level_note": "",
+   "note": "※5秒毎に上昇可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "【襲撃編成時】味方のプラス効果がBS・HACTで解除時",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "【襲撃編成時】味方のプラス効果がBS・HACTで解除時"
+    }
+   ]
+  },
+  {
+   "slot": "ゲージ上昇量",
+   "slot_group": "ゲージ上昇量",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "25%",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "25%",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "25%"
+    }
+   ]
+  }
+ ]
+}

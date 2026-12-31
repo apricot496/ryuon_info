@@ -1,0 +1,110 @@
+{
+ "character_cd": "cccf0082",
+ "character_name": "荒瀬和人",
+ "sub_name": "赤いヒットマン",
+ "master": {
+  "zukan_no": "32",
+  "zukan_no_status": "確定",
+  "epithet": "赤いヒットマン",
+  "rarity": "N",
+  "zokusei": "技",
+  "type": "攻",
+  "name_master": "荒瀬和人",
+  "yomi": "アラセカズト",
+  "sex": "M",
+  "first_date": "2018-11-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cccf0082/",
+  "news_url": "",
+  "news_title": ""
+ },
+ "source_file": "raw_chara_json/raw_cccf0082_[赤いヒットマン]_荒瀬和人.json",
+ "source_hash": "9b6952aa7d03f7e9",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "なぁにチンタラやってんだ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "技属性の味方の攻撃力が5%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "技属性の味方の攻撃力が5%上昇",
+     "target": "技属性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "技属性の味方の攻撃力が5%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "赤い弾丸",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵単体へ攻撃力120%攻撃と28%で出血（8.0秒間でHP7%減少）（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力120%攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力120%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "28%で出血（8.0秒間でHP7%減少）",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ28%で出血（8.0秒間でHP7%減少）"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "拳銃の極み",
+   "cool_time": 5,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "敵をランダムに3回攻撃力140%攻撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵をランダムに3回攻撃力140%攻撃",
+     "target": "敵をランダム",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵をランダムに3回攻撃力140%攻撃"
+    }
+   ]
+  }
+ ]
+}

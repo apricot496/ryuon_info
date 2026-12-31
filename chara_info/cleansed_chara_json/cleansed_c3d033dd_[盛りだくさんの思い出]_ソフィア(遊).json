@@ -1,0 +1,284 @@
+{
+ "character_cd": "c3d033dd",
+ "character_name": "ソフィア(遊)",
+ "sub_name": "盛りだくさんの思い出",
+ "master": {
+  "zukan_no": "859",
+  "zukan_no_status": "確定",
+  "epithet": "盛りだくさんの思い出",
+  "rarity": "UR",
+  "zokusei": "心",
+  "type": "回",
+  "name_master": "ソフィア",
+  "yomi": "ソフィア",
+  "sex": "F",
+  "first_date": "2024-07-02",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c3d033dd/",
+  "news_url": "https://ryu.sega-online.jp/news/4426/",
+  "news_title": "スクラッチイベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c3d033dd_[盛りだくさんの思い出]_ソフィア(遊).json",
+ "source_hash": "8dc996bae661c463",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "……食べる？",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "回復タイプの味方の防御力が40%上昇とドンパチ・タイマンのバトル開始時に敵のヒートゲージ500減少",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方の防御力が40%上昇",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方の防御力が40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンのバトル開始時に敵のヒートゲージ500減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンのバトル開始時に敵のヒートゲージ500減少"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "食欲増進の香り",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "残HPの低い味方3体のHPを30%回復と敵3体へ総回復量36%分の固定ダメージとドンパチ・タイマン時に5.0秒間の魅了（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPの低い味方3体のHPを30%回復",
+     "target": "残HPの低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方3体のHPを30%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "1",
+     "item_text": "敵3体へ総回復量36%分の固定ダメージ",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ総回復量36%分の固定ダメージ"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に5.0秒間の魅了",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ5.0秒間の魅了"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "肉焼熟知の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "味方全体に再起(致死ダメージ時にHP40%で復帰)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体に再起(致死ダメージ時にHP40%で復帰)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に再起(致死ダメージ時にHP40%で復帰)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "肉焼熟知の極み",
+   "cool_time": 15,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "味方全体に再起(致死ダメージ時にHP40%で復帰)とドンパチ・タイマン時に敵のヒートゲージを300減少（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体に再起(致死ダメージ時にHP40%で復帰)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に再起(致死ダメージ時にHP40%で復帰)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のヒートゲージを300減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のヒートゲージを300減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "笑顔の振る舞い",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "回復タイプの味方の回復量固定ダメージを15%強化と12%分状態異常を除く全ダメージカット（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方の回復量固定ダメージを15%強化",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方の回復量固定ダメージを15%強化"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "12%分状態異常を除く全ダメージカット",
+     "target": "回復タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方に12%分状態異常を除く全ダメージカット"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "満腹の予感",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身のバトルスキルCTを状態異常中の敵人数×7%加速と被ダメージを状態異常中の敵人数×5%の確率で無効化（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のバトルスキルCTを状態異常中の敵人数×7%加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のバトルスキルCTを状態異常中の敵人数×7%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "被ダメージを状態異常中の敵人数×5%の確率で無効化",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "被ダメージを状態異常中の敵人数×5%の確率で自身の無効化"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "肉と野菜のバランス",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身への魅了を無効とドンパチ・タイマン時に男性の敵のバトルスキルCTを12%減速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身への魅了を無効",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身への魅了を無効"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に男性の敵のバトルスキルCTを12%減速",
+     "target": "男性の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に男性の敵のバトルスキルCTを12%減速"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "背水の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

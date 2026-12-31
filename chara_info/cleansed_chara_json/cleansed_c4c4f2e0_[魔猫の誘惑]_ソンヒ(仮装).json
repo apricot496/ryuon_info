@@ -1,0 +1,439 @@
+{
+ "character_cd": "c4c4f2e0",
+ "character_name": "ソンヒ(仮装)",
+ "sub_name": "魔猫の誘惑",
+ "master": {
+  "zukan_no": "899",
+  "zukan_no_status": "確定",
+  "epithet": "魔猫の誘惑",
+  "rarity": "UR",
+  "zokusei": "体",
+  "type": "回",
+  "name_master": "ソンヒ",
+  "yomi": "ソンヒ",
+  "sex": "F",
+  "first_date": "2024-10-11",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c4c4f2e0/",
+  "news_url": "https://ryu.sega-online.jp/news/4563/",
+  "news_title": "新URキャラクターソンヒ(仮装)、向田 紗栄子(仮装)が登場！極フェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c4c4f2e0_[魔猫の誘惑]_ソンヒ(仮装).json",
+ "source_hash": "f3b2ee5fa6d85573",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "ボススキル",
+   "slot_group": "ボススキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "回復タイプの味方の防御力が40%上昇と魅了状態の敵の攻撃力を100%上昇/自身被ダメージ時40%の確率で敵単体へ4秒間の魅了付与",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方の防御力が40%上昇",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方の防御力が40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "魅了状態の敵の攻撃力を100%上昇",
+     "target": "魅了状態の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "魅了状態の敵の攻撃力を100%上昇"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "自身被ダメージ時40%の確率で敵単体へ4秒間の魅了付与",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身被ダメージ時40%の確率で敵単体へ4秒間の魅了付与"
+    }
+   ]
+  },
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "菓子か懲罰か、どちらか選べ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "回復タイプの味方の防御力が50%上昇とドンパチ・タイマンの自身被ダメージ時40%の確率で敵単体へ4秒間の魅了付与",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方の防御力が50%上昇",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方の防御力が50%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンの自身被ダメージ時40%の確率で敵単体へ4秒間の魅了付与",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンの自身被ダメージ時40%の確率で敵単体へ4秒間の魅了付与"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "魅惑のキャットウォーク",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵全体へ攻撃力100%攻撃と残HPの低い味方3体のHPを35%回復と敵3体へ総回復量50%分の固定ダメージ（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体へ攻撃力100%攻撃",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ攻撃力100%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "残HPの低い味方3体のHPを35%回復",
+     "target": "残HPの低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方3体のHPを35%回復"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "2",
+     "item_text": "敵3体へ総回復量50%分の固定ダメージ",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ総回復量50%分の固定ダメージ"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "猫鼠同眠の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "残HPの低い味方3体のHPを30%回復と敵2体へ総回復量30%分の固定ダメージとドンパチ・タイマン時に5.0秒間の魅了（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPの低い味方3体のHPを30%回復",
+     "target": "残HPの低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方3体のHPを30%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "1",
+     "item_text": "敵2体へ総回復量30%分の固定ダメージ",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ総回復量30%分の固定ダメージ"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に5.0秒間の魅了",
+     "target": "敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵2体へ5.0秒間の魅了"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "1",
+   "skill_name": "猫鼠同眠の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "残HPの低い味方3体のHPを30%回復と敵2体へ総回復量40%分の固定ダメージとドンパチ・タイマン時に5.0秒間の魅了（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPの低い味方3体のHPを30%回復",
+     "target": "残HPの低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方3体のHPを30%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "1",
+     "item_text": "敵2体へ総回復量40%分の固定ダメージ",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ総回復量40%分の固定ダメージ"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に5.0秒間の魅了",
+     "target": "敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵2体へ5.0秒間の魅了"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "猫鼠同眠の極み",
+   "cool_time": 15,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "残HPの低い味方3体のHPを30%回復と敵3体へ総回復量30%分の固定ダメージとドンパチ・タイマン時に6.0秒間の魅了（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPの低い味方3体のHPを30%回復",
+     "target": "残HPの低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方3体のHPを30%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "1",
+     "item_text": "敵3体へ総回復量30%分の固定ダメージ",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ総回復量30%分の固定ダメージ"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に6.0秒間の魅了",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ6.0秒間の魅了"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "2",
+   "skill_name": "猫鼠同眠の極み",
+   "cool_time": 15,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "残HPの低い味方3体のHPを30%回復と敵3体へ総回復量44%分の固定ダメージとドンパチ・タイマン時に6.0秒間の魅了（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPの低い味方3体のHPを30%回復",
+     "target": "残HPの低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方3体のHPを30%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "1",
+     "item_text": "敵3体へ総回復量44%分の固定ダメージ",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ総回復量44%分の固定ダメージ"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に6.0秒間の魅了",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ6.0秒間の魅了"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "猫の気まぐれ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身に不死(30%で致死ダメージをHP1で耐える)と敵のBS・HACTのバトルスキルCT後退を15%低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身に不死(30%で致死ダメージをHP1で耐える)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に不死(30%で致死ダメージをHP1で耐える)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTのバトルスキルCT後退を15%低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTのバトルスキルCT後退を15%低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "気高き立ち姿",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマンの自身回復時に攻撃タイプ優先で敵単体の攻撃力を4秒間20%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンの自身回復時に攻撃タイプ優先で敵単体の攻撃力を4秒間20%減少",
+     "target": "攻撃タイプ優先で敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンの自身回復時に攻撃タイプ優先で敵単体の攻撃力を4秒間20%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "猫伸びのポーズ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "回復タイプの味方へ12%分状態異常を除く全ダメージカットと回復量固定ダメージを12%強化（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方へ12%分状態異常を除く全ダメージカット",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方へ12%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復量固定ダメージを12%強化",
+     "target": "回復タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方へ回復量固定ダメージを12%強化"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防連の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

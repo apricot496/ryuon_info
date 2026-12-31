@@ -1,0 +1,284 @@
+{
+ "character_cd": "c4ea4465",
+ "character_name": "渋澤啓司(襲)",
+ "sub_name": "死の刻限",
+ "master": {
+  "zukan_no": "856",
+  "zukan_no_status": "確定",
+  "epithet": "死の刻限",
+  "rarity": "UR",
+  "zokusei": "体",
+  "type": "防",
+  "name_master": "渋澤啓司",
+  "yomi": "シブサワケイジ",
+  "sex": "M",
+  "first_date": "2024-06-23",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c4ea4465/",
+  "news_url": "https://ryu.sega-online.jp/news/4412/",
+  "news_title": "強襲イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c4ea4465_[死の刻限]_渋澤啓司(襲).json",
+ "source_hash": "52d4c1f864ef5648",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "……そろそろ始めましょうや",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "防御タイプの味方の防御力が40%上昇とドンパチ・タイマン時に敵の会心威力が40%減少",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御タイプの味方の防御力が40%上昇",
+     "target": "防御タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの味方の防御力が40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵の会心威力が40%減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵の会心威力が40%減少"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "倒れぬ理由",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体に強壮(50000ダメージまでHP減少無効)と7.0秒間のカウンターを付与(50%の確率で攻撃力150%反撃)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体に強壮(50000ダメージまでHP減少無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に強壮(50000ダメージまでHP減少無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "7.0秒間のカウンターを付与(50%の確率で攻撃力150%反撃)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に7.0秒間のカウンターを付与(50%の確率で攻撃力150%反撃)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "一刻千金の極み",
+   "cool_time": 14,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "敵2体へ防御力900%攻撃とドンパチ・タイマン時に5.0秒間の恐怖(行動が70%の確率で失敗)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵2体へ防御力900%攻撃",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ防御力900%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に5.0秒間の恐怖(行動が70%の確率で失敗)",
+     "target": "敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵2体へ5.0秒間の恐怖(行動が70%の確率で失敗)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "一刻千金の極み",
+   "cool_time": 14,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "敵3体へ防御力900%攻撃とドンパチ・タイマン時に5.0秒間の恐怖(行動が70%の確率で失敗)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ防御力900%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ防御力900%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に5.0秒間の恐怖(行動が70%の確率で失敗)",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ5.0秒間の恐怖(行動が70%の確率で失敗)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "不動の刻限",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の被ダメージを攻撃タイプの敵人数×5%の確率で無効化と敵の攻撃力を攻撃タイプの敵人数×2%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の被ダメージを攻撃タイプの敵人数×5%の確率で無効化",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の被ダメージを攻撃タイプの敵人数×5%の確率で無効化"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵の攻撃力を攻撃タイプの敵人数×2%減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵の攻撃力を攻撃タイプの敵人数×2%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "手出し無用",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身がカウンター発動時に自身に4秒間の不死(18%で致死ダメージをHP1で耐える)とドンパチ・タイマン時に敵のヒートゲージ60減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身がカウンター発動時に自身に4秒間の不死(18%で致死ダメージをHP1で耐える)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身がカウンター発動時に自身に4秒間の不死(18%で致死ダメージをHP1で耐える)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のヒートゲージ60減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のヒートゲージ60減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "看板の効力",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減とボス襲撃時の獲得Ptが13%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ボス襲撃時の獲得Ptが13%上昇",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ボス襲撃時の獲得Ptが13%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

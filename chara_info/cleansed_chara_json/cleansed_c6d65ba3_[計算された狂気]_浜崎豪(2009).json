@@ -1,0 +1,184 @@
+{
+ "character_cd": "c6d65ba3",
+ "character_name": "浜崎豪(2009)",
+ "sub_name": "計算された狂気",
+ "master": {
+  "zukan_no": "394",
+  "zukan_no_status": "確定",
+  "epithet": "計算された狂気",
+  "rarity": "SSR",
+  "zokusei": "体",
+  "type": "攻",
+  "name_master": "浜崎豪",
+  "yomi": "ハマザキゴウ",
+  "sex": "M",
+  "first_date": "2021-07-04",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c6d65ba3/",
+  "news_url": "https://ryu.sega-online.jp/news/2222/",
+  "news_title": "7/5（月）『龍が如く３』の浜崎、ラウが新SSRで登場！強襲イベント特効のガチャが開催！"
+ },
+ "source_file": "raw_chara_json/raw_c6d65ba3_[計算された狂気]_浜崎豪(2009).json",
+ "source_hash": "a6d7ed4f7b635e02",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "これだったら人間の首も真っ二つだ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "東城会の特性を持つ味方のスキルクールタイムを20%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "東城会の特性を持つ味方のスキルクールタイムを20%加速",
+     "target": "東城会の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会の特性を持つ味方のスキルクールタイムを20%加速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "無慈悲な爆撃",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ攻撃力700%攻撃と80%の確率で出血(10秒間でHP20%減少)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力700%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力700%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "80%の確率で出血(10秒間でHP20%減少)",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "80%の確率で敵3体へ出血(10秒間でHP20%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "追撃の極み",
+   "cool_time": 15,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "敵4体へ攻撃力250%で2回攻撃と出血状態の敵へ攻撃力400%の追撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵4体へ攻撃力250%で2回攻撃",
+     "target": "敵4体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵4体へ攻撃力250%で2回攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "出血状態の敵へ攻撃力400%の追撃",
+     "target": "出血状態の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "出血状態の敵へ攻撃力400%の追撃"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "外敵対応の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "海外組織の特性を持つ味方人数×12.0%会心率上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "海外組織の特性を持つ味方人数×12.0%会心率上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "海外組織の特性を持つ味方人数×12.0%会心率上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "血濡れ包丁の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃時30%の確率で出血付与(10秒間でHP20%減少)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃時30%の確率で出血付与(10秒間でHP20%減少)",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃時30%の確率で出血付与(10秒間でHP20%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連撃の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

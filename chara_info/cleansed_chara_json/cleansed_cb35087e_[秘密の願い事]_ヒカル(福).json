@@ -1,0 +1,369 @@
+{
+ "character_cd": "cb35087e",
+ "character_name": "ヒカル(福)",
+ "sub_name": "秘密の願い事",
+ "master": {
+  "zukan_no": "468",
+  "zukan_no_status": "確定",
+  "epithet": "秘密の願い事",
+  "rarity": "KSR",
+  "zokusei": "陽",
+  "type": "防",
+  "name_master": "ヒカル",
+  "yomi": "ヒカル",
+  "sex": "F",
+  "first_date": "2022-01-01",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cb35087e/",
+  "news_url": "https://ryu.sega-online.jp/news/2623/",
+  "news_title": "新正月KSRキャラクターとして明日香・摩耶・ソフィア・ゆい・ヒカルが登場！福袋ガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_cb35087e_[秘密の願い事]_ヒカル(福).json",
+ "source_hash": "c849712b78dcf3f9",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "ボススキル",
+   "slot_group": "ボススキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "バトル開始時に味方のヒートゲージ200増加/水商売の特性を持つ味方へ20%分状態異常を除く全ダメージカットとバトルスキルCTを10%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方のヒートゲージ200増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方のヒートゲージ200増加"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "水商売の特性を持つ味方へ20%分状態異常を除く全ダメージカット",
+     "target": "水商売の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "水商売の特性を持つ味方へ20%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを10%加速",
+     "target": "水商売の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "水商売の特性を持つ味方へバトルスキルCTを10%加速"
+    }
+   ]
+  },
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "二礼二拍手一礼！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "バトル開始時に味方のヒートゲージ200増加",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方のヒートゲージ200増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方のヒートゲージ200増加"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "気合い入れていくよ！",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体に8.0秒間の状態異常予防(状態異常を1回まで無効化)と水商売の特性を持つ味方のヒートアクションCTを8.0秒間、魅了状態の敵人数×10%加速（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間の状態異常予防(状態異常を1回まで無効化)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の状態異常予防(状態異常を1回まで無効化)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "水商売の特性を持つ味方のヒートアクションCTを8.0秒間、魅了状態の敵人数×10%加速",
+     "target": "水商売の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "水商売の特性を持つ味方のヒートアクションCTを8.0秒間、魅了状態の敵人数×10%加速"
+    }
+   ]
+  },
+  {
+   "slot": "絶技バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "魔除けの花飾り",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体に8.0秒間の状態異常予防(状態異常を1回まで無効化)と敵3体へ70%で5.0秒間の混乱（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間の状態異常予防(状態異常を1回まで無効化)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の状態異常予防(状態異常を1回まで無効化)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵3体へ70%で5.0秒間の混乱",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ70%で5.0秒間の混乱"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "魅了成就の極み",
+   "cool_time": 16,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "魅了状態の敵へ10.0秒間の骨折(行動毎12000ダメージ)と8.0秒間の速度100%上昇とドンパチ・タイマン時に補助タイプ優先で男性の敵2体へ6.0秒間の魅了（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "魅了状態の敵へ10.0秒間の骨折(行動毎12000ダメージ)",
+     "target": "魅了状態の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "魅了状態の敵へ10.0秒間の骨折(行動毎12000ダメージ)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "8.0秒間の速度100%上昇",
+     "target": "魅了状態の敵",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "魅了状態の敵へ8.0秒間の速度100%上昇"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に補助タイプ優先で男性の敵2体へ6.0秒間の魅了",
+     "target": "補助タイプ優先で男性の敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に補助タイプ優先で男性の敵2体へ6.0秒間の魅了"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "美棘和装の極み",
+   "cool_time": 16,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "自身の回避率を8.0秒間25.0%上昇と敵3体へ10.0秒間の骨折(行動毎12000ダメージ)とドンパチ・タイマン時に男性の敵2体へ6.0秒間の魅了（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の回避率を8.0秒間25.0%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の回避率を8.0秒間25.0%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵3体へ10.0秒間の骨折(行動毎12000ダメージ)",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ10.0秒間の骨折(行動毎12000ダメージ)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に男性の敵2体へ6.0秒間の魅了",
+     "target": "男性の敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に男性の敵2体へ6.0秒間の魅了"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "タッチは厳禁！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の回避率を男性の敵人数×5.0%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の回避率を男性の敵人数×5.0%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の回避率を男性の敵人数×5.0%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "1",
+   "skill_name": "タッチは厳禁！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "自身の回避率を男性の敵人数×6.0%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の回避率を男性の敵人数×6.0%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の回避率を男性の敵人数×6.0%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "キャストの結束",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "水商売の特性を持つ味方へ15%分状態異常を除く全ダメージカット（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "水商売の特性を持つ味方へ15%分状態異常を除く全ダメージカット",
+     "target": "水商売の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "水商売の特性を持つ味方へ15%分状態異常を除く全ダメージカット"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "大切な仲間だから！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "水商売の特性を持つ味方のバトルスキルのヒートゲージ上昇量を40%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "水商売の特性を持つ味方のバトルスキルのヒートゲージ上昇量を40%上昇",
+     "target": "水商売の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "水商売の特性を持つ味方のバトルスキルのヒートゲージ上昇量を40%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連撃の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

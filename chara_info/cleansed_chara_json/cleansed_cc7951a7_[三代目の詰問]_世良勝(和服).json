@@ -1,0 +1,524 @@
+{
+ "character_cd": "cc7951a7",
+ "character_name": "世良勝(和服)",
+ "sub_name": "三代目の詰問",
+ "master": {
+  "zukan_no": "1275",
+  "zukan_no_status": "確定",
+  "epithet": "三代目の詰問",
+  "rarity": "LR",
+  "zokusei": "技",
+  "type": "攻",
+  "name_master": "世良勝",
+  "yomi": "セラマサル",
+  "sex": "M",
+  "first_date": "2026-12-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cc7951a7/",
+  "news_url": "https://ryu.sega-online.jp/news/5698/",
+  "news_title": "新LR 嶋野 太(和服)、世良 勝(和服) が登場！スナイプガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_cc7951a7_[三代目の詰問]_世良勝(和服).json",
+ "source_hash": "b2ca244f1f89c2b8",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "緊急の議題があるそうだ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の攻撃力を40%上昇(和服の特性を持つ味方はさらに+30%上昇)/和服の特性を持つ味方への恐怖を無効と攻撃をカウンター無視にする/バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)/ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが30%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力を40%上昇(和服の特性を持つ味方はさらに+30%上昇)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力を40%上昇(和服の特性を持つ味方はさらに+30%上昇)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "和服の特性を持つ味方への恐怖を無効",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方への恐怖を無効"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃をカウンター無視にする",
+     "target": "和服の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方へ攻撃をカウンター無視にする"
+    },
+    {
+     "item_no": 4,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)"
+    },
+    {
+     "item_no": 5,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが30%上昇",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "威厳の詰問",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ攻撃力600%で3回の連打攻撃とドンパチ・タイマン時に和服の特性を持つ味方2体のHACTの消費ゲージ増加効果を解除と敵全体のプラス効果解除（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力600%で3回の連打攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力600%で3回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に和服の特性を持つ味方2体のHACTの消費ゲージ増加効果を解除",
+     "target": "和服の特性を持つ味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に和服の特性を持つ味方2体のHACTの消費ゲージ増加効果を解除"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "敵全体のプラス効果解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体のプラス効果解除"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "威圧尋問の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力800%で強壮貫通＆貫通攻撃と敵全体の無敵解除（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力800%で強壮貫通＆貫通攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力800%で強壮貫通＆貫通攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体の無敵解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の無敵解除"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "威圧尋問の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力800%で強壮貫通＆貫通攻撃と敵全体の無敵・再起解除（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力800%で強壮貫通＆貫通攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力800%で強壮貫通＆貫通攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体の無敵・再起解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の無敵・再起解除"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "真相の究明",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の状態異常になる確率を140%減少とドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の状態異常になる確率を140%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常になる確率を140%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "真相の探求",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "東城会・組長・和服の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅と自身の攻撃を回避不可にする（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "東城会・組長・和服の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅",
+     "target": "東城会・組長・和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会・組長・和服の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身の攻撃を回避不可にする",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の攻撃を回避不可にする"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "真相の隠蔽",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に自身がBS・HACTによるプラス効果を受けるたび和服の特性を持つ味方のHACTの消費ゲージを1減少と敵全体の防御力を5秒間30%減少※5秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※5秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に自身がBS・HACTによるプラス効果を受けるたび和服の特性を持つ味方のHACTの消費ゲージを1減少",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に自身がBS・HACTによるプラス効果を受けるたび和服の特性を持つ味方のHACTの消費ゲージを1減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体の防御力を5秒間30%減少",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の防御力を5秒間30%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(4)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "4",
+   "skill_name": "真相の解明",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "敵のBS・HACTの消費ゲージ増加を2低減とドンパチ・タイマン時に敵のアビリティのバトルスキルCT進行を10%低減(最高値のみ適用)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTの消費ゲージ増加を2低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTの消費ゲージ増加を2低減"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のアビリティのバトルスキルCT進行を10%低減(最高値のみ適用)",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のアビリティのバトルスキルCT進行を10%低減(最高値のみ適用)"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(1)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "威厳に満ちた問",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "自身の極みバトルスキル(※ドンパチ専用)を解放/自身のヒートアクションの威力に300%加算と自身のヒートアクションCTを5秒減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の極みバトルスキル(※ドンパチ専用)を解放",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の極みバトルスキル(※ドンパチ専用)を解放"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のヒートアクションの威力に300%加算",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクションの威力に300%加算"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のヒートアクションCTを5秒減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクションCTを5秒減少"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(2)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "真実への追求",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "ドンパチ・タイマンで自身がヒートアクション発動時残HPの低い敵単体へ攻撃力500%の貫通攻撃と自身のバトルスキルCTを40%特殊進行（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで自身がヒートアクション発動時残HPの低い敵単体へ攻撃力500%の貫通攻撃",
+     "target": "ドンパチ・タイマンで自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで自身がヒートアクション発動時残HPの低い敵単体へ攻撃力500%の貫通攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身のバトルスキルCTを40%特殊進行",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のバトルスキルCTを40%特殊進行"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス貫通闇討",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "極みバトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "極み",
+   "slot_no": "",
+   "skill_name": "沈黙の威圧（発動タイミング：ヒートアクション後）",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵2体へ攻撃力3000%で強壮貫通＆再起無視＆不死無視(残HP100%以下の敵の不死を無効)攻撃と3.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ1回まで有効※被ダメによる覚醒時、ヒートCT30%後退)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵2体へ攻撃力3000%で強壮貫通＆再起無視＆不死無視(残HP100%以下の敵の不死を無効)攻撃",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ攻撃力3000%で強壮貫通＆再起無視＆不死無視(残HP100%以下の敵の不死を無効)攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "3.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ1回まで有効※被ダメによる覚醒時、ヒートCT30%後退)",
+     "target": "敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ3.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ1回まで有効※被ダメによる覚醒時、ヒートCT30%後退)"
+    }
+   ]
+  },
+  {
+   "slot": "ゲージ上昇条件",
+   "slot_group": "ゲージ上昇条件",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "【襲撃編成時】味方のプラス効果がBS・HACTで発動時　※5秒毎に上昇可能",
+   "level_note": "",
+   "note": "※5秒毎に上昇可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "【襲撃編成時】味方のプラス効果がBS・HACTで発動時",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "【襲撃編成時】味方のプラス効果がBS・HACTで発動時"
+    }
+   ]
+  },
+  {
+   "slot": "ゲージ上昇量",
+   "slot_group": "ゲージ上昇量",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "20%",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "20%",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "20%"
+    }
+   ]
+  }
+ ]
+}

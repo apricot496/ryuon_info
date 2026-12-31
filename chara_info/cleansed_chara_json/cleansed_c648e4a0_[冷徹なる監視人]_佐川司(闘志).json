@@ -1,0 +1,664 @@
+{
+ "character_cd": "c648e4a0",
+ "character_name": "佐川司(闘志)",
+ "sub_name": "冷徹なる監視人",
+ "master": {
+  "zukan_no": "1256",
+  "zukan_no_status": "確定",
+  "epithet": "冷徹なる監視人",
+  "rarity": "LR",
+  "zokusei": "技",
+  "type": "補",
+  "name_master": "佐川司",
+  "yomi": "サガワツカサ",
+  "sex": "M",
+  "first_date": "2026-11-11",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c648e4a0/",
+  "news_url": "https://ryu.sega-online.jp/news/5653/",
+  "news_title": "新LR西谷 誉(闘志Ⅱ)、佐川 司(闘志)が登場！極フェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c648e4a0_[冷徹なる監視人]_佐川司(闘志).json",
+ "source_hash": "a4fa84c42401bc1d",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "ボススキル",
+   "slot_group": "ボススキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "補助タイプの味方の防御力を50%上昇と泥酔を無効/補助タイプの味方の再起はプラス効果解除の影響を受けない/バトル開始時に敵のヒートゲージを500減少/補助タイプの味方がBS・HACTで異なる状態異常・特殊効果を重ね掛けした際に狂乱が発生(※1回のスキルで複数の状態異常・特殊効果を付与しても狂乱は発動しない)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方の防御力を50%上昇",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の防御力を50%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "泥酔を無効",
+     "target": "補助タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の泥酔を無効"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方の再起はプラス効果解除の影響を受けない",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の再起はプラス効果解除の影響を受けない"
+    },
+    {
+     "item_no": 4,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトル開始時に敵のヒートゲージを500減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に敵のヒートゲージを500減少"
+    },
+    {
+     "item_no": 5,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方がBS・HACTで異なる状態異常・特殊効果を重ね掛けした際に狂乱が発生(※1回のスキルで複数の状態異常・特殊効果を付与しても狂乱は発動しない)",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方がBS・HACTで異なる状態異常・特殊効果を重ね掛けした際に狂乱が発生(※1回のスキルで複数の状態異常・特殊効果を付与しても狂乱は発動しない)"
+    }
+   ]
+  },
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "檻から出るっきゃねえなぁ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "補助タイプの味方の防御力を50%上昇と泥酔を無効/補助タイプの味方の再起はプラス効果解除不可/ドンパチのバトル開始時に敵のヒートゲージを500減少/ドンパチの迎撃部隊編成時に補助タイプの味方がBS・HACTで異なる状態異常・特殊効果を重ね掛けした際に狂乱が発生(※1回のスキルで複数の状態異常・特殊効果を付与しても狂乱は発動しない)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方の防御力を50%上昇",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の防御力を50%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "泥酔を無効",
+     "target": "補助タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の泥酔を無効"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方の再起はプラス効果解除不可",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の再起はプラス効果解除不可"
+    },
+    {
+     "item_no": 4,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチのバトル開始時に敵のヒートゲージを500減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチのバトル開始時に敵のヒートゲージを500減少"
+    },
+    {
+     "item_no": 5,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの迎撃部隊編成時に補助タイプの味方がBS・HACTで異なる状態異常・特殊効果を重ね掛けした際に狂乱が発生(※1回のスキルで複数の状態異常・特殊効果を付与しても狂乱は発動しない)",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの迎撃部隊編成時に補助タイプの味方がBS・HACTで異なる状態異常・特殊効果を重ね掛けした際に狂乱が発生(※1回のスキルで複数の状態異常・特殊効果を付与しても狂乱は発動しない)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "支配の圧力",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "補助タイプの味方に再起(致死ダメージ時にHP40%で復帰)と味方全体のバトルスキルCTを8.0秒間30%加速とドンパチ・タイマン時に敵全体へ6.0秒間の暗闇(攻撃が当たる確率を70%減少)と補助タイプ優先で敵2体のHACTの消費ゲージを4増加（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方に再起(致死ダメージ時にHP40%で復帰)",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方に再起(致死ダメージ時にHP40%で復帰)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体のバトルスキルCTを8.0秒間30%加速",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のバトルスキルCTを8.0秒間30%加速"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵全体へ6.0秒間の暗闇(攻撃が当たる確率を70%減少)",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵全体へ6.0秒間の暗闇(攻撃が当たる確率を70%減少)"
+    },
+    {
+     "item_no": 4,
+     "group_no": "4",
+     "depends_on": "",
+     "item_text": "補助タイプ優先で敵2体のHACTの消費ゲージを4増加",
+     "target": "補助タイプ優先で敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプ優先で敵2体のHACTの消費ゲージを4増加"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "生殺掌握の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "敵2体へ防御力1000%攻撃とドンパチ・タイマン時に4.0秒間の恐怖(行動が70%の確率で失敗)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵2体へ防御力1000%攻撃",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ防御力1000%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に4.0秒間の恐怖(行動が70%の確率で失敗)",
+     "target": "敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵2体へ4.0秒間の恐怖(行動が70%の確率で失敗)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "生殺掌握の極み",
+   "cool_time": 15,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "味方全体に7.0秒間の状態異常予防(状態異常を3回まで無効)とドンパチ時に敵単体のプラス効果解除と出血(5.0秒間でHP120%減少)とドンパチ・タイマン時に敵3体へ4.0秒間の睡眠(BS・HACTのダメージ2回まで有効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体に7.0秒間の状態異常予防(状態異常を3回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に7.0秒間の状態異常予防(状態異常を3回まで無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ時に敵単体のプラス効果解除",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ時に敵単体のプラス効果解除"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "出血(5.0秒間でHP120%減少)",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体の出血(5.0秒間でHP120%減少)"
+    },
+    {
+     "item_no": 4,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵3体へ4.0秒間の睡眠(BS・HACTのダメージ2回まで有効)",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ4.0秒間の睡眠(BS・HACTのダメージ2回まで有効)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "不意の一撃",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の状態異常になる確率を140%減少とドンパチ・タイマン時に敵のBS・HACTのヒートゲージ上昇を100低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の状態異常になる確率を140%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常になる確率を140%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のBS・HACTのヒートゲージ上昇を100低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTのヒートゲージ上昇を100低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "冷徹な手腕",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "補助タイプの味方へ20%分状態異常を除く全ダメージカットとドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT進行を15%低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方へ20%分状態異常を除く全ダメージカット",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方へ20%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT進行を15%低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTのバトルスキルCT進行を15%低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "軟禁の束縛",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に味方が再起する度に全味方に6秒間の無敵(受ける攻撃を3回まで無効)と敵3体へ4秒間の封印（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に味方が再起する度に全味方に6秒間の無敵(受ける攻撃を3回まで無効)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に味方が再起する度に全味方に6秒間の無敵(受ける攻撃を3回まで無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵3体へ4秒間の封印",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ4秒間の封印"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(4)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "4",
+   "skill_name": "支配の構図",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチの迎撃部隊編成時に味方のプラス効果がBS・HACTで解除されたとき味方のヒートゲージを500増加と自身のヒートアクション2を発動※16秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※16秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの迎撃部隊編成時に味方のプラス効果がBS・HACTで解除されたとき味方のヒートゲージを500増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの迎撃部隊編成時に味方のプラス効果がBS・HACTで解除されたとき味方のヒートゲージを500増加"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身のヒートアクション2を発動",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクション2を発動"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(1)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "一瞬を狙う制裁",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "ドンパチ・タイマンで敵部隊の開幕BSが3人以上のとき敵の攻撃力を50%減少とバトルスキルCTの高い敵3体のバトルスキルCTを40%後退（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで敵部隊の開幕BSが3人以上のとき敵の攻撃力を50%減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで敵部隊の開幕BSが3人以上のとき敵の攻撃力を50%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトルスキルCTの高い敵3体のバトルスキルCTを40%後退",
+     "target": "バトルスキルCTの高い敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトルスキルCTの高い敵3体のバトルスキルCTを40%後退"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(2)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "笑顔に潜む威圧",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "ドンパチの迎撃部隊編成時に味方の再起がBS・HACTで解除されたとき全味方に8秒間の無敵(受ける攻撃を3回まで無効)と攻撃タイプ優先で敵2体のHACTの消費ゲージを3増加※8秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※8秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの迎撃部隊編成時に味方の再起がBS・HACTで解除されたとき全味方に8秒間の無敵(受ける攻撃を3回まで無効)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの迎撃部隊編成時に味方の再起がBS・HACTで解除されたとき全味方に8秒間の無敵(受ける攻撃を3回まで無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃タイプ優先で敵2体のHACTの消費ゲージを3増加",
+     "target": "攻撃タイプ優先で敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプ優先で敵2体のHACTの消費ゲージを3増加"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(3)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "行動を縛る支配力",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "自身の極みバトルスキル(※ドンパチ専用)を解放/ドンパチの迎撃部隊編成時に味方がBS・HACTでプラス効果を使用するたび敵のヒートゲージを200減少と敵全体の攻撃力を4秒間50%減少※4秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※4秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の極みバトルスキル(※ドンパチ専用)を解放",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の極みバトルスキル(※ドンパチ専用)を解放"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの迎撃部隊編成時に味方がBS・HACTでプラス効果を使用するたび敵のヒートゲージを200減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの迎撃部隊編成時に味方がBS・HACTでプラス効果を使用するたび敵のヒートゲージを200減少"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "敵全体の攻撃力を4秒間50%減少",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の攻撃力を4秒間50%減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "忍耐の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "極みバトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "極み",
+   "slot_no": "",
+   "skill_name": "自由の剥奪（発動タイミング：即時）",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の状態異常回復と敵全体のプラス効果解除と6.0秒間行動毎50000ダメージの裂傷(BSとHACTの攻撃を受けたとき効果時間2秒延長)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体のプラス効果解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体のプラス効果解除"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "6.0秒間行動毎50000ダメージの裂傷(BSとHACTの攻撃を受けたとき効果時間2秒延長)",
+     "target": "敵全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体に6.0秒間行動毎50000ダメージの裂傷(BSとHACTの攻撃を受けたとき効果時間2秒延長)"
+    }
+   ]
+  },
+  {
+   "slot": "ゲージ上昇条件",
+   "slot_group": "ゲージ上昇条件",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "【迎撃編成時】味方の再起時　※5秒毎に上昇可能",
+   "level_note": "",
+   "note": "※5秒毎に上昇可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "【迎撃編成時】味方の再起時",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "【迎撃編成時】味方の再起時"
+    }
+   ]
+  },
+  {
+   "slot": "ゲージ上昇量",
+   "slot_group": "ゲージ上昇量",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "40%",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "40%",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "40%"
+    }
+   ]
+  }
+ ]
+}

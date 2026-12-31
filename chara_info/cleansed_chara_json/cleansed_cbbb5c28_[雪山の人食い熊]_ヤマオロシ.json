@@ -1,0 +1,184 @@
+{
+ "character_cd": "cbbb5c28",
+ "character_name": "ヤマオロシ",
+ "sub_name": "雪山の人食い熊",
+ "master": {
+  "zukan_no": "334",
+  "zukan_no_status": "確定",
+  "epithet": "雪山の人食い熊",
+  "rarity": "SSR",
+  "zokusei": "体",
+  "type": "回",
+  "name_master": "ヤマオロシ",
+  "yomi": "ヤマオロシ",
+  "sex": "M",
+  "first_date": "2021-01-13",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cbbb5c28/",
+  "news_url": "https://ryu.sega-online.jp/news/1811/",
+  "news_title": "1/14（木）『龍が如く５』の釘原、ヤマオロシが新SSRで登場！強襲イベント特効のガチャが開催！"
+ },
+ "source_file": "raw_chara_json/raw_cbbb5c28_[雪山の人食い熊]_ヤマオロシ.json",
+ "source_hash": "51b5040c26181a00",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "生存本能",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自身の防御力が30%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の防御力が30%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の防御力が30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "警戒態勢",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自身に12秒間挑発とHPを1秒毎に10%継続回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身に12秒間挑発",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に12秒間挑発"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HPを1秒毎に10%継続回復",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "HPを1秒毎に自身に10%継続回復"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "狙い撃ちの極み・真",
+   "cool_time": 10,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "残HPの最も低い敵へ攻撃力400%攻撃と与ダメージの80%分HP回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPの最も低い敵へ攻撃力400%攻撃",
+     "target": "残HPの最も低い敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの最も低い敵へ攻撃力400%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "1",
+     "item_text": "与ダメージの80%分HP回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "与ダメージの80%分HP回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "捕食",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃時80%の確率でHPが16%回復（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃時80%の確率でHPが16%回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃時80%の確率でHPが16%回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "獣性",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃タイプの敵人数×8%分状態異常を除く全てのダメージをカット（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプの敵人数×8%分状態異常を除く全てのダメージをカット",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの敵人数×8%分状態異常を除く全てのダメージをカット"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防御の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

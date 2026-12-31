@@ -1,0 +1,125 @@
+{
+ "character_cd": "ccb9e347",
+ "character_name": "伊達真",
+ "sub_name": "真実を追うもの",
+ "master": {
+  "zukan_no": "12",
+  "zukan_no_status": "確定",
+  "epithet": "真実を追うもの",
+  "rarity": "R",
+  "zokusei": "技",
+  "type": "防",
+  "name_master": "伊達真",
+  "yomi": "ダテマコト",
+  "sex": "M",
+  "first_date": "2018-11-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/ccb9e347/",
+  "news_url": "",
+  "news_title": ""
+ },
+ "source_file": "raw_chara_json/raw_ccb9e347_[真実を追うもの]_伊達真.json",
+ "source_hash": "80b051931dada624",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "かけがえのないものを守れ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "クエストのアイテムドロップ率が5%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "クエストのアイテムドロップ率が5%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "クエストのアイテムドロップ率が5%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "刑事のプライド",
+   "cool_time": 10,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "速度が高い敵2体へ33%で6.0秒間の麻痺（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "速度が高い敵2体へ33%で6.0秒間の麻痺",
+     "target": "速度が高い敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "速度が高い敵2体へ33%で6.0秒間の麻痺"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "威嚇の極み",
+   "cool_time": 5,
+   "heat_gauge": 7,
+   "level": "",
+   "text_raw": "攻撃力が高い敵3体へ33%で6.0秒間の麻痺（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃力が高い敵3体へ33%で6.0秒間の麻痺",
+     "target": "攻撃力が高い敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力が高い敵3体へ33%で6.0秒間の麻痺"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "生気横溢の心得・防",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "HP50%以上のとき防御力が9%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HP50%以上のとき防御力が9%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "HP50%以上のとき防御力が9%上昇"
+    }
+   ]
+  }
+ ]
+}

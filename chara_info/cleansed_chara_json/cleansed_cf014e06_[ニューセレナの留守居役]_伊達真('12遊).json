@@ -1,0 +1,209 @@
+{
+ "character_cd": "cf014e06",
+ "character_name": "伊達真('12遊)",
+ "sub_name": "ニューセレナの留守居役",
+ "master": {
+  "zukan_no": "568",
+  "zukan_no_status": "確定",
+  "epithet": "ニューセレナの留守居役",
+  "rarity": "KSR",
+  "zokusei": "陽",
+  "type": "防",
+  "name_master": "伊達真",
+  "yomi": "ダテマコト",
+  "sex": "M",
+  "first_date": "2022-09-06",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cf014e06/",
+  "news_url": "https://ryu.sega-online.jp/news/3048/",
+  "news_title": "すごろくイベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_cf014e06_[ニューセレナの留守居役]_伊達真('12遊).json",
+ "source_hash": "21ee08615ef0e1e1",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ああ、いらっしゃい。",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "ドンパチ・タイマン時に補助タイプの敵のバトルスキルCTが20%減速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に補助タイプの敵のバトルスキルCTが20%減速",
+     "target": "補助タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に補助タイプの敵のバトルスキルCTが20%減速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "突撃取材",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵全体へ10.0秒間の骨折(行動毎8000ダメージ)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体へ10.0秒間の骨折(行動毎8000ダメージ)",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ10.0秒間の骨折(行動毎8000ダメージ)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "悪行摘発の極み",
+   "cool_time": 13,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵2体へ10.0秒間の骨折(行動毎10000ダメージ)と回復不可と自身の回避率を7.0秒間40%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵2体へ10.0秒間の骨折(行動毎10000ダメージ)",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ10.0秒間の骨折(行動毎10000ダメージ)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復不可",
+     "target": "敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ回復不可"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身の回避率を7.0秒間40%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の回避率を7.0秒間40%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "ブンヤの解析能力",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "骨折状態の敵の攻撃力・会心率を15%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "骨折状態の敵の攻撃力・会心率を15%減少",
+     "target": "骨折状態の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "骨折状態の敵の攻撃力・会心率を15%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "市民の味方",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "街の住人の特性を持つ味方のバトルスキルCTを12%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人の特性を持つ味方のバトルスキルCTを12%加速",
+     "target": "街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人の特性を持つ味方のバトルスキルCTを12%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "気さくなマスター",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "敵のBS・HACTのカウンター発動確率を20%低減(※この効果は重複できない)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTのカウンター発動確率を20%低減(※この効果は重複できない)",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTのカウンター発動確率を20%低減(※この効果は重複できない)"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防御の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

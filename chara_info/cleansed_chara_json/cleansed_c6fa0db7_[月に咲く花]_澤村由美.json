@@ -1,0 +1,184 @@
+{
+ "character_cd": "c6fa0db7",
+ "character_name": "澤村由美",
+ "sub_name": "月に咲く花",
+ "master": {
+  "zukan_no": "272",
+  "zukan_no_status": "確定",
+  "epithet": "月に咲く花",
+  "rarity": "SSR",
+  "zokusei": "技",
+  "type": "回",
+  "name_master": "澤村由美",
+  "yomi": "サワムラユミ",
+  "sex": "F",
+  "first_date": "2020-08-24",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c6fa0db7/",
+  "news_url": "https://ryu.sega-online.jp/news/1438/",
+  "news_title": "8/25（火）『龍が如く 極』の錦山彰、澤村由美が新SSRで登場！強襲イベント特効のガチャが開催！"
+ },
+ "source_file": "raw_chara_json/raw_c6fa0db7_[月に咲く花]_澤村由美.json",
+ "source_hash": "0cc1f9aad418885c",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "私は運命に立ち向かう",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "女性の味方の状態異常にする確率を15%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "女性の味方の状態異常にする確率を15%上昇",
+     "target": "女性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の味方の状態異常にする確率を15%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "揺るがぬ決意",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体のHP28%回復と敵全体へ80%で2秒間の麻痺（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体のHP28%回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のHP28%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体へ80%で2秒間の麻痺",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ80%で2秒間の麻痺"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "哀別の極み",
+   "cool_time": 99,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "自身へ20000の固定ダメージと敵全体へ20000の固定ダメージ（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身へ20000の固定ダメージ",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ20000の固定ダメージ"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体へ20000の固定ダメージ",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ20000の固定ダメージ"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "風月",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "状態異常になる確率を90%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常になる確率を90%減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常になる確率を90%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "雨月",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "敵味方全体の状態異常人数×5%スキルクールタイム加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵味方全体の状態異常人数×5%スキルクールタイム加速",
+     "target": "敵味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵味方全体の状態異常人数×5%スキルクールタイム加速"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連撃の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

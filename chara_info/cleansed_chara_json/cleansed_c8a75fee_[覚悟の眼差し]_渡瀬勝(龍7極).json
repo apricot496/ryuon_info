@@ -1,0 +1,294 @@
+{
+ "character_cd": "c8a75fee",
+ "character_name": "渡瀬勝(龍7極)",
+ "sub_name": "覚悟の眼差し",
+ "master": {
+  "zukan_no": "741",
+  "zukan_no_status": "確定",
+  "epithet": "覚悟の眼差し",
+  "rarity": "KSR",
+  "zokusei": "体",
+  "type": "防",
+  "name_master": "渡瀬勝",
+  "yomi": "ワタセマサル",
+  "sex": "M",
+  "first_date": "2023-10-10",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c8a75fee/",
+  "news_url": "https://ryu.sega-online.jp/news/3902/",
+  "news_title": "KSR桐生 一馬(龍7極)、渡瀬 勝(龍7極)が登場！極フェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c8a75fee_[覚悟の眼差し]_渡瀬勝(龍7極).json",
+ "source_hash": "48b1be1f56ab682f",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "ボススキル",
+   "slot_group": "ボススキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方生存人数2人以上のとき自身は攻撃の選択対象にならない/防御タイプの味方へ25%分状態異常を除く全ダメージカットと不死(25%で致死ダメージをHP1で耐える)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方生存人数2人以上のとき自身は攻撃の選択対象にならない",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方生存人数2人以上のとき自身は攻撃の選択対象にならない"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "防御タイプの味方へ25%分状態異常を除く全ダメージカット",
+     "target": "防御タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの味方へ25%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "不死(25%で致死ダメージをHP1で耐える)",
+     "target": "防御タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの味方へ不死(25%で致死ダメージをHP1で耐える)"
+    }
+   ]
+  },
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "解散いたします",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "防御タイプの味方の防御力を40%上昇と攻撃タイプの敵の会心率を40%減少",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御タイプの味方の防御力を40%上昇",
+     "target": "防御タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの味方の防御力を40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃タイプの敵の会心率を40%減少",
+     "target": "攻撃タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの敵の会心率を40%減少"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "不退転の構え",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の状態異常回復とドンパチ・タイマン時に敵全体へ50%で5.0秒間の暗闇(攻撃が当たる確率を40%減少)※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵全体へ50%で5.0秒間の暗闇(攻撃が当たる確率を40%減少)",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵全体へ50%で5.0秒間の暗闇(攻撃が当たる確率を40%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "具不退転の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "味方全体に8.0秒間の不死(20%で致死ダメージをHP1で耐える)とドンパチ・タイマン時にHPを8.0秒間1秒毎に7%継続回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間の不死(20%で致死ダメージをHP1で耐える)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の不死(20%で致死ダメージをHP1で耐える)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時にHPを8.0秒間1秒毎に7%継続回復",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時にHPを8.0秒間1秒毎に味方全体に7%継続回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "究極の一手",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "防御タイプの味方へ防御タイプの味方人数×5%分状態異常を除く全ダメージカットとバトルスキルCTを防御タイプの味方人数×2%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御タイプの味方へ防御タイプの味方人数×5%分状態異常を除く全ダメージカット",
+     "target": "防御タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの味方へ防御タイプの味方人数×5%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを防御タイプの味方人数×2%加速",
+     "target": "防御タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの味方へバトルスキルCTを防御タイプの味方人数×2%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "危険な賭け",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "状態異常になる確率を100%減少と敵のBS・HACTの攻撃力上昇を15%低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常になる確率を100%減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常になる確率を100%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵のBS・HACTの攻撃力上昇を15%低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のBS・HACTの攻撃力上昇を15%低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "共同戦線",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身へ被ダメージを20%の確率で無効化と忍耐の陣発動時にボス襲撃を受けた際の獲得Ptをさらに1%減少(本効果による1連合毎の減少値の合計は最大20%まで)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身へ被ダメージを20%の確率で無効化",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ被ダメージを20%の確率で無効化"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "忍耐の陣発動時にボス襲撃を受けた際の獲得Ptをさらに1%減少(本効果による1連合毎の減少値の合計は最大20%まで)",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "忍耐の陣発動時にボス襲撃を受けた際の獲得Ptをさらに1%減少(本効果による1連合毎の減少値の合計は最大20%まで)"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "忍耐の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "character_cd": "cd306318",
+ "character_name": "桜庭拓海",
+ "sub_name": "破天荒教師",
+ "master": {
+  "zukan_no": "65",
+  "zukan_no_status": "確定",
+  "epithet": "破天荒教師",
+  "rarity": "SR",
+  "zokusei": "陽",
+  "type": "攻",
+  "name_master": "桜庭拓海",
+  "yomi": "サクラバタクミ",
+  "sex": "M",
+  "first_date": "2018-11-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cd306318/",
+  "news_url": "",
+  "news_title": ""
+ },
+ "source_file": "raw_chara_json/raw_cd306318_[破天荒教師]_桜庭拓海.json",
+ "source_hash": "bfea5a9adf8e2dda",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "その子の担任は、俺でね",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "女性の味方の会心率が5.0%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "女性の味方の会心率が5.0%上昇",
+     "target": "女性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の味方の会心率が5.0%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "行き過ぎた教育指導",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "防御力が低い敵2体へ攻撃力196%攻撃と与ダメージの20%分HP回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御力が低い敵2体へ攻撃力196%攻撃",
+     "target": "防御力が低い敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御力が低い敵2体へ攻撃力196%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "1",
+     "item_text": "与ダメージの20%分HP回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "与ダメージの20%分HP回復"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "三角跳びの極み",
+   "cool_time": 5,
+   "heat_gauge": 6,
+   "level": "",
+   "text_raw": "敵3体へ攻撃力238%攻撃と防御力が低い味方3体の防御力を8.0秒間46%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力238%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力238%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "防御力が低い味方3体の防御力を8.0秒間46%上昇",
+     "target": "防御力が低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御力が低い味方3体の防御力を8.0秒間46%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "抗争連撃の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "襲撃部隊の攻撃時、獲得Ptに総連撃数の14%加算（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "襲撃部隊の攻撃時、獲得Ptに総連撃数の14%加算",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "襲撃部隊の攻撃時、獲得Ptに総連撃数の14%加算"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "攻撃の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

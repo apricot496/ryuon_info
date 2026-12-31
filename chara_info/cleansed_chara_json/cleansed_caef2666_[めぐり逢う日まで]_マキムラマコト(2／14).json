@@ -1,0 +1,324 @@
+{
+ "character_cd": "caef2666",
+ "character_name": "マキムラマコト(2/14)",
+ "sub_name": "めぐり逢う日まで",
+ "master": {
+  "zukan_no": "1132",
+  "zukan_no_status": "確定",
+  "epithet": "めぐり逢う日まで",
+  "rarity": "UR",
+  "zokusei": "体",
+  "type": "回",
+  "name_master": "マキムラマコト",
+  "yomi": "マキムラマコト",
+  "sex": "F",
+  "first_date": "2026-02-27",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/caef2666/",
+  "news_url": "https://ryu.sega-online.jp/news/5303/",
+  "news_title": "強化応援イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_caef2666_[めぐり逢う日まで]_マキムラマコト(2／14).json",
+ "source_hash": "d68145afee926805",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "想いが届きますように",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "回復タイプの味方の防御力を40%上昇とドンパチ時に無敵はプラス効果解除の影響を受けない/ドンパチ・タイマンのバトル開始時に敵のヒートゲージを500減少/ドンパチの自身被ダメージ時70%の確率で回復タイプの味方に6.0秒間の無敵(受ける攻撃を2回まで無効)と敵単体へ4.0秒間の魅了※5秒毎に発動可能",
+   "level_note": "",
+   "note": "※5秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方の防御力を40%上昇",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方の防御力を40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ時に無敵はプラス効果解除の影響を受けない",
+     "target": "無敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ時に無敵はプラス効果解除の影響を受けない"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンのバトル開始時に敵のヒートゲージを500減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンのバトル開始時に敵のヒートゲージを500減少"
+    },
+    {
+     "item_no": 4,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの自身被ダメージ時70%の確率で回復タイプの味方に6.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの自身被ダメージ時70%の確率で回復タイプの味方に6.0秒間の無敵(受ける攻撃を2回まで無効)"
+    },
+    {
+     "item_no": 5,
+     "group_no": "4",
+     "depends_on": "",
+     "item_text": "敵単体へ4.0秒間の魅了",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ4.0秒間の魅了"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "再会の祈り",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の状態異常回復と8.0秒間の無敵(受ける攻撃を2回まで無効)とドンパチ・タイマン時に敵3体へ3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "8.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵3体へ3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ3.0秒間の睡眠(BS・HACTのダメージ2回まで有効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "愛縁奇縁の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "ドンパチ時に回復タイプの味方のHPを4.0秒間0.5秒毎に80%継続回復(タイマン時は4.0秒間0.5秒毎に60%継続回復)とドンパチ・タイマン時に敵単体へ7.0秒間の魅了（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ時に回復タイプの味方のHPを4.0秒間0.5秒毎に80%継続回復(タイマン時は4.0秒間0.5秒毎に60%継続回復)",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ時に回復タイプの味方のHPを4.0秒間0.5秒毎に80%継続回復(タイマン時は4.0秒間0.5秒毎に60%継続回復)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵単体へ7.0秒間の魅了",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵単体へ7.0秒間の魅了"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "愛縁奇縁の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "ドンパチ時に回復タイプの味方のHPを4.0秒間0.5秒毎に80%継続回復(タイマン時は4.0秒間0.5秒毎に60%継続回復)とドンパチ・タイマン時に敵3体へ5.0秒間の魅了（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ時に回復タイプの味方のHPを4.0秒間0.5秒毎に80%継続回復(タイマン時は4.0秒間0.5秒毎に60%継続回復)",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ時に回復タイプの味方のHPを4.0秒間0.5秒毎に80%継続回復(タイマン時は4.0秒間0.5秒毎に60%継続回復)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵3体へ5.0秒間の魅了",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ5.0秒間の魅了"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "願いを込めたチョコ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "回復タイプの味方へ12%分状態異常を除く全ダメージカットと自身の状態異常になる確率を120%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方へ12%分状態異常を除く全ダメージカット",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方へ12%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身の状態異常になる確率を120%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常になる確率を120%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "胸に抱く願い",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に男性の敵の攻撃力を20%減少とバトルスキルCTを12%減速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に男性の敵の攻撃力を20%減少",
+     "target": "男性の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に男性の敵の攻撃力を20%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを12%減速",
+     "target": "男性の敵",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "男性の敵のバトルスキルCTを12%減速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "ひと粒の勇気",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に自身のバトルスキルCTを男性の敵人数×5%加速と回復タイプの味方へ被貫通攻撃の防御力無視効果を男性の敵人数×12%低減(重複可能)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に自身のバトルスキルCTを男性の敵人数×5%加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に自身のバトルスキルCTを男性の敵人数×5%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "回復タイプの味方へ被貫通攻撃の防御力無視効果を男性の敵人数×12%低減(重複可能)",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方へ被貫通攻撃の防御力無視効果を男性の敵人数×12%低減(重複可能)"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防護の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "character_cd": "c797c432",
+ "character_name": "向田紗栄子",
+ "sub_name": "異人町のキャバ嬢",
+ "master": {
+  "zukan_no": "292",
+  "zukan_no_status": "確定",
+  "epithet": "異人町のキャバ嬢",
+  "rarity": "SSR",
+  "zokusei": "心",
+  "type": "回",
+  "name_master": "向田紗栄子",
+  "yomi": "ムコウダサエコ",
+  "sex": "F",
+  "first_date": "2020-10-11",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c797c432/",
+  "news_url": "https://ryu.sega-online.jp/news/1553/",
+  "news_title": "10/12（月）趙、紗栄子、ナンバが新登場！強化応援イベント特効のガチャが開催！"
+ },
+ "source_file": "raw_chara_json/raw_c797c432_[異人町のキャバ嬢]_向田紗栄子.json",
+ "source_hash": "225d1fdf8ad228d0",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "死んでる場合じゃないわよ！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "バトル開始時男性の味方のHP30%回復(戦闘不能除く)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時男性の味方のHP30%回復(戦闘不能除く)",
+     "target": "バトル開始時男性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時男性の味方のHP30%回復(戦闘不能除く)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "美顔クラッシュ",
+   "cool_time": 10,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体のプラス効果解除と敵全体へ70%で6.0秒間の回復不可（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体のプラス効果解除",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体のプラス効果解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体へ70%で6.0秒間の回復不可",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ70%で6.0秒間の回復不可"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "応援の舞",
+   "cool_time": 5,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "残HPが低い味方3体のHPを32%回復と味方全体の状態異常回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPが低い味方3体のHPを32%回復",
+     "target": "残HPが低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPが低い味方3体のHPを32%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "強気なパフューム",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ボス襲撃時の獲得Ptが9%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ボス襲撃時の獲得Ptが9%上昇",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ボス襲撃時の獲得Ptが9%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "手慣れた接客",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "男性の敵人数×12%状態異常になる確率を減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "男性の敵人数×12%状態異常になる確率を減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "男性の敵人数×12%状態異常になる確率を減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

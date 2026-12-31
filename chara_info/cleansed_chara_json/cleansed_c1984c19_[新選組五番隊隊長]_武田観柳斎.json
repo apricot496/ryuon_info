@@ -1,0 +1,174 @@
+{
+ "character_cd": "c1984c19",
+ "character_name": "武田観柳斎",
+ "sub_name": "新選組五番隊隊長",
+ "master": {
+  "zukan_no": "213",
+  "zukan_no_status": "確定",
+  "epithet": "新選組五番隊隊長",
+  "rarity": "SSR",
+  "zokusei": "技",
+  "type": "補",
+  "name_master": "武田観柳斎",
+  "yomi": "タケダカンリュウサイ",
+  "sex": "M",
+  "first_date": "2020-02-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c1984c19/",
+  "news_url": "https://ryu.sega-online.jp/news/965/",
+  "news_title": "2/21（金）土方歳三と武田観柳斎がSSRで登場！イベントのおまけもついてくるガチャ開催！（2/21 16:30更新）"
+ },
+ "source_file": "raw_chara_json/raw_c1984c19_[新選組五番隊隊長]_武田観柳斎.json",
+ "source_hash": "bebc37922820f41d",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "なんなら己も味わってみるか？",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の状態異常になる確率が10%減少",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の状態異常になる確率が10%減少",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の状態異常になる確率が10%減少"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "臆面無き我欲",
+   "cool_time": 11,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵全体のスキルCTを5秒間30%減速(ドンパチ・タイマン時)と補助タイプの味方へ7秒間の無敵(攻撃1回無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体のスキルCTを5秒間30%減速(ドンパチ・タイマン時)",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体のスキルCTを5秒間30%減速(ドンパチ・タイマン時)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "補助タイプの味方へ7秒間の無敵(攻撃1回無効)",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方へ7秒間の無敵(攻撃1回無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "銀鱗躍動の舞",
+   "cool_time": 10,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "男性の敵を40%で6.0秒間の麻痺（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "男性の敵を40%で6.0秒間の麻痺",
+     "target": "男性の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "男性の敵を40%で6.0秒間の麻痺"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "服従への奸策",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "補助タイプの味方の人数×5%麻痺確率上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方の人数×5%麻痺確率上昇",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の人数×5%麻痺確率上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "歪んだ自尊心",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "麻痺状態になる確率を20%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "麻痺状態になる確率を20%減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "麻痺状態になる確率を20%減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連撃の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

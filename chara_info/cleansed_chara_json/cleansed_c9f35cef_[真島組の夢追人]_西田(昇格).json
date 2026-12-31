@@ -1,0 +1,319 @@
+{
+ "character_cd": "c9f35cef",
+ "character_name": "西田(昇格)",
+ "sub_name": "真島組の夢追人",
+ "master": {
+  "zukan_no": "233",
+  "zukan_no_status": "確定",
+  "epithet": "真島組の夢追人",
+  "rarity": "SSR",
+  "zokusei": "陽",
+  "type": "防",
+  "name_master": "西田",
+  "yomi": "ニシダ",
+  "sex": "M",
+  "first_date": "2020-03-30",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c9f35cef/",
+  "news_url": "https://ryu.sega-online.jp/news/1103/",
+  "news_title": "SSR昇格記念！新「西田」プレゼントキャンペーン開催！"
+ },
+ "source_file": "raw_chara_json/raw_c9f35cef_[真島組の夢追人]_西田(昇格).json",
+ "source_hash": "67a7969f98446437",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "ボススキル",
+   "slot_group": "ボススキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "東城会の味方(ボス除く)1人毎にボスの防御力を15%上昇/ボスが付与するカウンター時の攻撃力を150%強化",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "東城会の味方(ボス除く)1人毎にボスの防御力を15%上昇",
+     "target": "ボス",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会の味方(ボス除く)1人毎にボスの防御力を15%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ボスが付与するカウンター時の攻撃力を150%強化",
+     "target": "ボス",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ボスが付与するカウンター時の攻撃力を150%強化"
+    }
+   ]
+  },
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "親父のシゴキに比べたら…！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の防御力が15%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の防御力が15%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の防御力が15%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "親父のシゴキに比べたら…！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の防御力が30%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の防御力が30%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の防御力が30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "凡骨の咆哮",
+   "cool_time": 10,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の防御力を7秒間36%上昇と敵全体の攻撃力を7秒間27%減少（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の防御力を7秒間36%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の防御力を7秒間36%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体の攻撃力を7秒間27%減少",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の攻撃力を7秒間27%減少"
+    }
+   ]
+  },
+  {
+   "slot": "絶技バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "凡骨の咆哮",
+   "cool_time": 10,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の防御力を7秒間42%上昇と敵全体の攻撃力を7秒間27%減少（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の防御力を7秒間42%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の防御力を7秒間42%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体の攻撃力を7秒間27%減少",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の攻撃力を7秒間27%減少"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "威嚇の極み",
+   "cool_time": 10,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "自身に7秒間挑発とカウンターを付与(30%の確率で攻撃力120％反撃)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身に7秒間挑発とカウンターを付与(30%の確率で攻撃力120％反撃)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に7秒間挑発とカウンターを付与(30%の確率で攻撃力120％反撃)"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "威嚇の極み",
+   "cool_time": 10,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "自身に7秒間挑発とカウンターを付与(50%の確率で攻撃力150%反撃)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身に7秒間挑発とカウンターを付与(50%の確率で攻撃力150%反撃)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に7秒間挑発とカウンターを付与(50%の確率で攻撃力150%反撃)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "不撓の精神",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "不利属性からの攻撃に対し防御力を30%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "不利属性からの攻撃に対し防御力を30%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "不利属性からの攻撃に対し防御力を30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "不屈の精神",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃時25%の確率でHPが20%回復（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃時25%の確率でHPが20%回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃時25%の確率でHPが20%回復"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "2",
+   "skill_name": "不屈の精神",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃時25%の確率でHPが35%回復（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃時25%の確率でHPが35%回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃時25%の確率でHPが35%回復"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防御の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

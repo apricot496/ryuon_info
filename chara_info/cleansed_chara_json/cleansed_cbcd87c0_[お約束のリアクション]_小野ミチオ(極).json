@@ -1,0 +1,229 @@
+{
+ "character_cd": "cbcd87c0",
+ "character_name": "小野ミチオ(極)",
+ "sub_name": "お約束のリアクション",
+ "master": {
+  "zukan_no": "705",
+  "zukan_no_status": "確定",
+  "epithet": "お約束のリアクション",
+  "rarity": "KSR",
+  "zokusei": "技",
+  "type": "補",
+  "name_master": "小野ミチオ",
+  "yomi": "オノミチオ",
+  "sex": "M",
+  "first_date": "2023-07-20",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cbcd87c0/",
+  "news_url": "https://ryu.sega-online.jp/news/3732/",
+  "news_title": "KSR\"小野 ミチオ(極)\"登場！極フェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_cbcd87c0_[お約束のリアクション]_小野ミチオ(極).json",
+ "source_hash": "3fc0ecbae3218a97",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "オーノー",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の速度が100%上昇とバトル開始時に味方のヒートゲージ200増加",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の速度が100%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の速度が100%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方のヒートゲージ200増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方のヒートゲージ200増加"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "海を愛する渋い男",
+   "cool_time": 10,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体へ7.0秒間カウンターを付与(50%の確率で攻撃力200%反撃)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体へ7.0秒間カウンターを付与(50%の確率で攻撃力200%反撃)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ7.0秒間カウンターを付与(50%の確率で攻撃力200%反撃)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "お約束の極み",
+   "cool_time": 10,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "敵全体の挑発解除と味方全体のバトルスキルCTを6.0秒間30%加速（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の挑発解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の挑発解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体のバトルスキルCTを6.0秒間30%加速",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のバトルスキルCTを6.0秒間30%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "巧妙なリアクション",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃の連撃数を3加算※未開放時も有効通常攻撃時40%の確率で5.0秒間の封印付与（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※未開放時も有効",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃の連撃数を3加算",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃の連撃数を3加算"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃時40%の確率で5.0秒間の封印付与",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃時40%の確率で5.0秒間の封印付与"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "決まり台詞の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身のバトルスキルCTを敵生存人数×5%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のバトルスキルCTを敵生存人数×5%加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のバトルスキルCTを敵生存人数×5%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "盛り上げ上手",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "全味方の回避率を10%上昇と自身へ麻痺を無効（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の回避率を10%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の回避率を10%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身へ麻痺を無効",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ麻痺を無効"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連撃の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

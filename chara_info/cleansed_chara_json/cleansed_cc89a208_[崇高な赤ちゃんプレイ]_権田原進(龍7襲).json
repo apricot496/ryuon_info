@@ -1,0 +1,324 @@
+{
+ "character_cd": "cc89a208",
+ "character_name": "権田原進(龍7襲)",
+ "sub_name": "崇高な赤ちゃんプレイ",
+ "master": {
+  "zukan_no": "1045",
+  "zukan_no_status": "確定",
+  "epithet": "崇高な赤ちゃんプレイ",
+  "rarity": "UR",
+  "zokusei": "技",
+  "type": "回",
+  "name_master": "権田原進",
+  "yomi": "ゴンダワラススム",
+  "sex": "M",
+  "first_date": "2025-08-23",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cc89a208/",
+  "news_url": "https://ryu.sega-online.jp/news/5041/",
+  "news_title": "強襲イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_cc89a208_[崇高な赤ちゃんプレイ]_権田原進(龍7襲).json",
+ "source_hash": "96d6923fa8b83794",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ぷはぁ！これこれ、この味や",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "回復タイプの味方の防御力が40%上昇と回復量固定ダメージを20%強化/ドンパチ・タイマンで自身被ダメージ時60%の確率で敵単体へ4.0秒間の恐怖(行動が70%の確率で失敗)　※5秒毎に発動可能",
+   "level_note": "",
+   "note": "※5秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方の防御力が40%上昇",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方の防御力が40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復量固定ダメージを20%強化",
+     "target": "回復タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方の回復量固定ダメージを20%強化"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで自身被ダメージ時60%の確率で敵単体へ4.0秒間の恐怖(行動が70%の確率で失敗)",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで自身被ダメージ時60%の確率で敵単体へ4.0秒間の恐怖(行動が70%の確率で失敗)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "至福のミルク",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自身に7.0秒間の挑発と敵3体へ攻撃力100%攻撃と味方3体のHPを30%回復と敵3体へ総回復量50%分の固定ダメージ（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身に7.0秒間の挑発",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に7.0秒間の挑発"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力100%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力100%攻撃"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "味方3体のHPを30%回復",
+     "target": "味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方3体のHPを30%回復"
+    },
+    {
+     "item_no": 4,
+     "group_no": "2",
+     "depends_on": "3",
+     "item_text": "敵3体へ総回復量50%分の固定ダメージ",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ総回復量50%分の固定ダメージ"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "心満意足の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "味方全体の特殊効果回復と再起(致死ダメージ時にHP40%で復帰)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の特殊効果回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の特殊効果回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "再起(致死ダメージ時にHP40%で復帰)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の再起(致死ダメージ時にHP40%で復帰)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "心満意足の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "味方全体の特殊効果回復と8.0秒間の特殊効果予防(特殊効果を2回まで無効)と再起(致死ダメージ時にHP40%で復帰)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の特殊効果回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の特殊効果回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "8.0秒間の特殊効果予防(特殊効果を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の特殊効果予防(特殊効果を2回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "再起(致死ダメージ時にHP40%で復帰)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の再起(致死ダメージ時にHP40%で復帰)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "豪快一気飲み",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "回復タイプの味方の回復量固定ダメージを回復タイプの味方人数×3%強化と自身の回避率を回復タイプの味方人数×7%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方の回復量固定ダメージを回復タイプの味方人数×3%強化",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方の回復量固定ダメージを回復タイプの味方人数×3%強化"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身の回避率を回復タイプの味方人数×7%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の回避率を回復タイプの味方人数×7%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "乳瓶の猛拳",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "回復タイプの味方へ12%分状態異常を除く全ダメージカットと迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方へ12%分状態異常を除く全ダメージカット",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方へ12%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "幼趣の剛腕",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマンで自身回避時に自身のバトルスキルCTを6%進行と敵単体へ3.0秒間の封印付与（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで自身回避時に自身のバトルスキルCTを6%進行",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで自身回避時に自身のバトルスキルCTを6%進行"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵単体へ3.0秒間の封印付与",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ3.0秒間の封印付与"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防連の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

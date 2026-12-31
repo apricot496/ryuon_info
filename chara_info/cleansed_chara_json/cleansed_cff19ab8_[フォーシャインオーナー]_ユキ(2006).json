@@ -1,0 +1,174 @@
+{
+ "character_cd": "cff19ab8",
+ "character_name": "ユキ(2006)",
+ "sub_name": "フォーシャインオーナー",
+ "master": {
+  "zukan_no": "288",
+  "zukan_no_status": "確定",
+  "epithet": "フォーシャインオーナー",
+  "rarity": "SSR",
+  "zokusei": "心",
+  "type": "防",
+  "name_master": "ユキ",
+  "yomi": "ユキ",
+  "sex": "F",
+  "first_date": "2020-09-25",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cff19ab8/",
+  "news_url": "https://ryu.sega-online.jp/news/1512/",
+  "news_title": "9/25（金）『龍が如く 極２』のユキ、小雪、ゴーロ真島が新SSRで登場！スクラッチイベントのおまけつきガチャ開催！（9/25 19:00更新）"
+ },
+ "source_file": "raw_chara_json/raw_cff19ab8_[フォーシャインオーナー]_ユキ(2006).json",
+ "source_hash": "c6b40358ad6de580",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "私はこのお店を信じてる！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "バトル開始時に全味方のHP20%回復(戦闘不能除く)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に全味方のHP20%回復(戦闘不能除く)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に全味方のHP20%回復(戦闘不能除く)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "天然オーナーの献身",
+   "cool_time": 15,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体へ14.0秒間の無敵(受ける攻撃を2回まで無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体へ14.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ14.0秒間の無敵(受ける攻撃を2回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "栄養補給の極み",
+   "cool_time": 10,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "味方全体の状態異常を回復し自身のスキルクールタイムを36%進行（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常を回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常を回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身のスキルクールタイムを36%進行",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のスキルクールタイムを36%進行"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "やりくり上手",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ヒートゲージ5以下のときスキルクールタイムを12%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートゲージ5以下のときスキルクールタイムを12%加速",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ヒートゲージ5以下のときスキルクールタイムを12%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "伝説のキャスト",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "女性の味方の防御力が30%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "女性の味方の防御力が30%上昇",
+     "target": "女性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の味方の防御力が30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "忍耐の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

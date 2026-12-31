@@ -1,0 +1,174 @@
+{
+ "character_cd": "cdb282df",
+ "character_name": "覆面の男(決戦)",
+ "sub_name": "哀しき刺客",
+ "master": {
+  "zukan_no": "226",
+  "zukan_no_status": "確定",
+  "epithet": "哀しき刺客",
+  "rarity": "SSR",
+  "zokusei": "陰",
+  "type": "攻",
+  "name_master": "覆面の男",
+  "yomi": "フクメンノオトコ",
+  "sex": "M",
+  "first_date": "2020-03-12",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cdb282df/",
+  "news_url": "https://ryu.sega-online.jp/news/1036/",
+  "news_title": "岡田以蔵、覆面の男が決戦キャラクターとして登場！真・幕末ドラゴンフェスガチャ開催！（3/12 15:35更新）"
+ },
+ "source_file": "raw_chara_json/raw_cdb282df_[哀しき刺客]_覆面の男(決戦).json",
+ "source_hash": "5ca17d597b35b6f4",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "孤",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自身の攻撃力・速度が30%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の攻撃力・速度が30%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の攻撃力・速度が30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "貌無き殺意",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵をランダムに8回攻撃力160%攻撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵をランダムに8回攻撃力160%攻撃",
+     "target": "敵をランダム",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵をランダムに8回攻撃力160%攻撃"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "銀鱗躍動の舞",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "自身に12.0秒間貫通とHPを40%回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身に12.0秒間貫通",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に12.0秒間貫通"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HPを40%回復",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身にHPを40%回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "影刀",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃時20%の確率で出血付与(10秒間でHP6%減少)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃時20%の確率で出血付与(10秒間でHP6%減少)",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃時20%の確率で出血付与(10秒間でHP6%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "葬刀",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "HP70％以上のとき攻撃力が20%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HP70％以上のとき攻撃力が20%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "HP70％以上のとき攻撃力が20%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

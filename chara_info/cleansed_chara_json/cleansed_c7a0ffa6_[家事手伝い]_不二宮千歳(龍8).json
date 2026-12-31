@@ -1,0 +1,304 @@
+{
+ "character_cd": "c7a0ffa6",
+ "character_name": "不二宮千歳(龍8)",
+ "sub_name": "家事手伝い",
+ "master": {
+  "zukan_no": "960",
+  "zukan_no_status": "確定",
+  "epithet": "家事手伝い",
+  "rarity": "UR",
+  "zokusei": "技",
+  "type": "補",
+  "name_master": "不二宮千歳",
+  "yomi": "フジノミヤチトセ",
+  "sex": "F",
+  "first_date": "2025-02-18",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c7a0ffa6/",
+  "news_url": "https://ryu.sega-online.jp/news/4766/",
+  "news_title": "山井 豊(龍8)、不二宮 千歳(龍8)が登場！龍8スナイプガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c7a0ffa6_[家事手伝い]_不二宮千歳(龍8).json",
+ "source_hash": "8daa873df512f192",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ハワイは楽しんでる？",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の速度が80%上昇とバトル開始時に味方のヒートゲージ200増加と補助タイプの味方の攻撃を回避不可にする",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の速度が80%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の速度が80%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方のヒートゲージ200増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方のヒートゲージ200増加"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "補助タイプの味方の攻撃を回避不可にする",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の攻撃を回避不可にする"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ハニートラップ",
+   "cool_time": 11,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の特殊効果回復と8.0秒間の特殊効果予防(特殊効果を2回まで無効)と速度を7.0秒間50%上昇※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の特殊効果回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の特殊効果回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "8.0秒間の特殊効果予防(特殊効果を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の特殊効果予防(特殊効果を2回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "速度を7.0秒間50%上昇",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の速度を7.0秒間50%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "巧言令色の極み",
+   "cool_time": 13,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "味方全体に7.0秒間のカウンターを付与(50%の確率で攻撃力50%反撃)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体に7.0秒間のカウンターを付与(50%の確率で攻撃力50%反撃)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に7.0秒間のカウンターを付与(50%の確率で攻撃力50%反撃)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "巧言令色の極み",
+   "cool_time": 13,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "味方全体に7.0秒間のカウンターを付与(50%の確率で攻撃力50%反撃)と速度を50%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体に7.0秒間のカウンターを付与(50%の確率で攻撃力50%反撃)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に7.0秒間のカウンターを付与(50%の確率で攻撃力50%反撃)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "速度を50%上昇",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に速度を50%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "隠された想い",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃の連撃数を4加算※未開放時も有効自身への睡眠を無効と特殊効果になる確率を100%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※未開放時も有効",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃の連撃数を4加算",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃の連撃数を4加算"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身への睡眠を無効",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身への睡眠を無効"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "特殊効果になる確率を100%減少",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ特殊効果になる確率を100%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "意味ある逃走",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "BS・HACTで味方の特殊効果解除時に全味方のバトルスキルCTを6秒間20%加速と6秒間の無敵(受ける攻撃を2回まで無効)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "BS・HACTで味方の特殊効果解除時に全味方のバトルスキルCTを6秒間20%加速",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "BS・HACTで味方の特殊効果解除時に全味方のバトルスキルCTを6秒間20%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "6秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "全味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方に6秒間の無敵(受ける攻撃を2回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "気品ある佇まい",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "全味方のバトルスキルCTを12%加速と速度を15%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方のバトルスキルCTを12%加速",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方のバトルスキルCTを12%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "速度を15%上昇",
+     "target": "全味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の速度を15%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連撃の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,449 @@
+{
+ "character_cd": "cb1e16d9",
+ "character_name": "足立宏一(龍8)",
+ "sub_name": "足立調査代行代表",
+ "master": {
+  "zukan_no": "1225",
+  "zukan_no_status": "確定",
+  "epithet": "足立調査代行代表",
+  "rarity": "LR",
+  "zokusei": "陽",
+  "type": "攻",
+  "name_master": "足立宏一",
+  "yomi": "アダチコウイチ",
+  "sex": "M",
+  "first_date": "2026-09-04",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cb1e16d9/",
+  "news_url": "https://ryu.sega-online.jp/news/5578/",
+  "news_title": "向田 紗栄子(龍8)、足立 宏一(龍8)が登場！龍8スナイプガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_cb1e16d9_[足立調査代行代表]_足立宏一(龍8).json",
+ "source_hash": "c179ed520b399ef1",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "人生は一度きりだ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の攻撃力を40%上昇(龍8の特性を持つ味方はさらに+30%上昇)/龍8の特性を持つ味方への泥酔を無効と攻撃を回避不可にする/バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)/ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが30%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力を40%上昇(龍8の特性を持つ味方はさらに+30%上昇)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力を40%上昇(龍8の特性を持つ味方はさらに+30%上昇)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "龍8の特性を持つ味方への泥酔を無効",
+     "target": "龍8の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "龍8の特性を持つ味方への泥酔を無効"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃を回避不可にする",
+     "target": "龍8の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "龍8の特性を持つ味方へ攻撃を回避不可にする"
+    },
+    {
+     "item_no": 4,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に全味方に6.0秒間の無敵(受ける攻撃を3回まで無効)"
+    },
+    {
+     "item_no": 5,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが30%上昇",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "熟練の慧眼",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ攻撃力800%で2回の連打攻撃と味方のヒートゲージを300増加とドンパチ・タイマン時に敵3体へ拘束（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力800%で2回の連打攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力800%で2回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方のヒートゲージを300増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方のヒートゲージを300増加"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵3体へ拘束",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へ拘束"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "海越馳参の極み",
+   "cool_time": 15,
+   "heat_gauge": 1,
+   "level": "",
+   "text_raw": "敵単体に攻撃力1400%でカウンター無視攻撃とプラス効果解除と5.0秒間の回復不可と打撲(5.0秒間で80000ダメージ)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体に攻撃力1400%でカウンター無視攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体に攻撃力1400%でカウンター無視攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "プラス効果解除",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体にプラス効果解除"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "5.0秒間の回復不可と打撲(5.0秒間で80000ダメージ)",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体に5.0秒間の回復不可と打撲(5.0秒間で80000ダメージ)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "海越馳参の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵3体に攻撃力1400%でカウンター無視攻撃とプラス効果解除と5.0秒間の回復不可と打撲(5.0秒間で80000ダメージ)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体に攻撃力1400%でカウンター無視攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体に攻撃力1400%でカウンター無視攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "プラス効果解除",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体にプラス効果解除"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "5.0秒間の回復不可と打撲(5.0秒間で80000ダメージ)",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体に5.0秒間の回復不可と打撲(5.0秒間で80000ダメージ)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "正義の執念",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "街の住人と公務員と龍8の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅とドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人と公務員と龍8の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅",
+     "target": "街の住人と公務員と龍8の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人と公務員と龍8の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt2獲得"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "常夏の奮起",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "龍8の特性を持つ味方の状態異常になる確率を140%減少と公務員と龍8の特性を持つ味方への拘束を無効（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "龍8の特性を持つ味方の状態異常になる確率を140%減少",
+     "target": "龍8の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "龍8の特性を持つ味方の状態異常になる確率を140%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "公務員と龍8の特性を持つ味方への拘束を無効",
+     "target": "公務員と龍8の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "公務員と龍8の特性を持つ味方への拘束を無効"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "苦境の打開",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に自身がBS・HACTによるプラス効果を受けるたび龍8の特性を持つ味方のHACTの消費ゲージを1減少と攻撃力を4秒間20%上昇※4秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※4秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に自身がBS・HACTによるプラス効果を受けるたび龍8の特性を持つ味方のHACTの消費ゲージを1減少",
+     "target": "龍8の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に自身がBS・HACTによるプラス効果を受けるたび龍8の特性を持つ味方のHACTの消費ゲージを1減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃力を4秒間20%上昇",
+     "target": "龍8の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "龍8の特性を持つ味方の攻撃力を4秒間20%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(4)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "4",
+   "skill_name": "友情の結束",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に敵のアビリティのバトルスキルCT進行を10%低減(最高値のみ適用)とドンパチの襲撃部隊編成時の攻撃時、獲得Ptが15%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のアビリティのバトルスキルCT進行を10%低減(最高値のみ適用)",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のアビリティのバトルスキルCT進行を10%低減(最高値のみ適用)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが15%上昇",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが15%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(1)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "窮地を開く経験",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "自身のヒートアクションの威力に400%加算と自身のヒートアクションCTを5秒減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のヒートアクションの威力に400%加算",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクションの威力に400%加算"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のヒートアクションCTを5秒減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のヒートアクションCTを5秒減少"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(2)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "異郷で駆ける気骨",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "ドンパチ・タイマンで自身がヒートアクション発動時残HPの低い敵単体に攻撃力800%で不死無視攻撃(残HP70%以下の敵の不死を無効)と自身のバトルスキルCTを30%特殊進行（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで自身がヒートアクション発動時残HPの低い敵単体に攻撃力800%で不死無視攻撃(残HP70%以下の敵の不死を無効)",
+     "target": "ドンパチ・タイマンで自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで自身がヒートアクション発動時残HPの低い敵単体に攻撃力800%で不死無視攻撃(残HP70%以下の敵の不死を無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身のバトルスキルCTを30%特殊進行",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のバトルスキルCTを30%特殊進行"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス貫通強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "character_cd": "c0a0b5a9",
+ "character_name": "小清水康輔",
+ "sub_name": "戸惑いの剣士",
+ "master": {
+  "zukan_no": "84",
+  "zukan_no_status": "確定",
+  "epithet": "戸惑いの剣士",
+  "rarity": "SR",
+  "zokusei": "体",
+  "type": "攻",
+  "name_master": "小清水康輔",
+  "yomi": "コシミズコウスケ",
+  "sex": "M",
+  "first_date": "2019-01-08",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c0a0b5a9/",
+  "news_url": "https://ryu.sega-online.jp/news/75/",
+  "news_title": "回避率上昇効果持ちSSR新登場！ピックアップ極ガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c0a0b5a9_[戸惑いの剣士]_小清水康輔.json",
+ "source_hash": "e3a5ec03149cacff",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "修行の成果をお見せします",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "攻撃タイプの味方の回避率が5.0%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプの味方の回避率が5.0%上昇",
+     "target": "攻撃タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの味方の回避率が5.0%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "小清水流・袈裟斬り",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "残HPが高い敵2体へ攻撃力170%攻撃と42%で出血（8.0秒間でHP9%減少）（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPが高い敵2体へ攻撃力170%攻撃",
+     "target": "残HPが高い敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPが高い敵2体へ攻撃力170%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "42%で出血（8.0秒間でHP9%減少）",
+     "target": "残HPが高い敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPが高い敵2体へ42%で出血（8.0秒間でHP9%減少）"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "狙い撃ちの極み",
+   "cool_time": 5,
+   "heat_gauge": 6,
+   "level": "",
+   "text_raw": "残HPが低い敵3体へ攻撃力252%攻撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPが低い敵3体へ攻撃力252%攻撃",
+     "target": "残HPが低い敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPが低い敵3体へ攻撃力252%攻撃"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "攻戦協調の心得・体",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自パーティの体属性キャラクター1体につき攻撃力が6%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自パーティの体属性キャラクター1体につき攻撃力が6%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自パーティの体属性キャラクター1体につき攻撃力が6%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "逆境･攻撃の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

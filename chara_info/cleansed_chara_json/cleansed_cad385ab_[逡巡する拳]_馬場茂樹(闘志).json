@@ -1,0 +1,194 @@
+{
+ "character_cd": "cad385ab",
+ "character_name": "馬場茂樹(闘志)",
+ "sub_name": "逡巡する拳",
+ "master": {
+  "zukan_no": "416",
+  "zukan_no_status": "確定",
+  "epithet": "逡巡する拳",
+  "rarity": "SSR",
+  "zokusei": "陽",
+  "type": "攻",
+  "name_master": "馬場茂樹",
+  "yomi": "ババシゲキ",
+  "sex": "M",
+  "first_date": "2021-09-07",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cad385ab/",
+  "news_url": "https://ryu.sega-online.jp/news/2370/",
+  "news_title": "9/7　メンテナンス終了のお知らせ"
+ },
+ "source_file": "raw_chara_json/raw_cad385ab_[逡巡する拳]_馬場茂樹(闘志).json",
+ "source_hash": "ea0336b39b0c7932",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "何ワケのわかんねぇこと言ってんだ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "近江または暗殺者の特性を持つ味方のスキルクールタイムを25%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "近江または暗殺者の特性を持つ味方のスキルクールタイムを25%加速",
+     "target": "近江または暗殺者の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "近江または暗殺者の特性を持つ味方のスキルクールタイムを25%加速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "追撃の正拳",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ攻撃力750%攻撃と街の住人または東城会の特性を持つ敵に攻撃力250%追撃(タイマン・ドンパチ時)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力750%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力750%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "街の住人または東城会の特性を持つ敵に攻撃力250%追撃(タイマン・ドンパチ時)",
+     "target": "街の住人または東城会の特性を持つ敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人または東城会の特性を持つ敵に攻撃力250%追撃(タイマン・ドンパチ時)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "攻守両立の極み",
+   "cool_time": 10,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵2体へ防御力無視で攻撃力450%攻撃と味方全体の状態異常回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵2体へ防御力無視で攻撃力450%攻撃",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ防御力無視で攻撃力450%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "効果短縮の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "敵のバトルスキル・ヒートアクションの混乱の効果時間を1秒低減とスキルCT減速を5%低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵のバトルスキル・ヒートアクションの混乱の効果時間を1秒低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のバトルスキル・ヒートアクションの混乱の効果時間を1秒低減"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "スキルCT減速を5%低減",
+     "target": "敵",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のスキルCT減速を5%低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "異常低減の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "状態異常になる確率を100%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常になる確率を100%減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常になる確率を100%減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス闇討",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

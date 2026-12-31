@@ -1,0 +1,174 @@
+{
+ "character_cd": "c7ba0a18",
+ "character_name": "春日一番(新選組)",
+ "sub_name": "駆け出し隊士",
+ "master": {
+  "zukan_no": "216",
+  "zukan_no_status": "確定",
+  "epithet": "駆け出し隊士",
+  "rarity": "SSR",
+  "zokusei": "陽",
+  "type": "攻",
+  "name_master": "春日一番",
+  "yomi": "カスガイチバン",
+  "sex": "M",
+  "first_date": "2020-03-02",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c7ba0a18/",
+  "news_url": "https://ryu.sega-online.jp/news/916/",
+  "news_title": "【ショップ開設】アイテムを集めて交換しよう！コラボ記念版「SSR春日一番（新選組）」ログインボーナス開催！（3/2 18:00更新）"
+ },
+ "source_file": "raw_chara_json/raw_c7ba0a18_[駆け出し隊士]_春日一番(新選組).json",
+ "source_hash": "f5955b9aba809a7c",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "さぁ手柄上げるぜ！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の攻撃力が10%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力が10%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力が10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "成り上がりの刃",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ攻撃力200%攻撃と防御力を8.0秒間28%低下（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力200%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力200%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御力を8.0秒間28%低下",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ防御力を8.0秒間28%低下"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ふっ飛ばしの極み",
+   "cool_time": 5,
+   "heat_gauge": 7,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力290%の貫通攻撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力290%の貫通攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力290%の貫通攻撃"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "攻戦協調の心得・陽",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自パーティの陽属性キャラクター1体につき攻撃力が6%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自パーティの陽属性キャラクター1体につき攻撃力が6%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自パーティの陽属性キャラクター1体につき攻撃力が6%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "属性得手の心得・陰",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "陰属性の敵に対して攻撃力が14%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "陰属性の敵に対して攻撃力が14%上昇",
+     "target": "陰属性の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "陰属性の敵に対して攻撃力が14%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

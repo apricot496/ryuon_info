@@ -1,0 +1,135 @@
+{
+ "character_cd": "c0b7a9ec",
+ "character_name": "寿朱美",
+ "sub_name": "カリスマティッシャー",
+ "master": {
+  "zukan_no": "52",
+  "zukan_no_status": "確定",
+  "epithet": "カリスマティッシャー",
+  "rarity": "R",
+  "zokusei": "技",
+  "type": "防",
+  "name_master": "寿朱美",
+  "yomi": "コトブキアケミ",
+  "sex": "F",
+  "first_date": "2018-11-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c0b7a9ec/",
+  "news_url": "",
+  "news_title": ""
+ },
+ "source_file": "raw_chara_json/raw_c0b7a9ec_[カリスマティッシャー]_寿朱美.json",
+ "source_hash": "e39c33b585b2dd78",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "よろしく頼むわね、バイト君！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "防御タイプの味方の防御力が5%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御タイプの味方の防御力が5%上昇",
+     "target": "防御タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの味方の防御力が5%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ティッシャーの誇り",
+   "cool_time": 9,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "最も攻撃力が高い味方の回避率を6.0秒間35.0%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "最も攻撃力が高い味方の回避率を6.0秒間35.0%上昇",
+     "target": "最も攻撃力が高い味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "最も攻撃力が高い味方の回避率を6.0秒間35.0%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "唯我独尊の極み",
+   "cool_time": 5,
+   "heat_gauge": 7,
+   "level": "",
+   "text_raw": "敵3体へ攻撃力168%攻撃と防御力が低い味方3体の回避率を8.0秒間24.0%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力168%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力168%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "防御力が低い味方3体の回避率を8.0秒間24.0%上昇",
+     "target": "防御力が低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御力が低い味方3体の回避率を8.0秒間24.0%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "堅守協調の心得・技",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自パーティの技属性キャラクター1体につき防御力が5%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自パーティの技属性キャラクター1体につき防御力が5%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自パーティの技属性キャラクター1体につき防御力が5%上昇"
+    }
+   ]
+  }
+ ]
+}

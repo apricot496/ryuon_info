@@ -1,0 +1,184 @@
+{
+ "character_cd": "c2a4359c",
+ "character_name": "ユウヤ(昇格)",
+ "sub_name": "猪突猛進",
+ "master": {
+  "zukan_no": "270",
+  "zukan_no_status": "確定",
+  "epithet": "猪突猛進",
+  "rarity": "SSR",
+  "zokusei": "陽",
+  "type": "防",
+  "name_master": "ユウヤ",
+  "yomi": "ユウヤ",
+  "sex": "M",
+  "first_date": "2020-08-18",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c2a4359c/",
+  "news_url": "https://ryu.sega-online.jp/news/1426/",
+  "news_title": "8/18（火）一輝とユウヤ、ハン・ジュンギが登場！スクラッチイベントのおまけつきガチャ開催！（8/18 14:00更新）"
+ },
+ "source_file": "raw_chara_json/raw_c2a4359c_[猪突猛進]_ユウヤ(昇格).json",
+ "source_hash": "44f2e057bbb00bb8",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "俺がこの店を守るんだ！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "男性の敵のスキルCTを10%減速(ドンパチ・タイマン時)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "男性の敵のスキルCTを10%減速(ドンパチ・タイマン時)",
+     "target": "男性の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "男性の敵のスキルCTを10%減速(ドンパチ・タイマン時)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "熱血ムードメーカー",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自身へ10.0秒間の挑発と男性の味方に強壮(14000ダメージまでHP減少無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身へ10.0秒間の挑発",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ10.0秒間の挑発"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "男性の味方に強壮(14000ダメージまでHP減少無効)",
+     "target": "男性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "男性の味方に強壮(14000ダメージまでHP減少無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "鼓舞の極み",
+   "cool_time": 15,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "男性の味方の攻撃力を8秒間36%上昇し再起付与(致死ダメージ時にHP32%で復帰)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "男性の味方の攻撃力を8秒間36%上昇",
+     "target": "男性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "男性の味方の攻撃力を8秒間36%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "再起付与(致死ダメージ時にHP32%で復帰)",
+     "target": "男性の味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "男性の味方の再起付与(致死ダメージ時にHP32%で復帰)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "熱過ぎる闘志",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "HP50％以上のとき自身に不死(60%で致死ダメージをHP1で耐える)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HP50％以上のとき自身に不死(60%で致死ダメージをHP1で耐える)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "HP50％以上のとき自身に不死(60%で致死ダメージをHP1で耐える)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "気迫の拳",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃時90%の確率で3秒間の麻痺付与（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃時90%の確率で3秒間の麻痺付与",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃時90%の確率で3秒間の麻痺付与"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防御の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

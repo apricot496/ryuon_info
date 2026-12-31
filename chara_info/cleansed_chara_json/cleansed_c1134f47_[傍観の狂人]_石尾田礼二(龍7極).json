@@ -1,0 +1,229 @@
+{
+ "character_cd": "c1134f47",
+ "character_name": "石尾田礼二(龍7極)",
+ "sub_name": "傍観の狂人",
+ "master": {
+  "zukan_no": "686",
+  "zukan_no_status": "確定",
+  "epithet": "傍観の狂人",
+  "rarity": "KSR",
+  "zokusei": "体",
+  "type": "補",
+  "name_master": "石尾田礼二",
+  "yomi": "イシオダレイジ",
+  "sex": "M",
+  "first_date": "2023-06-11",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c1134f47/",
+  "news_url": "https://ryu.sega-online.jp/news/3638/",
+  "news_title": "KSR石尾田 礼二(龍7極)、沢城 丈(龍7極)が登場！極フェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c1134f47_[傍観の狂人]_石尾田礼二(龍7極).json",
+ "source_hash": "4b5162fc49478798",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ワシらも手ぇ貸そか？",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "近江と組長の特性を持つ味方の攻撃力・会心威力が40%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "近江と組長の特性を持つ味方の攻撃力・会心威力が40%上昇",
+     "target": "近江と組長の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "近江と組長の特性を持つ味方の攻撃力・会心威力が40%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "嵐の前の静けさ",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体へ8.0秒間の攻撃力30%上昇と状態異常予防(状態異常を1回まで無効)※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体へ8.0秒間の攻撃力30%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ8.0秒間の攻撃力30%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常予防(状態異常を1回まで無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ状態異常予防(状態異常を1回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "虎視眈々の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "味方全体の状態異常回復と味方3体のバトルスキルCTを12%進行（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方3体のバトルスキルCTを12%進行",
+     "target": "味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方3体のバトルスキルCTを12%進行"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "狂人の座成り",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に敵のBS・HACTで発動した再起で復帰するHP量を10%低減と回復タイプの敵の回復量固定ダメージを10%低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵のBS・HACTで発動した再起で復帰するHP量を10%低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTで発動した再起で復帰するHP量を10%低減"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "回復タイプの敵の回復量固定ダメージを10%低減",
+     "target": "回復タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの敵の回復量固定ダメージを10%低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "敵戦力分析",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の状態異常になる確率を100%減少と麻痺を無効（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の状態異常になる確率を100%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常になる確率を100%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "麻痺を無効",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の麻痺を無効"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "近江の壊し屋",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "近江と組長の特性を持つ味方の攻撃力を15%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "近江と組長の特性を持つ味方の攻撃力を15%上昇",
+     "target": "近江と組長の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "近江と組長の特性を持つ味方の攻撃力を15%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "攻連の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

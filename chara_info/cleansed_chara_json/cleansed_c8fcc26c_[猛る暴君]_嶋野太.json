@@ -1,0 +1,304 @@
+{
+ "character_cd": "c8fcc26c",
+ "character_name": "嶋野太",
+ "sub_name": "猛る暴君",
+ "master": {
+  "zukan_no": "20",
+  "zukan_no_status": "確定",
+  "epithet": "猛る暴君",
+  "rarity": "SSR",
+  "zokusei": "体",
+  "type": "防",
+  "name_master": "嶋野太",
+  "yomi": "シマノフトシ",
+  "sex": "M",
+  "first_date": "2018-11-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c8fcc26c/",
+  "news_url": "",
+  "news_title": ""
+ },
+ "source_file": "raw_chara_json/raw_c8fcc26c_[猛る暴君]_嶋野太.json",
+ "source_hash": "22d99b474114068d",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "ボススキル",
+   "slot_group": "ボススキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "ボスのHP50%以下のときボスへ45%分状態異常を除く全ダメージカットとボス以外の味方のスキルCTを40%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ボスのHP50%以下のときボスへ45%分状態異常を除く全ダメージカット",
+     "target": "ボス",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ボスのHP50%以下のときボスへ45%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ボス以外の味方のスキルCTを40%加速",
+     "target": "ボス以外の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ボス以外の味方のスキルCTを40%加速"
+    }
+   ]
+  },
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "死に物狂いでかかってこいやぁ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "体属性の味方の防御力が15%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "体属性の味方の防御力が15%上昇",
+     "target": "体属性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "体属性の味方の防御力が15%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "堅牢なる大虎",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自身の防御力を10.0秒間80%上昇と12.0秒間の挑発（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の防御力を10.0秒間80%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の防御力を10.0秒間80%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "12.0秒間の挑発",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に12.0秒間の挑発"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "壁面殴打の極み・絶",
+   "cool_time": 5,
+   "heat_gauge": 10,
+   "level": "",
+   "text_raw": "速度が高い敵2体へ攻撃力360%攻撃と47%で6.0秒間の麻痺（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "速度が高い敵2体へ攻撃力360%攻撃",
+     "target": "速度が高い敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "速度が高い敵2体へ攻撃力360%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "47%で6.0秒間の麻痺",
+     "target": "速度が高い敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "速度が高い敵2体へ47%で6.0秒間の麻痺"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "壁面殴打の極み・絶",
+   "cool_time": 5,
+   "heat_gauge": 8,
+   "level": "",
+   "text_raw": "速度が高い敵2体へ攻撃力400%攻撃と47%で6.0秒間の麻痺（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "速度が高い敵2体へ攻撃力400%攻撃",
+     "target": "速度が高い敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "速度が高い敵2体へ攻撃力400%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "47%で6.0秒間の麻痺",
+     "target": "速度が高い敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "速度が高い敵2体へ47%で6.0秒間の麻痺"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "自己治癒の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃時10%の確率でHPが24%回復（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃時10%の確率でHPが24%回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃時10%の確率でHPが24%回復"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "1",
+   "skill_name": "自己治癒の極意",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃時10%の確率でHPが30%回復（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃時10%の確率でHPが30%回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃時10%の確率でHPが30%回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "狙い撃ちの心得・麻",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "麻痺状態の敵に対して攻撃力が18%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "麻痺状態の敵に対して攻撃力が18%上昇",
+     "target": "麻痺状態の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "麻痺状態の敵に対して攻撃力が18%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "2",
+   "skill_name": "狙い撃ちの極意・麻",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "麻痺状態の敵に対して攻撃力が24%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "麻痺状態の敵に対して攻撃力が24%上昇",
+     "target": "麻痺状態の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "麻痺状態の敵に対して攻撃力が24%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "特攻の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "character_cd": "c70da315",
+ "character_name": "堂島大吾(決戦)",
+ "sub_name": "使命を果たす為に",
+ "master": {
+  "zukan_no": "580",
+  "zukan_no_status": "確定",
+  "epithet": "使命を果たす為に",
+  "rarity": "KSR",
+  "zokusei": "心",
+  "type": "防",
+  "name_master": "堂島大吾",
+  "yomi": "ドウジマダイゴ",
+  "sex": "M",
+  "first_date": "2022-10-11",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c70da315/",
+  "news_url": "https://ryu.sega-online.jp/news/3117/",
+  "news_title": "救援イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c70da315_[使命を果たす為に]_堂島大吾(決戦).json",
+ "source_hash": "9f5b26753f53b62c",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "ボススキル",
+   "slot_group": "ボススキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自身の反射はプラス効果解除の効果を受けない/東城会の特性を持つ味方へ40%分状態異常を除く全ダメージカットとバトルスキルCTを20%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の反射はプラス効果解除の効果を受けない",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の反射はプラス効果解除の効果を受けない"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "東城会の特性を持つ味方へ40%分状態異常を除く全ダメージカット",
+     "target": "東城会の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会の特性を持つ味方へ40%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを20%加速",
+     "target": "東城会の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会の特性を持つ味方へバトルスキルCTを20%加速"
+    }
+   ]
+  },
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "だが俺にも、意地がある",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自身の最大HPを20%上昇とドンパチ・タイマン時に自身の反射はプラス効果解除の効果を受けない",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の最大HPを20%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の最大HPを20%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に自身の反射はプラス効果解除の効果を受けない",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に自身の反射はプラス効果解除の効果を受けない"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "揺るぎ無き守護者",
+   "cool_time": 15,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自身へ10.0秒間の挑発と反射(被ダメージの60%を攻撃者へ反射)と強壮(22000ダメージまでHP減少無効)※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身へ10.0秒間の挑発と反射(被ダメージの60%を攻撃者へ反射)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ10.0秒間の挑発と反射(被ダメージの60%を攻撃者へ反射)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "強壮(22000ダメージまでHP減少無効)",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ強壮(22000ダメージまでHP減少無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "威風凜然の極み",
+   "cool_time": 13,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "攻撃タイプ優先で敵3体へ5.0秒間の混乱と味方全体へ強壮(25000ダメージまでHP減少無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプ優先で敵3体へ5.0秒間の混乱",
+     "target": "攻撃タイプ優先で敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプ優先で敵3体へ5.0秒間の混乱"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体へ強壮(25000ダメージまでHP減少無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ強壮(25000ダメージまでHP減少無効)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "不動の覚悟",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身に不死(25%で致死ダメージをHP1で耐える)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身に不死(25%で致死ダメージをHP1で耐える)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に不死(25%で致死ダメージをHP1で耐える)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "明王の冥加",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の状態異常になる確率を100%減少と自身の付与する反射の与ダメージを20%強化（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の状態異常になる確率を100%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常になる確率を100%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の付与する反射の与ダメージを20%強化",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の付与する反射の与ダメージを20%強化"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "復権の拳",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃時60%の確率でHPが12%回復（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃時60%の確率でHPが12%回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃時60%の確率でHPが12%回復"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防御の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

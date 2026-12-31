@@ -1,0 +1,244 @@
+{
+ "character_cd": "c058a5be",
+ "character_name": "沢城丈(決戦)",
+ "sub_name": "信念の拳",
+ "master": {
+  "zukan_no": "591",
+  "zukan_no_status": "確定",
+  "epithet": "信念の拳",
+  "rarity": "KSR",
+  "zokusei": "陰",
+  "type": "攻",
+  "name_master": "沢城丈",
+  "yomi": "サワシロジョウ",
+  "sex": "M",
+  "first_date": "2022-11-10",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c058a5be/",
+  "news_url": "https://ryu.sega-online.jp/news/3172/",
+  "news_title": "救援イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c058a5be_[信念の拳]_沢城丈(決戦).json",
+ "source_hash": "22520b492eddd8ea",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "力づくで俺を止めてみろ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "近江と上裸と組長の特性を持つ味方の会心率・会心威力が40%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "近江と上裸と組長の特性を持つ味方の会心率・会心威力が40%上昇",
+     "target": "近江と上裸と組長の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "近江と上裸と組長の特性を持つ味方の会心率・会心威力が40%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "恐怖政治",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ攻撃力700%で回避不可攻撃とドンパチ・タイマン時に街の住人の特性を持つ敵へ攻撃力250%追撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力700%で回避不可攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力700%で回避不可攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に街の住人の特性を持つ敵へ攻撃力250%追撃",
+     "target": "街の住人の特性を持つ敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に街の住人の特性を持つ敵へ攻撃力250%追撃"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "志節堅固の極み",
+   "cool_time": 16,
+   "heat_gauge": 0,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力700%で強壮貫通攻撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力700%で強壮貫通攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力700%で強壮貫通攻撃"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "確固たる信念",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "襲撃部隊時倒した敵人数分奥義pt1獲得と状態異常になる確率を100%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "襲撃部隊時倒した敵人数分奥義pt1獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "襲撃部隊時倒した敵人数分奥義pt1獲得"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "状態異常になる確率を100%減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常になる確率を100%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "龍魚の入れ墨",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "近江と上裸と組長の特性を持つ味方の攻撃力を15%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "近江と上裸と組長の特性を持つ味方の攻撃力を15%上昇",
+     "target": "近江と上裸と組長の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "近江と上裸と組長の特性を持つ味方の攻撃力を15%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "近江の弾圧",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "街の住人の特性を持つ敵の防御力を15%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人の特性を持つ敵の防御力を15%減少",
+     "target": "街の住人の特性を持つ敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人の特性を持つ敵の防御力を15%減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "絶技奥義",
+   "slot_group": "奥義",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "背水の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "5分間、自連合の襲撃部隊の攻撃力7%上昇と迎撃部隊の防御力2%減少※戦績により攻撃力を0~4%上昇",
+   "level_note": "",
+   "note": "※戦績により攻撃力を0~4%上昇",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "5分間、自連合の襲撃部隊の攻撃力7%上昇",
+     "target": "自連合の襲撃部隊",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "5分間、自連合の襲撃部隊の攻撃力7%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "迎撃部隊の防御力2%減少",
+     "target": "迎撃部隊",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "迎撃部隊の防御力2%減少"
+    }
+   ]
+  }
+ ]
+}

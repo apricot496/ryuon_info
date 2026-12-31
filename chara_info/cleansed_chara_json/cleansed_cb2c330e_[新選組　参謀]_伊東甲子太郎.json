@@ -1,0 +1,174 @@
+{
+ "character_cd": "cb2c330e",
+ "character_name": "伊東甲子太郎",
+ "sub_name": "新選組　参謀",
+ "master": {
+  "zukan_no": "211",
+  "zukan_no_status": "確定",
+  "epithet": "新選組　参謀",
+  "rarity": "SSR",
+  "zokusei": "陰",
+  "type": "補",
+  "name_master": "伊東甲子太郎",
+  "yomi": "イトウカシタロウ",
+  "sex": "M",
+  "first_date": "2020-02-16",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cb2c330e/",
+  "news_url": "https://ryu.sega-online.jp/news/953/",
+  "news_title": "2/17（月）近藤勇、伊東甲子太郎がSSRで登場！強襲イベントステップアップガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_cb2c330e_[新選組　参謀]_伊東甲子太郎.json",
+ "source_hash": "4023b446684a4b9d",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "余計な手出しは結構",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の状態異常にする確率を10%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の状態異常にする確率を10%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の状態異常にする確率を10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "不遜なる功名心",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "HPが低い敵3体へ70%で4.0秒間の混乱と防御力を7.0秒間32%低下（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HPが低い敵3体へ70%で4.0秒間の混乱",
+     "target": "HPが低い敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "HPが低い敵3体へ70%で4.0秒間の混乱"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御力を7.0秒間32%低下",
+     "target": "HPが低い敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "HPが低い敵3体へ防御力を7.0秒間32%低下"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "剛撃の極み",
+   "cool_time": 10,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵単体へ回避不可で8000の固定ダメージ（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ回避不可で8000の固定ダメージ",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ回避不可で8000の固定ダメージ"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "堅守協調の心得・陰",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自パーティの陰属性キャラクター1体につき防御力が6%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自パーティの陰属性キャラクター1体につき防御力が6%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自パーティの陰属性キャラクター1体につき防御力が6%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "秘められた大望",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "陰属性の味方人数×5%状態異常になる確率を減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "陰属性の味方人数×5%状態異常になる確率を減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "陰属性の味方人数×5%状態異常になる確率を減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連鎖の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

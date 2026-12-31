@@ -1,0 +1,229 @@
+{
+ "character_cd": "ca972109",
+ "character_name": "勝麟太郎(維新極)",
+ "sub_name": "幕府軍艦奉行並",
+ "master": {
+  "zukan_no": "770",
+  "zukan_no_status": "確定",
+  "epithet": "幕府軍艦奉行並",
+  "rarity": "KSR",
+  "zokusei": "技",
+  "type": "補",
+  "name_master": "勝麟太郎",
+  "yomi": "カツリンタロウ",
+  "sex": "M",
+  "first_date": "2023-12-13",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/ca972109/",
+  "news_url": "https://ryu.sega-online.jp/news/4064/",
+  "news_title": "新堀 松輔(維新極)、勝 麟太郎(維新極)が登場！維新極スナイプガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_ca972109_[幕府軍艦奉行並]_勝麟太郎(維新極).json",
+ "source_hash": "4a8335b3eba2accd",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "新選組を使うときがきたな",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "補助タイプの味方の防御力が20%上昇とドンパチ・タイマン時に無敵はプラス効果解除の効果を受けない",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方の防御力が20%上昇",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方の防御力が20%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に無敵はプラス効果解除の効果を受けない",
+     "target": "無敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に無敵はプラス効果解除の効果を受けない"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "巧妙な計略",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)※迎撃優先でバトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※迎撃優先でバトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "暗中飛躍の極み",
+   "cool_time": 14,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵3体へ6.0秒間の封印とドンパチ・タイマン時にバトルスキルCTを30%減速（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ6.0秒間の封印",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ6.0秒間の封印"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時にバトルスキルCTを30%減速",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵3体へバトルスキルCTを30%減速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "海軍総括",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "一度のBSやHACTで受ける味方への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より受けるダメージが20%減少(最高値のみ適用)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "一度のBSやHACTで受ける味方への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より受けるダメージが20%減少(最高値のみ適用)",
+     "target": "一度のBSやHACTで受ける味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "一度のBSやHACTで受ける味方への複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より受けるダメージが20%減少(最高値のみ適用)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "太い人脈",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "補助タイプの味方へ12%分状態異常を除く全ダメージカットとバトルスキルCTを10%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方へ12%分状態異常を除く全ダメージカット",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方へ12%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを10%加速",
+     "target": "補助タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方へバトルスキルCTを10%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "争いの火種",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "全味方の防御力を10%上昇とドンパチ・タイマン時に和服と維新の特性を持つ味方のBS・HACTによる無敵の効果を1回増加（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の防御力を10%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の防御力を10%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に和服と維新の特性を持つ味方のBS・HACTによる無敵の効果を1回増加",
+     "target": "和服と維新の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に和服と維新の特性を持つ味方のBS・HACTによる無敵の効果を1回増加"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "忍耐の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

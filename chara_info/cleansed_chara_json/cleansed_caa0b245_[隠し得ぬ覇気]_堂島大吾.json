@@ -1,0 +1,174 @@
+{
+ "character_cd": "caa0b245",
+ "character_name": "堂島大吾",
+ "sub_name": "隠し得ぬ覇気",
+ "master": {
+  "zukan_no": "231",
+  "zukan_no_status": "確定",
+  "epithet": "隠し得ぬ覇気",
+  "rarity": "SSR",
+  "zokusei": "体",
+  "type": "回",
+  "name_master": "堂島大吾",
+  "yomi": "ドウジマダイゴ",
+  "sex": "M",
+  "first_date": "2020-03-25",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/caa0b245/",
+  "news_url": "https://ryu.sega-online.jp/news/1067/",
+  "news_title": "レジェンドキャラクターSSR堂島大吾登場！レジェンドフェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_caa0b245_[隠し得ぬ覇気]_堂島大吾.json",
+ "source_hash": "1e9f4c0c30b6c045",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "今の俺には“力”がある",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "バトル開始時に敵ヒートゲージ500減少(ドンパチ時)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に敵ヒートゲージ500減少(ドンパチ時)",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に敵ヒートゲージ500減少(ドンパチ時)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "六代目の帰還",
+   "cool_time": 11,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体へ強壮(20000ダメージまでHP減少無効)とマイナス効果解除（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体へ強壮(20000ダメージまでHP減少無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ強壮(20000ダメージまでHP減少無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "マイナス効果解除",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へマイナス効果解除"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "癒しの極み・真",
+   "cool_time": 5,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "味方全体のHPを12.0秒間1秒毎に5%継続回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体のHPを12.0秒間1秒毎に5%継続回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のHPを12.0秒間1秒毎に5%継続回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "盤石なる基盤",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃時50%の確率で防御力が12%ずつ上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃時50%の確率で防御力が12%ずつ上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃時50%の確率で防御力が12%ずつ上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "不動明王の加護",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "麻痺状態になる確率を30%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "麻痺状態になる確率を30%減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "麻痺状態になる確率を30%減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連鎖の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

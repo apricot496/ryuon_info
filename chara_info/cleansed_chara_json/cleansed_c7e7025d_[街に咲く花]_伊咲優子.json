@@ -1,0 +1,319 @@
+{
+ "character_cd": "c7e7025d",
+ "character_name": "伊咲優子",
+ "sub_name": "街に咲く花",
+ "master": {
+  "zukan_no": "102",
+  "zukan_no_status": "確定",
+  "epithet": "街に咲く花",
+  "rarity": "SSR",
+  "zokusei": "心",
+  "type": "回",
+  "name_master": "伊咲優子",
+  "yomi": "イサキユウコ",
+  "sex": "F",
+  "first_date": "2019-03-19",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c7e7025d/",
+  "news_url": "https://ryu.sega-online.jp/news/168/",
+  "news_title": "仲間と協力してボスを撃破しよう！「徒花の拳闘士」"
+ },
+ "source_file": "raw_chara_json/raw_c7e7025d_[街に咲く花]_伊咲優子.json",
+ "source_hash": "3ea8c8b921869180",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "ボススキル",
+   "slot_group": "ボススキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方へ10%分状態異常を除く全ダメージカット/敵味方全体の状態異常者1人毎にボスのスキルCTを50%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方へ10%分状態異常を除く全ダメージカット",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方へ10%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵味方全体の状態異常者1人毎にボスのスキルCTを50%加速",
+     "target": "ボス",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵味方全体の状態異常者1人毎にボスのスキルCTを50%加速"
+    }
+   ]
+  },
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "今日はどのお花にしますか？",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の状態異常になる確率が10%減少",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の状態異常になる確率が10%減少",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の状態異常になる確率が10%減少"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "溢れる慈愛",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "状態異常の味方優先で4体の状態異常回復と自身のHPを36%回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常の味方優先で4体の状態異常回復",
+     "target": "状態異常の味方優先で4体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常の味方優先で4体の状態異常回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身のHPを36%回復",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のHPを36%回復"
+    }
+   ]
+  },
+  {
+   "slot": "絶技バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "溢れる慈愛",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "状態異常の味方優先で4体の状態異常回復と残HPの低い味方2体のHPを44%回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常の味方優先で4体の状態異常回復",
+     "target": "状態異常の味方優先で4体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常の味方優先で4体の状態異常回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "残HPの低い味方2体のHPを44%回復",
+     "target": "残HPの低い味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方2体のHPを44%回復"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "癒しの極み・真",
+   "cool_time": 5,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "味方全体のHPを7.0秒間1秒毎に5%継続回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体のHPを7.0秒間1秒毎に5%継続回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のHPを7.0秒間1秒毎に5%継続回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "堅守協調の心得・心",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自パーティの心属性キャラクター1体につき防御力が5%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自パーティの心属性キャラクター1体につき防御力が5%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自パーティの心属性キャラクター1体につき防御力が5%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "1",
+   "skill_name": "不屈の極意",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "封印状態になる確率を18%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "封印状態になる確率を18%減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "封印状態になる確率を18%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "自己治癒の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃時10%の確率でHPが24%回復（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃時10%の確率でHPが24%回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃時10%の確率でHPが24%回復"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "2",
+   "skill_name": "不怯の極意",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "麻痺状態になる確率を18%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "麻痺状態になる確率を18%減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "麻痺状態になる確率を18%減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "回復の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "絶技奥義",
+   "slot_group": "奥義",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "活性の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自分のコストが10%回復",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自分のコストが10%回復",
+     "target": "自分",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自分のコストが10%回復"
+    }
+   ]
+  }
+ ]
+}

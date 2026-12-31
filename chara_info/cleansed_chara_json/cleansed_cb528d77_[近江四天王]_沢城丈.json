@@ -1,0 +1,319 @@
+{
+ "character_cd": "cb528d77",
+ "character_name": "沢城丈",
+ "sub_name": "近江四天王",
+ "master": {
+  "zukan_no": "162",
+  "zukan_no_status": "確定",
+  "epithet": "近江四天王",
+  "rarity": "SSR",
+  "zokusei": "技",
+  "type": "攻",
+  "name_master": "沢城丈",
+  "yomi": "サワシロジョウ",
+  "sex": "M",
+  "first_date": "2019-11-07",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cb528d77/",
+  "news_url": "https://ryu.sega-online.jp/news/710/",
+  "news_title": "沢城丈がSSRで降臨！四天王クライマックスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_cb528d77_[近江四天王]_沢城丈.json",
+ "source_hash": "07995bbc49e8b13f",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "さあ 楽しませてくれ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の有利属性への攻撃力が10%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の有利属性への攻撃力が10%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の有利属性への攻撃力が10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "さあ 楽しませてくれ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "【タイマン専用】出血状態の敵へ回復不可とスキルCT30%減速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "【タイマン専用】出血状態の敵へ回復不可",
+     "target": "出血状態の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "【タイマン専用】出血状態の敵へ回復不可"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "スキルCT30%減速",
+     "target": "出血状態の敵",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "出血状態の敵へスキルCT30%減速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "木端微塵斬",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ攻撃力200%で2回攻撃と敵編成の体属性数×80%の攻撃力で敵3体追撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力200%で2回攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力200%で2回攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵編成の体属性数×80%の攻撃力で敵3体追撃",
+     "target": "敵編成の体属性数×80%の攻撃力で敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵編成の体属性数×80%の攻撃力で敵3体追撃"
+    }
+   ]
+  },
+  {
+   "slot": "絶技バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "木端微塵斬",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ攻撃力200%で2回攻撃と敵編成の体属性数×100%の攻撃力で敵3体追撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力200%で2回攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力200%で2回攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵編成の体属性数×100%の攻撃力で敵3体追撃",
+     "target": "敵編成の体属性数×100%の攻撃力で敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵編成の体属性数×100%の攻撃力で敵3体追撃"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "真剣の極み・真",
+   "cool_time": 5,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵全体へ65%で出血(12秒でHP8％減少)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体へ65%で出血(12秒でHP8％減少)",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ65%で出血(12秒でHP8％減少)"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "真剣の極み・真",
+   "cool_time": 5,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵全体へ70%で出血(12秒でHP12%減少)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体へ70%で出血(12秒でHP12%減少)",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ70%で出血(12秒でHP12%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "鮮血",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃時10％の確率で出血付与(10秒間でHP10%減少)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃時10％の確率で出血付与(10秒間でHP10%減少)",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃時10％の確率で出血付与(10秒間でHP10%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "1",
+   "skill_name": "鮮血",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "通常攻撃時25%の確率で出血付与(10秒間でHP10%減少)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃時25%の確率で出血付与(10秒間でHP10%減少)",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃時25%の確率で出血付与(10秒間でHP10%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "不信",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "味方不在人数×14%攻撃力上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方不在人数×14%攻撃力上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方不在人数×14%攻撃力上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "2",
+   "skill_name": "不信",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "味方不在人数×20%攻撃力上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方不在人数×20%攻撃力上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方不在人数×20%攻撃力上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス闇討",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

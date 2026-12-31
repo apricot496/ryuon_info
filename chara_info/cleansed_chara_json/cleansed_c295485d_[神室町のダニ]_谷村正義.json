@@ -1,0 +1,334 @@
+{
+ "character_cd": "c295485d",
+ "character_name": "谷村正義",
+ "sub_name": "神室町のダニ",
+ "master": {
+  "zukan_no": "139",
+  "zukan_no_status": "確定",
+  "epithet": "神室町のダニ",
+  "rarity": "SSR",
+  "zokusei": "陽",
+  "type": "補",
+  "name_master": "谷村正義",
+  "yomi": "タニムラマサヨシ",
+  "sex": "M",
+  "first_date": "2019-08-29",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c295485d/",
+  "news_url": "https://ryu.sega-online.jp/news/534/",
+  "news_title": "8/30（金）谷村正義と伊達真、二人の刑事がSSRで登場するステップアップ極ガチャ開催！（9/18 21:15更新）"
+ },
+ "source_file": "raw_chara_json/raw_c295485d_[神室町のダニ]_谷村正義.json",
+ "source_hash": "f5dddf276711d23f",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "気合入れて頑張ってください",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "陽属性の味方のスキルCT15%加速と被状態異常確率を15%減少",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "陽属性の味方のスキルCT15%加速",
+     "target": "陽属性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "陽属性の味方のスキルCT15%加速"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "被状態異常確率を15%減少",
+     "target": "陽属性の味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "陽属性の味方の被状態異常確率を15%減少"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "亜細亜街流喧嘩術",
+   "cool_time": 11,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵ランダム2回攻撃力200%攻撃し与ダメージ60%分回復と味方3体マイナス効果解除（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵ランダム2回攻撃力200%攻撃",
+     "target": "敵ランダム",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵ランダム2回攻撃力200%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "1",
+     "item_text": "与ダメージ60%分回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "与ダメージ60%分回復"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "味方3体マイナス効果解除",
+     "target": "味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方3体マイナス効果解除"
+    }
+   ]
+  },
+  {
+   "slot": "絶技バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "亜細亜街流喧嘩術",
+   "cool_time": 11,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵ランダム3回攻撃力220%攻撃し与ダメージ60%分回復と味方3体マイナス効果解除（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵ランダム3回攻撃力220%攻撃",
+     "target": "敵ランダム",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵ランダム3回攻撃力220%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "1",
+     "item_text": "与ダメージ60%分回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "与ダメージ60%分回復"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "味方3体マイナス効果解除",
+     "target": "味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方3体マイナス効果解除"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "狙い撃ちの極み・真",
+   "cool_time": 5,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力140%で3回の連打攻撃と70%で7秒間の封印（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力140%で3回の連打攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力140%で3回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "70%で7秒間の封印",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ70%で7秒間の封印"
+    }
+   ]
+  },
+  {
+   "slot": "絶技ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "狙い撃ちの極み・真",
+   "cool_time": 5,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力200%で3回の連打攻撃と84%で7秒間の封印（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力200%で3回の連打攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力200%で3回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "84%で7秒間の封印",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ84%で7秒間の封印"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "属性得手の心得・陰",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "陰属性の敵に対して攻撃力が14%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "陰属性の敵に対して攻撃力が14%上昇",
+     "target": "陰属性の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "陰属性の敵に対して攻撃力が14%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "1",
+   "skill_name": "属性得手の極意・陰",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "陰属性の敵に対して攻撃力が24%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "陰属性の敵に対して攻撃力が24%上昇",
+     "target": "陰属性の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "陰属性の敵に対して攻撃力が24%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "制縛の兵法",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃時12%の確率で6.0秒間の封印付与（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃時12%の確率で6.0秒間の封印付与",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃時12%の確率で6.0秒間の封印付与"
+    }
+   ]
+  },
+  {
+   "slot": "絶技アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "絶技",
+   "slot_no": "2",
+   "skill_name": "制縛の兵法・極",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃時40%の確率で6.0秒間の封印付与（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃時40%の確率で6.0秒間の封印付与",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃時40%の確率で6.0秒間の封印付与"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連撃の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

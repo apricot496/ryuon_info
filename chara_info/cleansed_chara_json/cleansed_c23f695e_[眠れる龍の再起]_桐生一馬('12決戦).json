@@ -1,0 +1,364 @@
+{
+ "character_cd": "c23f695e",
+ "character_name": "桐生一馬('12決戦)",
+ "sub_name": "眠れる龍の再起",
+ "master": {
+  "zukan_no": "1126",
+  "zukan_no_status": "確定",
+  "epithet": "眠れる龍の再起",
+  "rarity": "UR",
+  "zokusei": "陽",
+  "type": "回",
+  "name_master": "桐生一馬",
+  "yomi": "キリュウカズマ",
+  "sex": "M",
+  "first_date": "2026-02-10",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c23f695e/",
+  "news_url": "https://ryu.sega-online.jp/news/5284/",
+  "news_title": "新UR桐生 一馬('12決戦)、相沢 聖人('12決戦)が登場！極フェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c23f695e_[眠れる龍の再起]_桐生一馬('12決戦).json",
+ "source_hash": "7bcb6b3dc43b489e",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "力の差、一度だけ味あわせてやる",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "回復タイプの味方の防御力を40%上昇とバトル開始時に6.0秒間の無敵(2回)/回復タイプの味方の無敵はプラス効果解除の影響を受けない/ドンパチ・タイマン時に自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)回復タイプの味方に6.0秒間の無敵(3回)と敵全体へ5.0秒間の恐怖(行動が70%の確率で失敗)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方の防御力を40%上昇",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方の防御力を40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に6.0秒間の無敵(2回)",
+     "target": "回復タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に回復タイプの味方に6.0秒間の無敵(2回)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復タイプの味方の無敵はプラス効果解除の影響を受けない",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの味方の無敵はプラス効果解除の影響を受けない"
+    },
+    {
+     "item_no": 4,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)回復タイプの味方に6.0秒間の無敵(3回)",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)回復タイプの味方に6.0秒間の無敵(3回)"
+    },
+    {
+     "item_no": 5,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体へ5.0秒間の恐怖(行動が70%の確率で失敗)",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ5.0秒間の恐怖(行動が70%の確率で失敗)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "頂点断ちの熱拳",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の特殊効果回復と7.0秒間の特殊効果予防(特殊効果を1回まで無効)と残HPの低い味方3体のHPを35%回復と敵3体へ総回復量46%分の固定ダメージ（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の特殊効果回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の特殊効果回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "7.0秒間の特殊効果予防(特殊効果を1回まで無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に7.0秒間の特殊効果予防(特殊効果を1回まで無効)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "残HPの低い味方3体のHPを35%回復",
+     "target": "残HPの低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方3体のHPを35%回復"
+    },
+    {
+     "item_no": 4,
+     "group_no": "3",
+     "depends_on": "3",
+     "item_text": "敵3体へ総回復量46%分の固定ダメージ",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ総回復量46%分の固定ダメージ"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "志操堅固の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "ドンパチ・タイマン時に自身へ1.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)/味方全体の特殊効果回復と7.0秒間の特殊効果予防(特殊効果を2回まで無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に自身へ1.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に自身へ1.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の特殊効果回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の特殊効果回復"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "7.0秒間の特殊効果予防(特殊効果を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に7.0秒間の特殊効果予防(特殊効果を2回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "志操堅固の極み",
+   "cool_time": 15,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "ドンパチ・タイマン時に自身へ1.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)/味方全体の特殊効果回復と7.0秒間の特殊効果予防(特殊効果を2回まで無効)とドンパチ・タイマン時に回復タイプの味方のHPを4.0秒間0.5秒毎に80%継続回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に自身へ1.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に自身へ1.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の特殊効果回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の特殊効果回復"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "7.0秒間の特殊効果予防(特殊効果を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に7.0秒間の特殊効果予防(特殊効果を2回まで無効)"
+    },
+    {
+     "item_no": 4,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に回復タイプの味方のHPを4.0秒間0.5秒毎に80%継続回復",
+     "target": "回復タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に回復タイプの味方のHPを4.0秒間0.5秒毎に80%継続回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "宿命決着の一撃",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチの迎撃部隊編成のBS・HACTで味方の特殊効果解除時に自身を除く味方2体のバトルスキルCTを30%進行と敵3体へ5秒間の恐怖(行動が70%の確率で失敗)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの迎撃部隊編成のBS・HACTで味方の特殊効果解除時に自身を除く味方2体のバトルスキルCTを30%進行",
+     "target": "自身を除く味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの迎撃部隊編成のBS・HACTで味方の特殊効果解除時に自身を除く味方2体のバトルスキルCTを30%進行"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵3体へ5秒間の恐怖(行動が70%の確率で失敗)",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ5秒間の恐怖(行動が70%の確率で失敗)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "一度きりの圧倒",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の特殊効果になる確率を120%減少と全味方のBS・HACTの消費ゲージ増加を1強化（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の特殊効果になる確率を120%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の特殊効果になる確率を120%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "全味方のBS・HACTの消費ゲージ増加を1強化",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方のBS・HACTの消費ゲージ増加を1強化"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "力の差の刻印",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチの迎撃部隊編成時に自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)敵の攻撃力を5秒間40%減少と敵のヒートゲージを300減少※5秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※5秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの迎撃部隊編成時に自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)敵の攻撃力を5秒間40%減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの迎撃部隊編成時に自身がBS・HACTで特殊効果の対象になったとき(防いでも発動)敵の攻撃力を5秒間40%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵のヒートゲージを300減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のヒートゲージを300減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "防護の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

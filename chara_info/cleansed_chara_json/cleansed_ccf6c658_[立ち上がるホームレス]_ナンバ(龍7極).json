@@ -1,0 +1,209 @@
+{
+ "character_cd": "ccf6c658",
+ "character_name": "ナンバ(龍7極)",
+ "sub_name": "立ち上がるホームレス",
+ "master": {
+  "zukan_no": "625",
+  "zukan_no_status": "確定",
+  "epithet": "立ち上がるホームレス",
+  "rarity": "KSR",
+  "zokusei": "心",
+  "type": "補",
+  "name_master": "ナンバ",
+  "yomi": "ナンバ",
+  "sex": "M",
+  "first_date": "2023-01-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/ccf6c658/",
+  "news_url": "https://ryu.sega-online.jp/news/3331/",
+  "news_title": "KSR\"ナンバ(龍7極)\"登場！極フェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_ccf6c658_[立ち上がるホームレス]_ナンバ(龍7極).json",
+ "source_hash": "4304ec0c9f7bbe05",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "一発でも殴ってから死んでやる！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "街の住人の特性を持つ味方のバトルスキルCTが25%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人の特性を持つ味方のバトルスキルCTが25%加速",
+     "target": "街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人の特性を持つ味方のバトルスキルCTが25%加速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "元看護師の見立て",
+   "cool_time": 11,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "攻撃タイプ優先で敵2体へ3.0秒間の麻痺とドンパチ・タイマン時にバトルスキルCTを30%後退（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプ優先で敵2体へ3.0秒間の麻痺",
+     "target": "攻撃タイプ優先で敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプ優先で敵2体へ3.0秒間の麻痺"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時にバトルスキルCTを30%後退",
+     "target": "攻撃タイプ優先で敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に攻撃タイプ優先で敵2体へバトルスキルCTを30%後退"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "意気消沈の極み",
+   "cool_time": 10,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "敵全体へ90%でプラス効果解除（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体へ90%でプラス効果解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ90%でプラス効果解除"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "ナイチンゲールの教え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減と自身のバトルスキルCTを10%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身のバトルスキルCTを10%加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のバトルスキルCTを10%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "ヤケクソの心意気",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に攻撃タイプの敵の攻撃力を10%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に攻撃タイプの敵の攻撃力を10%減少",
+     "target": "攻撃タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に攻撃タイプの敵の攻撃力を10%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "応急処置の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "補助タイプの味方へ12%分状態異常を除く全ダメージカット（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "補助タイプの味方へ12%分状態異常を除く全ダメージカット",
+     "target": "補助タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "補助タイプの味方へ12%分状態異常を除く全ダメージカット"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "忍耐の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

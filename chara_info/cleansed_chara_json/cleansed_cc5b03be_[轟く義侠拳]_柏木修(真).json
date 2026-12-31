@@ -1,0 +1,284 @@
+{
+ "character_cd": "cc5b03be",
+ "character_name": "柏木修(真)",
+ "sub_name": "轟く義侠拳",
+ "master": {
+  "zukan_no": "1048",
+  "zukan_no_status": "確定",
+  "epithet": "轟く義侠拳",
+  "rarity": "UR",
+  "zokusei": "陽",
+  "type": "防",
+  "name_master": "柏木修",
+  "yomi": "カシワギオサム",
+  "sex": "M",
+  "first_date": "2025-09-02",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cc5b03be/",
+  "news_url": "https://ryu.sega-online.jp/news/5053/",
+  "news_title": "スクラッチで豪華報酬をゲットしよう！「恥じらいラビット・チェイス」開催！"
+ },
+ "source_file": "raw_chara_json/raw_cc5b03be_[轟く義侠拳]_柏木修(真).json",
+ "source_hash": "ea6ad17446f0ec50",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "勝たなきゃ意味がねえんだ！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "防御タイプの味方の防御力が30%上昇とドンパチ・タイマン時に防御タイプの味方の再起はプラス効果解除の影響を受けない",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御タイプの味方の防御力が30%上昇",
+     "target": "防御タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの味方の防御力が30%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に防御タイプの味方の再起はプラス効果解除の影響を受けない",
+     "target": "防御タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に防御タイプの味方の再起はプラス効果解除の影響を受けない"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "仁義の闘魂拳",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "防御タイプの味方に再起(致死ダメージ時にHP40%で復帰)とドンパチ・タイマン時に敵全体のバトルスキルCTを7.0秒間30%減速（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御タイプの味方に再起(致死ダメージ時にHP40%で復帰)",
+     "target": "防御タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの味方に再起(致死ダメージ時にHP40%で復帰)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵全体のバトルスキルCTを7.0秒間30%減速",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵全体のバトルスキルCTを7.0秒間30%減速"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "力戦奮闘の極み",
+   "cool_time": 14,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "味方全体のHPを30%回復と敵2体へ防御力800%攻撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体のHPを30%回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のHPを30%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵2体へ防御力800%攻撃",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ防御力800%攻撃"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "力戦奮闘の極み",
+   "cool_time": 14,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "味方全体のHPを40%回復と敵2体へ防御力450%で2回の連打攻撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体のHPを40%回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のHPを40%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵2体へ防御力450%で2回の連打攻撃",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ防御力450%で2回の連打攻撃"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "剛毅の決断",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "防御タイプの味方へ12%分状態異常を除く全ダメージカットとドンパチ・タイマン時に自身が敵から受ける通常攻撃の連撃数増加数を2減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御タイプの味方へ12%分状態異常を除く全ダメージカット",
+     "target": "防御タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの味方へ12%分状態異常を除く全ダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に自身が敵から受ける通常攻撃の連撃数増加数を2減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に自身が敵から受ける通常攻撃の連撃数増加数を2減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "不屈の気概",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマン時に味方が再起する度に全味方に5.0秒間の無敵(受ける攻撃を1回まで無効)と敵2体へ5.0秒間の暗闇(攻撃が当たる確率を50%減少)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に味方が再起する度に全味方に5.0秒間の無敵(受ける攻撃を1回まで無効)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に味方が再起する度に全味方に5.0秒間の無敵(受ける攻撃を1回まで無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵2体へ5.0秒間の暗闇(攻撃が当たる確率を50%減少)",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ5.0秒間の暗闇(攻撃が当たる確率を50%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "猛志の一撃",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減と全味方の防御力を10%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "迎撃部隊時倒された味方人数分敵の奥義pt上昇量を1低減"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "全味方の防御力を10%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の防御力を10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス闇討",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

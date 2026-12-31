@@ -1,0 +1,184 @@
+{
+ "character_cd": "ca45eafa",
+ "character_name": "ナンバ(龍7)",
+ "sub_name": "訳あってホームレス",
+ "master": {
+  "zukan_no": "439",
+  "zukan_no_status": "確定",
+  "epithet": "訳あってホームレス",
+  "rarity": "SSR",
+  "zokusei": "体",
+  "type": "補",
+  "name_master": "ナンバ",
+  "yomi": "ナンバ",
+  "sex": "M",
+  "first_date": "2021-10-31",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/ca45eafa/",
+  "news_url": "https://ryu.sega-online.jp/news/2495/",
+  "news_title": "11/1『龍が如く７』ナンバ、足立、紗栄子が新SSRで登場！すごろくイベント特効のガチャが開催！"
+ },
+ "source_file": "raw_chara_json/raw_ca45eafa_[訳あってホームレス]_ナンバ(龍7).json",
+ "source_hash": "56d6103cfca41710",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "あぁー！　わかったよもう！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "街の住人の特性を持つ味方の攻撃力が20%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人の特性を持つ味方の攻撃力が20%上昇",
+     "target": "街の住人の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人の特性を持つ味方の攻撃力が20%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ホームレスプライド",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体へ7.0秒間無敵(受ける攻撃を1回まで無効)と会心率を24.0%上昇、さらに街の住人特性を持つ味方のスキルCTを7.0秒間26%加速※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体へ7.0秒間無敵(受ける攻撃を1回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ7.0秒間無敵(受ける攻撃を1回まで無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "会心率を24.0%上昇、さらに街の住人特性を持つ味方のスキルCTを7.0秒間26%加速",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ会心率を24.0%上昇、さらに街の住人特性を持つ味方のスキルCTを7.0秒間26%加速"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "強者応援の極み",
+   "cool_time": 20,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "攻撃力の高い味方2体の攻撃力を9.0秒間46%上昇とヒートゲージを300増加（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃力の高い味方2体の攻撃力を9.0秒間46%上昇",
+     "target": "攻撃力の高い味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方2体の攻撃力を9.0秒間46%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートゲージを300増加",
+     "target": "攻撃力の高い味方2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方2体のヒートゲージを300増加"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "人のありがたみ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身へ街の住人の特性をもつ味方人数×5%ヒートアクションCT加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身へ街の住人の特性をもつ味方人数×5%ヒートアクションCT加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ街の住人の特性をもつ味方人数×5%ヒートアクションCT加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "人のために働く",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "街の住人の特性を持つ味方人数×35%状態異常になる確率を減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "街の住人の特性を持つ味方人数×35%状態異常になる確率を減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "街の住人の特性を持つ味方人数×35%状態異常になる確率を減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "超攻撃の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

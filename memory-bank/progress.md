@@ -16,7 +16,16 @@
 - 2026-12-29 方針: GitHub Actions 運用。全件取得は行わない（dev_04 は diff のみ、dev_07 は master_first_release の最新 news_no−30 から最新まで取得し未登録キャラだけ照合、news_cache 不使用）。マスタは `master_〇〇.csv` 形式に改名（master_zukan_no / master_name / master_zokusei_type / master_chara / master_first_release / master_chara_table）。`dev_01_refetch_updated.py`: アップデート対象キャラの raw を `raw_chara_html/old/`・`raw_chara_json/old/` に `_YYYYMMDD` 付きで退避してから取り直す（アップデートのお知らせの書き方が統一されていないため自動検出はしない。ローカルでキャラページ URL かキャラコードを指定して手動実行）
 - GitHub Actions: `.github/workflows/update_chara.yml`（毎日18:00 JST＋手動、dev_01〜08 の diff → `chara_info/ci_check.py` で要確認をジョブサマリへ → 変更を直接コミット）。`requirements-ci.txt`、`.gitignore`（スクショ・crops は除外、icon_imgs・news_cache はコミット）、`.gitattributes`（CSV は改行変換なし）。dev_01 diff は既存キャラに到達しないと異常終了。2026-12-29 ローカル通し実行で新キャラ リリ(聖夜) を仮 No.1277・初登場 2026-12-29 で取得。2026-12-30 git 初期化・GitHub（apricot496/ryuon_info, private）へ push 済み（作者は noreply アドレス）。メモ・指示書.md・要件定義書・chara_info/要件定義.md・.claude/・.vscode/ はコミット対象外
 
+- `chara_info/dev_09_skill_text.py`: raw_chara_json から `cleansed_chara_json/cleansed_<cd>_<名前>.json`（キャラ別、スキル枠ごとに text_raw と items。10,249枠・16,487項目）を作成。source_hash（raw の内容ハッシュ）で差分のみ再作成、raw 更新時は前版を `cleansed_chara_json/old/` に `_YYYYMMDD` 付きで退避、raw 削除キャラも退避、規則変更時は上書き、`--all` で全再作成。旧 skill_master/*.csv は削除。"master" に master_chara_table.csv の図鑑番号・属性・タイプ・レアリティ・初登場日・URL 等（マスタ変更時は上書き）。分割規則: レベル最大時注記→level_note、括弧外※→note、括弧外「/」・述語後の「と」「し」で分割
+- ルール表 `chara_info/rules/`: mode_rules.csv（モード別編成）、target_rules.csv（対象選択）、dict_effect_seed.csv（効果語彙・ストーリー/救援で味方から無効の効果）、mode_modifiers.csv（タイマン固定ダメ等0.5倍・攻撃支援・特効ボーナス）、combo_bonus.csv（総連撃→Pt上昇%）、glossary.csv（ゲージ単位、連撃数、迎撃部隊の持ち越し・同時マッチ合算、Pt%加算など）
+
+- `chara_info/master_ougi/`: fetch_ougi_news.py（直下の ougi_links / maintenance_hit_words / update_hit_words / ougi_table_urls の239記事を news_html/ にキャッシュ）→ build_master_ougi.py で ougi_history.csv（ニュースの奥義記載610行: 新規/紹介/キャラ紹介/調整前/調整後）と master_ougi.csv（30奥義×Lv1〜5）。Lv1 はキャラページ（raw_chara_html）の現行表示を優先、Lv2〜5 は最新ニュース。Lv2〜5 不明: ボス貫通闇討・ボス闇討(効果)・命中・攻撃の陣・特攻・逆境2種・防御の陣
+  - 2026-12-31: 全30奥義×Lv埋め済み（147行）。文章のみの調整（効果値・必要奥義pt）も解析、ref_urls 列追加。手動修正は manual_overrides.csv。残る要確認: 仁王の構え Lv2〜5
+
 **Not started / backlog**
+
+- 正規化（dev_10）: 表記統一・省略主語の補完・発動条件/対象/効果種別/値への分解
+- アプリ（静的サイト / Cloudflare Pages）は正規化後
 
 - 出力HTMLの内容レビュー
 

@@ -1,0 +1,184 @@
+{
+ "character_cd": "c8646f84",
+ "character_name": "三田聖",
+ "sub_name": "自称サンタクロース",
+ "master": {
+  "zukan_no": "75",
+  "zukan_no_status": "確定",
+  "epithet": "自称サンタクロース",
+  "rarity": "SSR",
+  "zokusei": "心",
+  "type": "防",
+  "name_master": "三田聖",
+  "yomi": "ミタヒジリ",
+  "sex": "M",
+  "first_date": "2018-12-17",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c8646f84/",
+  "news_url": "https://ryu.sega-online.jp/news/46/",
+  "news_title": "スクラッチイベントのおまけ付き！ピックアップ極ガチャ開催！（12/17 22:45更新）"
+ },
+ "source_file": "raw_chara_json/raw_c8646f84_[自称サンタクロース]_三田聖.json",
+ "source_hash": "31c2f9a0ba4341fc",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "俺がサンタクロースだ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "心属性の味方の防御力が10%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "心属性の味方の防御力が10%上昇",
+     "target": "心属性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "心属性の味方の防御力が10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "聖夜の啖呵",
+   "cool_time": 15,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自身へ12.0秒間の挑発と9.0秒間回避率を25.0%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身へ12.0秒間の挑発",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ12.0秒間の挑発"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "9.0秒間回避率を25.0%上昇",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ9.0秒間回避率を25.0%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "質実剛健の極み・真",
+   "cool_time": 5,
+   "heat_gauge": 7,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力560%攻撃と残HPが低い味方3体の回避率を8.0秒間23.0%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力560%攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力560%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "残HPが低い味方3体の回避率を8.0秒間23.0%上昇",
+     "target": "残HPが低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPが低い味方3体の回避率を8.0秒間23.0%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "気魂横溢の心得・防",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ヒートゲージ5以上のとき防御力が9%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートゲージ5以上のとき防御力が9%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ヒートゲージ5以上のとき防御力が9%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "抗争巧者の心得・速",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "速度が7%上昇（ドンパチ・救援イベント時は更に6%上昇）（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "速度が7%上昇（ドンパチ・救援イベント時は更に6%上昇）",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "速度が7%上昇（ドンパチ・救援イベント時は更に6%上昇）"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "仁王の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

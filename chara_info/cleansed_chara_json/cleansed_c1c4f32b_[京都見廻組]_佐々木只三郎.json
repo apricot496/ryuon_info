@@ -1,0 +1,184 @@
+{
+ "character_cd": "c1c4f32b",
+ "character_name": "佐々木只三郎",
+ "sub_name": "京都見廻組",
+ "master": {
+  "zukan_no": "219",
+  "zukan_no_status": "確定",
+  "epithet": "京都見廻組",
+  "rarity": "SSR",
+  "zokusei": "陽",
+  "type": "補",
+  "name_master": "佐々木只三郎",
+  "yomi": "ササキタダサブロウ",
+  "sex": "M",
+  "first_date": "2020-03-02",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c1c4f32b/",
+  "news_url": "https://ryu.sega-online.jp/news/1006/",
+  "news_title": "【更新】3/2（月）西郷吉之助、桂小五郎が決戦キャラクターとして登場！すごろくイベント特効のガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c1c4f32b_[京都見廻組]_佐々木只三郎.json",
+ "source_hash": "732ae08d831de9b5",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "見廻組が預からせてもらう",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方のスキルクールタイムを10%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方のスキルクールタイムを10%加速",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方のスキルクールタイムを10%加速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "太平に飽く武人",
+   "cool_time": 11,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "攻撃タイプの味方のHPを36%回復と8秒間会心威力を80%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプの味方のHPを36%回復",
+     "target": "攻撃タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの味方のHPを36%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "8秒間会心威力を80%上昇",
+     "target": "攻撃タイプの味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの味方に8秒間会心威力を80%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "一刀の極み",
+   "cool_time": 5,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "敵単体へ攻撃力240%攻撃と攻撃力の高い味方3体のマイナス効果解除（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力240%攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力240%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃力の高い味方3体のマイナス効果解除",
+     "target": "攻撃力の高い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方3体のマイナス効果解除"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "回帰ノ太刀",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃時50%の確率でHPが12%回復（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃時50%の確率でHPが12%回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃時50%の確率でHPが12%回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "剛健の極意",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "状態異常になる確率を16%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常になる確率を16%減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常になる確率を16%減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "攻撃の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

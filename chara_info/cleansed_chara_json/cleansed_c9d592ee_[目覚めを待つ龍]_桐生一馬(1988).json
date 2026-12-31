@@ -1,0 +1,174 @@
+{
+ "character_cd": "c9d592ee",
+ "character_name": "桐生一馬(1988)",
+ "sub_name": "目覚めを待つ龍",
+ "master": {
+  "zukan_no": "251",
+  "zukan_no_status": "確定",
+  "epithet": "目覚めを待つ龍",
+  "rarity": "SSR",
+  "zokusei": "技",
+  "type": "補",
+  "name_master": "桐生一馬",
+  "yomi": "キリュウカズマ",
+  "sex": "M",
+  "first_date": "2020-06-22",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c9d592ee/",
+  "news_url": "https://ryu.sega-online.jp/news/1232/",
+  "news_title": "6/23（火）『龍が如く０』の桐生一馬、立華鉄が新SSRで登場！すごろくイベント特効のガチャが開催！"
+ },
+ "source_file": "raw_chara_json/raw_c9d592ee_[目覚めを待つ龍]_桐生一馬(1988).json",
+ "source_hash": "f873090a40d0dd1b",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "立華不動産の桐生です",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "男性の味方の速度が100%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "男性の味方の速度が100%上昇",
+     "target": "男性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "男性の味方の速度が100%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "怒りと迷い",
+   "cool_time": 11,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体へ防御力無視で攻撃力240%攻撃とヒートゲージを250増加（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ防御力無視で攻撃力240%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ防御力無視で攻撃力240%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートゲージを250増加",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へヒートゲージを250増加"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "威嚇の極み",
+   "cool_time": 5,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "敵全体のスキルクールタイムを9秒間50%減速(ドンパチ・タイマン時)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体のスキルクールタイムを9秒間50%減速(ドンパチ・タイマン時)",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体のスキルクールタイムを9秒間50%減速(ドンパチ・タイマン時)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "リキ入れ根性",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "麻痺状態になる確率を50%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "麻痺状態になる確率を50%減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "麻痺状態になる確率を50%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "壊滅王の極意",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ボス襲撃時の獲得Ptが9%上昇（敵陣営より連合Ptの割合が少ないとさらに9%上昇）（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ボス襲撃時の獲得Ptが9%上昇（敵陣営より連合Ptの割合が少ないとさらに9%上昇）",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ボス襲撃時の獲得Ptが9%上昇（敵陣営より連合Ptの割合が少ないとさらに9%上昇）"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス闇討",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "character_cd": "c7dec277",
+ "character_name": "ユキ(夏休み)",
+ "sub_name": "１・２・３シャイン！",
+ "master": {
+  "zukan_no": "134",
+  "zukan_no_status": "確定",
+  "epithet": "１・２・３シャイン！",
+  "rarity": "SSR",
+  "zokusei": "心",
+  "type": "補",
+  "name_master": "ユキ",
+  "yomi": "ユキ",
+  "sex": "F",
+  "first_date": "2019-08-08",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c7dec277/",
+  "news_url": "https://ryu.sega-online.jp/news/497/",
+  "news_title": "8/10（土）ユキと瀬戸真弓が水着で登場！スクラッチイベントのおまけつきガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c7dec277_[１・２・３シャイン！]_ユキ(夏休み).json",
+ "source_hash": "4d5e45ec3cd3b865",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ようこそサンシャインへ！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "心属性の味方の攻撃力が15%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "心属性の味方の攻撃力が15%上昇",
+     "target": "心属性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "心属性の味方の攻撃力が15%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "サンシャインNo.1",
+   "cool_time": 11,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "攻撃力の高い味方2体へ8.0秒間会心率40.0%上昇と会心時の攻撃力74%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃力の高い味方2体へ8.0秒間会心率40.0%上昇",
+     "target": "攻撃力の高い味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方2体へ8.0秒間会心率40.0%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "会心時の攻撃力74%上昇",
+     "target": "攻撃力の高い味方2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方2体へ会心時の攻撃力74%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "乱舞の極み・絶",
+   "cool_time": 5,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "攻撃力の高い味方3体の速度を10秒間70%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃力の高い味方3体の速度を10秒間70%上昇",
+     "target": "攻撃力の高い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方3体の速度を10秒間70%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "自己治癒の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃時10%の確率でHPが24%回復（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃時10%の確率でHPが24%回復",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃時10%の確率でHPが24%回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "伝説のキャスト",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自パーティの心属性キャラクター1体につきスキルクールタイムを5%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自パーティの心属性キャラクター1体につきスキルクールタイムを5%加速",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自パーティの心属性キャラクター1体につきスキルクールタイムを5%加速"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "特攻の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

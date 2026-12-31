@@ -1,0 +1,174 @@
+{
+ "character_cd": "c0eb5747",
+ "character_name": "瀬戸真弓(サンタ)",
+ "sub_name": "赤面のサンタ",
+ "master": {
+  "zukan_no": "78",
+  "zukan_no_status": "確定",
+  "epithet": "赤面のサンタ",
+  "rarity": "SSR",
+  "zokusei": "陽",
+  "type": "攻",
+  "name_master": "瀬戸真弓",
+  "yomi": "セトマユミ",
+  "sex": "F",
+  "first_date": "2021-11-30",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c0eb5747/",
+  "news_url": "https://ryu.sega-online.jp/news/2570/",
+  "news_title": "一部キャラクターの特性追加について"
+ },
+ "source_file": "raw_chara_json/raw_c0eb5747_[赤面のサンタ]_瀬戸真弓(サンタ).json",
+ "source_hash": "950f17bae47ad70e",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "なんで私がこんな恰好……",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "男性の味方の攻撃力が10%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "男性の味方の攻撃力が10%上昇",
+     "target": "男性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "男性の味方の攻撃力が10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "恥じらいのビンタ",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵2体へ攻撃力308%攻撃と防御力を8.0秒間46%低下（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵2体へ攻撃力308%攻撃",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ攻撃力308%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御力を8.0秒間46%低下",
+     "target": "敵2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体へ防御力を8.0秒間46%低下"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "壁面殴打の極み・絶",
+   "cool_time": 5,
+   "heat_gauge": 9,
+   "level": "",
+   "text_raw": "敵3体へ防御力無視で攻撃力308%攻撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ防御力無視で攻撃力308%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ防御力無視で攻撃力308%攻撃"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "属性得手の心得・陰",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "陰属性の敵に対して攻撃力が14%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "陰属性の敵に対して攻撃力が14%上昇",
+     "target": "陰属性の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "陰属性の敵に対して攻撃力が14%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "抗争巧者の心得・攻",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃力が7%上昇（ドンパチ・救援イベント時は更に6%上昇）（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃力が7%上昇（ドンパチ・救援イベント時は更に6%上昇）",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力が7%上昇（ドンパチ・救援イベント時は更に6%上昇）"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "攻撃の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "character_cd": "cc6a1caa",
+ "character_name": "亜門丈",
+ "sub_name": "最凶の刺客",
+ "master": {
+  "zukan_no": "238",
+  "zukan_no_status": "確定",
+  "epithet": "最凶の刺客",
+  "rarity": "SSR",
+  "zokusei": "心",
+  "type": "攻",
+  "name_master": "亜門丈",
+  "yomi": "アモンジョウ",
+  "sex": "M",
+  "first_date": "2020-03-29",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cc6a1caa/",
+  "news_url": "https://ryu.sega-online.jp/news/1095/",
+  "news_title": "3/30（月）亜門丈、亜門乃亜がSSRで登場！救援イベントステップアップ極ガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_cc6a1caa_[最凶の刺客]_亜門丈.json",
+ "source_hash": "d437edbcd2edc691",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "我が名は亜門",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "HP50%以上の時自身に貫通付与(究極闘技時)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HP50%以上の時自身に貫通付与(究極闘技時)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "HP50%以上の時自身に貫通付与(究極闘技時)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "炸裂する火砲",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵単体へ攻撃力420%で回避不可攻撃と更に攻撃力360%で回避不可の全体追撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵単体へ攻撃力420%で回避不可攻撃",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ攻撃力420%で回避不可攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "更に攻撃力360%で回避不可の全体追撃",
+     "target": "敵単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵単体へ更に攻撃力360%で回避不可の全体追撃"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "威嚇の極み",
+   "cool_time": 20,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "自身へ18.0秒間の挑発と無敵(受ける攻撃を3回まで無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身へ18.0秒間の挑発と無敵(受ける攻撃を3回まで無効)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ18.0秒間の挑発と無敵(受ける攻撃を3回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "剛毅果断の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "HP70％以上のとき攻撃力が30%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HP70％以上のとき攻撃力が30%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "HP70％以上のとき攻撃力が30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "麒麟の加護",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃タイプの敵の人数×5%スキルクールタイム加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプの敵の人数×5%スキルクールタイム加速",
+     "target": "攻撃タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの敵の人数×5%スキルクールタイム加速"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "返り討ちの構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

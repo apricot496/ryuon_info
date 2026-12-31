@@ -1,0 +1,174 @@
+{
+ "character_cd": "c84cae28",
+ "character_name": "宗像征四郎",
+ "sub_name": "警視庁副総監",
+ "master": {
+  "zukan_no": "316",
+  "zukan_no_status": "確定",
+  "epithet": "警視庁副総監",
+  "rarity": "SSR",
+  "zokusei": "体",
+  "type": "防",
+  "name_master": "宗像征四郎",
+  "yomi": "ムナカタセイシロウ",
+  "sex": "M",
+  "first_date": "2020-12-06",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c84cae28/",
+  "news_url": "https://ryu.sega-online.jp/news/1701/",
+  "news_title": "12/7（月）『龍が如く４』の宗像、葛城が新SSRで登場！強襲イベント特効のガチャが開催！"
+ },
+ "source_file": "raw_chara_json/raw_c84cae28_[警視庁副総監]_宗像征四郎.json",
+ "source_hash": "6ecc98b44591abc2",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "警察とは正義だ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵の状態異常者1人毎に8%味方全体の状態異常を除く全ダメージをカット",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵の状態異常者1人毎に8%味方全体の状態異常を除く全ダメージをカット",
+     "target": "8%味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵の状態異常者1人毎に8%味方全体の状態異常を除く全ダメージをカット"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "妄信の盾",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体へ10.0秒間の無敵(受ける攻撃を3回まで無効)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体へ10.0秒間の無敵(受ける攻撃を3回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ10.0秒間の無敵(受ける攻撃を3回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "鼓舞の極み",
+   "cool_time": 15,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "公務員の特性を持つ味方へ10秒間防御力40%上昇とHP50%回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "公務員の特性を持つ味方へ10秒間防御力40%上昇",
+     "target": "公務員の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "公務員の特性を持つ味方へ10秒間防御力40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HP50%回復",
+     "target": "公務員の特性を持つ味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "公務員の特性を持つ味方へHP50%回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "悪党の奸智",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "全味方の状態異常にする確率を12%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の状態異常にする確率を12%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の状態異常にする確率を12%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "悪党の術中",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "状態異常中の敵の速度を90%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常中の敵の速度を90%減少",
+     "target": "状態異常中の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常中の敵の速度を90%減少"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス闇討",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

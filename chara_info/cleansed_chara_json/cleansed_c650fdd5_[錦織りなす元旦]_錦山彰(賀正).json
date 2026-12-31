@@ -1,0 +1,219 @@
+{
+ "character_cd": "c650fdd5",
+ "character_name": "錦山彰(賀正)",
+ "sub_name": "錦織りなす元旦",
+ "master": {
+  "zukan_no": "615",
+  "zukan_no_status": "確定",
+  "epithet": "錦織りなす元旦",
+  "rarity": "KSR",
+  "zokusei": "陰",
+  "type": "回",
+  "name_master": "錦山彰",
+  "yomi": "ニシキヤマアキラ",
+  "sex": "M",
+  "first_date": "2022-12-31",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c650fdd5/",
+  "news_url": "https://ryu.sega-online.jp/news/3293/",
+  "news_title": "新正月KSRキャラクター登場！正月フェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c650fdd5_[錦織りなす元旦]_錦山彰(賀正).json",
+ "source_hash": "41dde6510bf1e9eb",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "今年もよろしくな",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方へ回復不可を無効とバトルスキルCTを10%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方へ回復不可を無効",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方へ回復不可を無効"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを10%加速",
+     "target": "全味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方へバトルスキルCTを10%加速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "年明けの矜持",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自身と残HPの低い味方1体のHPを40%回復とドンパチ・タイマン時に攻撃力の高い敵2体のヒートアクションの消費ゲージを3増加　※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身と残HPの低い味方1体のHPを40%回復",
+     "target": "自身と残HPの低い味方1体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身と残HPの低い味方1体のHPを40%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に攻撃力の高い敵2体のヒートアクションの消費ゲージを3増加",
+     "target": "攻撃力の高い敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に攻撃力の高い敵2体のヒートアクションの消費ゲージを3増加"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "来光陰影の極み",
+   "cool_time": 13,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "攻撃力の高い敵3体の攻撃力を7.0秒間60%減少とドンパチ・タイマン時に7.0秒間の暗闇(攻撃が当たる確率を50%減少)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃力の高い敵3体の攻撃力を7.0秒間60%減少",
+     "target": "攻撃力の高い敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い敵3体の攻撃力を7.0秒間60%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に7.0秒間の暗闇(攻撃が当たる確率を50%減少)",
+     "target": "攻撃力の高い敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に攻撃力の高い敵3体に7.0秒間の暗闇(攻撃が当たる確率を50%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "新春の野望",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチ・タイマンのバトル開始時に敵ヒートゲージ200減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンのバトル開始時に敵ヒートゲージ200減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンのバトル開始時に敵ヒートゲージ200減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "緋鯉の刺繍",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "和服の特性を持つ味方へ20%分状態異常を除く全ダメージカット（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "和服の特性を持つ味方へ20%分状態異常を除く全ダメージカット",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方へ20%分状態異常を除く全ダメージカット"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "新春の鼓動",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身回復時に自身のバトルスキルCTを8%進行（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身回復時に自身のバトルスキルCTを8%進行",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身回復時に自身のバトルスキルCTを8%進行"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "忍耐の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

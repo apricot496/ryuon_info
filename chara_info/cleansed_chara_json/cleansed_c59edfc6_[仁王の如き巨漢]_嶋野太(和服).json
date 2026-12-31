@@ -1,0 +1,564 @@
+{
+ "character_cd": "c59edfc6",
+ "character_name": "嶋野太(和服)",
+ "sub_name": "仁王の如き巨漢",
+ "master": {
+  "zukan_no": "1274",
+  "zukan_no_status": "確定",
+  "epithet": "仁王の如き巨漢",
+  "rarity": "LR",
+  "zokusei": "心",
+  "type": "補",
+  "name_master": "嶋野太",
+  "yomi": "シマノフトシ",
+  "sex": "M",
+  "first_date": "2026-12-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c59edfc6/",
+  "news_url": "https://ryu.sega-online.jp/news/5698/",
+  "news_title": "新LR 嶋野 太(和服)、世良 勝(和服) が登場！スナイプガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c59edfc6_[仁王の如き巨漢]_嶋野太(和服).json",
+ "source_hash": "9a429e7d8cab7ffc",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "待てい！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "東城会・組長・和服の特性を持つ味方の攻撃力を60%上昇/和服の特性を持つ味方の攻撃をカウンター無視にする/バトル開始時に東城会・組長・和服の特性を持つ味方に8.0秒間の無敵(3回)/ドンパチ・タイマン時に東城会・組長・和服の特性を持つ味方への麻痺と恐怖を無効と回復タイプの敵のアビリティのバトルスキルCT後退を14%低減(最高値のみ適用)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "東城会・組長・和服の特性を持つ味方の攻撃力を60%上昇",
+     "target": "東城会・組長・和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会・組長・和服の特性を持つ味方の攻撃力を60%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "和服の特性を持つ味方の攻撃をカウンター無視にする",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方の攻撃をカウンター無視にする"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に東城会・組長・和服の特性を持つ味方に8.0秒間の無敵(3回)",
+     "target": "東城会・組長・和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に東城会・組長・和服の特性を持つ味方に8.0秒間の無敵(3回)"
+    },
+    {
+     "item_no": 4,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に東城会・組長・和服の特性を持つ味方への麻痺と恐怖を無効",
+     "target": "東城会・組長・和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に東城会・組長・和服の特性を持つ味方への麻痺と恐怖を無効"
+    },
+    {
+     "item_no": 5,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "回復タイプの敵のアビリティのバトルスキルCT後退を14%低減(最高値のみ適用)",
+     "target": "回復タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "回復タイプの敵のアビリティのバトルスキルCT後退を14%低減(最高値のみ適用)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "鬼神の形相",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の特殊効果回復とマイナス効果解除と7.0秒間の特殊効果予防(特殊効果を4回まで無効)と味方のヒートゲージを300増加※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の特殊効果回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の特殊効果回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "マイナス効果解除",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のマイナス効果解除"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "7.0秒間の特殊効果予防(特殊効果を4回まで無効)",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に7.0秒間の特殊効果予防(特殊効果を4回まで無効)"
+    },
+    {
+     "item_no": 4,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方のヒートゲージを300増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方のヒートゲージを300増加"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(1)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "仁王威圧の極み",
+   "cool_time": 15,
+   "heat_gauge": 0,
+   "level": "",
+   "text_raw": "敵全体のプラス効果解除と7.0秒間の回復不可とドンパチ・タイマン時に敵単体へ5.0秒間の恐怖(行動が90%の確率で失敗)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体のプラス効果解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体のプラス効果解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "7.0秒間の回復不可",
+     "target": "敵全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体に7.0秒間の回復不可"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵単体へ5.0秒間の恐怖(行動が90%の確率で失敗)",
+     "target": "敵単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵単体へ5.0秒間の恐怖(行動が90%の確率で失敗)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション(2)",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "仁王威圧の極み",
+   "cool_time": 15,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "敵全体の再起・強壮解除と味方全体の攻撃力を7.0秒間40%上昇とドンパチ・タイマン時に攻撃タイプの味方のバトルスキルCTを30%特殊進行（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体の再起・強壮解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体の再起・強壮解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の攻撃力を7.0秒間40%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の攻撃力を7.0秒間40%上昇"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に攻撃タイプの味方のバトルスキルCTを30%特殊進行",
+     "target": "攻撃タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に攻撃タイプの味方のバトルスキルCTを30%特殊進行"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "豪傑の気概",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の状態異常と特殊効果になる確率を150%減少とドンパチの襲撃部隊編成時に倒した敵人数分奥義pt3獲得（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の状態異常と特殊効果になる確率を150%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の状態異常と特殊効果になる確率を150%減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt3獲得",
+     "target": "",
+     "target_source": "戦闘外",
+     "battle_scope": "戦闘外",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に倒した敵人数分奥義pt3獲得"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "豪傑の風格",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "東城会・組長・和服の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅と和服の特性を持つ味方への混乱を無効（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "東城会・組長・和服の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅",
+     "target": "東城会・組長・和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会・組長・和服の特性を持つ味方の状態異常を除く相手へのダメージを15%増幅"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "和服の特性を持つ味方への混乱を無効",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方への混乱を無効"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "豪傑の闘志",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常か特殊効果の対象になったとき(防いでも発動)自身のHACTの消費ゲージ増加効果を解除と和服の特性を持つ味方のバトルスキルCTを5秒間20%加速※5秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※5秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常か特殊効果の対象になったとき(防いでも発動)自身のHACTの消費ゲージ増加効果を解除",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常か特殊効果の対象になったとき(防いでも発動)自身のHACTの消費ゲージ増加効果を解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "和服の特性を持つ味方のバトルスキルCTを5秒間20%加速",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方のバトルスキルCTを5秒間20%加速"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(4)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "4",
+   "skill_name": "豪傑の威光",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ドンパチの襲撃部隊編成時に味方がヒートゲージ減少効果を受けた時全味方に6秒間の無敵(受ける攻撃を1回まで無効)と味方のヒートゲージを100増加※1秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※1秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチの襲撃部隊編成時に味方がヒートゲージ減少効果を受けた時全味方に6秒間の無敵(受ける攻撃を1回まで無効)",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチの襲撃部隊編成時に味方がヒートゲージ減少効果を受けた時全味方に6秒間の無敵(受ける攻撃を1回まで無効)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方のヒートゲージを100増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方のヒートゲージを100増加"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(1)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "行く手を阻む巨漢",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "自身の極みバトルスキル(※ドンパチ専用)を解放/ドンパチ・タイマンで自身がヒートアクション発動時敵全体の無敵解除と味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の極みバトルスキル(※ドンパチ専用)を解放",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の極みバトルスキル(※ドンパチ専用)を解放"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマンで自身がヒートアクション発動時敵全体の無敵解除",
+     "target": "ドンパチ・タイマンで自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマンで自身がヒートアクション発動時敵全体の無敵解除"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体に8.0秒間の無敵(受ける攻撃を2回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "エクストラアビリティ(2)",
+   "slot_group": "エクストラアビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "仁王の如き威圧",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 1,
+   "text_raw": "ドンパチ・タイマン時に敵がBS・HACTでプラス効果を使用するたび自身のHACTの消費ゲージを2減少と和服の特性を持つ味方のヒートアクションCTを4秒間30%加速※4秒毎に発動可能（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※4秒毎に発動可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に敵がBS・HACTでプラス効果を使用するたび自身のHACTの消費ゲージを2減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に敵がBS・HACTでプラス効果を使用するたび自身のHACTの消費ゲージを2減少"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "和服の特性を持つ味方のヒートアクションCTを4秒間30%加速",
+     "target": "和服の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "和服の特性を持つ味方のヒートアクションCTを4秒間30%加速"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス貫通強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "極みバトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "極み",
+   "slot_no": "",
+   "skill_name": "仁王の一喝（発動タイミング：即時）",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵全体のプラス効果解除と敵3体へ5.0秒間の封印と打撲(5.0秒間で160000ダメージ)と味方のヒートゲージを500増加",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体のプラス効果解除",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体のプラス効果解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵3体へ5.0秒間の封印と打撲(5.0秒間で160000ダメージ)",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ5.0秒間の封印と打撲(5.0秒間で160000ダメージ)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "味方のヒートゲージを500増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方のヒートゲージを500増加"
+    }
+   ]
+  },
+  {
+   "slot": "ゲージ上昇条件",
+   "slot_group": "ゲージ上昇条件",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "【襲撃編成時】自身がBS・HACTで状態異常の対象時(防いでも有効)　※5秒毎に上昇可能",
+   "level_note": "",
+   "note": "※5秒毎に上昇可能",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "【襲撃編成時】自身がBS・HACTで状態異常の対象時(防いでも有効)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "【襲撃編成時】自身がBS・HACTで状態異常の対象時(防いでも有効)"
+    }
+   ]
+  },
+  {
+   "slot": "ゲージ上昇量",
+   "slot_group": "ゲージ上昇量",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "15%",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "15%",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "15%"
+    }
+   ]
+  }
+ ]
+}

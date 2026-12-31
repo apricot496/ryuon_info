@@ -1,0 +1,184 @@
+{
+ "character_cd": "c3f2b102",
+ "character_name": "舛添耕治",
+ "sub_name": "舛添組組長",
+ "master": {
+  "zukan_no": "349",
+  "zukan_no_status": "確定",
+  "epithet": "舛添組組長",
+  "rarity": "SSR",
+  "zokusei": "体",
+  "type": "補",
+  "name_master": "舛添耕治",
+  "yomi": "マスゾエコウジ",
+  "sex": "M",
+  "first_date": "2021-03-02",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c3f2b102/",
+  "news_url": "https://ryu.sega-online.jp/news/1926/",
+  "news_title": "3/3（水）舛添、勇太、遥・ハルトが登場！スクラッチイベントのおまけつきガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c3f2b102_[舛添組組長]_舛添耕治.json",
+ "source_hash": "adb6c093d3703f2d",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "裏切りモンにはジェット式じゃ！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "体属性の味方の速度が100%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "体属性の味方の速度が100%上昇",
+     "target": "体属性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "体属性の味方の速度が100%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "上納金早よせえや！",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵3体の回避率を10.0秒間30.0%低下と敵全体へ70%で打撲(10.0秒間に1500ダメージ)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体の回避率を10.0秒間30.0%低下と敵全体へ70%で打撲(10.0秒間に1500ダメージ)",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体の回避率を10.0秒間30.0%低下と敵全体へ70%で打撲(10.0秒間に1500ダメージ)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "威嚇の極み",
+   "cool_time": 13,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "打撲状態の敵のスキルクールタイムを8秒間50%減速(ドンパチ・タイマン時)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "打撲状態の敵のスキルクールタイムを8秒間50%減速(ドンパチ・タイマン時)",
+     "target": "打撲状態の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "打撲状態の敵のスキルクールタイムを8秒間50%減速(ドンパチ・タイマン時)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "みかじめ催促",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃の連撃数を1加算※未開放時も有効敵打撲者数×10%速度上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※未開放時も有効",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃の連撃数を1加算",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃の連撃数を1加算"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵打撲者数×10%速度上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵打撲者数×10%速度上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "吠え面かかんこっちゃ！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃の連撃数を1加算※未開放時も有効通常攻撃時に25%の確率で打撲付与(10秒間で1500ダメージ)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "※未開放時も有効",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃の連撃数を1加算",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃の連撃数を1加算"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃時に25%の確率で打撲付与(10秒間で1500ダメージ)",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃時に25%の確率で打撲付与(10秒間で1500ダメージ)"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連撃の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

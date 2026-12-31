@@ -1,0 +1,184 @@
+{
+ "character_cd": "c910fa9f",
+ "character_name": "巌見恒雄",
+ "sub_name": "二代目巌見造船社長",
+ "master": {
+  "zukan_no": "356",
+  "zukan_no_status": "確定",
+  "epithet": "二代目巌見造船社長",
+  "rarity": "SSR",
+  "zokusei": "技",
+  "type": "攻",
+  "name_master": "巌見恒雄",
+  "yomi": "イワミツネオ",
+  "sex": "M",
+  "first_date": "2021-03-14",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c910fa9f/",
+  "news_url": "https://ryu.sega-online.jp/news/1948/",
+  "news_title": "3/15（月）巌見 恒雄、巌見 兵三が登場！ドラゴンフェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c910fa9f_[二代目巌見造船社長]_巌見恒雄.json",
+ "source_hash": "31cf1d20e8741947",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "私は気が長い方じゃない",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自身のスキルクールタイムを30%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のスキルクールタイムを30%加速",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のスキルクールタイムを30%加速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "肥大する野心",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵ランダムに7回攻撃力200%攻撃し10秒間の骨折(行動毎7000ダメージ)(この骨折で一度に与えられる最大ダメージは7000)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵ランダムに7回攻撃力200%攻撃",
+     "target": "敵ランダム",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵ランダムに7回攻撃力200%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "10秒間の骨折(行動毎7000ダメージ)(この骨折で一度に与えられる最大ダメージは7000)",
+     "target": "敵ランダム",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵ランダムに10秒間の骨折(行動毎7000ダメージ)(この骨折で一度に与えられる最大ダメージは7000)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "狡猾の極み",
+   "cool_time": 12,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "敵3体へ14000の貫通固定ダメージと敵の骨折異常者数×2000の固定ダメージで敵全体に追撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ14000の貫通固定ダメージ",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ14000の貫通固定ダメージ"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵の骨折異常者数×2000の固定ダメージで敵全体に追撃",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵の骨折異常者数×2000の固定ダメージで敵全体に追撃"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "謀略の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "味方生存人数×5%分自身の会心威力を上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方生存人数×5%分自身の会心威力を上昇",
+     "target": "味方生存人数×5%分自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方生存人数×5%分自身の会心威力を上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "邪智の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "地方極道の特性を持つ味方の会心率を20.0%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "地方極道の特性を持つ味方の会心率を20.0%上昇",
+     "target": "地方極道の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "地方極道の特性を持つ味方の会心率を20.0%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "攻撃の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

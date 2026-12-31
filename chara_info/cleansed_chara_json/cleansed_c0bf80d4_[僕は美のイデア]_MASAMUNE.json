@@ -1,0 +1,149 @@
+{
+ "character_cd": "c0bf80d4",
+ "character_name": "MASAMUNE",
+ "sub_name": "僕は美のイデア",
+ "master": {
+  "zukan_no": "111",
+  "zukan_no_status": "確定",
+  "epithet": "僕は美のイデア",
+  "rarity": "SR",
+  "zokusei": "技",
+  "type": "回",
+  "name_master": "MASAMUNE",
+  "yomi": "MASAMUNE",
+  "sex": "M",
+  "first_date": "2019-05-06",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c0bf80d4/",
+  "news_url": "https://ryu.sega-online.jp/news/292/",
+  "news_title": "5/7（火）バッセンイベントのおまけ付き！ピックアップ極ガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c0bf80d4_[僕は美のイデア]_MASAMUNE.json",
+ "source_hash": "10ca7b458871ff21",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "子猫ちゃん達、愛してるよ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "女性の味方の攻撃力が10%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "女性の味方の攻撃力が10%上昇",
+     "target": "女性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の味方の攻撃力が10%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "MASAMUNE鑑賞会",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "状態異常中の味方優先で味方2体のHPを5.0秒間1秒毎に8%継続回復と状態異常回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常中の味方優先で味方2体のHPを5.0秒間1秒毎に8%継続回復",
+     "target": "状態異常中の味方優先で味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常中の味方優先で味方2体のHPを5.0秒間1秒毎に8%継続回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常回復",
+     "target": "状態異常中の味方優先で味方2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常中の味方優先で味方2体の状態異常回復"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "癒しの極み",
+   "cool_time": 5,
+   "heat_gauge": 8,
+   "level": "",
+   "text_raw": "残HPの低い味方3体のHPを61%回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPの低い味方3体のHPを61%回復",
+     "target": "残HPの低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方3体のHPを61%回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "気魂横溢の心得・技巧",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ヒートゲージ5以上の時スキルクールタイムを9%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートゲージ5以上の時スキルクールタイムを9%加速",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ヒートゲージ5以上の時スキルクールタイムを9%加速"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "活性の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

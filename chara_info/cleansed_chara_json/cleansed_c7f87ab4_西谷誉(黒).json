@@ -1,0 +1,229 @@
+{
+ "character_cd": "c7f87ab4",
+ "character_name": "西谷誉(黒)",
+ "sub_name": "",
+ "master": {
+  "zukan_no": "362",
+  "zukan_no_status": "確定",
+  "epithet": "",
+  "rarity": "SSR",
+  "zokusei": "心",
+  "type": "補",
+  "name_master": "西谷誉",
+  "yomi": "ニシタニホマレ",
+  "sex": "M",
+  "first_date": "2021-04-05",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c7f87ab4/",
+  "news_url": "https://ryu.sega-online.jp/news/2000/",
+  "news_title": "ブラックカードSSR西谷 誉登場！ブラックフェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c7f87ab4_西谷誉(黒).json",
+ "source_hash": "ab838d927dd1952d",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "ボススキル",
+   "slot_group": "ボススキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "ボスへ近江の特性を持つ味方人数×10%のダメージカット/敵の状態異常者1人毎に味方の攻撃力10%上昇と10%のダメージカット",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ボスへ近江の特性を持つ味方人数×10%のダメージカット",
+     "target": "ボス",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ボスへ近江の特性を持つ味方人数×10%のダメージカット"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵の状態異常者1人毎に味方の攻撃力10%上昇",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵の状態異常者1人毎に味方の攻撃力10%上昇"
+    },
+    {
+     "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "10%のダメージカット",
+     "target": "味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方に10%のダメージカット"
+    }
+   ]
+  },
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "もう我慢でけへん！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "近江の特性を持つ味方の攻撃力が20%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "近江の特性を持つ味方の攻撃力が20%上昇",
+     "target": "近江の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "近江の特性を持つ味方の攻撃力が20%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "鬼刃雀躍",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵ランダムに6回攻撃力230%の回避不可攻撃し4秒間の混乱（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵ランダムに6回攻撃力230%の回避不可攻撃",
+     "target": "敵ランダム",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵ランダムに6回攻撃力230%の回避不可攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "4秒間の混乱",
+     "target": "敵ランダム",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵ランダムに4秒間の混乱"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "急所突きの極み・黒",
+   "cool_time": 10,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "敵全体のスキルクールタイムを9秒間50%減速(タイマン・ドンパチ時)と混乱状態の敵の攻撃力・防御力を7秒間25%減少（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵全体のスキルクールタイムを9秒間50%減速(タイマン・ドンパチ時)",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体のスキルクールタイムを9秒間50%減速(タイマン・ドンパチ時)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "混乱状態の敵の攻撃力・防御力を7秒間25%減少",
+     "target": "混乱状態の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "混乱状態の敵の攻撃力・防御力を7秒間25%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "漲る戦鬼",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "状態異常中の敵のスキルクールタイムを10%減速(ドンパチ・タイマン時)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常中の敵のスキルクールタイムを10%減速(ドンパチ・タイマン時)",
+     "target": "状態異常中の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常中の敵のスキルクールタイムを10%減速(ドンパチ・タイマン時)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "躙る戦鬼",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "敵のバトルスキルの攻撃力が10%減少(ドンパチ・タイマン時)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵のバトルスキルの攻撃力が10%減少(ドンパチ・タイマン時)",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のバトルスキルの攻撃力が10%減少(ドンパチ・タイマン時)"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連鎖の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

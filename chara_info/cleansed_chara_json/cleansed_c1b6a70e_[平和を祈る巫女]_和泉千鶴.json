@@ -1,0 +1,149 @@
+{
+ "character_cd": "c1b6a70e",
+ "character_name": "和泉千鶴",
+ "sub_name": "平和を祈る巫女",
+ "master": {
+  "zukan_no": "79",
+  "zukan_no_status": "確定",
+  "epithet": "平和を祈る巫女",
+  "rarity": "SR",
+  "zokusei": "技",
+  "type": "回",
+  "name_master": "和泉千鶴",
+  "yomi": "イズミチヅル",
+  "sex": "F",
+  "first_date": "2018-12-26",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c1b6a70e/",
+  "news_url": "https://ryu.sega-online.jp/news/61/",
+  "news_title": "キャラ強化を応援！「日々是鍛錬 古牧の指南特別編」"
+ },
+ "source_file": "raw_chara_json/raw_c1b6a70e_[平和を祈る巫女]_和泉千鶴.json",
+ "source_hash": "b7282c780210fc32",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "あなたもお祓いを希望か？",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "女性の味方の防御力が15%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "女性の味方の防御力が15%上昇",
+     "target": "女性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の味方の防御力が15%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "清めの儀式",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "残HPが最も低い味方のHPを47%回復と敵2体のプラス効果解除（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPが最も低い味方のHPを47%回復",
+     "target": "残HPが最も低い味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPが最も低い味方のHPを47%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵2体のプラス効果解除",
+     "target": "敵2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵2体のプラス効果解除"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "癒しの極み",
+   "cool_time": 5,
+   "heat_gauge": 8,
+   "level": "",
+   "text_raw": "HPが低い味方3体のHPを10.0秒間1秒毎に4%継続回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HPが低い味方3体のHPを10.0秒間1秒毎に4%継続回復",
+     "target": "HPが低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "HPが低い味方3体のHPを10.0秒間1秒毎に4%継続回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "堅守協調の心得・技",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自パーティの技属性キャラクター1体につき防御力が6%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自パーティの技属性キャラクター1体につき防御力が6%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自パーティの技属性キャラクター1体につき防御力が6%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "逆境・防御の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

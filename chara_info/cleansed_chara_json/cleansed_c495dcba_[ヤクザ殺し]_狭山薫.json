@@ -1,0 +1,135 @@
+{
+ "character_cd": "c495dcba",
+ "character_name": "狭山薫",
+ "sub_name": "ヤクザ殺し",
+ "master": {
+  "zukan_no": "21",
+  "zukan_no_status": "確定",
+  "epithet": "ヤクザ殺し",
+  "rarity": "R",
+  "zokusei": "技",
+  "type": "回",
+  "name_master": "狭山薫",
+  "yomi": "サヤマカオル",
+  "sex": "F",
+  "first_date": "2018-11-21",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c495dcba/",
+  "news_url": "",
+  "news_title": ""
+ },
+ "source_file": "raw_chara_json/raw_c495dcba_[ヤクザ殺し]_狭山薫.json",
+ "source_hash": "42b94f25e980b824",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "至急応援に向かいます",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "クエストのアイテムドロップ率が5%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "クエストのアイテムドロップ率が5%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "クエストのアイテムドロップ率が5%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "曲げられない正義",
+   "cool_time": 9,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "状態異常中の味方優先で味方単体のHPを23%回復と状態異常回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常中の味方優先で味方単体のHPを23%回復",
+     "target": "状態異常中の味方優先で味方単体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常中の味方優先で味方単体のHPを23%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常回復",
+     "target": "状態異常中の味方優先で味方単体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常中の味方優先で味方単体の状態異常回復"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "栄養補給の極み",
+   "cool_time": 5,
+   "heat_gauge": 6,
+   "level": "",
+   "text_raw": "残HPが低い味方3体のHPを9.0秒間1秒毎に3%継続回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPが低い味方3体のHPを9.0秒間1秒毎に3%継続回復",
+     "target": "残HPが低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPが低い味方3体のHPを9.0秒間1秒毎に3%継続回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "気魂横溢の心得・技巧",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "ヒートゲージ5以上の時スキルクールタイムを9%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ヒートゲージ5以上の時スキルクールタイムを9%加速",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ヒートゲージ5以上の時スキルクールタイムを9%加速"
+    }
+   ]
+  }
+ ]
+}

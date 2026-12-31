@@ -48,6 +48,8 @@ jobs:
         run: python chara_info/dev_07_first_release_master.py
       - name: dev_08 大テーブル
         run: python chara_info/dev_08_chara_table.py
+      - name: dev_09 スキル効果の原文・箇条化（キャラ別JSON、更新時は old/ へ退避）
+        run: python chara_info/dev_09_skill_text.py
 
       - name: 要確認の一覧
         run: python chara_info/ci_check.py >> "$GITHUB_STEP_SUMMARY"

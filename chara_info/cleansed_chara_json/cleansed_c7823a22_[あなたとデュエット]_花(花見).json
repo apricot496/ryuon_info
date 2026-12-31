@@ -1,0 +1,184 @@
+{
+ "character_cd": "c7823a22",
+ "character_name": "花(花見)",
+ "sub_name": "あなたとデュエット",
+ "master": {
+  "zukan_no": "234",
+  "zukan_no_status": "確定",
+  "epithet": "あなたとデュエット",
+  "rarity": "SSR",
+  "zokusei": "心",
+  "type": "防",
+  "name_master": "花",
+  "yomi": "ハナ",
+  "sex": "F",
+  "first_date": "2020-04-17",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c7823a22/",
+  "news_url": "https://ryu.sega-online.jp/news/1121/",
+  "news_title": "4/14（火）スカイファイナンスの2人が新SSRで登場！すごろくイベント特効のガチャが開催！（4/17 14:40更新）"
+ },
+ "source_file": "raw_chara_json/raw_c7823a22_[あなたとデュエット]_花(花見).json",
+ "source_hash": "9a7466cd01d85cb8",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "何歌おうかな～♪",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "防御タイプの味方のスキルクールタイムが25%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御タイプの味方のスキルクールタイムが25%加速",
+     "target": "防御タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの味方のスキルクールタイムが25%加速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ふくよか乙女の十八番",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "味方全体の防御力を8.0秒間38%上昇と残HPの低い味方2体のHPを42%回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体の防御力を8.0秒間38%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の防御力を8.0秒間38%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "残HPの低い味方2体のHPを42%回復",
+     "target": "残HPの低い味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方2体のHPを42%回復"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "疾走の極み",
+   "cool_time": 5,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "最も残HPの低い敵へ攻撃力200%攻撃と味方全体の回避率を7.0秒間28.0%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "最も残HPの低い敵へ攻撃力200%攻撃",
+     "target": "最も残HPの低い敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "最も残HPの低い敵へ攻撃力200%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の回避率を7.0秒間28.0%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の回避率を7.0秒間28.0%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "鉄壁の淑女",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "男性の敵人数×5%防御力上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "男性の敵人数×5%防御力上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "男性の敵人数×5%防御力上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "伸びやかな歌声",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の残HP50％以上の時味方全体の防御力を28%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の残HP50％以上の時味方全体の防御力を28%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の残HP50％以上の時味方全体の防御力を28%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス闇討",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

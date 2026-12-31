@@ -1,0 +1,174 @@
+{
+ "character_cd": "c1ebe4ab",
+ "character_name": "飯渕圭",
+ "sub_name": "東城会直系飯渕組組長",
+ "master": {
+  "zukan_no": "389",
+  "zukan_no_status": "確定",
+  "epithet": "東城会直系飯渕組組長",
+  "rarity": "SSR",
+  "zokusei": "陽",
+  "type": "攻",
+  "name_master": "飯渕圭",
+  "yomi": "イイブチケイ",
+  "sex": "M",
+  "first_date": "2021-06-17",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c1ebe4ab/",
+  "news_url": "https://ryu.sega-online.jp/news/2178/",
+  "news_title": "6/18（金）真島 吾朗、飯渕 圭が登場！ドラゴンフェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c1ebe4ab_[東城会直系飯渕組組長]_飯渕圭.json",
+ "source_hash": "37fae2aed00735da",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "馬鹿とハサミは使いよう……",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "東城会の特性を持つ味方の攻撃力が20%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "東城会の特性を持つ味方の攻撃力が20%上昇",
+     "target": "東城会の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "東城会の特性を持つ味方の攻撃力が20%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "傷口に塩と弾丸",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "出血状態の敵を優先で敵3体へ攻撃力450%で2連打と出血（10秒間でHP10%減少)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "出血状態の敵を優先で敵3体へ攻撃力450%で2連打と出血（10秒間でHP10%減少)",
+     "target": "出血状態の敵を優先で敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "出血状態の敵を優先で敵3体へ攻撃力450%で2連打と出血（10秒間でHP10%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "五月雨銃撃の極み",
+   "cool_time": 10,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "敵3体へ攻撃力250%攻撃と出血(10秒でHP10%減少)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵3体へ攻撃力250%攻撃",
+     "target": "敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ攻撃力250%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "出血(10秒でHP10%減少)",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ出血(10秒でHP10%減少)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "阻害の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "敵のバトルスキル・ヒートアクションのスキルCT後退を10%低減（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵のバトルスキル・ヒートアクションのスキルCT後退を10%低減",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵のバトルスキル・ヒートアクションのスキルCT後退を10%低減"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "追撃の心得",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "状態異常中の敵に対して攻撃力が30%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "状態異常中の敵に対して攻撃力が30%上昇",
+     "target": "状態異常中の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常中の敵に対して攻撃力が30%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連撃の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

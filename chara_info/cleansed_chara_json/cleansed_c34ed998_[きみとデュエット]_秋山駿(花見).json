@@ -1,0 +1,184 @@
+{
+ "character_cd": "c34ed998",
+ "character_name": "秋山駿(花見)",
+ "sub_name": "きみとデュエット",
+ "master": {
+  "zukan_no": "235",
+  "zukan_no_status": "確定",
+  "epithet": "きみとデュエット",
+  "rarity": "SSR",
+  "zokusei": "技",
+  "type": "補",
+  "name_master": "秋山駿",
+  "yomi": "アキヤマシュン",
+  "sex": "M",
+  "first_date": "2020-04-17",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c34ed998/",
+  "news_url": "https://ryu.sega-online.jp/news/1121/",
+  "news_title": "4/14（火）スカイファイナンスの2人が新SSRで登場！すごろくイベント特効のガチャが開催！（4/17 14:40更新）"
+ },
+ "source_file": "raw_chara_json/raw_c34ed998_[きみとデュエット]_秋山駿(花見).json",
+ "source_hash": "3cb56277178274af",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "合いの手頼むよ！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の防御力・スキルCTが15%上昇・加速(究極闘技時)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の防御力・スキルCTが15%上昇・加速(究極闘技時)",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の防御力・スキルCTが15%上昇・加速(究極闘技時)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "酔わせる歌声",
+   "cool_time": 11,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "攻撃力の高い味方2体へ秒数無制限で会心率12.0%上昇と会心威力を16%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃力の高い味方2体へ秒数無制限で会心率12.0%上昇",
+     "target": "攻撃力の高い味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方2体へ秒数無制限で会心率12.0%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "会心威力を16%上昇",
+     "target": "攻撃力の高い味方2体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方2体へ会心威力を16%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "栄養補給の極み",
+   "cool_time": 10,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "自身のHPを50%回復と味方全体の状態異常を回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身のHPを50%回復",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身のHPを50%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常を回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常を回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "伊達男の作法",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "女性の敵人数×5.0%回避率上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "女性の敵人数×5.0%回避率上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "女性の敵人数×5.0%回避率上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "艶やかな歌声",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の残HP50％以上の時味方全体の攻撃力を12%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の残HP50％以上の時味方全体の攻撃力を12%上昇",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の残HP50％以上の時味方全体の攻撃力を12%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連撃の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

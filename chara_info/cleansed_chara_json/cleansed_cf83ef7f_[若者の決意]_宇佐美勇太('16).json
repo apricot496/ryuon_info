@@ -1,0 +1,194 @@
+{
+ "character_cd": "cf83ef7f",
+ "character_name": "宇佐美勇太('16)",
+ "sub_name": "若者の決意",
+ "master": {
+  "zukan_no": "427",
+  "zukan_no_status": "確定",
+  "epithet": "若者の決意",
+  "rarity": "SSR",
+  "zokusei": "陰",
+  "type": "攻",
+  "name_master": "宇佐美勇太",
+  "yomi": "ウサミユウタ",
+  "sex": "M",
+  "first_date": "2021-10-04",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/cf83ef7f/",
+  "news_url": "https://ryu.sega-online.jp/news/2437/",
+  "news_title": "10/05『龍が如く６』宇佐美、松永、田頭が新SSRで登場！すごろくイベント特効のガチャが開催！"
+ },
+ "source_file": "raw_chara_json/raw_cf83ef7f_[若者の決意]_宇佐美勇太('16).json",
+ "source_hash": "7a2f2c93489825cc",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "こうするしかねんだ！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "地方極道の特性を持つ味方の攻撃力・会心率が15%上昇",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "地方極道の特性を持つ味方の攻撃力・会心率が15%上昇",
+     "target": "地方極道の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "地方極道の特性を持つ味方の攻撃力・会心率が15%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "連続ガチ殴り",
+   "cool_time": 13,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵4体へ攻撃力220%で3回の連打攻撃と76%で3.0秒間の麻痺（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵4体へ攻撃力220%で3回の連打攻撃",
+     "target": "敵4体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵4体へ攻撃力220%で3回の連打攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "76%で3.0秒間の麻痺",
+     "target": "敵4体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵4体へ76%で3.0秒間の麻痺"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "乱打追撃の極み",
+   "cool_time": 15,
+   "heat_gauge": 4,
+   "level": "",
+   "text_raw": "敵ランダムに5回攻撃力200%攻撃と状態異常中の敵へ不死状態の味方人数×攻撃力120%追撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵ランダムに5回攻撃力200%攻撃",
+     "target": "敵ランダム",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵ランダムに5回攻撃力200%攻撃"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "状態異常中の敵へ不死状態の味方人数×攻撃力120%追撃",
+     "target": "状態異常中の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常中の敵へ不死状態の味方人数×攻撃力120%追撃"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "父としての根性",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身に不死(30%で致死ダメージをHP1で耐える)と状態異常中の敵に対して攻撃力が20%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身に不死(30%で致死ダメージをHP1で耐える)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に不死(30%で致死ダメージをHP1で耐える)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "状態異常中の敵に対して攻撃力が20%上昇",
+     "target": "状態異常中の敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "状態異常中の敵に対して攻撃力が20%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "田舎者だと馬鹿にするな",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "地方極道の特性を持つ味方のスキルクールタイムを10%加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "地方極道の特性を持つ味方のスキルクールタイムを10%加速",
+     "target": "地方極道の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "地方極道の特性を持つ味方のスキルクールタイムを10%加速"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

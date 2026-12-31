@@ -1,0 +1,184 @@
+{
+ "character_cd": "c1cb2dfd",
+ "character_name": "吉田東洋",
+ "sub_name": "土佐藩参政",
+ "master": {
+  "zukan_no": "190",
+  "zukan_no_status": "確定",
+  "epithet": "土佐藩参政",
+  "rarity": "SSR",
+  "zokusei": "技",
+  "type": "回",
+  "name_master": "吉田東洋",
+  "yomi": "ヨシダトウヨウ",
+  "sex": "M",
+  "first_date": "2020-01-13",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c1cb2dfd/",
+  "news_url": "https://ryu.sega-online.jp/news/854/",
+  "news_title": "1/14（火）「龍が如く 維新！」の武市半平太と吉田東洋がSSRで登場！特効ガチャ開催！（2/12 15:30更新）"
+ },
+ "source_file": "raw_chara_json/raw_c1cb2dfd_[土佐藩参政]_吉田東洋.json",
+ "source_hash": "a5851339b706547a",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "石を蹴れる側の人間だ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "敵の攻撃力を15%減少(ドンパチ時)",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "敵の攻撃力を15%減少(ドンパチ時)",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵の攻撃力を15%減少(ドンパチ時)"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "参政の差配",
+   "cool_time": 12,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "残HPが低い味方2体のHP50%回復と攻撃力が高い味方3体の攻撃力を9秒間36%上昇（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPが低い味方2体のHP50%回復",
+     "target": "残HPが低い味方2体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPが低い味方2体のHP50%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃力が高い味方3体の攻撃力を9秒間36%上昇",
+     "target": "攻撃力が高い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力が高い味方3体の攻撃力を9秒間36%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "活発婉麗の舞",
+   "cool_time": 25,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "味方全体へマイナス効果解除と再起（致死ダメージ時にHP36%で復帰）（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体へマイナス効果解除",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へマイナス効果解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "再起（致死ダメージ時にHP36%で復帰）",
+     "target": "味方全体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体へ再起（致死ダメージ時にHP36%で復帰）"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "慈愛の心",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "不利属性からの攻撃に対し防御力を20%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "不利属性からの攻撃に対し防御力を20%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "不利属性からの攻撃に対し防御力を20%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "参政の智謀",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "攻撃タイプの敵の人数×5%スキルクールタイム加速（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃タイプの敵の人数×5%スキルクールタイム加速",
+     "target": "攻撃タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃タイプの敵の人数×5%スキルクールタイム加速"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "忍耐の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

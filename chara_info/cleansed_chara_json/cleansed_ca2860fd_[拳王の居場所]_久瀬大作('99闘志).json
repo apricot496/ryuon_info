@@ -1,0 +1,234 @@
+{
+ "character_cd": "ca2860fd",
+ "character_name": "久瀬大作('99闘志)",
+ "sub_name": "拳王の居場所",
+ "master": {
+  "zukan_no": "492",
+  "zukan_no_status": "確定",
+  "epithet": "拳王の居場所",
+  "rarity": "KSR",
+  "zokusei": "陽",
+  "type": "攻",
+  "name_master": "久瀬大作",
+  "yomi": "クゼダイサク",
+  "sex": "M",
+  "first_date": "2022-03-05",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/ca2860fd/",
+  "news_url": "https://ryu.sega-online.jp/news/2727/",
+  "news_title": "救援イベント「鉄の掟」開催！"
+ },
+ "source_file": "raw_chara_json/raw_ca2860fd_[拳王の居場所]_久瀬大作('99闘志).json",
+ "source_hash": "5bf66aeb5fe54a93",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "さっさとかかってこい",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "ドンパチ・タイマン時に自身の再起はプラス効果解除の効果を受けない",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "ドンパチ・タイマン時に自身の再起はプラス効果解除の効果を受けない",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "ドンパチ・タイマン時に自身の再起はプラス効果解除の効果を受けない"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "拳王の追い込み",
+   "cool_time": 14,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "残HPの低い敵3体へ攻撃力250%で3回の連打攻撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPの低い敵3体へ攻撃力250%で3回の連打攻撃",
+     "target": "残HPの低い敵3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い敵3体へ攻撃力250%で3回の連打攻撃"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "七転八起の極み",
+   "cool_time": 20,
+   "heat_gauge": 1,
+   "level": "",
+   "text_raw": "自身へ攻撃力・会心率を7.0秒間30%上昇と再起(致死ダメージ時にHP30%で復帰)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身へ攻撃力・会心率を7.0秒間30%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ攻撃力・会心率を7.0秒間30%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "再起(致死ダメージ時にHP30%で復帰)",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ再起(致死ダメージ時にHP30%で復帰)"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "拳王の執念",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "防御タイプの敵の防御力を10%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "防御タイプの敵の防御力を10%減少",
+     "target": "防御タイプの敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの敵の防御力を10%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "折れない心意気",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身に対するBS・HACTのマイナス効果を50%の確率で無効化し、本来の効果の30%分をプラス効果に転換（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身に対するBS・HACTのマイナス効果を50%の確率で無効化し、本来の効果の30%分をプラス効果に転換",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に対するBS・HACTのマイナス効果を50%の確率で無効化し、本来の効果の30%分をプラス効果に転換"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(3)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "3",
+   "skill_name": "不死鳥が如く",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身が再起する度に攻撃力を16%上昇とバトルスキルCTを70%進行（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身が再起する度に攻撃力を16%上昇",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身が再起する度に攻撃力を16%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトルスキルCTを70%進行",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトルスキルCTを70%進行"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "絶技奥義",
+   "slot_group": "奥義",
+   "variant": "絶技",
+   "slot_no": "",
+   "skill_name": "攻撃の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "5分間、襲撃部隊の攻撃力15%上昇奥義Lvによりコスト変動",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "5分間、襲撃部隊の攻撃力15%上昇奥義Lvによりコスト変動",
+     "target": "襲撃部隊",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "5分間、襲撃部隊の攻撃力15%上昇奥義Lvによりコスト変動"
+    }
+   ]
+  }
+ ]
+}

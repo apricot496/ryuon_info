@@ -1,0 +1,184 @@
+{
+ "character_cd": "c0f8d261",
+ "character_name": "柄本",
+ "sub_name": "街の駆け込み寺",
+ "master": {
+  "zukan_no": "236",
+  "zukan_no_status": "確定",
+  "epithet": "街の駆け込み寺",
+  "rarity": "SSR",
+  "zokusei": "陰",
+  "type": "回",
+  "name_master": "柄本",
+  "yomi": "エモト",
+  "sex": "M",
+  "first_date": "2020-04-06",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c0f8d261/",
+  "news_url": "https://ryu.sega-online.jp/news/1110/",
+  "news_title": "修練Ptを集めて豪華報酬をゲット！「日々是鍛錬 古牧の指南 特別編」開催！"
+ },
+ "source_file": "raw_chara_json/raw_c0f8d261_[街の駆け込み寺]_柄本.json",
+ "source_hash": "5644cd631760626a",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "この街が好きなんだよ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "全味方の攻撃力15%上昇とスキルCT15%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "全味方の攻撃力15%上昇",
+     "target": "全味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方の攻撃力15%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "スキルCT15%加速",
+     "target": "全味方",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "全味方のスキルCT15%加速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "無償の医術",
+   "cool_time": 20,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "残HPが低い味方3体HP32%回復と防御タイプの味方へ再起(致死ダメージ時50%復帰)（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPが低い味方3体HP32%回復",
+     "target": "残HPが低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPが低い味方3体HP32%回復"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "防御タイプの味方へ再起(致死ダメージ時50%復帰)",
+     "target": "防御タイプの味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "防御タイプの味方へ再起(致死ダメージ時50%復帰)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "癒しの極み・真",
+   "cool_time": 10,
+   "heat_gauge": 5,
+   "level": "",
+   "text_raw": "味方全体のHPを66%回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "味方全体のHPを66%回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のHPを66%回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "街仕込みの護身術",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "通常攻撃時50%の確率で敵の攻撃力を7秒間25%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃時50%の確率で敵の攻撃力を7秒間25%減少",
+     "target": "敵",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃時50%の確率で敵の攻撃力を7秒間25%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "医道の本懐",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "バトル開始時に味方全体のHPを20%回復(戦闘不能者除く)（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方全体のHPを20%回復(戦闘不能者除く)",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方全体のHPを20%回復(戦闘不能者除く)"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "返り討ちの構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

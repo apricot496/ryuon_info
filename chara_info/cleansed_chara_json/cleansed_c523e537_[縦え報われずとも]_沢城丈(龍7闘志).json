@@ -1,0 +1,184 @@
+{
+ "character_cd": "c523e537",
+ "character_name": "沢城丈(龍7闘志)",
+ "sub_name": "縦え報われずとも",
+ "master": {
+  "zukan_no": "445",
+  "zukan_no_status": "確定",
+  "epithet": "縦え報われずとも",
+  "rarity": "SSR",
+  "zokusei": "心",
+  "type": "攻",
+  "name_master": "沢城丈",
+  "yomi": "サワシロジョウ",
+  "sex": "M",
+  "first_date": "2021-11-14",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c523e537/",
+  "news_url": "https://ryu.sega-online.jp/news/2535/",
+  "news_title": "11/15　沢城、天童が登場！ドラゴンフェスガチャ開催！"
+ },
+ "source_file": "raw_chara_json/raw_c523e537_[縦え報われずとも]_沢城丈(龍7闘志).json",
+ "source_hash": "40ce1d01d92df667",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "口だけの奴が大嫌いなんだよ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "近江の特性を持つ味方のヒートアクションCTを20%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "近江の特性を持つ味方のヒートアクションCTを20%加速",
+     "target": "近江の特性を持つ味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "近江の特性を持つ味方のヒートアクションCTを20%加速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "圧倒的二枚腰",
+   "cool_time": 99,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "自身へ再起(致死ダメージ時HP50%復帰)と25000の固定ダメージ(タイマン時は更に25000の追加固定ダメージ)と30.0秒間の無敵(受ける攻撃を5回まで無効)※バトル開始時発動（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "※バトル開始時発動",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身へ再起(致死ダメージ時HP50%復帰)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ再起(致死ダメージ時HP50%復帰)"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "25000の固定ダメージ(タイマン時は更に25000の追加固定ダメージ)",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ25000の固定ダメージ(タイマン時は更に25000の追加固定ダメージ)"
+    },
+    {
+     "item_no": 3,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "30.0秒間の無敵(受ける攻撃を5回まで無効)",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ30.0秒間の無敵(受ける攻撃を5回まで無効)"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "絶対的中の極み",
+   "cool_time": 15,
+   "heat_gauge": 2,
+   "level": "",
+   "text_raw": "攻撃力の高い敵1体へ攻撃力800%で回避不可攻撃、さらに自身の残HP50％以下のとき敵4体へ攻撃力200%で4回の回避不可連打攻撃（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "攻撃力の高い敵1体へ攻撃力800%で回避不可攻撃、さらに自身の残HP50％以下のとき敵4体へ攻撃力200%で4回の回避不可連打攻撃",
+     "target": "敵4体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い敵1体へ攻撃力800%で回避不可攻撃、さらに自身の残HP50％以下のとき敵4体へ攻撃力200%で4回の回避不可連打攻撃"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "ここからが本番",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "残HP50%以下のとき自身の回避率70.0%上昇・状態異常になる確率を100%減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HP50%以下のとき自身の回避率70.0%上昇・状態異常になる確率を100%減少",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HP50%以下のとき自身の回避率70.0%上昇・状態異常になる確率を100%減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "良い塩梅だ",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "残HP50%以下のとき自身の攻撃力・会心率を50%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HP50%以下のとき自身の攻撃力・会心率を50%上昇",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HP50%以下のとき自身の攻撃力・会心率を50%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "超攻撃の構え",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}

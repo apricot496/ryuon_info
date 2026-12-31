@@ -1,0 +1,184 @@
+{
+ "character_cd": "c140ed2c",
+ "character_name": "瀬戸真弓(2/14)",
+ "sub_name": "微熱と甘味",
+ "master": {
+  "zukan_no": "344",
+  "zukan_no_status": "確定",
+  "epithet": "微熱と甘味",
+  "rarity": "SSR",
+  "zokusei": "体",
+  "type": "回",
+  "name_master": "瀬戸真弓",
+  "yomi": "セトマユミ",
+  "sex": "F",
+  "first_date": "2021-02-12",
+  "chara_info_url": "https://ryu.sega-online.jp/special/character/c140ed2c/",
+  "news_url": "https://ryu.sega-online.jp/news/1876/",
+  "news_title": "2/12（金）真弓、紗栄子が登場！スクラッチイベントのおまけつきガチャ開催！（2/12 22:00更新）"
+ },
+ "source_file": "raw_chara_json/raw_c140ed2c_[微熱と甘味]_瀬戸真弓(2／14).json",
+ "source_hash": "f673027ddcfb39bd",
+ "rules_version": "2fdea409b5375875",
+ "skills": [
+  {
+   "slot": "リーダースキル",
+   "slot_group": "リーダースキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "美味しそうに出来た！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "男性の味方のスキルクールタイムを15%加速",
+   "level_note": "",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "男性の味方のスキルクールタイムを15%加速",
+     "target": "男性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "男性の味方のスキルクールタイムを15%加速"
+    }
+   ]
+  },
+  {
+   "slot": "バトルスキル",
+   "slot_group": "バトルスキル",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "スイートバレンタイン",
+   "cool_time": 10,
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "残HPの低い味方3体のマイナス効果を解除とHP40%回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "残HPの低い味方3体のマイナス効果を解除",
+     "target": "残HPの低い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方3体のマイナス効果を解除"
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "HP40%回復",
+     "target": "残HPの低い味方3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "残HPの低い味方3体のHP40%回復"
+    }
+   ]
+  },
+  {
+   "slot": "ヒートアクション",
+   "slot_group": "ヒートアクション",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "癒しの極み・真",
+   "cool_time": 10,
+   "heat_gauge": 3,
+   "level": "",
+   "text_raw": "男性の味方の攻撃力を7.0秒間40%上昇と味方全体の状態異常を回復（スキルレベル最大時）",
+   "level_note": "スキルレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "男性の味方の攻撃力を7.0秒間40%上昇",
+     "target": "男性の味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "男性の味方の攻撃力を7.0秒間40%上昇"
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体の状態異常を回復",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体の状態異常を回復"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(1)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "1",
+   "skill_name": "感謝の気持ち",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "男性の味方人数×25%状態異常になる確率を減少（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "男性の味方人数×25%状態異常になる確率を減少",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "男性の味方人数×25%状態異常になる確率を減少"
+    }
+   ]
+  },
+  {
+   "slot": "アビリティ(2)",
+   "slot_group": "アビリティ",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "これ食べて元気だして！",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": 5,
+   "text_raw": "自身の残HP50％以上の時味方男性の攻撃力を20%上昇（アビリティレベル最大時）",
+   "level_note": "アビリティレベル最大時",
+   "note": "",
+   "items": [
+    {
+     "item_no": 1,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "自身の残HP50％以上の時味方男性の攻撃力を20%上昇",
+     "target": "味方男性",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身の残HP50％以上の時味方男性の攻撃力を20%上昇"
+    }
+   ]
+  },
+  {
+   "slot": "奥義",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "",
+   "skill_name": "攻撃の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  }
+ ]
+}
