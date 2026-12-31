@@ -277,13 +277,18 @@ def to_items(text: str) -> tuple[list[dict[str, str]], str, str]:
     return rows, "／".join(levels), "／".join(notes)
 
 
+def lf_bytes(path: Path) -> bytes:
+    """改行を LF にそろえた中身（Windows の CRLF と Actions の LF で同じハッシュにする）"""
+    return path.read_bytes().replace(b"\r\n", b"\n")
+
+
 def file_hash(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()[:16]
+    return hashlib.sha256(lf_bytes(path)).hexdigest()[:16]
 
 
 def rules_version() -> str:
     """クレンジング規則の版（このスクリプトと効果辞書の内容ハッシュ）"""
-    h = hashlib.sha256(Path(__file__).read_bytes() + DICT_EFFECT.read_bytes())
+    h = hashlib.sha256(lf_bytes(Path(__file__)) + lf_bytes(DICT_EFFECT))
     return h.hexdigest()[:16]
 
 
