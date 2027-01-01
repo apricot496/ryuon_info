@@ -168,7 +168,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵ランダムに5回攻撃力200%の回避不可攻撃",
      "normalized": {
-      "label": "敵：回避不可攻撃 200%×5回",
+      "label": "敵(ランダム)：回避不可攻撃 200%×5回",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -177,7 +177,7 @@
        "side": "敵",
        "filter": "",
        "count": "",
-       "select": "",
+       "select": "ランダム",
        "exclude_self": false
       },
       "category": "攻撃",
@@ -214,7 +214,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵ランダムに5回攻撃力230%の回避不可攻撃",
      "normalized": {
-      "label": "敵：回避不可攻撃 230%×5回",
+      "label": "敵(ランダム)：回避不可攻撃 230%×5回",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -223,7 +223,7 @@
        "side": "敵",
        "filter": "",
        "count": "",
-       "select": "",
+       "select": "ランダム",
        "exclude_self": false
       },
       "category": "攻撃",
@@ -524,12 +524,10 @@
      "battle_scope": "戦闘外",
      "item_text_filled": "ボス襲撃時の獲得Ptが16%上昇",
      "normalized": {
-      "label": "〔ボス襲撃時〕（戦闘外）：獲得Pt上昇 16%",
+      "label": "（戦闘外）：ボス襲撃の獲得Pt上昇 16%",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "ボス襲撃時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -539,7 +537,7 @@
        "exclude_self": false
       },
       "category": "戦闘外",
-      "effect": "獲得Pt上昇",
+      "effect": "ボス襲撃の獲得Pt上昇",
       "amount": "16%",
       "duration_s": "",
       "prob": "",

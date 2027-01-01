@@ -383,7 +383,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃力を8%上昇（仮装の特性を持つ味方はさらに＋12%上昇）",
      "normalized": {
-      "label": "全体：攻撃力上昇 8%",
+      "label": "全体：攻撃力上昇 8% ／仮装：さらに +12%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -401,7 +401,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "仮装",
+        "mode": "",
+        "cond": "",
+        "amount": "12%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

@@ -353,12 +353,10 @@
      "battle_scope": "戦闘外",
      "item_text_filled": "ボス襲撃時の獲得Ptが10%上昇(敵陣営より連合Ptの割合が少ないとさらに5%上昇)",
      "normalized": {
-      "label": "〔ボス襲撃時〕（戦闘外）：獲得Pt上昇 10%",
+      "label": "（戦闘外）：ボス襲撃の獲得Pt上昇 10% ／〔劣勢時(割合)〕さらに +5%",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "ボス襲撃時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -368,12 +366,21 @@
        "exclude_self": false
       },
       "category": "戦闘外",
-      "effect": "獲得Pt上昇",
+      "effect": "ボス襲撃の獲得Pt上昇",
       "amount": "10%",
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "",
+        "cond": "劣勢時(割合)",
+        "amount": "5%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

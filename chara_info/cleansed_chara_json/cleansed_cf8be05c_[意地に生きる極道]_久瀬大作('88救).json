@@ -217,7 +217,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵ランダムに5回攻撃力700%で回避不可攻撃",
      "normalized": {
-      "label": "敵：回避不可攻撃 700%×5回",
+      "label": "敵(ランダム)：回避不可攻撃 700%×5回",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -226,7 +226,7 @@
        "side": "敵",
        "filter": "",
        "count": "",
-       "select": "",
+       "select": "ランダム",
        "exclude_self": false
       },
       "category": "攻撃",
@@ -628,12 +628,10 @@
      "battle_scope": "戦闘外",
      "item_text_filled": "ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが12%上昇",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕〔攻撃時〕（戦闘外）：獲得Pt上昇 12%",
+      "label": "〔ドンパチ襲撃時〕（戦闘外）：戦闘の獲得Pt上昇 12%",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
-      "cond": [
-       "攻撃時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -643,7 +641,7 @@
        "exclude_self": false
       },
       "category": "戦闘外",
-      "effect": "獲得Pt上昇",
+      "effect": "戦闘の獲得Pt上昇",
       "amount": "12%",
       "duration_s": "",
       "prob": "",

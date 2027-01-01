@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃力を40%上昇(仮装の特性を持つ味方はさらに+30%上昇)",
      "normalized": {
-      "label": "全体：攻撃力上昇 40%",
+      "label": "全体：攻撃力上昇 40% ／仮装：さらに +30%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -61,7 +61,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "仮装",
+        "mode": "",
+        "cond": "",
+        "amount": "30%",
+        "replace": false
+       }
+      ]
      }
     },
     {
@@ -666,7 +675,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方のバトルスキルCTを10%加速(仮装の特性を持つ味方はさらに+6%加速)",
      "normalized": {
-      "label": "全体：BSのCT加速 10%",
+      "label": "全体：BSのCT加速 10% ／仮装：さらに +6%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -684,7 +693,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "仮装",
+        "mode": "",
+        "cond": "",
+        "amount": "6%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

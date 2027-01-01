@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃力が30%上昇(聖夜の特性を持つ味方はさらに＋15%上昇)",
      "normalized": {
-      "label": "全体：攻撃力上昇 30%",
+      "label": "全体：攻撃力上昇 30% ／聖夜：さらに +15%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -61,7 +61,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "聖夜",
+        "mode": "",
+        "cond": "",
+        "amount": "15%",
+        "replace": false
+       }
+      ]
      }
     },
     {

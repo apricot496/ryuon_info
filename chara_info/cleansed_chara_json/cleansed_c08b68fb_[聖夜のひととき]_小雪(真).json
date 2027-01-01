@@ -493,7 +493,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃力を10%上昇(聖夜の特性を持つ味方はさらに+10%上昇)",
      "normalized": {
-      "label": "全体：攻撃力上昇 10%",
+      "label": "全体：攻撃力上昇 10% ／聖夜：さらに +10%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -511,7 +511,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "聖夜",
+        "mode": "",
+        "cond": "",
+        "amount": "10%",
+        "replace": false
+       }
+      ]
      }
     }
    ]
@@ -616,7 +625,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に敵のバトルスキルCTを8%減速(補助タイプの敵はさらに8%減速)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵：BSのCT減速 8%",
+      "label": "〔ドンパチ・タイマン時〕敵：BSのCT減速 8% ／補助タイプ：さらに +8%",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -634,7 +643,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "補助タイプ",
+        "mode": "",
+        "cond": "",
+        "amount": "8%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

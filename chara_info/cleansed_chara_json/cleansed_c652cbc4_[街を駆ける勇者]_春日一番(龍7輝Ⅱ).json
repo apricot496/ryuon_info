@@ -18,7 +18,7 @@
   "news_title": "新LR春日 一番(龍7輝Ⅱ)、趙 天佑(龍7輝)が登場！スナイプガチャ開催！"
  },
  "source_file": "raw_chara_json/raw_c652cbc4_[街を駆ける勇者]_春日一番(龍7輝Ⅱ).json",
- "source_hash": "bc1458c7bf10ef1e",
+ "source_hash": "bef5d77ce393d6b0",
  "skills": [
   {
    "slot": "リーダースキル",
@@ -171,12 +171,10 @@
      "battle_scope": "戦闘外",
      "item_text_filled": "ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが30%上昇",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕〔攻撃時〕（戦闘外）：獲得Pt上昇 30%",
+      "label": "〔ドンパチ襲撃時〕（戦闘外）：戦闘の獲得Pt上昇 30%",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
-      "cond": [
-       "攻撃時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -186,7 +184,7 @@
        "exclude_self": false
       },
       "category": "戦闘外",
-      "effect": "獲得Pt上昇",
+      "effect": "戦闘の獲得Pt上昇",
       "amount": "30%",
       "duration_s": "",
       "prob": "",
@@ -982,6 +980,20 @@
    "slot_group": "奥義",
    "variant": "通常",
    "slot_no": "",
+   "skill_name": "攻連撃破の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "奥義(2)",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "2",
    "skill_name": "ボス貫通強襲",
    "cool_time": "",
    "heat_gauge": "",

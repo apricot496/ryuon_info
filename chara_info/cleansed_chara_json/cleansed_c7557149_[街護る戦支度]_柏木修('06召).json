@@ -683,7 +683,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に敵のバトルスキルCTを10%減速（補助タイプの敵はさらに10%減速）",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵：BSのCT減速 10%",
+      "label": "〔ドンパチ・タイマン時〕敵：BSのCT減速 10% ／補助タイプ：さらに +10%",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -701,7 +701,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "補助タイプ",
+        "mode": "",
+        "cond": "",
+        "amount": "10%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

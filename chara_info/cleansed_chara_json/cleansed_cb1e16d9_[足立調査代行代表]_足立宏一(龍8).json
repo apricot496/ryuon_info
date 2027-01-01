@@ -18,7 +18,7 @@
   "news_title": "向田 紗栄子(龍8)、足立 宏一(龍8)が登場！龍8スナイプガチャ開催！"
  },
  "source_file": "raw_chara_json/raw_cb1e16d9_[足立調査代行代表]_足立宏一(龍8).json",
- "source_hash": "951b55294e9eab9d",
+ "source_hash": "70ce2167bde3aea0",
  "skills": [
   {
    "slot": "リーダースキル",
@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃力を40%上昇(龍8の特性を持つ味方はさらに+30%上昇)",
      "normalized": {
-      "label": "全体：攻撃力上昇 40%",
+      "label": "全体：攻撃力上昇 40% ／龍8：さらに +30%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -61,7 +61,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "龍8",
+        "mode": "",
+        "cond": "",
+        "amount": "30%",
+        "replace": false
+       }
+      ]
      }
     },
     {
@@ -169,12 +178,10 @@
      "battle_scope": "戦闘外",
      "item_text_filled": "ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが30%上昇",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕〔攻撃時〕（戦闘外）：獲得Pt上昇 30%",
+      "label": "〔ドンパチ襲撃時〕（戦闘外）：戦闘の獲得Pt上昇 30%",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
-      "cond": [
-       "攻撃時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -184,7 +191,7 @@
        "exclude_self": false
       },
       "category": "戦闘外",
-      "effect": "獲得Pt上昇",
+      "effect": "戦闘の獲得Pt上昇",
       "amount": "30%",
       "duration_s": "",
       "prob": "",
@@ -839,12 +846,10 @@
      "battle_scope": "戦闘外",
      "item_text_filled": "ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが15%上昇",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕〔攻撃時〕（戦闘外）：獲得Pt上昇 15%",
+      "label": "〔ドンパチ襲撃時〕（戦闘外）：戦闘の獲得Pt上昇 15%",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
-      "cond": [
-       "攻撃時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -854,7 +859,7 @@
        "exclude_self": false
       },
       "category": "戦闘外",
-      "effect": "獲得Pt上昇",
+      "effect": "戦闘の獲得Pt上昇",
       "amount": "15%",
       "duration_s": "",
       "prob": "",
@@ -1025,6 +1030,20 @@
    "slot_group": "奥義",
    "variant": "通常",
    "slot_no": "",
+   "skill_name": "攻連撃破の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "奥義(2)",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "2",
    "skill_name": "ボス貫通強襲",
    "cool_time": "",
    "heat_gauge": "",

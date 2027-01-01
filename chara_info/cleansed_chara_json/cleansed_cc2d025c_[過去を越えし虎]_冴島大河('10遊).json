@@ -18,7 +18,7 @@
   "news_title": "スクラッチイベントステップアップガチャ開催！"
  },
  "source_file": "raw_chara_json/raw_cc2d025c_[過去を越えし虎]_冴島大河('10遊).json",
- "source_hash": "e99b9bd895a46f7c",
+ "source_hash": "231137f55ed9816f",
  "skills": [
   {
    "slot": "リーダースキル",
@@ -74,12 +74,10 @@
      "battle_scope": "戦闘外",
      "item_text_filled": "ボス襲撃時の獲得Ptが15%上昇",
      "normalized": {
-      "label": "〔ボス襲撃時〕（戦闘外）：獲得Pt上昇 15%",
+      "label": "（戦闘外）：ボス襲撃の獲得Pt上昇 15%",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "ボス襲撃時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -89,7 +87,7 @@
        "exclude_self": false
       },
       "category": "戦闘外",
-      "effect": "獲得Pt上昇",
+      "effect": "ボス襲撃の獲得Pt上昇",
       "amount": "15%",
       "duration_s": "",
       "prob": "",
@@ -942,12 +940,10 @@
      "battle_scope": "戦闘外",
      "item_text_filled": "ボス襲撃時の獲得Ptが18%上昇",
      "normalized": {
-      "label": "〔ボス襲撃時〕（戦闘外）：獲得Pt上昇 18%",
+      "label": "（戦闘外）：ボス襲撃の獲得Pt上昇 18%",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "ボス襲撃時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -957,7 +953,7 @@
        "exclude_self": false
       },
       "category": "戦闘外",
-      "effect": "獲得Pt上昇",
+      "effect": "ボス襲撃の獲得Pt上昇",
       "amount": "18%",
       "duration_s": "",
       "prob": "",
@@ -1003,6 +999,20 @@
    "slot_group": "奥義",
    "variant": "通常",
    "slot_no": "",
+   "skill_name": "ボス貫通強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "奥義(2)",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "2",
    "skill_name": "ボス闇討",
    "cool_time": "",
    "heat_gauge": "",

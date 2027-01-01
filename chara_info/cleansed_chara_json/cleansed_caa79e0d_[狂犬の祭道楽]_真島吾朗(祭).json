@@ -18,7 +18,7 @@
   "news_title": "救援イベントステップアップガチャ開催！"
  },
  "source_file": "raw_chara_json/raw_caa79e0d_[狂犬の祭道楽]_真島吾朗(祭).json",
- "source_hash": "8998a54a78b5a116",
+ "source_hash": "22ed863c9908b4e1",
  "skills": [
   {
    "slot": "リーダースキル",
@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃力を40%上昇(和服の特性を持つ味方はさらに+30%上昇)",
      "normalized": {
-      "label": "全体：攻撃力上昇 40%",
+      "label": "全体：攻撃力上昇 40% ／和服：さらに +30%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -61,7 +61,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "和服",
+        "mode": "",
+        "cond": "",
+        "amount": "30%",
+        "replace": false
+       }
+      ]
      }
     },
     {
@@ -184,7 +193,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵ランダムに5回攻撃力700%で回避不可攻撃",
      "normalized": {
-      "label": "敵：回避不可攻撃 700%×5回",
+      "label": "敵(ランダム)：回避不可攻撃 700%×5回",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -193,7 +202,7 @@
        "side": "敵",
        "filter": "",
        "count": "",
-       "select": "",
+       "select": "ランダム",
        "exclude_self": false
       },
       "category": "攻撃",
@@ -728,12 +737,10 @@
      "battle_scope": "戦闘外",
      "item_text_filled": "ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが12%上昇",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕〔攻撃時〕（戦闘外）：獲得Pt上昇 12%",
+      "label": "〔ドンパチ襲撃時〕（戦闘外）：戦闘の獲得Pt上昇 12%",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
-      "cond": [
-       "攻撃時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -743,7 +750,7 @@
        "exclude_self": false
       },
       "category": "戦闘外",
-      "effect": "獲得Pt上昇",
+      "effect": "戦闘の獲得Pt上昇",
       "amount": "12%",
       "duration_s": "",
       "prob": "",
@@ -991,6 +998,20 @@
    "slot_group": "奥義",
    "variant": "通常",
    "slot_no": "",
+   "skill_name": "攻連撃破の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "奥義(2)",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "2",
    "skill_name": "ボス貫通強襲",
    "cool_time": "",
    "heat_gauge": "",

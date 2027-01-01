@@ -43,12 +43,10 @@
      "battle_scope": "戦闘外",
      "item_text_filled": "ボス襲撃時の獲得Ptが15%上昇",
      "normalized": {
-      "label": "〔ボス襲撃時〕（戦闘外）：獲得Pt上昇 15%",
+      "label": "（戦闘外）：ボス襲撃の獲得Pt上昇 15%",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "ボス襲撃時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -58,7 +56,7 @@
        "exclude_self": false
       },
       "category": "戦闘外",
-      "effect": "獲得Pt上昇",
+      "effect": "ボス襲撃の獲得Pt上昇",
       "amount": "15%",
       "duration_s": "",
       "prob": "",
@@ -263,7 +261,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵ランダムに4回防御力500%攻撃",
      "normalized": {
-      "label": "敵：防御力攻撃 500%×4回",
+      "label": "敵(ランダム)：防御力攻撃 500%×4回",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -272,7 +270,7 @@
        "side": "敵",
        "filter": "",
        "count": "",
-       "select": "",
+       "select": "ランダム",
        "exclude_self": false
       },
       "category": "攻撃",
@@ -349,7 +347,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵ランダムに5回防御力500%攻撃",
      "normalized": {
-      "label": "敵：防御力攻撃 500%×5回",
+      "label": "敵(ランダム)：防御力攻撃 500%×5回",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -358,7 +356,7 @@
        "side": "敵",
        "filter": "",
        "count": "",
-       "select": "",
+       "select": "ランダム",
        "exclude_self": false
       },
       "category": "攻撃",
@@ -466,12 +464,10 @@
      "battle_scope": "戦闘外",
      "item_text_filled": "ボス襲撃時の獲得Ptが13%上昇",
      "normalized": {
-      "label": "〔ボス襲撃時〕（戦闘外）：獲得Pt上昇 13%",
+      "label": "（戦闘外）：ボス襲撃の獲得Pt上昇 13%",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "ボス襲撃時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -481,7 +477,7 @@
        "exclude_self": false
       },
       "category": "戦闘外",
-      "effect": "獲得Pt上昇",
+      "effect": "ボス襲撃の獲得Pt上昇",
       "amount": "13%",
       "duration_s": "",
       "prob": "",

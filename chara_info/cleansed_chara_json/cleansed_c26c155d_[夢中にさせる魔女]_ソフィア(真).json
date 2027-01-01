@@ -556,7 +556,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃力を10%上昇(仮装の特性を持つ味方はさらに+10%上昇)",
      "normalized": {
-      "label": "全体：攻撃力上昇 10%",
+      "label": "全体：攻撃力上昇 10% ／仮装：さらに +10%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -574,7 +574,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "仮装",
+        "mode": "",
+        "cond": "",
+        "amount": "10%",
+        "replace": false
+       }
+      ]
      }
     }
    ]
@@ -602,7 +611,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に敵のバトルスキルCTを8%減速(回復タイプの敵はさらに8%減速)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵：BSのCT減速 8%",
+      "label": "〔ドンパチ・タイマン時〕敵：BSのCT減速 8% ／回復タイプ：さらに +8%",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -620,7 +629,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "回復タイプ",
+        "mode": "",
+        "cond": "",
+        "amount": "8%",
+        "replace": false
+       }
+      ]
      }
     }
    ]
@@ -679,12 +697,10 @@
      "battle_scope": "戦闘外",
      "item_text_filled": "ドンパチの襲撃部隊編成時の攻撃時、獲得Ptが10%上昇",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕〔攻撃時〕（戦闘外）：獲得Pt上昇 10%",
+      "label": "〔ドンパチ襲撃時〕（戦闘外）：戦闘の獲得Pt上昇 10%",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
-      "cond": [
-       "攻撃時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -694,7 +710,7 @@
        "exclude_self": false
       },
       "category": "戦闘外",
-      "effect": "獲得Pt上昇",
+      "effect": "戦闘の獲得Pt上昇",
       "amount": "10%",
       "duration_s": "",
       "prob": "",

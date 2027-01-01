@@ -135,7 +135,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵ランダムに3回防御力無視で攻撃力260%攻撃",
      "normalized": {
-      "label": "敵：攻撃 260%",
+      "label": "敵(ランダム)：攻撃 260%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -144,7 +144,7 @@
        "side": "敵",
        "filter": "",
        "count": "",
-       "select": "",
+       "select": "ランダム",
        "exclude_self": false
       },
       "category": "攻撃",
@@ -189,12 +189,10 @@
      "battle_scope": "戦闘外",
      "item_text_filled": "ボス襲撃時の獲得Ptが9%上昇",
      "normalized": {
-      "label": "〔ボス襲撃時〕（戦闘外）：獲得Pt上昇 9%",
+      "label": "（戦闘外）：ボス襲撃の獲得Pt上昇 9%",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "ボス襲撃時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -204,7 +202,7 @@
        "exclude_self": false
       },
       "category": "戦闘外",
-      "effect": "獲得Pt上昇",
+      "effect": "ボス襲撃の獲得Pt上昇",
       "amount": "9%",
       "duration_s": "",
       "prob": "",

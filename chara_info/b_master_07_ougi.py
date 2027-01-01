@@ -114,11 +114,14 @@ def ougi_type(name: str) -> str:
 
 
 # ---------------------------------------------------------------- 奥義一覧・キャラページ
+OUGI_KEYS = ("奥義", "奥義(2)", "絶技奥義", "絶技奥義(2)")  # 奥義を2つ持つキャラは 奥義(2)
+
+
 def load_ougi_names() -> dict[str, str]:
     names: dict[str, str] = {}
     for f in sorted(glob.glob(str(CHARA / "raw_chara_json" / "*.json"))):
         d = json.loads(Path(f).read_text(encoding="utf-8"))
-        for k in ("奥義", "絶技奥義"):
+        for k in OUGI_KEYS:
             n = (d.get(k) or {}).get("name", "")
             if n:
                 names[key(n)] = n
@@ -137,7 +140,7 @@ def load_holders() -> tuple[Counter, dict[str, str]]:
     for f in sorted(glob.glob(str(CHARA / "raw_chara_json" / "*.json"))):
         d = json.loads(Path(f).read_text(encoding="utf-8"))
         date = table.get(d["character_cd"], {}).get("first_date", "")
-        for n in {(d.get(k) or {}).get("name", "") for k in ("奥義", "絶技奥義")} - {""}:
+        for n in {(d.get(k) or {}).get("name", "") for k in OUGI_KEYS} - {""}:
             holders[n] += 1
             if date and (n not in first or (date, d["character_cd"]) < (first[n], FIRST_HOLDER_CD[n])):  # 同日なら cd 順
                 first[n] = date

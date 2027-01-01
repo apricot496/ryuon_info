@@ -18,7 +18,7 @@
   "news_title": "新LRユキ(祭)、小雪(祭)が登場！スナイプガチャ開催！"
  },
  "source_file": "raw_chara_json/raw_c2692507_[夏宴彩る艶の花]_ユキ(祭).json",
- "source_hash": "4dd9695773b50d72",
+ "source_hash": "e8e750cffda4f473",
  "skills": [
   {
    "slot": "リーダースキル",
@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃力を40%上昇(和服の特性を持つ味方はさらに+30%上昇)",
      "normalized": {
-      "label": "全体：攻撃力上昇 40%",
+      "label": "全体：攻撃力上昇 40% ／和服：さらに +30%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -61,7 +61,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "和服",
+        "mode": "",
+        "cond": "",
+        "amount": "30%",
+        "replace": false
+       }
+      ]
      }
     },
     {
@@ -1128,7 +1137,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマンで自身がヒートアクション発動時敵ランダムに3回攻撃力250%の貫通攻撃",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔自身HA発動時〕敵：貫通攻撃 250%×3回",
+      "label": "〔ドンパチ・タイマン時〕〔自身HA発動時〕敵(ランダム)：貫通攻撃 250%×3回",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
@@ -1139,7 +1148,7 @@
        "side": "敵",
        "filter": "",
        "count": "",
-       "select": "",
+       "select": "ランダム",
        "exclude_self": false
       },
       "category": "攻撃",
@@ -1268,7 +1277,7 @@
    "slot_group": "奥義",
    "variant": "通常",
    "slot_no": "",
-   "skill_name": "ボス強襲",
+   "skill_name": "撃破の陣",
    "cool_time": "",
    "heat_gauge": "",
    "level": "",
@@ -1311,6 +1320,20 @@
      "item_text_filled": "自連合の襲撃部隊の敵連合の迎撃部隊キャラ撃破時の獲得pt上昇"
     }
    ]
+  },
+  {
+   "slot": "奥義(2)",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "2",
+   "skill_name": "ボス強襲",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
   }
  ]
 }

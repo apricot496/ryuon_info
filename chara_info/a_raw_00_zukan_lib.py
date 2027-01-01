@@ -277,9 +277,13 @@ def parse_skill_table(table) -> dict:
         elif "アビリティ" in key:
             if lv is not None:
                 item["Lv"] = lv
-        elif key == "奥義":
-            skills[key] = item
-            continue
+        elif key.endswith("奥義"):
+            # 奥義を2つ持つキャラは「奥義」の行が2つある（使えるのはどちらか一方）。2つ目は「奥義(2)」にする
+            if key in skills:
+                key = f"{key}(2)"
+            if key.startswith("奥義"):  # 通常の奥義は効果文を持たない（奥義マスタで扱う）。絶技奥義は従来どおり効果文も残す
+                skills[key] = item
+                continue
 
         item["effect"] = effect
         skills[key] = item

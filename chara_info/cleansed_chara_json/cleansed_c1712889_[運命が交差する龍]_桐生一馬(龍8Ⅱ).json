@@ -666,7 +666,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃力を10%上昇(龍8の特性を持つ味方はさらに+10%上昇)",
      "normalized": {
-      "label": "全体：攻撃力上昇 10%",
+      "label": "全体：攻撃力上昇 10% ／龍8：さらに +10%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -684,7 +684,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "龍8",
+        "mode": "",
+        "cond": "",
+        "amount": "10%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

@@ -18,7 +18,7 @@
   "news_title": "峯 義孝(極3/3外伝Ⅱ)、碇 新平(極3/3外伝)が登場！極3/3外伝スナイプガチャ開催！"
  },
  "source_file": "raw_chara_json/raw_c6878dcf_[この命のある限り]_峯義孝(極3／3外伝Ⅱ).json",
- "source_hash": "471b0857547cbb24",
+ "source_hash": "8475f9494aea6a8d",
  "skills": [
   {
    "slot": "リーダースキル",
@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃力を40%上昇(極3/3外伝の特性を持つ味方はさらに+30%上昇)",
      "normalized": {
-      "label": "全体：攻撃力上昇 40%",
+      "label": "全体：攻撃力上昇 40% ／極3/3外伝：さらに +30%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -61,7 +61,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "極3/3外伝",
+        "mode": "",
+        "cond": "",
+        "amount": "30%",
+        "replace": false
+       }
+      ]
      }
     },
     {
@@ -169,12 +178,10 @@
      "battle_scope": "戦闘外",
      "item_text_filled": "襲撃部隊の攻撃時、獲得Ptが30%上昇",
      "normalized": {
-      "label": "〔襲撃時〕〔攻撃時〕（戦闘外）：獲得Pt上昇 30%",
+      "label": "〔襲撃時〕（戦闘外）：戦闘の獲得Pt上昇 30%",
       "unresolved": false,
       "mode": "襲撃時",
-      "cond": [
-       "攻撃時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -184,7 +191,7 @@
        "exclude_self": false
       },
       "category": "戦闘外",
-      "effect": "獲得Pt上昇",
+      "effect": "戦闘の獲得Pt上昇",
       "amount": "30%",
       "duration_s": "",
       "prob": "",
@@ -957,6 +964,20 @@
    "slot_group": "奥義",
    "variant": "通常",
    "slot_no": "",
+   "skill_name": "攻連撃破の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "奥義(2)",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "2",
    "skill_name": "ボス強襲",
    "cool_time": "",
    "heat_gauge": "",

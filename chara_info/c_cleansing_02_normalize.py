@@ -455,6 +455,12 @@ def normalize_item(item: dict, record: bool = True) -> dict:
     if nm:  # (最高値のみ適用) / (本効果による1連合毎の減少値の合計は最大30%)
         note = nm.group(1).lstrip("※").replace("本効果による", "")
         text = text[:nm.start()]
+    # 「(和服の特性を持つ味方はさらに+5%上昇)」「(敵陣営より連合Ptの割合が少ないとさらに9%上昇)」は追加の効果（extra）
+    extra_raw = ""
+    xm = re.search(r"\(([^()]*さらに[^()]*)\)", text)
+    if xm:
+        extra_raw = xm.group(1)
+        text = text[:xm.start()] + text[xm.end():]
     rule_note = ""
     if re.search(r"最大[\d.]+%", note):  # 1連合毎の減少値の合計は最大30% → ルール
         rule_note, note = note, ""
@@ -548,7 +554,41 @@ def normalize_item(item: dict, record: bool = True) -> dict:
     cond, tp = ct_name(cond), {**tp, "select": ct_name(tp.get("select", ""))}
     if eff:
         eff["effect"] = ct_name(eff["effect"])
+    if eff and eff["effect"] == "獲得Pt上昇":
+        # 獲得Ptは2種類: ボス襲撃（ボス強襲・ボス闇討を含む）で得る分と、戦闘（襲撃部隊の攻撃時）で得る分
+        if "ボス襲撃時" in cond:
+            eff["effect"], cond = "ボス襲撃の獲得Pt上昇", cond.replace("ボス襲撃時", "")
+        elif cond == "攻撃時":
+            eff["effect"], cond = "戦闘の獲得Pt上昇", ""
+    extras = []
+    if eff and extra_raw:
+        xa = re.match(r"^(?P<f>.+?)(?:の特性を持つ|の)?(?P<side>味方|敵)はさらに[+＋]?(?P<val>[\d.]+)%(?:上昇|増幅|減速|加速|減少|短縮)$", extra_raw)
+        xb = re.match(r"^(?:敵陣営|相手)より連合Ptの割合が(?:少ない|低い)と(?:さらに)?(?P<val>[\d.]+)%上昇$", extra_raw)
+        # (ドンパチ・タイマン時に東城会の特性を持つ味方3人以上で回数を+2増加、4人以上でさらに回数を+2増加)
+        #   → 4回が 3人以上で6回、4人以上で8回（段階ごとに1つ）
+        xc = re.match(r"^(?:(?P<mode>ドンパチ・タイマン|ドンパチ|タイマン)時に)?(?P<f>.+?)の特性を持つ味方(?P<n1>\d+)人以上で回数を\+(?P<a1>\d+)増加、"
+                      r"(?P<n2>\d+)人以上でさらに回数を\+(?P<a2>\d+)増加$", extra_raw)
+        hm = re.search(r"×(\d+)回$", eff["amount"])
+        if xa:
+            extras = [{"filter": xa["f"], "mode": "", "cond": "", "amount": f"{num(xa['val'])}%", "label": f"{xa['f']}：さらに +{num(xa['val'])}%"}]
+        elif xb:
+            extras = [{"filter": "", "mode": "", "cond": "劣勢時(割合)", "amount": f"{num(xb['val'])}%", "label": f"〔劣勢時(割合)〕さらに +{num(xb['val'])}%"}]
+        elif xc and hm:
+            md = f"{xc['mode']}時" if xc["mode"] else ""
+            hits = int(hm.group(1))
+            for n, add in ((xc["n1"], int(xc["a1"])), (xc["n2"], int(xc["a1"]) + int(xc["a2"]))):
+                c = f"{xc['f']}の味方{n}人以上"
+                amt = eff["amount"][:hm.start()] + f"×{hits + add}回"
+                extras.append({"filter": "", "mode": md, "cond": c, "amount": amt, "replace": True,
+                               "label": f"{'〔' + md + '〕' if md else ''}〔{c}〕×{hits + add}回"})
+        else:
+            note = "／".join(x for x in (note, extra_raw) if x)  # 形が読めないものは注記に残す
     out = {"mode": mode, "cond": cond, "target": tp, "unresolved": eff is None, "note": note, "rule_note": rule_note}
+    if extras:
+        out["extras"] = extras
+    if eff and tp["side"] == "敵" and not tp["count"] and re.search(r"ランダムに\d+回", text):
+        tp = {**tp, "select": "ランダム"}  # 敵をランダムに4回攻撃 → 敵(ランダム)
+        out["target"] = tp
     if eff:
         out.update({k: eff[k] for k in ("category", "effect", "amount", "duration_s", "prob")})
     if eff and eff["effect"].startswith("被連撃数増加の軽減"):  # 受ける側の効果なので条件にする
@@ -568,6 +608,8 @@ def normalize_item(item: dict, record: bool = True) -> dict:
         body = "（未対応）" + text
     out["body"], out["target_label"] = body, target_label(tp)
     out["label"] = f"{label_cond}{target_label(tp)}：{body}"
+    for x in extras:  # ／ 和服：さらに +5% 　／〔劣勢時(割合)〕さらに +9% 　／〔ドンパチ・タイマン時〕〔東城会の味方3人以上〕×6回
+        out["label"] += f" ／{x['label']}"
     if eff and eff["effect"] == "効果無し":
         out["label"] = "効果無し"
     if record and eff:
@@ -628,6 +670,9 @@ def to_json(item: dict) -> dict:
     out["target"] = {k: n["target"].get(k, "" if k != "exclude_self" else False) for k in TARGET_KEYS}
     out.update({k: n.get(k, "") for k in EFFECT_KEYS})
     out["note"], out["rule_note"] = n["note"], n["rule_note"]
+    if n.get("extras"):
+        # replace=True は元の量の代わり（回数が増えた版）、無いものは元の量に足す分
+        out["extras"] = [{k: x.get(k, "") for k in ("filter", "mode", "cond", "amount")} | {"replace": bool(x.get("replace"))} for x in n["extras"]]
     return out
 
 

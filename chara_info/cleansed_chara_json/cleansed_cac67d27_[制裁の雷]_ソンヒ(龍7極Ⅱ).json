@@ -228,7 +228,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵ランダムに5回攻撃力550%攻撃",
      "normalized": {
-      "label": "敵：攻撃 550%×5回",
+      "label": "敵(ランダム)：攻撃 550%×5回",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -237,7 +237,7 @@
        "side": "敵",
        "filter": "",
        "count": "",
-       "select": "",
+       "select": "ランダム",
        "exclude_self": false
       },
       "category": "攻撃",
@@ -345,12 +345,10 @@
      "battle_scope": "戦闘外",
      "item_text_filled": "ボス襲撃時の獲得Ptが12%上昇",
      "normalized": {
-      "label": "〔ボス襲撃時〕（戦闘外）：獲得Pt上昇 12%",
+      "label": "（戦闘外）：ボス襲撃の獲得Pt上昇 12%",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "ボス襲撃時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "",
@@ -360,7 +358,7 @@
        "exclude_self": false
       },
       "category": "戦闘外",
-      "effect": "獲得Pt上昇",
+      "effect": "ボス襲撃の獲得Pt上昇",
       "amount": "12%",
       "duration_s": "",
       "prob": "",

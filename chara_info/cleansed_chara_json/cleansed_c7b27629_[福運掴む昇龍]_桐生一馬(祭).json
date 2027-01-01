@@ -18,7 +18,7 @@
   "news_title": "救援イベントステップアップガチャ開催！"
  },
  "source_file": "raw_chara_json/raw_c7b27629_[福運掴む昇龍]_桐生一馬(祭).json",
- "source_hash": "f00f49f1f0a78d42",
+ "source_hash": "2879cb1d9e68a710",
  "skills": [
   {
    "slot": "リーダースキル",
@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃力を40%上昇(和服の特性を持つ味方はさらに+20%上昇)",
      "normalized": {
-      "label": "全体：攻撃力上昇 40%",
+      "label": "全体：攻撃力上昇 40% ／和服：さらに +20%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -61,7 +61,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "和服",
+        "mode": "",
+        "cond": "",
+        "amount": "20%",
+        "replace": false
+       }
+      ]
      }
     },
     {
@@ -155,7 +164,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵ランダムに5回攻撃力700%で回避不可攻撃",
      "normalized": {
-      "label": "敵：回避不可攻撃 700%×5回",
+      "label": "敵(ランダム)：回避不可攻撃 700%×5回",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -164,7 +173,7 @@
        "side": "敵",
        "filter": "",
        "count": "",
-       "select": "",
+       "select": "ランダム",
        "exclude_self": false
       },
       "category": "攻撃",
@@ -867,6 +876,20 @@
    "slot_group": "奥義",
    "variant": "通常",
    "slot_no": "",
+   "skill_name": "撃破の陣",
+   "cool_time": "",
+   "heat_gauge": "",
+   "level": "",
+   "text_raw": "",
+   "level_note": "",
+   "note": "",
+   "items": []
+  },
+  {
+   "slot": "奥義(2)",
+   "slot_group": "奥義",
+   "variant": "通常",
+   "slot_no": "2",
    "skill_name": "ボス強襲",
    "cool_time": "",
    "heat_gauge": "",

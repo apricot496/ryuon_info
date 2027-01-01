@@ -232,7 +232,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵ランダムに5回攻撃力500%攻撃",
      "normalized": {
-      "label": "敵：攻撃 500%×5回",
+      "label": "敵(ランダム)：攻撃 500%×5回",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -241,7 +241,7 @@
        "side": "敵",
        "filter": "",
        "count": "",
-       "select": "",
+       "select": "ランダム",
        "exclude_self": false
       },
       "category": "攻撃",
@@ -325,7 +325,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵ランダムに5回攻撃力500%追撃",
      "normalized": {
-      "label": "敵：追撃 500%×5回",
+      "label": "敵(ランダム)：追撃 500%×5回",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -334,7 +334,7 @@
        "side": "敵",
        "filter": "",
        "count": "",
-       "select": "",
+       "select": "ランダム",
        "exclude_self": false
       },
       "category": "攻撃",
@@ -379,7 +379,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃力を8%上昇(上裸の特性を持つ味方はさらに+12%上昇)",
      "normalized": {
-      "label": "全体：攻撃力上昇 8%",
+      "label": "全体：攻撃力上昇 8% ／上裸：さらに +12%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -397,7 +397,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "上裸",
+        "mode": "",
+        "cond": "",
+        "amount": "12%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

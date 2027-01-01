@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃力を40%上昇(極3/3外伝の特性を持つ味方はさらに+20%上昇)",
      "normalized": {
-      "label": "全体：攻撃力上昇 40%",
+      "label": "全体：攻撃力上昇 40% ／極3/3外伝：さらに +20%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -61,7 +61,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "極3/3外伝",
+        "mode": "",
+        "cond": "",
+        "amount": "20%",
+        "replace": false
+       }
+      ]
      }
     },
     {
