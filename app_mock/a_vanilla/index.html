@@ -79,7 +79,7 @@
 </main>
 <dialog id="detail"></dialog>
 <script type="module">
-import { TEAM_SIZE, MODES, RARITY_ORDER, emptyForms, checkPlace, slotLabel, simulateDonpachi, registerTraits, simulate, summarize, fmtTotal, searchCharas, iconUrl } from "../common/team.js";
+import { TEAM_SIZE, MODES, RARITY_ORDER, emptyForms, checkPlace, slotLabel, simulateDonpachi, exMaxStage, exStageLabel, zetsugiBases, ougiChoices, chosenOugi, baseSlot, shortSlot, registerTraits, simulate, summarize, fmtTotal, searchCharas, iconUrl } from "../common/team.js?v=6";
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
@@ -117,6 +117,9 @@ document.querySelectorAll("#filters input, #filters select").forEach((el) => el.
 // 編成
 // 編成はモードごとに持つ（ドンパチ襲撃と迎撃は同じカードを使えない）
 const forms = emptyForms();
+// キャラごとの設定 { ex: EX解放段階|null（null＝全解放）, z: { 枠: 開眼する? }, ougi: 使う奥義の枠 }
+const optForms = Object.fromEntries(MODES.map((m) => [m.id, Array.from({ length: TEAM_SIZE }, () => ({}))]));
+const optOf = (i) => optForms[fid()][i];
 let sel = 0;
 const fid = () => $("#t-mode").value;
 const teamNow = () => forms[fid()].map((cd) => (cd ? byCd.get(cd) : null));
@@ -127,26 +130,48 @@ $("#results").addEventListener("click", (ev) => {
   const why = checkPlace(forms, fid(), sel, c.cd, (cd) => byCd.get(cd).name);
   $("#warn").textContent = why;
   if (why) return;
-  forms[fid()][sel] = c.cd; sel = Math.min(sel + 1, TEAM_SIZE - 1); renderTeam();
+  forms[fid()][sel] = c.cd; optForms[fid()][sel] = {}; sel = Math.min(sel + 1, TEAM_SIZE - 1); renderTeam();
 });
 $("#results").addEventListener("contextmenu", (ev) => {
   const card = ev.target.closest(".card"); if (!card) return; ev.preventDefault(); showDetail(byCd.get(card.dataset.cd));
 });
+// キャラごとの設定：絶技開眼（枠ごと）・奥義（2つ持つときどちらか）・エクストラアビリティの解放段階
+function memberSettings(c, i) {
+  const o = optOf(i), zDefault = $("#t-zetsugi").value === "1";
+  const zs = zetsugiBases(c).map((b) => {
+    const on = o.z && b in o.z ? o.z[b] : zDefault;
+    return `<label title="絶技開眼（${esc(b)}）" style="white-space:nowrap"><input type="checkbox" class="zchk" data-i="${i}" data-b="${esc(b)}" ${on ? "checked" : ""}>${esc(shortSlot(b))}</label>`;
+  }).join(" ");
+  const oc = ougiChoices(c, zDefault, o.z), cur = chosenOugi(c, zDefault, o);
+  const ougi = oc.length > 1 ? `<select class="ougisel" data-i="${i}" title="使う奥義（どちらか一方）" style="font-size:10px;max-width:100%">${oc.map((s) =>
+    `<option value="${esc(baseSlot(s))}" ${s === cur ? "selected" : ""}>奥義: ${esc(s.name)}${s.variant === "絶技" ? "（絶技）" : ""}</option>`).join("")}</select>`
+    : cur ? `<div class="src">奥義: ${esc(cur.name)}${cur.variant === "絶技" ? "（絶技）" : ""}</div>` : "";
+  return `<div style="font-size:10px;text-align:left;margin-top:3px">${zs ? `<div class="src">絶技 ${zs}</div>` : ""}${ougi}${exSelect(c, i)}</div>`;
+}
+// エクストラアビリティの解放段階（EX1 Lv1 → … → EX1 最大 → EX2 Lv1 → …）
+function exSelect(c, i) {
+  const max = exMaxStage(c);
+  if (!max) return "";
+  const cur = optOf(i).ex;
+  const opts = [`<option value="" ${cur == null ? "selected" : ""}>EX 全解放</option>`];
+  for (let n = 0; n <= max; n++) opts.push(`<option value="${n}" ${cur === n ? "selected" : ""}>${n}段階: ${esc(exStageLabel(c, n))}</option>`);
+  return `<select class="exsel" data-i="${i}" title="エクストラアビリティの解放段階" style="font-size:10px;padding:2px;margin-top:3px">${opts.join("")}</select>`;
+}
 function renderTeam() {
   const team = teamNow();
   $("#slots").innerHTML = team.map((c, i) => `
     <div class="slot ${i === 0 ? "leader" : ""} ${i === sel ? "sel" : ""}" data-i="${i}">
       ${slotLabel(fid(), i)}
-      ${c ? `<span class="x" data-x="${i}">×</span><img src="${iconUrl(c)}" alt=""><div>${esc(c.name)}</div><div class="src">${c.zokusei}${c.type} ${esc(c.traits.join("・"))}</div>` : `<div class="src" style="margin-top:30px">空き</div>`}
+      ${c ? `<span class="x" data-x="${i}">×</span><img src="${iconUrl(c)}" alt=""><div>${esc(c.name)}</div><div class="src">${c.zokusei}${c.type} ${esc(c.traits.join("・"))}</div>${memberSettings(c, i)}` : `<div class="src" style="margin-top:30px">空き</div>`}
     </div>`).join("");
-  const opt = { modeId: fid(), zetsugi: $("#t-zetsugi").value === "1" };
+  const opt = { modeId: fid(), zetsugi: $("#t-zetsugi").value === "1", memberOpts: optForms[fid()] };
   const { members, enemy, shared } = simulate(team, opt);
   const table = (rows) => rows.length ? `<table><tr><th>効果</th><th class="num">合計</th><th>内訳</th></tr>${rows.map((r) => `
       <tr class="${r.always ? "" : "cond"}"><td>${esc(r.effect)}${r.always ? "" : "<br><span class='src'>条件付き・一部</span>"}</td><td class="num">${fmtTotal(r)}</td>
       <td class="src">${r.sources.map(esc).join("<br>")}</td></tr>`).join("")}</table>` : `<p class="src">なし</p>`;
   let html = "";
   if (fid().startsWith("dp")) {
-    const set = simulateDonpachi(forms, byCd, { zetsugi: opt.zetsugi, ougiMaster });
+    const set = simulateDonpachi(forms, byCd, { zetsugi: opt.zetsugi, ougiMaster, optForms });
     const otherId = fid() === "dp_atk" ? "dp_def" : "dp_atk";
     const other = forms[otherId].map((cd) => (cd ? byCd.get(cd).name : "空き"));
     const ougiTable = set.ougi.length ? `<table><tr><th>奥義</th><th class="num">Lv</th><th>持っているキャラ</th><th>効果（このLv）</th></tr>${set.ougi.map((o) => `
@@ -171,7 +196,17 @@ function renderTeam() {
   const go = $("#go-other");
   if (go) go.onclick = (ev) => { ev.preventDefault(); $("#t-mode").value = fid() === "dp_atk" ? "dp_def" : "dp_atk"; $("#t-mode").dispatchEvent(new Event("input")); };
 }
+$("#slots").addEventListener("change", (ev) => {
+  const t = ev.target, o = t.dataset.i != null ? optOf(+t.dataset.i) : null;
+  if (!o) return;
+  if (t.classList.contains("exsel")) o.ex = t.value === "" ? null : +t.value;
+  else if (t.classList.contains("zchk")) o.z = { ...(o.z || {}), [t.dataset.b]: t.checked };
+  else if (t.classList.contains("ougisel")) o.ougi = t.value;
+  else return;
+  renderTeam();
+});
 $("#slots").addEventListener("click", (ev) => {
+  if (["SELECT", "OPTION", "INPUT", "LABEL"].includes(ev.target.tagName)) return;
   if (ev.target.dataset.x) { forms[fid()][+ev.target.dataset.x] = null; $("#warn").textContent = ""; return renderTeam(); }
   const s = ev.target.closest(".slot"); if (!s) return;
   sel = +s.dataset.i;

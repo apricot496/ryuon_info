@@ -54,7 +54,7 @@
 import { h, render } from "preact";
 import { useState, useMemo, useEffect } from "preact/hooks";
 import { html } from "htm/preact";
-import { TEAM_SIZE, MODES, RARITY_ORDER, checkPlace, slotLabel, simulateDonpachi, registerTraits, simulate, summarize, fmtTotal, searchCharas, iconUrl, filterMatch, pickSkills, modeApplies } from "../common/team.js";
+import { TEAM_SIZE, MODES, RARITY_ORDER, checkPlace, slotLabel, simulateDonpachi, exMaxStage, exStageLabel, zetsugiBases, ougiChoices, chosenOugi, baseSlot, shortSlot, registerTraits, simulate, summarize, fmtTotal, searchCharas, iconUrl, filterMatch, pickSkills, modeApplies } from "../common/team.js?v=6";
 
 const charas = await (await fetch("../data/chara.json")).json();
 registerTraits(charas);
@@ -139,8 +139,21 @@ function leaderCandidates(members, modeId, forms) {
   return rows.sort((a, b) => b.hit - a.hit).slice(0, 15);
 }
 
-function DonpachiSet({ forms, zetsugi, mode, setMode }) {
-  const set = useMemo(() => simulateDonpachi(forms, byCd, { zetsugi, ougiMaster }), [JSON.stringify(forms), zetsugi]);
+// キャラごとの設定：絶技開眼（枠ごと）・奥義（2つ持つときどちらか）
+function MemberSettings({ c, o, zetsugi, set }) {
+  const bases = zetsugiBases(c);
+  const oc = ougiChoices(c, zetsugi, o.z), cur = chosenOugi(c, zetsugi, o);
+  return html`<div style="font-size:11px;margin-top:4px">
+    ${bases.length > 0 && html`<div class="mut">絶技 ${bases.map((b) => html`<label style="white-space:nowrap;margin-right:4px" title=${"絶技開眼（" + b + "）"}>
+      <input type="checkbox" checked=${o.z && b in o.z ? o.z[b] : zetsugi} onChange=${(e) => set({ z: { ...(o.z || {}), [b]: e.target.checked } })} />${shortSlot(b)}</label>`)}</div>`}
+    ${oc.length > 1 ? html`<select style="font-size:11px;max-width:100%" title="使う奥義（どちらか一方）" value=${baseSlot(cur)} onChange=${(e) => set({ ougi: e.target.value })}>
+        ${oc.map((s) => html`<option value=${baseSlot(s)}>奥義: ${s.name}${s.variant === "絶技" ? "（絶技）" : ""}</option>`)}</select>`
+      : cur && html`<div class="mut">奥義: ${cur.name}${cur.variant === "絶技" ? "（絶技）" : ""}</div>`}
+  </div>`;
+}
+
+function DonpachiSet({ forms, optForms, zetsugi, mode, setMode }) {
+  const set = useMemo(() => simulateDonpachi(forms, byCd, { zetsugi, ougiMaster, optForms }), [JSON.stringify(forms), JSON.stringify(optForms), zetsugi]);
   const row = (fid, label) => html`<div style="display:flex;gap:6px;align-items:center;margin:4px 0">
     <button class=${"btn" + (mode === fid ? "" : " ghost")} onClick=${() => setMode(fid)}>${label}</button>
     ${forms[fid].map((cd) => (cd ? html`<img src=${iconUrl(byCd.get(cd))} title=${byCd.get(cd).name} style="width:36px;height:36px;border-radius:4px" />` : html`<span class="mut" style="width:36px;text-align:center">空</span>`))}</div>`;
@@ -156,9 +169,9 @@ function DonpachiSet({ forms, zetsugi, mode, setMode }) {
     </div></div>`;
 }
 
-function TeamTab({ team, forms, place, mode, setMode, zetsugi, setZetsugi }) {
+function TeamTab({ team, forms, optForms, setOpt, place, mode, setMode, zetsugi, setZetsugi }) {
   const members = team.map((cd) => byCd.get(cd) || null);
-  const { members: res, enemy, shared } = useMemo(() => simulate(members, { modeId: mode, zetsugi }), [team.join(), mode, zetsugi]);
+  const { members: res, enemy, shared } = useMemo(() => simulate(members, { modeId: mode, zetsugi, memberOpts: optForms[mode] }), [team.join(), mode, zetsugi, JSON.stringify(optForms[mode])]);
   // 効果×メンバーのヒートマップ（常時の合計）
   const matrix = useMemo(() => {
     const keys = new Map();
@@ -183,7 +196,13 @@ function TeamTab({ team, forms, place, mode, setMode, zetsugi, setZetsugi }) {
       <div class=${"mem" + (i === 0 ? " leader" : "")}>
         <div class="mut">${slotLabel(mode, i)} ${c && html`<a href="#" style="float:right" onClick=${(e) => { e.preventDefault(); setAt(i, ""); }}>外す</a>`}</div>
         ${c ? html`<img src=${iconUrl(c)} /><b>${c.name}</b><div class="mut">${c.rarity} ${c.zokusei}${c.type}</div>
-          <div>${c.traits.map((t) => html`<span class="tag">${t}</span>`)}</div>` : html`<p class="mut">検索タブの「＋編成」で追加</p>`}
+          <div>${c.traits.map((t) => html`<span class="tag">${t}</span>`)}</div>
+          <${MemberSettings} c=${c} o=${optForms[mode][i]} zetsugi=${zetsugi} set=${(patch) => setOpt(i, patch)} />
+          ${exMaxStage(c) > 0 && html`<select style="font-size:11px;margin-top:4px;max-width:100%" title="エクストラアビリティの解放段階（EX1 Lv1→…→EX2 Lv1→…）"
+            value=${optForms[mode][i].ex ?? ""} onChange=${(e) => setOpt(i, { ex: e.target.value === "" ? null : +e.target.value })}>
+            <option value="">EX 全解放</option>
+            ${Array.from({ length: exMaxStage(c) + 1 }, (_, n) => html`<option value=${n}>${n}段階: ${exStageLabel(c, n)}</option>`)}
+          </select>`}` : html`<p class="mut">検索タブの「＋編成」で追加</p>`}
       </div>`)}</div>
     <div class="box" style="margin-top:14px">
       <h3>誰が何を受けているか（常時の合計／黄色は条件付き・一部のみ）</h3>
@@ -192,7 +211,7 @@ function TeamTab({ team, forms, place, mode, setMode, zetsugi, setZetsugi }) {
           <td class=${"c " + (c?.always ? "on" : c?.cond ? "cond" : "")}>${c ? (c.always ? +c.always.toFixed(2) : "条") : ""}</td>`)}</tr>`)}
       </table>
     </div>
-    ${mode.startsWith("dp") && html`<${DonpachiSet} forms=${forms} zetsugi=${zetsugi} mode=${mode} setMode=${setMode} />`}
+    ${mode.startsWith("dp") && html`<${DonpachiSet} forms=${forms} optForms=${optForms} zetsugi=${zetsugi} mode=${mode} setMode=${setMode} />`}
     <div class="box" style="margin-top:14px"><h3>編成全体：ヒートゲージ（陣営で1本なのでキャラ個人ではなく編成に効く）</h3>
       ${summarize(shared.filter((x) => x.bucket === "passive")).map((r) => html`
         <div><b>${r.effect}</b> ${fmtTotal(r)} ${!r.always && html`<span class="tag">条件付き</span>`}<div class="mut">${r.sources.join(" / ")}</div></div>`)}
@@ -221,15 +240,21 @@ function App() {
   const forms = Object.fromEntries(MODES.map((m) => [m.id,
     (hs["t_" + m.id] || "").split(",").concat(Array(TEAM_SIZE).fill("")).slice(0, TEAM_SIZE).map((x) => x || null)]));
   const team = forms[mode].map((x) => x || "");
+  // キャラごとの設定（URL の o_<編成>=JSON）: { ex: EX解放段階, z: { 枠: 開眼? }, ougi: 使う奥義の枠 }
+  const parseOpts = (v) => { try { const a = JSON.parse(v || "[]"); return Array.from({ length: TEAM_SIZE }, (_, i) => a[i] || {}); } catch { return Array.from({ length: TEAM_SIZE }, () => ({})); } };
+  const optForms = Object.fromEntries(MODES.map((m) => [m.id, parseOpts(hs["o_" + m.id])]));
+  const saveOpts = (arr) => (arr.some((o) => Object.keys(o).length) ? JSON.stringify(arr) : "");
+  const setOpt = (i, patch) => { const a = optForms[mode].map((o) => ({ ...o })); a[i] = { ...a[i], ...patch }; setHs({ ["o_" + mode]: saveOpts(a) }); };
   const place = (i, cd) => {
     const why = cd ? checkPlace(forms, mode, i, cd, (x) => byCd.get(x)?.name) : "";
     setWarn(why);
     if (why) return;
     const t = [...team]; t[i] = cd || "";
-    setHs({ ["t_" + mode]: t.join(",").replace(/,+$/, "") });
+    const a = optForms[mode].map((o) => ({ ...o })); a[i] = {};  // 入れ替えたら設定は初期値に戻す
+    setHs({ ["t_" + mode]: t.join(",").replace(/,+$/, ""), ["o_" + mode]: saveOpts(a) });
   };
   const props = {
-    team, forms, place,
+    team, forms, optForms, setOpt, place,
     mode, setMode: (m) => { setWarn(""); setHs({ mode: m }); },
     zetsugi: hs.z !== "0", setZetsugi: (z) => setHs({ z: z ? "" : "0" }),
   };

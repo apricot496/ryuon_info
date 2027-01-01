@@ -55,7 +55,7 @@ def effect_rows(n, scope=""):
             r.setdefault("or_label", n.get("label", ""))
         return out
     t = n.get("target") or {}
-    return [{
+    rows = [{
         "label": n.get("label", ""),
         "unresolved": bool(n.get("unresolved")),
         "scope": scope,
@@ -73,11 +73,33 @@ def effect_rows(n, scope=""):
         "duration_s": n.get("duration_s", ""),
         "prob": n.get("prob", ""),
     }]
+    # 「和服の特性を持つ味方はさらに+5%」「劣勢時はさらに9%」→ 同じ効果をもう1行（対象や条件だけ変える）
+    # replace=True（東城会3人以上で6回 など）は元の量の代わりになる版。足し算しないよう extra="replace" を付ける
+    base = rows[0]
+    for x in n.get("extras") or []:
+        rows.append({**base, "amount": x["amount"], "filter": x["filter"] or base["filter"],
+                     "mode": x.get("mode") or base["mode"],
+                     "cond": " / ".join(c for c in (base["cond"], x["cond"]) if c),
+                     "extra": "replace" if x.get("replace") else "add"})
+    return rows
 
 
 def amount_num(a):
-    m = re.match(r"^(-?\d+(?:\.\d+)?)", a or "")
+    m = re.match(r"^\+?(?:HP)?(-?\d+(?:\.\d+)?)", a or "")
     return float(m.group(1)) if m else None
+
+
+# 「A・B上昇」のように1つの効果名に2つ以上の効果が入っているものを分ける
+# 例: 被状態異常・特殊効果確率減少 → 被状態異常確率減少 / 被特殊効果確率減少、攻撃力・会心威力上昇 → 攻撃力上昇 / 会心威力上昇
+# （BS・HA）のような括弧書きや、貫通・防御力攻撃のような攻撃の付与はそのまま
+COMPOUND_RE = re.compile(r"^(被)?([^（）()]+?)(確率減少|上昇|減少)$")
+
+
+def split_effect(name):
+    m = COMPOUND_RE.match(name or "")
+    if not m or "・" not in m.group(2):
+        return [name]
+    return [f"{m.group(1) or ''}{part}{m.group(3)}" for part in m.group(2).split("・") if part]
 
 
 def main():
@@ -117,25 +139,29 @@ def main():
             bridge.append({"cd": cd, "trait": t})
         for si, s in enumerate(c["skills"]):
             if s["slot_group"] == "奥義":
+                # 奥義もスキル枠として出す（奥義(2)＝2つ目。使えるのはどちらか一方、絶技奥義は開眼すると上書き）
                 if s["skill_name"] and s["skill_name"] not in ch["ougi"]:
                     ch["ougi"].append(s["skill_name"])
-                    bougi.append({"cd": cd, "ougi": s["skill_name"]})
-                continue
+                bougi.append({"cd": cd, "ougi": s["skill_name"], "slot": s["slot"], "variant": s["variant"]})
             sk = {
                 "slot": s["slot"], "group": s["slot_group"], "variant": s["variant"],
-                "name": s["skill_name"], "ct": s["cool_time"], "heat": s["heat_gauge"],
+                "name": s["skill_name"], "ct": s["cool_time"], "heat": s["heat_gauge"], "level": s["level"],
                 "text": s["text_raw"], "effects": [],
             }
             skill_id = f"{cd}-{si:02d}"
             fskill.append({"skill_id": skill_id, "cd": cd, "slot": s["slot"],
                            "slot_group": s["slot_group"], "variant": s["variant"],
-                           "skill_name": s["skill_name"], "cool_time": s["cool_time"],
+                           "skill_name": s["skill_name"], "level": s["level"], "cool_time": s["cool_time"],
                            "heat_gauge": s["heat_gauge"], "text_raw": s["text_raw"]})
             for it in s["items"]:
                 n = it.get("normalized")
                 if not n:
                     continue
+                rows = []
                 for e in effect_rows(n, it.get("battle_scope", "")):
+                    parts = split_effect(e.get("effect", ""))
+                    rows += [{**e, "effect": p, **({"compound": e["effect"]} if len(parts) > 1 else {})} for p in parts]
+                for e in rows:
                     sk["effects"].append(e)
                     feff.append({"skill_id": skill_id, "cd": cd, "slot_group": s["slot_group"],
                                  "variant": s["variant"], "item_no": it["item_no"],
@@ -143,7 +169,7 @@ def main():
                                  **{k: e.get(k, "") for k in (
                                      "label", "unresolved", "scope", "mode", "cond", "cond_prob", "side",
                                      "filter", "count", "select", "exclude_self", "category",
-                                     "effect", "amount", "duration_s", "prob")},
+                                     "effect", "amount", "duration_s", "prob", "extra")},
                                  "amount_num": amount_num(e.get("amount"))})
             ch["skills"].append(sk)
         charas.append(ch)

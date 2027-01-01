@@ -12,6 +12,8 @@
 //   - 常時効果の対象はリーダースキルとアビリティ。BS/HA は「発動したら」の一覧として別に出す
 //   - タイマンもドンパチと同じ5体
 //   - 奥義のレベル＝セット（10体）の中でその奥義を持つキャラの数（最大Lv5）
+//   - エクストラアビリティは EX1 Lv1 → … → EX1 最大Lv → EX2 Lv1 → … の順に解放する（解放段階で指定）
+//     サイトには最大Lv時の値しかないので、途中のLvは「値は最大Lv時」として条件付き扱い
 
 export const TEAM_SIZE = 5;
 export const TYPE_NAME = { 攻撃: "攻", 防御: "防", 回復: "回", 補助: "補" };
@@ -81,47 +83,82 @@ export function registerTraits(charas) {
   for (const c of charas) for (const t of c.traits) KNOWN_TRAITS.add(t);
 }
 
-// 通常/絶技の選択：絶技を選んだら、絶技がある枠は絶技、無い枠は通常
-export function pickSkills(ch, zetsugi) {
+// 通常/絶技の選択：絶技開眼は枠ごとの上書き（アビリティ1は開眼・奥義は未開眼 のように枠ごとに選べる）
+// zetsugi: 既定（true＝絶技がある枠は全部開眼）、zMap: { 枠: true/false } で枠ごとに上書き
+export const baseSlot = (s) => s.slot.replace("絶技", "");
+export function pickSkills(ch, zetsugi, zMap = null) {
   const bySlot = new Map();
   for (const s of ch.skills) {
-    const base = s.slot.replace("絶技", "");
+    const base = baseSlot(s);
     const cur = bySlot.get(base);
-    const want = zetsugi ? "絶技" : "通常";
+    const want = (zMap && base in zMap ? zMap[base] : zetsugi) ? "絶技" : "通常";
     if (!cur || (s.variant === want && cur.variant !== want)) bySlot.set(base, s);
   }
   return [...bySlot.values()];
 }
+// 絶技開眼できる枠（絶技版がある枠）
+export const zetsugiBases = (ch) => [...new Set(ch.skills.filter((s) => s.variant === "絶技").map(baseSlot))];
+// 奥義：2つ持つキャラは どちらか一方（ougi＝使う枠。未指定なら1つ目）
+export function ougiChoices(ch, zetsugi, zMap = null) {
+  return pickSkills(ch, zetsugi, zMap).filter((s) => s.group === "奥義").sort((a, b) => baseSlot(a).localeCompare(baseSlot(b)));
+}
+export function chosenOugi(ch, zetsugi, mo = {}) {
+  const xs = ougiChoices(ch, zetsugi, mo?.z);
+  return xs.find((s) => baseSlot(s) === mo?.ougi) || xs[0] || null;
+}
 
 export function parseAmount(a) {
-  const m = (a || "").match(/^(?:HP)?(-?\d+(?:\.\d+)?)(.*)$/);
+  const m = (a || "").match(/^\+?(?:HP)?(-?\d+(?:\.\d+)?)(.*)$/);
   return m ? { n: parseFloat(m[1]), unit: m[2].trim() } : null;
 }
 
 // team: [chara|null] × TEAM_SIZE（0番がリーダー）
+// エクストラアビリティ：EX(1)→EX(2)→EX(3) の順に、各Lvを1つずつ解放する
+export function exSkills(ch) {
+  return ch.skills.filter((s) => s.group === "エクストラアビリティ")
+    .sort((a, b) => a.slot.localeCompare(b.slot)).map((s) => ({ s, max: Number(s.level) || 1 }));
+}
+export const exMaxStage = (ch) => exSkills(ch).reduce((n, x) => n + x.max, 0);
+// 解放段階 → 各EXの解放Lv（stage が null/undefined なら全部解放）
+export function exLevels(ch, stage) {
+  let rest = stage == null ? Infinity : stage;
+  return new Map(exSkills(ch).map(({ s, max }) => { const lv = Math.min(rest, max); rest -= lv; return [s, { lv, max }]; }));
+}
+export function exStageLabel(ch, stage) {
+  const xs = [...exLevels(ch, stage).entries()];
+  if (!xs.length) return "";
+  return xs.map(([s, { lv, max }]) => `${s.slot.replace("エクストラアビリティ", "EX")}${lv ? `Lv${lv}/${max}` : "未"}`).join(" ");
+}
+
 // ヒートゲージは陣営共通（味方・自身のヒートゲージ増減は編成全体の効果として扱う）
 export const isSharedGauge = (e) => /ヒートゲージ/.test(e.effect) && (e.side === "自身" || e.side.startsWith("味方"));
 const howOf = (e) => (e.cond || e.cond_prob ? "条件付き" : e.duration_s ? "時限" : "");
 
 // 返り値: members[i] = { ch, passive: [{e, from, how}], active: [...] }
 //         shared = 編成全体（ヒートゲージ）, offField = 戦闘外（ボス襲撃の獲得Ptなど）, enemy = 敵への効果
-export function simulate(team, { modeId = "dp_atk", zetsugi = true } = {}) {
+// memberOpts[i] = { ex: EX解放段階|null, z: { 枠: 開眼する? }|null, ougi: 使う奥義の枠|null }
+export function simulate(team, { modeId = "dp_atk", zetsugi = true, memberOpts = [], exStages = [] } = {}) {
   const members = team.map((ch) => (ch ? { ch, passive: [], active: [] } : null));
   const enemy = [], shared = [], offField = [];
   team.forEach((src, i) => {
     if (!src) return;
-    for (const s of pickSkills(src, zetsugi)) {
-      const passive = s.group === "アビリティ" || (s.group === "リーダースキル" && i === 0);
+    const mo = memberOpts[i] || {};
+    const ex = exLevels(src, mo.ex !== undefined ? mo.ex : exStages[i]);
+    for (const s of pickSkills(src, zetsugi, mo.z)) {
+      const exLv = ex.get(s);
+      if (exLv && exLv.lv === 0) continue;  // 未解放のエクストラアビリティ
+      const exNote = exLv && exLv.lv < exLv.max ? `EX Lv${exLv.lv}（値はLv${exLv.max}時）` : "";
+      const passive = s.group === "アビリティ" || !!exLv || (s.group === "リーダースキル" && i === 0);
       const active = s.group === "バトルスキル" || s.group === "ヒートアクション";
       if (!passive && !active) continue;
       for (const e of s.effects) {
         if (!modeApplies(e.mode, modeId)) continue;
-        const from = { pos: i, name: src.name, skill: s.name, group: s.group };
+        const from = { pos: i, name: src.name, skill: s.name, group: s.group, exNote };
         const bucket = passive ? "passive" : "active";
-        if (e.scope === "戦闘外") { if (passive) offField.push({ e, from, how: howOf(e) }); continue; }
+        if (e.scope === "戦闘外") { if (passive) offField.push({ e, from, how: [howOf(e), exNote].filter(Boolean).join("・") }); continue; }
         if (isSharedGauge(e)) {
           if (e.side !== "自身" && e.filter && !team.some((d) => d && filterMatch(e.filter, d) !== false)) continue;  // 対象が1人もいなければ出さない
-          shared.push({ e, from, bucket, how: howOf(e) || (e.filter ? `${e.filter}が対象` : "") });
+          shared.push({ e, from, bucket, how: [howOf(e) || (e.filter ? `${e.filter}が対象` : ""), exNote].filter(Boolean).join("・") });
           continue;
         }
         if (e.side.startsWith("敵")) {
@@ -141,6 +178,7 @@ export function simulate(team, { modeId = "dp_atk", zetsugi = true } = {}) {
           } else return;
           if (e.cond || e.cond_prob) how = how ? how + "・条件付き" : "条件付き";
           else if (e.duration_s) how = how ? how + "・時限" : "時限";
+          if (exNote) how = how ? how + "・" + exNote : exNote;
           members[j][bucket].push({ e, from, how });
         });
       }
@@ -159,7 +197,7 @@ export function summarize(list) {
     const key = `${e.effect}|${a ? a.unit : e.amount}|${always ? 1 : 0}`;
     const row = map.get(key) || { effect: e.effect, category: e.category, unit: a ? a.unit : "", total: 0,
       numeric: !!a, always, sources: [] };
-    if (a) row.total += a.n;
+    if (a && e.extra !== "replace") row.total += a.n;  // 「3人以上で6回」などは元の量の言い換えなので足さない
     row.sources.push(`${from.name}「${from.skill}」${e.amount}${e.duration_s ? `（${e.duration_s}s）` : ""}${how ? " [" + how + "]" : ""}${e.cond ? " " + e.cond : ""}`);
     map.set(key, row);
   }
@@ -194,13 +232,16 @@ export function searchCharas(charas, q) {
 export const RARITY_ORDER = ["LR", "UR", "KSR", "SSR", "SR", "R", "N"];
 export const iconUrl = (c, base = "../../chara_info/icon_imgs/") => (c.icon ? base + encodeURIComponent(c.icon) : "");
 
-// 奥義：セットの中で同じ奥義を持つキャラの数＝レベル（仮）
-export function ougiLevels(charas, ougiMaster = {}) {
+// 奥義：セットの中で同じ奥義を「使う」キャラの数＝レベル（仮）。2つ持つキャラは選んだ方、絶技奥義は開眼していれば上書き
+export function ougiLevels(charas, ougiMaster = {}, { zetsugi = true, memberOpts = [] } = {}) {
   const map = new Map();
-  for (const c of charas) if (c) for (const o of c.ougi || []) {
+  charas.forEach((c, i) => {
+    if (!c) return;
+    const o = chosenOugi(c, zetsugi, memberOpts[i])?.name;
+    if (!o) return;
     const r = map.get(o) || { ougi: o, holders: [] };
     r.holders.push(c.name); map.set(o, r);
-  }
+  });
   return [...map.values()].map((r) => {
     const m = ougiMaster[r.ougi];
     const maxLv = m ? Math.max(...Object.keys(m.levels).map(Number)) : 5;
@@ -209,16 +250,22 @@ export function ougiLevels(charas, ougiMaster = {}) {
   }).sort((a, b) => b.level - a.level || a.ougi.localeCompare(b.ougi));
 }
 
-// ドンパチのセット（襲撃＋迎撃）。戦闘は編成ごと、戦闘外と奥義は合算
-export function simulateDonpachi(forms, byCd, { zetsugi = true, ougiMaster = {} } = {}) {
+const pad = (a) => [...(a || []), ...Array(TEAM_SIZE).fill(null)].slice(0, TEAM_SIZE);
+// ドンパチのセット（襲撃＋迎撃）。戦闘は編成ごと、戦闘外と奥義は合算。optForms[編成][i] はキャラごとの設定
+export function simulateDonpachi(forms, byCd, { zetsugi = true, ougiMaster = {}, optForms = {} } = {}) {
   const get = (fid) => forms[fid].map((cd) => (cd ? byCd.get(cd) : null));
-  const atk = simulate(get("dp_atk"), { modeId: "dp_atk", zetsugi });
-  const def = simulate(get("dp_def"), { modeId: "dp_def", zetsugi });
+  const atk = simulate(get("dp_atk"), { modeId: "dp_atk", zetsugi, memberOpts: optForms.dp_atk || [] });
+  const def = simulate(get("dp_def"), { modeId: "dp_def", zetsugi, memberOpts: optForms.dp_def || [] });
   const tag = (list, label) => list.map((x) => ({ ...x, from: { ...x.from, name: `${x.from.name}（${label}）` } }));
   return {
     atk, def,
     offField: [...tag(atk.offField, "襲撃"), ...tag(def.offField, "迎撃")],
-    ougi: ougiLevels([...get("dp_atk"), ...get("dp_def")], ougiMaster),
+    ougi: ougiLevels([...get("dp_atk"), ...get("dp_def")], ougiMaster,
+      { zetsugi, memberOpts: [...pad(optForms.dp_atk), ...pad(optForms.dp_def)] }),
     count: forms.dp_atk.filter(Boolean).length + forms.dp_def.filter(Boolean).length,
   };
 }
+
+// 枠名の短い表示
+export const shortSlot = (b) => b.replace("リーダースキル", "LS").replace("バトルスキル", "BS").replace(/ヒートアクション/, "HA")
+  .replace("エクストラアビリティ", "EX").replace("アビリティ", "AB");

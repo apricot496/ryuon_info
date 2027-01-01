@@ -75,7 +75,7 @@
   </div>
 </div>
 <script type="module">
-import { MODES, emptyForms, checkPlace, slotLabel } from "../common/team.js";
+import { MODES, emptyForms, checkPlace, slotLabel, shortSlot } from "../common/team.js?v=6";
 import * as duckdb from "https://cdn.jsdelivr.net/npm/@duckdb/duckdb-wasm@1.29.0/+esm";
 
 const $ = (s) => document.querySelector(s);
@@ -163,6 +163,8 @@ $("#search-out").addEventListener("click", (e) => {
 // --- ② 編成 ---
 // 編成はモードごとに持つ。重複のルールは team.js の checkPlace（ドンパチは襲撃・迎撃をまたいで不可）
 const forms = emptyForms();
+// キャラごとの設定 { ex: EX解放段階|null（null＝全解放）, z: { 枠: 開眼する? }, ougi: 使う奥義の枠 }
+const optForms = Object.fromEntries(MODES.map((m) => [m.id, Array.from({ length: 5 }, () => ({}))]));
 const fid = () => $("#t-mode").value;
 const team = () => forms[fid()];
 const nameCache = {};
@@ -170,36 +172,68 @@ async function place(i, cd) {
   if (!nameCache[cd]) nameCache[cd] = (await q(`SELECT name FROM dim_chara WHERE cd = ${lit(cd)}`))[0]?.name;
   const why = checkPlace(forms, fid(), i, cd, (x) => nameCache[x] || x);
   $("#warn").textContent = why;
-  if (!why) { forms[fid()][i] = cd; runTeam(); }
+  if (!why) { forms[fid()][i] = cd; optForms[fid()][i] = {}; runTeam(); }
 }
 async function runTeam() {
   const tm = team();
   const names = tm.some(Boolean) ? Object.fromEntries((await q(`SELECT cd, name FROM dim_chara WHERE cd IN (${tm.filter(Boolean).map(lit).join(",")})`)).map((r) => [r.cd, r.name])) : {};
+  // エクストラアビリティ（EX1 Lv1 → … → EX1 最大 → EX2 Lv1 → … の順に解放）
+  const allCds = [...new Set(MODES.flatMap((m) => forms[m.id]).filter(Boolean))];
+  const skRows = allCds.length ? await q(`SELECT cd, slot, replace(slot, '絶技', '') AS base, variant, slot_group, skill_name, level FROM fact_skill
+    WHERE cd IN (${allCds.map(lit).join(",")}) AND (slot_group IN ('エクストラアビリティ', '奥義') OR variant = '絶技') ORDER BY cd, slot`) : [];
+  const exRows = skRows.filter((r) => r.slot_group === "エクストラアビリティ");
+  const exOf = (cd) => exRows.filter((r) => r.cd === cd).map((r) => ({ slot: r.slot.replace("エクストラアビリティ", "EX"), max: r.level || 1 }));
+  const zDefault = $("#t-z").value === "絶技";
+  const zBases = (cd) => [...new Set(skRows.filter((r) => r.cd === cd && r.variant === "絶技").map((r) => r.base))];
+  const zOpen = (cd, o) => zBases(cd).filter((b) => (o.z && b in o.z ? o.z[b] : zDefault));  // 開眼している枠
+  const ougiOpts = (cd, o) => { const open = zOpen(cd, o); return [...new Set(skRows.filter((r) => r.cd === cd && r.slot_group === "奥義").map((r) => r.base))]
+    .map((b) => skRows.find((r) => r.cd === cd && r.base === b && r.variant === (open.includes(b) ? "絶技" : "通常")) || skRows.find((r) => r.cd === cd && r.base === b)); };
+  const settings = (cd, i) => { const o = optForms[fid()][i];
+    const zs = zBases(cd).map((b) => `<label style="white-space:nowrap"><input type="checkbox" class="zchk" data-i="${i}" data-b="${esc(b)}" ${zOpen(cd, o).includes(b) ? "checked" : ""}>${esc(shortSlot(b))}</label>`).join(" ");
+    const oc = ougiOpts(cd, o), cur = oc.find((r) => r.base === o.ougi) || oc[0];
+    const og = oc.length > 1 ? `<select class="ougisel" data-i="${i}" style="font-size:10px;max-width:160px">${oc.map((r) => `<option value="${esc(r.base)}" ${r === cur ? "selected" : ""}>奥義: ${esc(r.skill_name)}${r.variant === "絶技" ? "（絶技）" : ""}</option>`).join("")}</select>`
+      : cur ? `<div class="mut">奥義: ${esc(cur.skill_name)}${cur.variant === "絶技" ? "（絶技）" : ""}</div>` : "";
+    return `<div style="font-size:10px">${zs ? `<div class="mut">絶技 ${zs}</div>` : ""}${og}</div>`; };
+  const exLabel = (xs, n) => { let rest = n; return xs.map((x) => { const lv = Math.min(rest, x.max); rest -= lv; return `${x.slot}${lv ? `Lv${lv}/${x.max}` : "未"}`; }).join(" "); };
+  const exSel = (cd, i) => { const xs = exOf(cd); if (!xs.length) return ""; const max = xs.reduce((a, x) => a + x.max, 0); const cur = optForms[fid()][i].ex ?? null;
+    return `<select class="exsel" data-i="${i}" style="font-size:10px;max-width:160px"><option value="" ${cur == null ? "selected" : ""}>EX 全解放</option>${
+      Array.from({ length: max + 1 }, (_, n) => `<option value="${n}" ${cur === n ? "selected" : ""}>${n}段階: ${esc(exLabel(xs, n))}</option>`).join("")}</select>`; };
   $("#team").innerHTML = tm.map((cd, i) => `<div class="slot ${i === 0 ? "leader" : ""}">${i === 0 ? "<b>★リーダー</b>" : slotLabel(fid(), i)}
-    ${cd ? `<div>${esc(names[cd])} <a href="#" data-x="${i}">×</a></div>` : `<div class="mut">空き</div>`}</div>`).join("");
+    ${cd ? `<div>${esc(names[cd])} <a href="#" data-x="${i}">×</a></div>${settings(cd, i)}${exSel(cd, i)}` : `<div class="mut">空き</div>`}</div>`).join("");
   if (!tm.some(Boolean)) { $("#team-sql").textContent = ""; $("#team-out").innerHTML = ""; return; }
   const mode = $("#t-mode").value;
   const isDp = mode.startsWith("dp");
   // ドンパチは襲撃・迎撃の2編成をセットで入れる（戦闘外の効果と奥義Lvは2編成の合算）
   const fids = isDp ? ["dp_atk", "dp_def"] : [mode];
-  const values = fids.flatMap((f) => forms[f].map((cd, i) => (cd ? `(${lit(f)}, ${i + 1}, ${lit(cd)})` : null))).filter(Boolean).join(", ");
-  const base = `WITH team(form, pos, cd) AS (VALUES ${values}),
+  const listLit = (xs) => (xs.length ? `[${xs.map(lit).join(", ")}]` : "[]::VARCHAR[]");
+  const values = fids.flatMap((f) => forms[f].map((cd, i) => { if (!cd) return null; const o = optForms[f][i];
+    return `(${lit(f)}, ${i + 1}, ${lit(cd)}, ${o.ex ?? "NULL"}, ${listLit(zOpen(cd, o))}, ${lit(o.ougi || "奥義")})`; })).filter(Boolean).join(",\n    ");
+  const base = `WITH team(form, pos, cd, ex_stage, z_open, ougi_slot) AS (VALUES
+    ${values}),  -- z_open＝絶技開眼している枠、ougi_slot＝使う奥義の枠
 mem AS (  -- メンバーと特性リスト
   SELECT t.form, t.pos, d.cd, d.name, d.type, d.zokusei, d.sex,
          coalesce(list(b.trait) FILTER (WHERE b.trait IS NOT NULL), []) AS traits
   FROM team t JOIN dim_chara d USING (cd) LEFT JOIN bridge_chara_trait b USING (cd)
   GROUP BY ALL),
-sk AS (   -- 枠ごとに 通常/絶技 を1つ選ぶ
-  SELECT *, row_number() OVER (PARTITION BY cd, replace(slot, '絶技', '')
-                               ORDER BY (variant = ${lit($("#t-z").value)}) DESC) AS rn
-  FROM fact_skill),
+sk AS (   -- メンバーごと・枠ごとに 通常/絶技 を1つ選ぶ（絶技開眼は枠ごとの上書き）
+  SELECT t.form, t.pos, t.ougi_slot, s.*, replace(s.slot, '絶技', '') AS base,
+         row_number() OVER (PARTITION BY t.form, t.pos, replace(s.slot, '絶技', '')
+           ORDER BY (s.variant = CASE WHEN list_contains(t.z_open, replace(s.slot, '絶技', '')) THEN '絶技' ELSE '通常' END) DESC) AS rn,
+         -- EX：自分より前のEX枠の最大Lvの合計（解放段階からこの枠の解放Lvを出すため）
+         CASE WHEN s.slot_group = 'エクストラアビリティ'
+              THEN coalesce(sum(s.level) OVER (PARTITION BY t.form, t.pos, s.slot_group ORDER BY s.slot ROWS BETWEEN UNBOUNDED PRECEDING AND 1 PRECEDING), 0) END AS ex_before
+  FROM team t JOIN fact_skill s USING (cd)),
 src AS (  -- 常時効果の出どころ：アビリティ全員分＋リーダーのLS
   SELECT t.form, t.pos AS src_pos, sk.skill_name, e.*,
+         CASE WHEN sk.slot_group = 'エクストラアビリティ'
+              THEN least(greatest(coalesce(t.ex_stage, 99) - sk.ex_before, 0), sk.level) END AS ex_lv,
+         sk.level AS skill_lv,
          (e.scope = '戦闘外') AS off_field,
          (e.effect LIKE '%ヒートゲージ%' AND (e.side = '自身' OR e.side LIKE '味方%')) AS shared_gauge  -- ヒートゲージは陣営で1本
-  FROM team t JOIN sk ON sk.cd = t.cd AND sk.rn = 1
+  FROM team t JOIN sk ON sk.form = t.form AND sk.pos = t.pos AND sk.rn = 1
   JOIN fact_effect e ON e.skill_id = sk.skill_id
-  WHERE (sk.slot_group = 'アビリティ' OR (sk.slot_group = 'リーダースキル' AND t.pos = 1))
+  WHERE (sk.slot_group = 'アビリティ' OR (sk.slot_group = 'リーダースキル' AND t.pos = 1)
+         OR (sk.slot_group = 'エクストラアビリティ' AND least(greatest(coalesce(t.ex_stage, 99) - sk.ex_before, 0), sk.level) > 0))
     AND NOT e.unresolved
     AND (e.scope = '戦闘外' OR mode_ok(e.mode, t.form = 'story', t.form LIKE 'dp%', t.form LIKE '%atk'))),
 hit AS (  -- 誰に届くか（今の編成の中だけ。ヒートゲージと戦闘外は除く）
@@ -212,7 +246,8 @@ hit AS (  -- 誰に届くか（今の編成の中だけ。ヒートゲージと�
    AND ((s.side = '自身' AND s.src_pos = m.pos)
     OR ((s.side LIKE '味方%' OR s.side LIKE '敵味方%') AND NOT (s.exclude_self AND s.src_pos = m.pos)))),
 agg AS (
-  SELECT *, (ok IS TRUE AND cond = '' AND cond_prob = '' AND duration_s = '' AND count IN ('', '全体')) AS always
+  SELECT *, (ok IS TRUE AND cond = '' AND cond_prob = '' AND duration_s = '' AND count IN ('', '全体')
+             AND coalesce(ex_lv = skill_lv, TRUE)) AS always  -- EX の途中Lvは値が最大Lv時のものなので常時に入れない
   FROM hit WHERE ok IS NOT FALSE)`;
   const who = `(SELECT name FROM mem m WHERE m.form = s.form AND m.pos = s.src_pos)`;
   const view = $("#t-view").value;
@@ -233,14 +268,18 @@ FROM src s WHERE s.form = ${lit(mode)} AND s.shared_gauge AND NOT s.off_field
 GROUP BY effect ORDER BY 効果`
     : view === "dpset"
     ? `${base},
-ougi AS (  -- 奥義：2編成で持っている数＝Lv（仮）
-  SELECT o.ougi, count(*) AS 保有数, list(d.name) AS 持っているキャラ
-  FROM team t JOIN bridge_chara_ougi o USING (cd) JOIN dim_chara d USING (cd) GROUP BY o.ougi)
+ougi AS (  -- 奥義：2編成で「使う」数＝Lv（仮）。2つ持つキャラは選んだ方、絶技奥義は開眼していれば上書き
+  SELECT sk.skill_name AS ougi, count(*) AS 保有数, list(d.name) AS 持っているキャラ
+  FROM sk JOIN dim_chara d USING (cd)
+  WHERE sk.rn = 1 AND sk.slot_group = '奥義'
+    AND sk.base = CASE WHEN EXISTS (SELECT 1 FROM sk x WHERE x.form = sk.form AND x.pos = sk.pos AND x.slot_group = '奥義' AND x.base = sk.ougi_slot)
+                       THEN sk.ougi_slot ELSE '奥義' END
+  GROUP BY sk.skill_name)
 SELECT '奥義' AS 種類, ougi.ougi AS 名前, least(ougi.保有数, (SELECT max(level) FROM dim_ougi WHERE dim_ougi.ougi = ougi.ougi)) AS 値,
        array_to_string(持っているキャラ, '・') AS 内訳, u.effect AS 説明
 FROM ougi LEFT JOIN dim_ougi u ON u.ougi = ougi.ougi AND u.level = least(ougi.保有数, 5)
 UNION ALL
-SELECT '戦闘外', effect, sum(amount_num), string_agg(${who} || '（' || CASE WHEN s.form = 'dp_atk' THEN '襲撃' ELSE '迎撃' END || '）' || amount, ' / '), any_value(cond)
+SELECT '戦闘外', effect, sum(amount_num) FILTER (WHERE cond = '' AND coalesce(extra, '') = ''), string_agg(${who} || '（' || CASE WHEN s.form = 'dp_atk' THEN '襲撃' ELSE '迎撃' END || '）' || amount || CASE WHEN cond <> '' THEN ' [' || cond || ']' ELSE '' END, ' / '), any_value(cond)
 FROM src s WHERE s.off_field GROUP BY effect
 ORDER BY 種類 DESC, 値 DESC`
     : `${base}
@@ -252,6 +291,15 @@ FROM agg ORDER BY dst_pos, always DESC, effect`;
   try { $("#team-out").innerHTML = table(await q(sql)); }
   catch (err) { $("#team-out").innerHTML = `<pre class="sql">${esc(err.message)}</pre>`; }
 }
+$("#team").addEventListener("change", (e) => {
+  const t = e.target, o = t.dataset.i != null ? optForms[fid()][+t.dataset.i] : null;
+  if (!o) return;
+  if (t.classList.contains("exsel")) o.ex = t.value === "" ? null : +t.value;
+  else if (t.classList.contains("zchk")) o.z = { ...(o.z || {}), [t.dataset.b]: t.checked };
+  else if (t.classList.contains("ougisel")) o.ougi = t.value;
+  else return;
+  runTeam();
+});
 $("#team").addEventListener("click", (e) => { if (e.target.dataset.x) { e.preventDefault(); forms[fid()][+e.target.dataset.x] = null; $("#warn").textContent = ""; runTeam(); } });
 ["#t-mode", "#t-z", "#t-view"].forEach((s) => $(s).addEventListener("input", () => { $("#warn").textContent = ""; runTeam(); }));
 $("#t-clear").onclick = () => { forms[fid()] = Array(5).fill(null); runTeam(); };
@@ -281,7 +329,7 @@ $("#console").addEventListener("keydown", (e) => { if (e.key === "Enter" && e.ct
 $("#console").value = SAMPLES["LSの絞り込みランキング"];
 
 // 動作確認用に外から触れるように
-window.__mock = { setTeam: (cds) => { forms[fid()] = [...cds, null, null, null, null, null].slice(0, 5); return runTeam(); }, place, forms, runConsole, q };
+window.__mock = { optForms, setTeam: (cds) => { forms[fid()] = [...cds, null, null, null, null, null].slice(0, 5); return runTeam(); }, place, forms, runConsole, q };
 await runSearch(); await runConsole(); await runTeam();
 </script>
 </body>
