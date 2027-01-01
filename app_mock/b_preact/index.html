@@ -54,11 +54,12 @@
 import { h, render } from "preact";
 import { useState, useMemo, useEffect } from "preact/hooks";
 import { html } from "htm/preact";
-import { TEAM_SIZE, MODES, RARITY_ORDER, checkPlace, slotLabel, registerTraits, simulate, summarize, fmtTotal, searchCharas, iconUrl, filterMatch, pickSkills, modeApplies } from "../common/team.js";
+import { TEAM_SIZE, MODES, RARITY_ORDER, checkPlace, slotLabel, simulateDonpachi, registerTraits, simulate, summarize, fmtTotal, searchCharas, iconUrl, filterMatch, pickSkills, modeApplies } from "../common/team.js";
 
 const charas = await (await fetch("../data/chara.json")).json();
 registerTraits(charas);
 const byCd = new Map(charas.map((c) => [c.cd, c]));
+const ougiMaster = await (await fetch("../data/ougi.json")).json();
 const allTraits = [...new Set(charas.flatMap((c) => c.traits))].sort();
 
 // URL の #t_dp_atk=cd,cd,...（編成ごと）と #mode=... に状態を持つ（共有リンクになる）
@@ -138,9 +139,26 @@ function leaderCandidates(members, modeId, forms) {
   return rows.sort((a, b) => b.hit - a.hit).slice(0, 15);
 }
 
+function DonpachiSet({ forms, zetsugi, mode, setMode }) {
+  const set = useMemo(() => simulateDonpachi(forms, byCd, { zetsugi, ougiMaster }), [JSON.stringify(forms), zetsugi]);
+  const row = (fid, label) => html`<div style="display:flex;gap:6px;align-items:center;margin:4px 0">
+    <button class=${"btn" + (mode === fid ? "" : " ghost")} onClick=${() => setMode(fid)}>${label}</button>
+    ${forms[fid].map((cd) => (cd ? html`<img src=${iconUrl(byCd.get(cd))} title=${byCd.get(cd).name} style="width:36px;height:36px;border-radius:4px" />` : html`<span class="mut" style="width:36px;text-align:center">空</span>`))}</div>`;
+  return html`<div class="box" style="margin-top:14px;border:2px solid var(--acc)">
+    <h3>ドンパチのセット（襲撃＋迎撃 ${set.count}/10体）— 奥義Lvと戦闘外の効果は2編成の合算</h3>
+    ${row("dp_atk", "襲撃")}${row("dp_def", "迎撃")}
+    <div class="cols" style="margin-top:6px">
+      <div><b>奥義（持っている数＝Lv・仮）</b>
+        ${set.ougi.map((o) => html`<div style="margin:4px 0"><span class="tag">Lv${o.level}/${o.maxLv}</span> <b>${o.ougi}</b> <span class="mut">${o.holders.join("・")}</span>
+          <div class="mut">${o.effect}${o.cost ? `（消費${o.cost}）` : ""}</div></div>`)}</div>
+      <div><b>戦闘外の効果（ボス襲撃の獲得Ptなど）</b>
+        ${summarize(set.offField).map((r) => html`<div><b>${r.effect}</b> ${fmtTotal(r)}<div class="mut">${r.sources.join(" / ")}</div></div>`)}</div>
+    </div></div>`;
+}
+
 function TeamTab({ team, forms, place, mode, setMode, zetsugi, setZetsugi }) {
   const members = team.map((cd) => byCd.get(cd) || null);
-  const { members: res, enemy } = useMemo(() => simulate(members, { modeId: mode, zetsugi }), [team.join(), mode, zetsugi]);
+  const { members: res, enemy, shared } = useMemo(() => simulate(members, { modeId: mode, zetsugi }), [team.join(), mode, zetsugi]);
   // 効果×メンバーのヒートマップ（常時の合計）
   const matrix = useMemo(() => {
     const keys = new Map();
@@ -173,6 +191,11 @@ function TeamTab({ team, forms, place, mode, setMode, zetsugi, setZetsugi }) {
         ${matrix.map((row) => html`<tr><td>${row.k}</td>${row.cells.map((c) => html`
           <td class=${"c " + (c?.always ? "on" : c?.cond ? "cond" : "")}>${c ? (c.always ? +c.always.toFixed(2) : "条") : ""}</td>`)}</tr>`)}
       </table>
+    </div>
+    ${mode.startsWith("dp") && html`<${DonpachiSet} forms=${forms} zetsugi=${zetsugi} mode=${mode} setMode=${setMode} />`}
+    <div class="box" style="margin-top:14px"><h3>編成全体：ヒートゲージ（陣営で1本なのでキャラ個人ではなく編成に効く）</h3>
+      ${summarize(shared.filter((x) => x.bucket === "passive")).map((r) => html`
+        <div><b>${r.effect}</b> ${fmtTotal(r)} ${!r.always && html`<span class="tag">条件付き</span>`}<div class="mut">${r.sources.join(" / ")}</div></div>`)}
     </div>
     <div class="cols">
       <div class="box"><h3>リーダー候補（今の枠2〜5に常時効果が届く人数順）</h3>

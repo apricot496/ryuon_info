@@ -79,13 +79,14 @@
 </main>
 <dialog id="detail"></dialog>
 <script type="module">
-import { TEAM_SIZE, MODES, RARITY_ORDER, emptyForms, checkPlace, slotLabel, registerTraits, simulate, summarize, fmtTotal, searchCharas, iconUrl } from "../common/team.js";
+import { TEAM_SIZE, MODES, RARITY_ORDER, emptyForms, checkPlace, slotLabel, simulateDonpachi, registerTraits, simulate, summarize, fmtTotal, searchCharas, iconUrl } from "../common/team.js";
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const charas = await (await fetch("../data/chara.json")).json();
 registerTraits(charas);
 const byCd = new Map(charas.map((c) => [c.cd, c]));
+const ougiMaster = await (await fetch("../data/ougi.json")).json();
 
 const chips = (el, vals) => { $(el).innerHTML = vals.map((v) => `<label class="chip"><input type="checkbox" value="${v}">${v}</label>`).join(""); };
 chips("#q-rarity", RARITY_ORDER);
@@ -139,11 +140,24 @@ function renderTeam() {
       ${c ? `<span class="x" data-x="${i}">×</span><img src="${iconUrl(c)}" alt=""><div>${esc(c.name)}</div><div class="src">${c.zokusei}${c.type} ${esc(c.traits.join("・"))}</div>` : `<div class="src" style="margin-top:30px">空き</div>`}
     </div>`).join("");
   const opt = { modeId: fid(), zetsugi: $("#t-zetsugi").value === "1" };
-  const { members, enemy } = simulate(team, opt);
+  const { members, enemy, shared } = simulate(team, opt);
   const table = (rows) => rows.length ? `<table><tr><th>効果</th><th class="num">合計</th><th>内訳</th></tr>${rows.map((r) => `
       <tr class="${r.always ? "" : "cond"}"><td>${esc(r.effect)}${r.always ? "" : "<br><span class='src'>条件付き・一部</span>"}</td><td class="num">${fmtTotal(r)}</td>
       <td class="src">${r.sources.map(esc).join("<br>")}</td></tr>`).join("")}</table>` : `<p class="src">なし</p>`;
   let html = "";
+  if (fid().startsWith("dp")) {
+    const set = simulateDonpachi(forms, byCd, { zetsugi: opt.zetsugi, ougiMaster });
+    const otherId = fid() === "dp_atk" ? "dp_def" : "dp_atk";
+    const other = forms[otherId].map((cd) => (cd ? byCd.get(cd).name : "空き"));
+    const ougiTable = set.ougi.length ? `<table><tr><th>奥義</th><th class="num">Lv</th><th>持っているキャラ</th><th>効果（このLv）</th></tr>${set.ougi.map((o) => `
+      <tr><td>${esc(o.ougi)}<br><span class="src">${esc(o.type)}</span></td><td class="num">${o.level}/${o.maxLv}</td><td class="src">${o.holders.map(esc).join("<br>")}</td><td class="src">${esc(o.effect || "")}${o.cost ? `（消費${esc(o.cost)}）` : ""}</td></tr>`).join("")}</table>` : `<p class="src">なし</p>`;
+    html += `<details open><summary>ドンパチのセット（襲撃＋迎撃 ${set.count}/10体）で合算するもの</summary>
+      <p class="src">${otherId === "dp_def" ? "迎撃" : "襲撃"}編成：${other.map(esc).join("・")}　<a href="#" id="go-other">→ 切り替え</a></p>
+      <h2>奥義（2編成で持っている数＝Lv・仮）</h2>${ougiTable}
+      <h2>戦闘外の効果（ボス襲撃の獲得Ptなど）</h2>${table(summarize(set.offField))}</details>`;
+  }
+  const sharedP = summarize(shared.filter((x) => x.bucket === "passive"));
+  html += `<details open><summary>編成全体：ヒートゲージ（陣営で1本・常時${sharedP.filter((r) => r.always).length}＋条件付き${sharedP.filter((r) => !r.always).length}）</summary>${table(sharedP)}</details>`;
   members.forEach((m, i) => {
     if (!m) return;
     const rows = summarize(m.passive);
@@ -151,9 +165,11 @@ function renderTeam() {
   });
   const enemyRows = summarize(enemy.filter((x) => x.bucket === "passive").map((x) => ({ ...x, how: x.e.cond ? "条件付き" : "" })));
   html += `<details><summary>敵への常時効果（${enemyRows.length}）</summary>${table(enemyRows)}</details>`;
-  const act = members.flatMap((m) => (m ? m.active : []));
+  const act = [...members.flatMap((m) => (m ? m.active : [])), ...shared.filter((x) => x.bucket === "active")];
   html += `<details><summary>BS・HA で味方が受ける効果（${act.length}件）</summary>${table(summarize(act.map((x) => ({ ...x, how: x.how || "発動時" }))))}</details>`;
   $("#summary").innerHTML = html;
+  const go = $("#go-other");
+  if (go) go.onclick = (ev) => { ev.preventDefault(); $("#t-mode").value = fid() === "dp_atk" ? "dp_def" : "dp_atk"; $("#t-mode").dispatchEvent(new Event("input")); };
 }
 $("#slots").addEventListener("click", (ev) => {
   if (ev.target.dataset.x) { forms[fid()][+ev.target.dataset.x] = null; $("#warn").textContent = ""; return renderTeam(); }

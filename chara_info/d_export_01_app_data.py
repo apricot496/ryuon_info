@@ -7,6 +7,8 @@
   bridge_chara_trait.csv/.parquet  キャラ×特性
   fact_skill.csv/.parquet      キャラ×スキル枠
   fact_effect.csv/.parquet     スキル×効果（正規化の1項目＝1行）
+  bridge_chara_ougi.csv/.parquet  キャラ×奥義
+  dim_ougi.csv/.parquet        奥義×レベル（master_ougi.csv から）
 """
 import csv
 import glob
@@ -38,17 +40,17 @@ def icon_map():
     return m
 
 
-def effect_rows(n):
+def effect_rows(n, scope=""):
     """正規化1項目 → 効果のリスト（二択は枝ごとに分ける）"""
     if "or_branches" in n:
         out = []
         for i, br in enumerate(n["or_branches"], 1):
             for e in br.get("items", [br]) if isinstance(br, dict) else br:
-                for r in effect_rows(e):
+                for r in effect_rows(e, scope):
                     r["or_branch"] = i
                     out.append(r)
         if not out:
-            out.append({"label": n.get("label", ""), "unresolved": True})
+            out.append({"label": n.get("label", ""), "unresolved": True, "scope": scope})
         for r in out:
             r.setdefault("or_label", n.get("label", ""))
         return out
@@ -56,6 +58,7 @@ def effect_rows(n):
     return [{
         "label": n.get("label", ""),
         "unresolved": bool(n.get("unresolved")),
+        "scope": scope,
         "mode": n.get("mode", ""),
         "cond": " / ".join(n.get("cond") or []),
         "cond_prob": n.get("cond_prob", ""),
@@ -80,7 +83,7 @@ def amount_num(a):
 def main():
     raw = load_raw()
     icons = icon_map()
-    charas, dim, bridge, fskill, feff = [], [], [], [], []
+    charas, dim, bridge, fskill, feff, bougi = [], [], [], [], [], []
     for p in sorted(glob.glob(os.path.join(HERE, "cleansed_chara_json", "*.json"))):
         with open(p, encoding="utf-8") as f:
             c = json.load(f)
@@ -105,14 +108,18 @@ def main():
             "hp": st.get("体力"), "atk": st.get("攻撃力"),
             "def": st.get("防御力"), "spd": st.get("速度"),
             "traits": traits,
+            "ougi": [],
             "skills": [],
         }
-        dim.append({k: v for k, v in ch.items() if k not in ("traits", "skills")}
+        dim.append({k: v for k, v in ch.items() if k not in ("traits", "skills", "ougi")}
                    | {"traits": "・".join(traits)})
         for t in traits:
             bridge.append({"cd": cd, "trait": t})
         for si, s in enumerate(c["skills"]):
             if s["slot_group"] == "奥義":
+                if s["skill_name"] and s["skill_name"] not in ch["ougi"]:
+                    ch["ougi"].append(s["skill_name"])
+                    bougi.append({"cd": cd, "ougi": s["skill_name"]})
                 continue
             sk = {
                 "slot": s["slot"], "group": s["slot_group"], "variant": s["variant"],
@@ -128,13 +135,13 @@ def main():
                 n = it.get("normalized")
                 if not n:
                     continue
-                for e in effect_rows(n):
+                for e in effect_rows(n, it.get("battle_scope", "")):
                     sk["effects"].append(e)
                     feff.append({"skill_id": skill_id, "cd": cd, "slot_group": s["slot_group"],
                                  "variant": s["variant"], "item_no": it["item_no"],
                                  "or_branch": e.get("or_branch", ""),
                                  **{k: e.get(k, "") for k in (
-                                     "label", "unresolved", "mode", "cond", "cond_prob", "side",
+                                     "label", "unresolved", "scope", "mode", "cond", "cond_prob", "side",
                                      "filter", "count", "select", "exclude_self", "category",
                                      "effect", "amount", "duration_s", "prob")},
                                  "amount_num": amount_num(e.get("amount"))})
@@ -144,8 +151,20 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, "chara.json"), "w", encoding="utf-8") as f:
         json.dump(charas, f, ensure_ascii=False, separators=(",", ":"))
+    ougi_rows = []
+    with open(os.path.join(HERE, "master_ougi", "master_ougi.csv"), encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            ougi_rows.append({"ougi": r["ougi"], "ougi_type": r["ougi_type"], "level": int(r["level"]),
+                              "cost": r["cost"], "effect": r["effect"], "note": r["note"]})
+    ougi = {}
+    for r in ougi_rows:
+        o = ougi.setdefault(r["ougi"], {"type": r["ougi_type"], "levels": {}})
+        o["levels"][r["level"]] = {"cost": r["cost"], "effect": r["effect"], "note": r["note"]}
+    with open(os.path.join(OUT, "ougi.json"), "w", encoding="utf-8") as f:
+        json.dump(ougi, f, ensure_ascii=False, separators=(",", ":"))
     for name, rows in (("dim_chara", dim), ("bridge_chara_trait", bridge),
-                       ("fact_skill", fskill), ("fact_effect", feff)):
+                       ("fact_skill", fskill), ("fact_effect", feff),
+                       ("bridge_chara_ougi", bougi), ("dim_ougi", ougi_rows)):
         with open(os.path.join(OUT, name + ".csv"), "w", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
             w.writeheader()

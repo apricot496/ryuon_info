@@ -60,7 +60,7 @@
     <div class="form">
       <select id="t-mode"><option value="story">ストーリー</option><option value="dp_atk" selected>ドンパチ襲撃</option><option value="dp_def">ドンパチ迎撃</option><option value="tm_atk">タイマン襲撃</option><option value="tm_def">タイマン迎撃</option></select>
       <select id="t-z"><option value="絶技">絶技あり</option><option value="通常">通常のみ</option></select>
-      <select id="t-view"><option value="pivot">効果×メンバー（PIVOT）</option><option value="detail">明細（誰の何が誰に）</option></select>
+      <select id="t-view"><option value="pivot">効果×メンバー（PIVOT）</option><option value="detail">明細（誰の何が誰に）</option><option value="gauge">編成全体：ヒートゲージ</option><option value="dpset">ドンパチセット合算（奥義Lv・戦闘外）</option></select>
       <button class="ghost" id="t-clear">全部外す</button>
     </div>
     <pre class="sql" id="team-sql"></pre>
@@ -89,7 +89,7 @@ const workerUrl = URL.createObjectURL(new Blob([`importScripts("${bundle.mainWor
 const db = new duckdb.AsyncDuckDB(new duckdb.VoidLogger(), new Worker(workerUrl));
 await db.instantiate(bundle.mainModule, bundle.pthreadWorker);
 const conn = await db.connect();
-const TABLES = ["dim_chara", "bridge_chara_trait", "fact_skill", "fact_effect"];
+const TABLES = ["dim_chara", "bridge_chara_trait", "fact_skill", "fact_effect", "bridge_chara_ougi", "dim_ougi"];
 for (const t of TABLES) {
   const buf = new Uint8Array(await (await fetch(`../data/${t}.parquet`)).arrayBuffer());
   await db.registerFileBuffer(`${t}.parquet`, buf);
@@ -179,10 +179,13 @@ async function runTeam() {
     ${cd ? `<div>${esc(names[cd])} <a href="#" data-x="${i}">×</a></div>` : `<div class="mut">空き</div>`}</div>`).join("");
   if (!tm.some(Boolean)) { $("#team-sql").textContent = ""; $("#team-out").innerHTML = ""; return; }
   const mode = $("#t-mode").value;
-  const values = tm.map((cd, i) => (cd ? `(${i + 1}, ${lit(cd)})` : null)).filter(Boolean).join(", ");
-  const base = `WITH team(pos, cd) AS (VALUES ${values}),
+  const isDp = mode.startsWith("dp");
+  // ドンパチは襲撃・迎撃の2編成をセットで入れる（戦闘外の効果と奥義Lvは2編成の合算）
+  const fids = isDp ? ["dp_atk", "dp_def"] : [mode];
+  const values = fids.flatMap((f) => forms[f].map((cd, i) => (cd ? `(${lit(f)}, ${i + 1}, ${lit(cd)})` : null))).filter(Boolean).join(", ");
+  const base = `WITH team(form, pos, cd) AS (VALUES ${values}),
 mem AS (  -- メンバーと特性リスト
-  SELECT t.pos, d.cd, d.name, d.type, d.zokusei, d.sex,
+  SELECT t.form, t.pos, d.cd, d.name, d.type, d.zokusei, d.sex,
          coalesce(list(b.trait) FILTER (WHERE b.trait IS NOT NULL), []) AS traits
   FROM team t JOIN dim_chara d USING (cd) LEFT JOIN bridge_chara_trait b USING (cd)
   GROUP BY ALL),
@@ -191,24 +194,29 @@ sk AS (   -- 枠ごとに 通常/絶技 を1つ選ぶ
                                ORDER BY (variant = ${lit($("#t-z").value)}) DESC) AS rn
   FROM fact_skill),
 src AS (  -- 常時効果の出どころ：アビリティ全員分＋リーダーのLS
-  SELECT t.pos AS src_pos, sk.skill_name, e.*
+  SELECT t.form, t.pos AS src_pos, sk.skill_name, e.*,
+         (e.scope = '戦闘外') AS off_field,
+         (e.effect LIKE '%ヒートゲージ%' AND (e.side = '自身' OR e.side LIKE '味方%')) AS shared_gauge  -- ヒートゲージは陣営で1本
   FROM team t JOIN sk ON sk.cd = t.cd AND sk.rn = 1
   JOIN fact_effect e ON e.skill_id = sk.skill_id
   WHERE (sk.slot_group = 'アビリティ' OR (sk.slot_group = 'リーダースキル' AND t.pos = 1))
     AND NOT e.unresolved
-    AND mode_ok(e.mode, ${mode === "story"}, ${mode.startsWith("dp")}, ${mode.endsWith("atk")})),
-hit AS (  -- 誰に届くか
+    AND (e.scope = '戦闘外' OR mode_ok(e.mode, t.form = 'story', t.form LIKE 'dp%', t.form LIKE '%atk'))),
+hit AS (  -- 誰に届くか（今の編成の中だけ。ヒートゲージと戦闘外は除く）
   SELECT m.pos AS dst_pos, m.name AS dst, s.*,
          CASE WHEN s.side = '自身' THEN TRUE
               ELSE filter_match(s.filter, m.type, m.zokusei, m.sex, m.traits) END AS ok,
          regexp_extract(s.amount, '^(?:HP)?-?[0-9.]+(.*)$', 1) AS unit
   FROM src s JOIN mem m
-    ON (s.side = '自身' AND s.src_pos = m.pos)
-    OR ((s.side LIKE '味方%' OR s.side LIKE '敵味方%') AND NOT (s.exclude_self AND s.src_pos = m.pos))),
+    ON s.form = m.form AND s.form = ${lit(mode)} AND NOT s.off_field AND NOT s.shared_gauge
+   AND ((s.side = '自身' AND s.src_pos = m.pos)
+    OR ((s.side LIKE '味方%' OR s.side LIKE '敵味方%') AND NOT (s.exclude_self AND s.src_pos = m.pos)))),
 agg AS (
   SELECT *, (ok IS TRUE AND cond = '' AND cond_prob = '' AND duration_s = '' AND count IN ('', '全体')) AS always
   FROM hit WHERE ok IS NOT FALSE)`;
-  const sql = $("#t-view").value === "pivot"
+  const who = `(SELECT name FROM mem m WHERE m.form = s.form AND m.pos = s.src_pos)`;
+  const view = $("#t-view").value;
+  const sql = view === "pivot"
     ? `${base}
 SELECT * FROM (
   PIVOT (SELECT effect || CASE WHEN unit <> '' THEN '（' || unit || '）' ELSE '' END AS 効果,
@@ -217,9 +225,27 @@ SELECT * FROM (
          FROM agg)
   ON member USING sum(v) GROUP BY 効果)
 ORDER BY 効果`
+    : view === "gauge"
+    ? `${base}
+SELECT effect AS 効果, sum(amount_num) FILTER (WHERE cond = '' AND cond_prob = '' AND duration_s = '') AS 常時の合計,
+       string_agg(${who} || '「' || skill_name || '」' || amount || CASE WHEN cond <> '' THEN ' ' || cond ELSE '' END, ' / ') AS 内訳
+FROM src s WHERE s.form = ${lit(mode)} AND s.shared_gauge AND NOT s.off_field
+GROUP BY effect ORDER BY 効果`
+    : view === "dpset"
+    ? `${base},
+ougi AS (  -- 奥義：2編成で持っている数＝Lv（仮）
+  SELECT o.ougi, count(*) AS 保有数, list(d.name) AS 持っているキャラ
+  FROM team t JOIN bridge_chara_ougi o USING (cd) JOIN dim_chara d USING (cd) GROUP BY o.ougi)
+SELECT '奥義' AS 種類, ougi.ougi AS 名前, least(ougi.保有数, (SELECT max(level) FROM dim_ougi WHERE dim_ougi.ougi = ougi.ougi)) AS 値,
+       array_to_string(持っているキャラ, '・') AS 内訳, u.effect AS 説明
+FROM ougi LEFT JOIN dim_ougi u ON u.ougi = ougi.ougi AND u.level = least(ougi.保有数, 5)
+UNION ALL
+SELECT '戦闘外', effect, sum(amount_num), string_agg(${who} || '（' || CASE WHEN s.form = 'dp_atk' THEN '襲撃' ELSE '迎撃' END || '）' || amount, ' / '), any_value(cond)
+FROM src s WHERE s.off_field GROUP BY effect
+ORDER BY 種類 DESC, 値 DESC`
     : `${base}
 SELECT dst AS 受ける人, effect AS 効果, amount AS 量, always AS 常時,
-       (SELECT name FROM mem WHERE pos = src_pos) AS 出どころ, skill_name AS スキル,
+       (SELECT name FROM mem WHERE mem.form = agg.form AND pos = src_pos) AS 出どころ, skill_name AS スキル,
        filter AS 絞り込み, count AS 人数, cond AS 条件, duration_s AS 秒, label
 FROM agg ORDER BY dst_pos, always DESC, effect`;
   $("#team-sql").textContent = sql;

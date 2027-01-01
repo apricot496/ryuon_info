@@ -34,9 +34,12 @@ python -m http.server 8765                  # リポジトリ直下で
 - ストーリー：リーダー含め4体＋助っ人1体。助っ人だけは自分の編成と同じカードでもよい
 - ドンパチ：襲撃編成と迎撃編成をまたいでも同じカードは使えない
 - タイマン：編成の中では重複不可、襲撃編成と迎撃編成の間では重複してよい
+- ヒートゲージは陣営で1本（編成共通）。ヒートゲージを増減・軽減する効果はキャラ個人ではなく「編成全体」に出す（HAコストはキャラごとなので個人のまま）
+- ドンパチは襲撃編成と迎撃編成をセットで組む。奥義のレベルと、ボス襲撃の獲得Ptなど戦闘外の効果は2編成の合算（`simulateDonpachi`）
 - 判定は `common/team.js` の `checkPlace`（A・B・C で共通）。編成はモードごとに持つ
 
 仮置き（要確認）：
+- 奥義のレベル＝セット（10体）の中でその奥義を持つキャラの数（最大Lv5）
 - ドンパチ・タイマンは5体で、1枠目がリーダー。リーダースキルはリーダーの分だけ効く。助っ人のLSは効かず、アビリティは効く
 - 常時効果＝リーダースキル＋アビリティ。BS・HA の効果は「発動したら」として別に出す
 - 条件（〔攻撃時〕など）・確率・持続秒・「2体のみ」・判定できない絞り込み（〜状態 など）は「条件付き」として合計とは別に出す
@@ -50,7 +53,9 @@ python -m http.server 8765                  # リポジトリ直下で
 - `dim_chara`（1キャラ1行）: cd, zukan_no, name, yomi, epithet, rarity, zokusei, type, sex, first_date, url, icon, hp/atk/def/spd
 - `bridge_chara_trait`（キャラ×特性）: cd, trait
 - `fact_skill`（キャラ×スキル枠）: skill_id, cd, slot, slot_group, variant, skill_name, cool_time, heat_gauge, text_raw
-- `fact_effect`（スキル×効果。正規化の1項目＝1行、二択は枝ごと）: skill_id, cd, slot_group, variant, item_no, or_branch, label, unresolved, mode, cond, cond_prob, side, filter, count, select, exclude_self, category, effect, amount, amount_num, duration_s, prob
+- `bridge_chara_ougi`（キャラ×奥義）: cd, ougi
+- `dim_ougi`（奥義×レベル、master_ougi.csv から）: ougi, ougi_type, level, cost, effect, note
+- `fact_effect`（スキル×効果。正規化の1項目＝1行、二択は枝ごと）: skill_id, cd, slot_group, variant, item_no, or_branch, label, unresolved, scope（戦闘内/戦闘外）, mode, cond, cond_prob, side, filter, count, select, exclude_self, category, effect, amount, amount_num, duration_s, prob
 
 足りないと分かったもの：
 
@@ -59,5 +64,6 @@ python -m http.server 8765                  # リポジトリ直下で
 3. **効果の重ね方**（`dim_effect`: effect, unit, stacking=足す/最高値/不可, 上限）。合計の正しさはここで決まる
 4. **amount の単位列**（%・s・回・なし）。今は文字列から取り出している
 5. **「通常/絶技」の対応**（base_slot 列）。今は slot 名から「絶技」を消して対応させている
-6. **編成ルールの表**（例 `dim_formation`: 編成id, 枠数, 助っ人枠, 重複不可グループ）。今は team.js に直書き
-7. 画面用に入れ子JSONを出すか、表を分けて出すか：A/B は入れ子1本が楽、C は表のほうが楽
+6. **編成ルールの表**（例 `dim_formation`: 編成id, 枠数, 助っ人枠, 重複不可グループ, セット＝ドンパチの襲撃＋迎撃）。今は team.js に直書き
+7. **効果がどこに効くか**の列（例 `effect_scope` = キャラ個人 / 編成全体（ヒートゲージ）/ 戦闘外（セット合算）/ 敵）。今はヒートゲージを効果名の文字列で見分けている
+8. 画面用に入れ子JSONを出すか、表を分けて出すか：A/B は入れ子1本が楽、C は表のほうが楽

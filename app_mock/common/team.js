@@ -5,10 +5,13 @@
 //   - ストーリー：リーダー含め4体＋助っ人1体。助っ人だけは自分の編成と同じカードでもよい
 //   - ドンパチ：襲撃編成と迎撃編成をまたいでも同じカードは使えない
 //   - タイマン：編成の中では重複不可、襲撃編成と迎撃編成の間では重複してよい
+//   - ヒートゲージは陣営で1本（編成共通）。ヒートゲージを増減・軽減する効果はキャラ個人ではなく「編成全体」に出す
+//   - ドンパチは襲撃編成と迎撃編成をセットで組む。奥義のレベルと、ボス襲撃の獲得Ptなど戦闘外の効果は2編成の合算
 // 仮置き（要確認）:
 //   - リーダースキルはリーダー（1枠目）の分だけ効く。助っ人のLSは効かず、アビリティは効く
 //   - 常時効果の対象はリーダースキルとアビリティ。BS/HA は「発動したら」の一覧として別に出す
 //   - タイマンもドンパチと同じ5体
+//   - 奥義のレベル＝セット（10体）の中でその奥義を持つキャラの数（最大Lv5）
 
 export const TEAM_SIZE = 5;
 export const TYPE_NAME = { 攻撃: "攻", 防御: "防", 回復: "回", 補助: "補" };
@@ -96,10 +99,15 @@ export function parseAmount(a) {
 }
 
 // team: [chara|null] × TEAM_SIZE（0番がリーダー）
-// 返り値: members[i] = { ch, passive: [{e, from, how}], enemy: [...], active: [...] }
+// ヒートゲージは陣営共通（味方・自身のヒートゲージ増減は編成全体の効果として扱う）
+export const isSharedGauge = (e) => /ヒートゲージ/.test(e.effect) && (e.side === "自身" || e.side.startsWith("味方"));
+const howOf = (e) => (e.cond || e.cond_prob ? "条件付き" : e.duration_s ? "時限" : "");
+
+// 返り値: members[i] = { ch, passive: [{e, from, how}], active: [...] }
+//         shared = 編成全体（ヒートゲージ）, offField = 戦闘外（ボス襲撃の獲得Ptなど）, enemy = 敵への効果
 export function simulate(team, { modeId = "dp_atk", zetsugi = true } = {}) {
   const members = team.map((ch) => (ch ? { ch, passive: [], active: [] } : null));
-  const enemy = [];
+  const enemy = [], shared = [], offField = [];
   team.forEach((src, i) => {
     if (!src) return;
     for (const s of pickSkills(src, zetsugi)) {
@@ -110,6 +118,12 @@ export function simulate(team, { modeId = "dp_atk", zetsugi = true } = {}) {
         if (!modeApplies(e.mode, modeId)) continue;
         const from = { pos: i, name: src.name, skill: s.name, group: s.group };
         const bucket = passive ? "passive" : "active";
+        if (e.scope === "戦闘外") { if (passive) offField.push({ e, from, how: howOf(e) }); continue; }
+        if (isSharedGauge(e)) {
+          if (e.side !== "自身" && e.filter && !team.some((d) => d && filterMatch(e.filter, d) !== false)) continue;  // 対象が1人もいなければ出さない
+          shared.push({ e, from, bucket, how: howOf(e) || (e.filter ? `${e.filter}が対象` : "") });
+          continue;
+        }
         if (e.side.startsWith("敵")) {
           enemy.push({ e, from, bucket });
           if (!e.side.startsWith("敵味方")) continue;
@@ -132,7 +146,7 @@ export function simulate(team, { modeId = "dp_atk", zetsugi = true } = {}) {
       }
     }
   });
-  return { members, enemy };
+  return { members, enemy, shared, offField };
 }
 
 // 同じ効果名・単位・「常時/条件付き」をまとめて合計（重ね方のルールは未確定なので単純合計）
@@ -179,3 +193,32 @@ export function searchCharas(charas, q) {
 
 export const RARITY_ORDER = ["LR", "UR", "KSR", "SSR", "SR", "R", "N"];
 export const iconUrl = (c, base = "../../chara_info/icon_imgs/") => (c.icon ? base + encodeURIComponent(c.icon) : "");
+
+// 奥義：セットの中で同じ奥義を持つキャラの数＝レベル（仮）
+export function ougiLevels(charas, ougiMaster = {}) {
+  const map = new Map();
+  for (const c of charas) if (c) for (const o of c.ougi || []) {
+    const r = map.get(o) || { ougi: o, holders: [] };
+    r.holders.push(c.name); map.set(o, r);
+  }
+  return [...map.values()].map((r) => {
+    const m = ougiMaster[r.ougi];
+    const maxLv = m ? Math.max(...Object.keys(m.levels).map(Number)) : 5;
+    const level = Math.min(r.holders.length, maxLv);
+    return { ...r, level, maxLv, type: m?.type || "", ...(m?.levels?.[level] || {}) };
+  }).sort((a, b) => b.level - a.level || a.ougi.localeCompare(b.ougi));
+}
+
+// ドンパチのセット（襲撃＋迎撃）。戦闘は編成ごと、戦闘外と奥義は合算
+export function simulateDonpachi(forms, byCd, { zetsugi = true, ougiMaster = {} } = {}) {
+  const get = (fid) => forms[fid].map((cd) => (cd ? byCd.get(cd) : null));
+  const atk = simulate(get("dp_atk"), { modeId: "dp_atk", zetsugi });
+  const def = simulate(get("dp_def"), { modeId: "dp_def", zetsugi });
+  const tag = (list, label) => list.map((x) => ({ ...x, from: { ...x.from, name: `${x.from.name}（${label}）` } }));
+  return {
+    atk, def,
+    offField: [...tag(atk.offField, "襲撃"), ...tag(def.offField, "迎撃")],
+    ougi: ougiLevels([...get("dp_atk"), ...get("dp_def")], ougiMaster),
+    count: forms.dp_atk.filter(Boolean).length + forms.dp_def.filter(Boolean).length,
+  };
+}
