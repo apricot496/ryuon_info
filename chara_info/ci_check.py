@@ -4,6 +4,7 @@
 - 図鑑番号が「仮」のキャラ（同じ日に複数体なら順番をゲーム内で確認）
 - 初登場日が見つからないキャラ
 - 属性・タイプが空欄・不明のキャラ
+- 特性が読めていないキャラ（raw_chara_json の特性が空、または特性らしくない文字を含む）
 - 取り直し候補（refetch_queue.csv）のうち、まだ変化が確認できていないもの
 - 奥義マスタの「要確認」と、ニュース等と違う項目（ougi_update_candidates.csv）
 
@@ -12,6 +13,8 @@
 from __future__ import annotations
 
 import csv
+import json
+import re
 from collections import defaultdict
 from pathlib import Path
 
@@ -60,6 +63,14 @@ def main() -> None:
     sections.append(("属性・タイプが空欄・不明", [f"{r['character_name']} ({r.get('zokusei', '')}/{r.get('type', '')})"
                                           for cd, r in zokusei.items()
                                           if r.get("zokusei", "") in {"", "不明"} or r.get("type", "") in {"", "不明"}]))
+
+    bad_traits = []
+    for p in sorted((CHARA_DIR / "raw_chara_json").glob("raw_*.json")):
+        d = json.loads(p.read_text(encoding="utf-8"))
+        traits = d.get("特性") or []
+        if not traits or any(re.search(r"[%％【】※]", t) for t in traits):
+            bad_traits.append(f"{d.get('character_name', p.stem)}: {traits}")
+    sections.append(("特性が読めていない（raw_chara_json）", bad_traits))
 
     queue = read_path(CHARA_DIR / "refetch_queue.csv")
     sections.append(("キャラページの取り直し待ち（ニュースで更新を検出、ページはまだ同じ）",

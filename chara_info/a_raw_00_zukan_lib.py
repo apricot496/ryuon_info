@@ -324,8 +324,10 @@ def parse_raw_html(raw_path: Path, character_rows: dict[str, dict[str, str]]) ->
     }
     if len(tables) > 1:
         result.update(parse_skill_table(tables[1]))
-    if len(tables) > 2:
-        result["特性"] = parse_traits(tables[2])
+    # 特性は見出しが「特性」の表から読む（極みバトルスキルのゲージ条件の表が間に入ると、順番がずれるため）
+    trait_table = next((t for t in tables if (th := t.find("th")) and th.get_text(strip=True) == "特性"), None)
+    if trait_table is not None:
+        result["特性"] = parse_traits(trait_table)
     return result
 
 
