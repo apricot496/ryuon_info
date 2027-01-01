@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mock B — Preact + htm（CDN・ビルドなし）</title>
+<script type="importmap">
+{ "imports": {
+  "preact": "https://esm.sh/preact@10.24.3",
+  "preact/hooks": "https://esm.sh/preact@10.24.3/hooks",
+  "htm/preact": "https://esm.sh/htm@3.1.1/preact?external=preact"
+} }
+</script>
+<style>
+  :root { --bg:#f6f4ef; --card:#fff; --line:#e2ddd2; --fg:#23211d; --mut:#7a746a; --acc:#a3262a; --acc-soft:#f3e3e1; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family: system-ui, "Hiragino Sans", "Yu Gothic UI", sans-serif; font-size:14px; }
+  header { background:var(--fg); color:#fff; padding:10px 20px; display:flex; gap:20px; align-items:center; position:sticky; top:0; z-index:5; }
+  header h1 { font-size:15px; margin:0; font-weight:600; }
+  nav button { background:none; border:0; color:#bbb; font-size:14px; padding:6px 10px; cursor:pointer; border-bottom:2px solid transparent; }
+  nav button.on { color:#fff; border-color:var(--acc); }
+  .wrap { max-width:1280px; margin:0 auto; padding:16px 20px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; background:var(--card); padding:10px; border:1px solid var(--line); border-radius:8px; }
+  .bar input, .bar select { padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:#fff; }
+  .seg { display:inline-flex; border:1px solid var(--line); border-radius:6px; overflow:hidden; }
+  .seg button { border:0; background:#fff; padding:5px 9px; cursor:pointer; }
+  .seg button.on { background:var(--acc); color:#fff; }
+  table { width:100%; border-collapse:collapse; background:var(--card); margin-top:10px; border:1px solid var(--line); }
+  th { position:sticky; top:44px; background:#efebe3; text-align:left; font-weight:600; font-size:12px; cursor:pointer; white-space:nowrap; }
+  th, td { padding:5px 8px; border-bottom:1px solid var(--line); vertical-align:middle; }
+  td img { width:40px; height:40px; object-fit:cover; border-radius:4px; display:block; }
+  tr:hover td { background:#fbf8f2; }
+  .mut { color:var(--mut); font-size:12px; }
+  .tag { display:inline-block; background:var(--acc-soft); color:var(--acc); border-radius:3px; padding:0 5px; margin:1px; font-size:11px; }
+  .btn { background:var(--acc); color:#fff; border:0; border-radius:5px; padding:4px 10px; cursor:pointer; }
+  .btn.ghost { background:#fff; color:var(--fg); border:1px solid var(--line); }
+  .team { display:grid; grid-template-columns: repeat(5, 1fr); gap:10px; margin-top:10px; }
+  .mem { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:8px; min-height:120px; }
+  .mem.leader { border:2px solid var(--acc); }
+  .mem img { width:56px; height:56px; border-radius:6px; float:left; margin-right:8px; object-fit:cover; }
+  .cols { display:grid; grid-template-columns: 1fr 1fr; gap:14px; margin-top:14px; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:10px; }
+  .box h3 { margin:0 0 8px; font-size:14px; }
+  .meter { height:6px; background:#eee; border-radius:3px; overflow:hidden; } .meter i { display:block; height:100%; background:var(--acc); }
+  .lbl { font-family: ui-monospace, monospace; font-size:12px; }
+  .heat td.c { text-align:center; font-variant-numeric: tabular-nums; }
+  .heat td.c.on { background:var(--acc-soft); color:var(--acc); font-weight:600; }
+  .heat td.c.cond { background:#f7f2e6; color:#9a7b2f; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script type="module">
+import { h, render } from "preact";
+import { useState, useMemo, useEffect } from "preact/hooks";
+import { html } from "htm/preact";
+import { TEAM_SIZE, MODES, RARITY_ORDER, checkPlace, slotLabel, registerTraits, simulate, summarize, fmtTotal, searchCharas, iconUrl, filterMatch, pickSkills, modeApplies } from "../common/team.js";
+
+const charas = await (await fetch("../data/chara.json")).json();
+registerTraits(charas);
+const byCd = new Map(charas.map((c) => [c.cd, c]));
+const allTraits = [...new Set(charas.flatMap((c) => c.traits))].sort();
+
+// URL の #t_dp_atk=cd,cd,...（編成ごと）と #mode=... に状態を持つ（共有リンクになる）
+const readHash = () => Object.fromEntries(new URLSearchParams(location.hash.slice(1)));
+function useHashState() {
+  const [st, setSt] = useState(readHash());
+  useEffect(() => { const f = () => setSt(readHash()); addEventListener("hashchange", f); return () => removeEventListener("hashchange", f); }, []);
+  const set = (patch) => { const n = { ...readHash(), ...patch }; Object.keys(n).forEach((k) => n[k] === "" && delete n[k]); location.hash = new URLSearchParams(n).toString(); };
+  return [st, set];
+}
+
+function Multi({ opts, value, onChange }) {
+  return html`<span class="seg">${opts.map((o) => html`<button class=${value.includes(o) ? "on" : ""}
+    onClick=${() => onChange(value.includes(o) ? value.filter((v) => v !== o) : [...value, o])}>${o}</button>`)}</span>`;
+}
+
+function SearchTab({ team, place }) {
+  const [q, setQ] = useState({ text: "", rarity: [], zokusei: [], type: [], sex: "", trait: "", effect: "", group: "", side: "" });
+  const [sort, setSort] = useState({ key: "first_date", dir: -1 });
+  const [open, setOpen] = useState(null);
+  const up = (k) => (e) => setQ({ ...q, [k]: e.target ? e.target.value : e });
+  const hits = useMemo(() => {
+    const r = searchCharas(charas, q);
+    return r.sort((a, b) => {
+      const x = a[sort.key] ?? "", y = b[sort.key] ?? "";
+      return (typeof x === "number" ? x - y : String(x).localeCompare(String(y))) * sort.dir;
+    });
+  }, [q, sort]);
+  const th = (k, l) => html`<th onClick=${() => setSort({ key: k, dir: sort.key === k ? -sort.dir : -1 })}>${l}${sort.key === k ? (sort.dir < 0 ? " ▼" : " ▲") : ""}</th>`;
+  const add = (c) => { const i = team.findIndex((x) => !x); place(i < 0 ? TEAM_SIZE - 1 : i, c.cd); };
+  return html`
+    <div class="bar">
+      <input placeholder="名前・二つ名・よみ" value=${q.text} onInput=${up("text")} />
+      <${Multi} opts=${RARITY_ORDER} value=${q.rarity} onChange=${up("rarity")} />
+      <${Multi} opts=${["心", "技", "体", "陽", "陰"]} value=${q.zokusei} onChange=${up("zokusei")} />
+      <${Multi} opts=${["攻", "防", "回", "補"]} value=${q.type} onChange=${up("type")} />
+      <select value=${q.sex} onChange=${up("sex")}><option value="">性別</option><option value="M">男性</option><option value="F">女性</option></select>
+      <select value=${q.trait} onChange=${up("trait")}><option value="">特性</option>${allTraits.map((t) => html`<option>${t}</option>`)}</select>
+      <input placeholder="効果（例: 不死, 攻撃力上昇）" value=${q.effect} onInput=${up("effect")} />
+      <select value=${q.group} onChange=${up("group")}><option value="">全スキル</option><option>リーダースキル</option><option>アビリティ</option><option>バトルスキル</option><option>ヒートアクション</option></select>
+      <select value=${q.side} onChange=${up("side")}><option value="">対象</option><option>自身</option><option>味方</option><option>敵</option></select>
+      <span class="mut">${hits.length}件</span>
+    </div>
+    <table>
+      <tr><th></th>${th("name", "名前")}${th("rarity", "レア")}${th("zokusei", "属性")}${th("type", "タイプ")}<th>特性</th>${th("atk", "攻撃")}${th("def", "防御")}${th("hp", "体力")}${th("spd", "速度")}${th("first_date", "実装日")}<th></th></tr>
+      ${hits.slice(0, 200).map((c) => html`
+        <tr>
+          <td><img loading="lazy" src=${iconUrl(c)} /></td>
+          <td><a href="#" onClick=${(e) => { e.preventDefault(); setOpen(open === c.cd ? null : c.cd); }}>${c.name}</a><div class="mut">${c.epithet}</div>
+            ${open === c.cd && html`<div style="margin-top:6px">${c.skills.map((s) => html`<div><b class="mut">${s.slot}</b> ${s.name}
+              ${[...new Set(s.effects.map((e) => e.label))].map((l) => html`<div class="lbl">${l}</div>`)}</div>`)}</div>`}
+          </td>
+          <td>${c.rarity}</td><td>${c.zokusei}</td><td>${c.type}</td>
+          <td>${c.traits.map((t) => html`<span class="tag">${t}</span>`)}</td>
+          <td>${c.atk}</td><td>${c.def}</td><td>${c.hp}</td><td>${c.spd}</td><td class="mut">${c.first_date}</td>
+          <td><button class="btn" onClick=${() => add(c)}>＋編成</button></td>
+        </tr>`)}
+    </table>
+    ${hits.length > 200 && html`<p class="mut">先頭200件を表示</p>`}`;
+}
+
+// 今のメンバーに対して、リーダースキルが「何人に」「何の」常時効果を与えるかで候補を並べる
+function leaderCandidates(members, modeId, forms) {
+  const rows = [];
+  for (const c of charas) {
+    const ls = pickSkills(c, true).find((s) => s.group === "リーダースキル");
+    if (!ls || checkPlace(forms, modeId, 0, c.cd)) continue;  // 編成ルール上置けないカードは候補から外す
+    const party = [c, ...members.filter((m) => m && m.cd !== c.cd)].slice(0, TEAM_SIZE);
+    let hit = 0; const effs = new Set();
+    for (const e of ls.effects) {
+      if (!e.side.startsWith("味方") || !modeApplies(e.mode, modeId) || e.cond) continue;
+      const n = party.filter((m) => filterMatch(e.filter, m) === true).length;
+      if (n) { hit += n; effs.add(`${e.effect} ${e.amount}${e.filter ? `（${e.filter}）` : ""}`); }
+    }
+    if (hit) rows.push({ c, hit, effs: [...effs] });
+  }
+  return rows.sort((a, b) => b.hit - a.hit).slice(0, 15);
+}
+
+function TeamTab({ team, forms, place, mode, setMode, zetsugi, setZetsugi }) {
+  const members = team.map((cd) => byCd.get(cd) || null);
+  const { members: res, enemy } = useMemo(() => simulate(members, { modeId: mode, zetsugi }), [team.join(), mode, zetsugi]);
+  // 効果×メンバーのヒートマップ（常時の合計）
+  const matrix = useMemo(() => {
+    const keys = new Map();
+    res.forEach((m, i) => m && summarize(m.passive).forEach((r) => {
+      const k = `${r.effect}${r.unit ? "（" + r.unit + "）" : ""}`;
+      const row = keys.get(k) || { k, cells: Array(TEAM_SIZE).fill(null) };
+      const cell = row.cells[i] || { always: 0, cond: 0 };
+      r.always ? (cell.always += r.total) : (cell.cond += r.total || 1);
+      row.cells[i] = cell; keys.set(k, row);
+    }));
+    return [...keys.values()].sort((a, b) => b.cells.filter((c) => c?.always).length - a.cells.filter((c) => c?.always).length);
+  }, [res]);
+  const cands = useMemo(() => leaderCandidates(members.slice(1), mode, forms), [JSON.stringify(forms), mode]);
+  const setAt = place;
+  return html`
+    <div class="bar">
+      <span>モード</span><span class="seg">${MODES.map((m) => html`<button class=${mode === m.id ? "on" : ""} onClick=${() => setMode(m.id)}>${m.label}</button>`)}</span>
+      <span class="seg"><button class=${zetsugi ? "on" : ""} onClick=${() => setZetsugi(true)}>絶技</button><button class=${!zetsugi ? "on" : ""} onClick=${() => setZetsugi(false)}>通常</button></span>
+      <button class="btn ghost" onClick=${() => navigator.clipboard?.writeText(location.href)}>リンクをコピー</button>
+    </div>
+    <div class="team">${members.map((c, i) => html`
+      <div class=${"mem" + (i === 0 ? " leader" : "")}>
+        <div class="mut">${slotLabel(mode, i)} ${c && html`<a href="#" style="float:right" onClick=${(e) => { e.preventDefault(); setAt(i, ""); }}>外す</a>`}</div>
+        ${c ? html`<img src=${iconUrl(c)} /><b>${c.name}</b><div class="mut">${c.rarity} ${c.zokusei}${c.type}</div>
+          <div>${c.traits.map((t) => html`<span class="tag">${t}</span>`)}</div>` : html`<p class="mut">検索タブの「＋編成」で追加</p>`}
+      </div>`)}</div>
+    <div class="box" style="margin-top:14px">
+      <h3>誰が何を受けているか（常時の合計／黄色は条件付き・一部のみ）</h3>
+      <table class="heat"><tr><th>効果</th>${members.map((c, i) => html`<th>${c ? c.name : "-"}</th>`)}</tr>
+        ${matrix.map((row) => html`<tr><td>${row.k}</td>${row.cells.map((c) => html`
+          <td class=${"c " + (c?.always ? "on" : c?.cond ? "cond" : "")}>${c ? (c.always ? +c.always.toFixed(2) : "条") : ""}</td>`)}</tr>`)}
+      </table>
+    </div>
+    <div class="cols">
+      <div class="box"><h3>リーダー候補（今の枠2〜5に常時効果が届く人数順）</h3>
+        ${cands.map(({ c, hit, effs }) => html`<div style="display:flex;gap:8px;align-items:center;margin:6px 0">
+          <img src=${iconUrl(c)} style="width:36px;height:36px;border-radius:4px" />
+          <div style="flex:1"><b>${c.name}</b> <span class="mut">${c.epithet}</span>
+            <div class="meter"><i style=${`width:${Math.min(100, hit * 10)}%`}></i></div>
+            <div class="mut">${effs.join(" / ")}</div></div>
+          <button class="btn ghost" onClick=${() => setAt(0, c.cd)}>リーダーに</button></div>`)}
+      </div>
+      <div class="box"><h3>敵への常時効果</h3>
+        ${summarize(enemy.filter((x) => x.bucket === "passive").map((x) => ({ ...x, how: x.e.cond ? "条件付き" : "" }))).map((r) => html`
+          <div><b>${r.effect}</b> ${fmtTotal(r)} ${!r.always && html`<span class="tag">条件付き</span>`}<div class="mut">${r.sources.join(" / ")}</div></div>`)}
+      </div>
+    </div>`;
+}
+
+function App() {
+  const [hs, setHs] = useHashState();
+  const tab = hs.tab || "search";
+  const [warn, setWarn] = useState("");
+  const mode = hs.mode || "dp_atk";
+  const forms = Object.fromEntries(MODES.map((m) => [m.id,
+    (hs["t_" + m.id] || "").split(",").concat(Array(TEAM_SIZE).fill("")).slice(0, TEAM_SIZE).map((x) => x || null)]));
+  const team = forms[mode].map((x) => x || "");
+  const place = (i, cd) => {
+    const why = cd ? checkPlace(forms, mode, i, cd, (x) => byCd.get(x)?.name) : "";
+    setWarn(why);
+    if (why) return;
+    const t = [...team]; t[i] = cd || "";
+    setHs({ ["t_" + mode]: t.join(",").replace(/,+$/, "") });
+  };
+  const props = {
+    team, forms, place,
+    mode, setMode: (m) => { setWarn(""); setHs({ mode: m }); },
+    zetsugi: hs.z !== "0", setZetsugi: (z) => setHs({ z: z ? "" : "0" }),
+  };
+  const n = team.filter(Boolean).length;
+  return html`
+    <header><h1>Mock B — Preact + htm</h1>
+      <nav><button class=${tab === "search" ? "on" : ""} onClick=${() => setHs({ tab: "" })}>検索</button>
+        <button class=${tab === "team" ? "on" : ""} onClick=${() => setHs({ tab: "team" })}>編成シミュ：${MODES.find((m) => m.id === mode).label}（${n}/${TEAM_SIZE}）</button></nav>
+      ${warn && html`<span style="background:#a3262a;padding:3px 8px;border-radius:4px">${warn}</span>`}
+      <span class="mut" style="color:#999">状態はURLに保存（共有できる）</span></header>
+    <div class="wrap">${tab === "search" ? html`<${SearchTab} ...${props} />` : html`<${TeamTab} ...${props} />`}</div>`;
+}
+render(html`<${App} />`, document.getElementById("app"));
+</script>
+</body>
+</html>

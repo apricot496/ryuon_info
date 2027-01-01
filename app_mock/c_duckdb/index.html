@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mock C — DuckDB-WASM（マートにSQL）</title>
+<style>
+  :root { --bg:#0f1720; --panel:#16212c; --line:#26384a; --fg:#dce6ee; --mut:#86a0b4; --acc:#3fb8a6; --warn:#e3b341; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font: 13px/1.5 ui-sans-serif, system-ui, "Yu Gothic UI", sans-serif; }
+  header { padding:10px 16px; border-bottom:1px solid var(--line); display:flex; gap:14px; align-items:center; }
+  header h1 { margin:0; font-size:15px; } #status { color:var(--mut); }
+  .layout { display:grid; grid-template-columns: 1fr 1fr; gap:12px; padding:12px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:10px; min-width:0; }
+  .card.wide { grid-column: 1 / -1; }
+  h2 { margin:0 0 8px; font-size:13px; color:var(--acc); letter-spacing:.04em; }
+  .form { display:flex; flex-wrap:wrap; gap:6px; }
+  .form input, .form select, textarea { background:#0b121a; color:var(--fg); border:1px solid var(--line); border-radius:4px; padding:5px 7px; font:inherit; }
+  textarea { width:100%; font-family: ui-monospace, Consolas, monospace; font-size:12px; min-height:110px; }
+  pre.sql { background:#0b121a; border:1px solid var(--line); border-radius:4px; padding:6px 8px; font-size:11px; color:#9fd3c7; white-space:pre-wrap; max-height:160px; overflow:auto; margin:6px 0; }
+  .tbl { overflow:auto; max-height:420px; border:1px solid var(--line); border-radius:4px; }
+  table { border-collapse:collapse; width:100%; font-size:12px; }
+  th { position:sticky; top:0; background:#1d2c3a; text-align:left; font-weight:600; white-space:nowrap; }
+  th, td { padding:3px 7px; border-bottom:1px solid var(--line); white-space:nowrap; max-width:420px; overflow:hidden; text-overflow:ellipsis; }
+  tr.pick { cursor:pointer; } tr.pick:hover td { background:#1f3242; }
+  td img { width:28px; height:28px; border-radius:3px; vertical-align:middle; }
+  button { background:var(--acc); color:#04201b; border:0; border-radius:4px; padding:5px 10px; cursor:pointer; font-weight:600; }
+  button.ghost { background:transparent; border:1px solid var(--line); color:var(--fg); font-weight:400; }
+  .team { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:6px; }
+  .slot { border:1px dashed var(--line); border-radius:6px; padding:4px 8px; min-width:130px; }
+  .slot.leader { border-color:var(--warn); } .slot b { color:var(--warn); }
+  .mut { color:var(--mut); } .n { text-align:right; font-variant-numeric: tabular-nums; }
+  td.hit { color:#04201b; background:var(--acc); text-align:right; } td.cond { color:var(--warn); text-align:right; }
+</style>
+</head>
+<body>
+<header><h1>Mock C — DuckDB-WASM</h1><span id="status">DuckDB を起動中…</span>
+  <span class="mut">Parquet のマート表（dim_chara / bridge_chara_trait / fact_skill / fact_effect）をブラウザ内のSQLで集計</span></header>
+<div class="layout">
+  <div class="card">
+    <h2>① キャラ検索（フォーム → SQL を組み立てて実行）</h2>
+    <div class="form">
+      <input id="f-text" placeholder="名前・二つ名" size="12">
+      <select id="f-rarity"><option value="">レア</option><option>LR</option><option>UR</option><option>KSR</option><option>SSR</option><option>SR</option><option>R</option><option>N</option></select>
+      <select id="f-zokusei"><option value="">属性</option><option>心</option><option>技</option><option>体</option><option>陽</option><option>陰</option></select>
+      <select id="f-type"><option value="">タイプ</option><option>攻</option><option>防</option><option>回</option><option>補</option></select>
+      <select id="f-trait"><option value="">特性</option></select>
+      <input id="f-effect" placeholder="効果名（例: 不死）" size="12">
+      <select id="f-group"><option value="">全スキル</option><option>リーダースキル</option><option>アビリティ</option><option>バトルスキル</option><option>ヒートアクション</option></select>
+      <select id="f-side"><option value="">対象</option><option>自身</option><option>味方</option><option>敵</option></select>
+    </div>
+    <pre class="sql" id="search-sql"></pre>
+    <div class="tbl" id="search-out"></div>
+    <p class="mut">行をクリックで編成に追加（空き枠の先頭へ）</p>
+  </div>
+  <div class="card">
+    <h2>② 編成シミュ（集計は全部 SQL）</h2>
+    <div class="team" id="team"></div>
+    <div id="warn" style="color:var(--warn);min-height:1.4em"></div>
+    <div class="form">
+      <select id="t-mode"><option value="story">ストーリー</option><option value="dp_atk" selected>ドンパチ襲撃</option><option value="dp_def">ドンパチ迎撃</option><option value="tm_atk">タイマン襲撃</option><option value="tm_def">タイマン迎撃</option></select>
+      <select id="t-z"><option value="絶技">絶技あり</option><option value="通常">通常のみ</option></select>
+      <select id="t-view"><option value="pivot">効果×メンバー（PIVOT）</option><option value="detail">明細（誰の何が誰に）</option></select>
+      <button class="ghost" id="t-clear">全部外す</button>
+    </div>
+    <pre class="sql" id="team-sql"></pre>
+    <div class="tbl" id="team-out"></div>
+  </div>
+  <div class="card wide">
+    <h2>③ SQL コンソール（マート設計の試し打ち用）</h2>
+    <div class="form" id="samples"></div>
+    <textarea id="console"></textarea>
+    <div><button id="run">実行 (Ctrl+Enter)</button> <span class="mut" id="run-info"></span></div>
+    <div class="tbl" id="console-out" style="margin-top:6px"></div>
+  </div>
+</div>
+<script type="module">
+import { MODES, emptyForms, checkPlace, slotLabel } from "../common/team.js";
+import * as duckdb from "https://cdn.jsdelivr.net/npm/@duckdb/duckdb-wasm@1.29.0/+esm";
+
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const lit = (s) => `'${String(s).replace(/'/g, "''")}'`;
+const ICON = "../../chara_info/icon_imgs/";
+
+// --- DuckDB 起動と Parquet の読み込み ---
+const bundle = await duckdb.selectBundle(duckdb.getJsDelivrBundles());
+const workerUrl = URL.createObjectURL(new Blob([`importScripts("${bundle.mainWorker}");`], { type: "text/javascript" }));
+const db = new duckdb.AsyncDuckDB(new duckdb.VoidLogger(), new Worker(workerUrl));
+await db.instantiate(bundle.mainModule, bundle.pthreadWorker);
+const conn = await db.connect();
+const TABLES = ["dim_chara", "bridge_chara_trait", "fact_skill", "fact_effect"];
+for (const t of TABLES) {
+  const buf = new Uint8Array(await (await fetch(`../data/${t}.parquet`)).arrayBuffer());
+  await db.registerFileBuffer(`${t}.parquet`, buf);
+  await conn.query(`CREATE TABLE ${t} AS SELECT * FROM '${t}.parquet'`);
+}
+// 対象の絞り込みがメンバーに当てはまるか（JS版 filterMatch と同じ規則を SQL マクロで）
+await conn.query(`
+CREATE MACRO filter_match(f, m_type, m_zok, m_sex, m_traits) AS
+  CASE
+    WHEN f = '' THEN TRUE
+    WHEN regexp_matches(f, '^(攻撃|防御|回復|補助)タイプ$') THEN m_type = left(f, 1)
+    WHEN regexp_matches(f, '^(攻撃|防御|回復|補助)タイプ以外$') THEN m_type <> left(f, 1)
+    WHEN regexp_matches(f, '^(心|技|体|陽|陰)属性$') THEN m_zok = left(f, 1)
+    WHEN regexp_matches(f, '^(心|技|体|陽|陰)属性以外$') THEN m_zok <> left(f, 1)
+    WHEN f = '女性' THEN m_sex = 'F'
+    WHEN f = '男性' THEN m_sex = 'M'
+    WHEN regexp_matches(f, '(状態|中)$|開幕|BS|HA|HP') THEN NULL
+    ELSE list_has_any(m_traits, string_split_regex(f, 'と|・|または|、'))  -- 「AとB」はどちらかを持てばよい
+  END;
+CREATE MACRO mode_ok(em, is_story, is_dp, is_atk) AS
+  em = '' OR (NOT is_story
+    AND (NOT (contains(em, 'ドンパチ') OR contains(em, 'タイマン')) OR (is_dp AND contains(em, 'ドンパチ')) OR (NOT is_dp AND contains(em, 'タイマン')))
+    AND NOT (contains(em, '襲撃') AND NOT is_atk) AND NOT (contains(em, '迎撃') AND is_atk));
+`);
+const n = (await q("SELECT count(*) n FROM dim_chara"))[0].n;
+$("#status").textContent = `準備OK（キャラ ${n} 体・DuckDB ${await db.getVersion()}）`;
+
+async function q(sql) {
+  const r = await conn.query(sql);
+  return r.toArray().map((row) => Object.fromEntries(Object.entries(row.toJSON()).map(([k, v]) => [k, typeof v === "bigint" ? Number(v) : v])));
+}
+function table(rows, { pick, icon } = {}) {
+  if (!rows.length) return `<p class="mut" style="padding:6px">0件</p>`;
+  const cols = Object.keys(rows[0]).filter((c) => c !== "icon" && c !== "cd");
+  return `<table><tr>${icon ? "<th></th>" : ""}${cols.map((c) => `<th>${esc(c)}</th>`).join("")}</tr>${rows.map((r) => `
+    <tr class="${pick ? "pick" : ""}" data-cd="${esc(r.cd)}">${icon ? `<td>${r.icon ? `<img loading="lazy" src="${ICON + encodeURIComponent(r.icon)}">` : ""}</td>` : ""}
+    ${cols.map((c) => { const v = r[c]; const num = typeof v === "number";
+      return `<td class="${num ? "n" : ""}" title="${esc(Array.isArray(v) ? v.join("・") : v)}">${esc(Array.isArray(v) ? v.join("・") : num ? +v.toFixed(2) : v)}</td>`; }).join("")}</tr>`).join("")}</table>`;
+}
+
+// --- ① 検索 ---
+for (const r of await q("SELECT trait, count(*) n FROM bridge_chara_trait GROUP BY 1 ORDER BY 2 DESC"))
+  $("#f-trait").insertAdjacentHTML("beforeend", `<option value="${esc(r.trait)}">${esc(r.trait)}（${r.n}）</option>`);
+async function runSearch() {
+  const w = [];
+  const v = (id) => $(id).value.trim();
+  if (v("#f-text")) w.push(`(d.name || d.epithet || d.yomi) LIKE ${lit("%" + v("#f-text") + "%")}`);
+  for (const [id, col] of [["#f-rarity", "rarity"], ["#f-zokusei", "zokusei"], ["#f-type", "type"]]) if (v(id)) w.push(`d.${col} = ${lit(v(id))}`);
+  if (v("#f-trait")) w.push(`EXISTS (SELECT 1 FROM bridge_chara_trait b WHERE b.cd = d.cd AND b.trait = ${lit(v("#f-trait"))})`);
+  let effCol = "";
+  if (v("#f-effect")) {
+    const ew = [`e.cd = d.cd`, `e.label LIKE ${lit("%" + v("#f-effect") + "%")}`];
+    if (v("#f-group")) ew.push(`e.slot_group = ${lit(v("#f-group"))}`);
+    if (v("#f-side")) ew.push(`e.side LIKE ${lit(v("#f-side") + "%")}`);
+    effCol = `,\n  (SELECT string_agg(DISTINCT e.label, ' / ') FROM fact_effect e WHERE ${ew.join(" AND ")}) AS 該当効果`;
+    w.push(`EXISTS (SELECT 1 FROM fact_effect e WHERE ${ew.join(" AND ")})`);
+  }
+  const sql = `SELECT d.cd, d.icon, d.name AS 名前, d.epithet AS 二つ名, d.rarity AS レア, d.zokusei AS 属性, d.type AS タイプ,
+  d.traits AS 特性, d.atk AS 攻撃, d.first_date AS 実装日${effCol}
+FROM dim_chara d${w.length ? "\nWHERE " + w.join("\n  AND ") : ""}
+ORDER BY d.first_date DESC LIMIT 200`;
+  $("#search-sql").textContent = sql;
+  $("#search-out").innerHTML = table(await q(sql), { pick: true, icon: true });
+}
+document.querySelectorAll(".form [id^=f-]").forEach((el) => el.addEventListener("input", runSearch));
+$("#search-out").addEventListener("click", (e) => {
+  const tr = e.target.closest("tr.pick"); if (!tr) return;
+  const i = team().findIndex((x) => !x); place(i < 0 ? 4 : i, tr.dataset.cd);
+});
+
+// --- ② 編成 ---
+// 編成はモードごとに持つ。重複のルールは team.js の checkPlace（ドンパチは襲撃・迎撃をまたいで不可）
+const forms = emptyForms();
+const fid = () => $("#t-mode").value;
+const team = () => forms[fid()];
+const nameCache = {};
+async function place(i, cd) {
+  if (!nameCache[cd]) nameCache[cd] = (await q(`SELECT name FROM dim_chara WHERE cd = ${lit(cd)}`))[0]?.name;
+  const why = checkPlace(forms, fid(), i, cd, (x) => nameCache[x] || x);
+  $("#warn").textContent = why;
+  if (!why) { forms[fid()][i] = cd; runTeam(); }
+}
+async function runTeam() {
+  const tm = team();
+  const names = tm.some(Boolean) ? Object.fromEntries((await q(`SELECT cd, name FROM dim_chara WHERE cd IN (${tm.filter(Boolean).map(lit).join(",")})`)).map((r) => [r.cd, r.name])) : {};
+  $("#team").innerHTML = tm.map((cd, i) => `<div class="slot ${i === 0 ? "leader" : ""}">${i === 0 ? "<b>★リーダー</b>" : slotLabel(fid(), i)}
+    ${cd ? `<div>${esc(names[cd])} <a href="#" data-x="${i}">×</a></div>` : `<div class="mut">空き</div>`}</div>`).join("");
+  if (!tm.some(Boolean)) { $("#team-sql").textContent = ""; $("#team-out").innerHTML = ""; return; }
+  const mode = $("#t-mode").value;
+  const values = tm.map((cd, i) => (cd ? `(${i + 1}, ${lit(cd)})` : null)).filter(Boolean).join(", ");
+  const base = `WITH team(pos, cd) AS (VALUES ${values}),
+mem AS (  -- メンバーと特性リスト
+  SELECT t.pos, d.cd, d.name, d.type, d.zokusei, d.sex,
+         coalesce(list(b.trait) FILTER (WHERE b.trait IS NOT NULL), []) AS traits
+  FROM team t JOIN dim_chara d USING (cd) LEFT JOIN bridge_chara_trait b USING (cd)
+  GROUP BY ALL),
+sk AS (   -- 枠ごとに 通常/絶技 を1つ選ぶ
+  SELECT *, row_number() OVER (PARTITION BY cd, replace(slot, '絶技', '')
+                               ORDER BY (variant = ${lit($("#t-z").value)}) DESC) AS rn
+  FROM fact_skill),
+src AS (  -- 常時効果の出どころ：アビリティ全員分＋リーダーのLS
+  SELECT t.pos AS src_pos, sk.skill_name, e.*
+  FROM team t JOIN sk ON sk.cd = t.cd AND sk.rn = 1
+  JOIN fact_effect e ON e.skill_id = sk.skill_id
+  WHERE (sk.slot_group = 'アビリティ' OR (sk.slot_group = 'リーダースキル' AND t.pos = 1))
+    AND NOT e.unresolved
+    AND mode_ok(e.mode, ${mode === "story"}, ${mode.startsWith("dp")}, ${mode.endsWith("atk")})),
+hit AS (  -- 誰に届くか
+  SELECT m.pos AS dst_pos, m.name AS dst, s.*,
+         CASE WHEN s.side = '自身' THEN TRUE
+              ELSE filter_match(s.filter, m.type, m.zokusei, m.sex, m.traits) END AS ok,
+         regexp_extract(s.amount, '^(?:HP)?-?[0-9.]+(.*)$', 1) AS unit
+  FROM src s JOIN mem m
+    ON (s.side = '自身' AND s.src_pos = m.pos)
+    OR ((s.side LIKE '味方%' OR s.side LIKE '敵味方%') AND NOT (s.exclude_self AND s.src_pos = m.pos))),
+agg AS (
+  SELECT *, (ok IS TRUE AND cond = '' AND cond_prob = '' AND duration_s = '' AND count IN ('', '全体')) AS always
+  FROM hit WHERE ok IS NOT FALSE)`;
+  const sql = $("#t-view").value === "pivot"
+    ? `${base}
+SELECT * FROM (
+  PIVOT (SELECT effect || CASE WHEN unit <> '' THEN '（' || unit || '）' ELSE '' END AS 効果,
+                printf('%d %s', dst_pos, dst) AS member,
+                CASE WHEN always THEN amount_num END AS v
+         FROM agg)
+  ON member USING sum(v) GROUP BY 効果)
+ORDER BY 効果`
+    : `${base}
+SELECT dst AS 受ける人, effect AS 効果, amount AS 量, always AS 常時,
+       (SELECT name FROM mem WHERE pos = src_pos) AS 出どころ, skill_name AS スキル,
+       filter AS 絞り込み, count AS 人数, cond AS 条件, duration_s AS 秒, label
+FROM agg ORDER BY dst_pos, always DESC, effect`;
+  $("#team-sql").textContent = sql;
+  try { $("#team-out").innerHTML = table(await q(sql)); }
+  catch (err) { $("#team-out").innerHTML = `<pre class="sql">${esc(err.message)}</pre>`; }
+}
+$("#team").addEventListener("click", (e) => { if (e.target.dataset.x) { e.preventDefault(); forms[fid()][+e.target.dataset.x] = null; $("#warn").textContent = ""; runTeam(); } });
+["#t-mode", "#t-z", "#t-view"].forEach((s) => $(s).addEventListener("input", () => { $("#warn").textContent = ""; runTeam(); }));
+$("#t-clear").onclick = () => { forms[fid()] = Array(5).fill(null); runTeam(); };
+
+// --- ③ コンソール ---
+const SAMPLES = {
+  "特性別キャラ数": `SELECT trait, count(*) AS キャラ数 FROM bridge_chara_trait GROUP BY 1 ORDER BY 2 DESC`,
+  "LSの絞り込みランキング": `SELECT filter AS 絞り込み, effect, count(DISTINCT cd) AS キャラ数, max(amount_num) AS 最大
+FROM fact_effect WHERE slot_group = 'リーダースキル' AND side LIKE '味方%'
+GROUP BY ALL ORDER BY キャラ数 DESC LIMIT 50`,
+  "不死を配れるキャラ": `SELECT d.name, d.epithet, e.slot_group, e.label
+FROM fact_effect e JOIN dim_chara d USING (cd)
+WHERE e.effect = '不死' AND e.side LIKE '味方%' ORDER BY e.amount_num DESC NULLS LAST`,
+  "効果の種類（カテゴリ別）": `SELECT category, effect, count(*) AS 件数 FROM fact_effect GROUP BY ALL ORDER BY category, 件数 DESC`,
+  "未正規化の一覧": `SELECT d.name, e.slot_group, e.label FROM fact_effect e JOIN dim_chara d USING (cd) WHERE e.unresolved`,
+  "表の列を見る": `SELECT table_name, column_name, data_type FROM information_schema.columns ORDER BY table_name, ordinal_position`,
+};
+$("#samples").innerHTML = Object.keys(SAMPLES).map((k) => `<button class="ghost" data-k="${esc(k)}">${esc(k)}</button>`).join("");
+$("#samples").onclick = (e) => { if (e.target.dataset.k) { $("#console").value = SAMPLES[e.target.dataset.k]; runConsole(); } };
+async function runConsole() {
+  const t0 = performance.now();
+  try { const rows = await q($("#console").value); $("#console-out").innerHTML = table(rows.slice(0, 1000)); $("#run-info").textContent = `${rows.length}行・${(performance.now() - t0).toFixed(0)}ms`; }
+  catch (err) { $("#console-out").innerHTML = `<pre class="sql">${esc(err.message)}</pre>`; $("#run-info").textContent = ""; }
+}
+$("#run").onclick = runConsole;
+$("#console").addEventListener("keydown", (e) => { if (e.key === "Enter" && e.ctrlKey) runConsole(); });
+$("#console").value = SAMPLES["LSの絞り込みランキング"];
+
+// 動作確認用に外から触れるように
+window.__mock = { setTeam: (cds) => { forms[fid()] = [...cds, null, null, null, null, null].slice(0, 5); return runTeam(); }, place, forms, runConsole, q };
+await runSearch(); await runConsole(); await runTeam();
+</script>
+</body>
+</html>

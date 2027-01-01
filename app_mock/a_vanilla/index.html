@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mock A — 素のHTML/JS</title>
+<style>
+  :root { --bg:#14161a; --panel:#1d2026; --line:#2c313a; --fg:#e8e6e1; --mut:#9aa0a8; --acc:#d4a24c; --acc2:#5aa0d8; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, "Hiragino Sans", "Yu Gothic UI", sans-serif; background:var(--bg); color:var(--fg); font-size:14px; }
+  header { padding:10px 16px; border-bottom:1px solid var(--line); display:flex; gap:12px; align-items:baseline; }
+  header h1 { font-size:16px; margin:0; } header small { color:var(--mut); }
+  main { display:grid; grid-template-columns: 280px 1fr 460px; height: calc(100vh - 45px); }
+  section { overflow:auto; border-right:1px solid var(--line); padding:12px; }
+  h2 { font-size:13px; color:var(--mut); margin:12px 0 6px; font-weight:600; }
+  label.chip { display:inline-flex; align-items:center; gap:3px; padding:2px 8px; margin:2px; border:1px solid var(--line); border-radius:12px; cursor:pointer; user-select:none; }
+  label.chip input { display:none; } label.chip:has(input:checked) { background:var(--acc); color:#111; border-color:var(--acc); }
+  input[type=text], select { width:100%; padding:6px 8px; background:var(--panel); color:var(--fg); border:1px solid var(--line); border-radius:4px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(92px,1fr)); gap:8px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:4px; cursor:pointer; text-align:center; position:relative; }
+  .card:hover { border-color:var(--acc); }
+  .card img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:4px; background:#000; }
+  .card .n { font-size:11px; line-height:1.3; height:2.6em; overflow:hidden; }
+  .card .b { position:absolute; top:6px; left:6px; font-size:10px; background:#000a; padding:0 4px; border-radius:3px; }
+  .count { color:var(--mut); font-size:12px; margin-bottom:8px; }
+  .slots { display:grid; grid-template-columns: repeat(5,1fr); gap:6px; }
+  .slot { background:var(--panel); border:1px dashed var(--line); border-radius:6px; min-height:110px; padding:4px; text-align:center; font-size:11px; position:relative; }
+  .slot.leader { border-color:var(--acc); }
+  .slot img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:4px; }
+  .slot .x { position:absolute; top:2px; right:4px; cursor:pointer; color:var(--mut); }
+  .slot.sel { outline:2px solid var(--acc2); }
+  table { width:100%; border-collapse:collapse; font-size:12px; }
+  td, th { border-bottom:1px solid var(--line); padding:3px 4px; text-align:left; vertical-align:top; }
+  th { color:var(--mut); font-weight:500; }
+  td.num { text-align:right; white-space:nowrap; font-variant-numeric: tabular-nums; }
+  tr.cond td { color:var(--mut); }
+  details summary { cursor:pointer; color:var(--acc2); }
+  .src { color:var(--mut); font-size:11px; }
+  dialog { background:var(--panel); color:var(--fg); border:1px solid var(--line); border-radius:8px; max-width:720px; width:90vw; }
+  dialog .sk { border-top:1px solid var(--line); padding:6px 0; }
+  dialog .sk b { color:var(--acc); } .lbl { font-family: ui-monospace, monospace; font-size:12px; }
+  .unres { color:#e07a5f; }
+  button { background:var(--acc); color:#111; border:0; padding:5px 10px; border-radius:4px; cursor:pointer; }
+  button.ghost { background:transparent; color:var(--fg); border:1px solid var(--line); }
+  .row { display:flex; gap:6px; align-items:center; margin:4px 0; } .row > * { flex:1; }
+</style>
+</head>
+<body>
+<header><h1>Mock A — 素のHTML/JS</h1><small>ビルドなし・JSON 1本読み込み・3ペイン</small></header>
+<main>
+  <section id="filters">
+    <h2>名前・二つ名</h2><input type="text" id="q-text" placeholder="例: 桐生 / 伝説の極道">
+    <h2>レア</h2><div id="q-rarity"></div>
+    <h2>属性</h2><div id="q-zokusei"></div>
+    <h2>タイプ</h2><div id="q-type"></div>
+    <h2>性別</h2><select id="q-sex"><option value="">指定なし</option><option value="M">男性</option><option value="F">女性</option></select>
+    <h2>特性</h2><select id="q-trait"><option value="">指定なし</option></select>
+    <h2>効果で探す（正規化ラベルの部分一致）</h2>
+    <input type="text" id="q-effect" placeholder="例: 攻撃力上昇 / 不死 / ヒートゲージ">
+    <div class="row">
+      <select id="q-group"><option value="">全スキル</option><option>リーダースキル</option><option>アビリティ</option><option>バトルスキル</option><option>ヒートアクション</option></select>
+      <select id="q-side"><option value="">対象すべて</option><option>自身</option><option>味方</option><option>敵</option></select>
+    </div>
+  </section>
+  <section>
+    <div class="count" id="count"></div>
+    <div class="grid" id="results"></div>
+  </section>
+  <section id="team">
+    <h2>編成（クリックで枠を選び、左のキャラを押すと入る／1枠目＝リーダー）</h2>
+    <div class="row" style="margin-bottom:6px"><select id="t-mode"></select></div>
+    <div id="warn" style="color:#e07a5f;min-height:1.4em;font-size:12px"></div>
+    <div class="slots" id="slots"></div>
+    <div class="row" style="margin-top:8px">
+      <select id="t-zetsugi"><option value="1">絶技あり</option><option value="0">通常のみ</option></select>
+    </div>
+    <div id="summary"></div>
+  </section>
+</main>
+<dialog id="detail"></dialog>
+<script type="module">
+import { TEAM_SIZE, MODES, RARITY_ORDER, emptyForms, checkPlace, slotLabel, registerTraits, simulate, summarize, fmtTotal, searchCharas, iconUrl } from "../common/team.js";
+
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const charas = await (await fetch("../data/chara.json")).json();
+registerTraits(charas);
+const byCd = new Map(charas.map((c) => [c.cd, c]));
+
+const chips = (el, vals) => { $(el).innerHTML = vals.map((v) => `<label class="chip"><input type="checkbox" value="${v}">${v}</label>`).join(""); };
+chips("#q-rarity", RARITY_ORDER);
+chips("#q-zokusei", ["心", "技", "体", "陽", "陰"]);
+chips("#q-type", ["攻", "防", "回", "補"]);
+const traitCount = {};
+charas.forEach((c) => c.traits.forEach((t) => (traitCount[t] = (traitCount[t] || 0) + 1)));
+$("#q-trait").innerHTML += Object.entries(traitCount).sort((a, b) => b[1] - a[1]).map(([t, n]) => `<option value="${t}">${t}（${n}）</option>`).join("");
+$("#t-mode").innerHTML = MODES.map((m) => `<option value="${m.id}" ${m.id === "dp_atk" ? "selected" : ""}>${m.label}</option>`).join("");
+
+const checked = (el) => [...document.querySelectorAll(`${el} input:checked`)].map((i) => i.value);
+function query() {
+  return { text: $("#q-text").value, rarity: checked("#q-rarity"), zokusei: checked("#q-zokusei"), type: checked("#q-type"),
+    sex: $("#q-sex").value, trait: $("#q-trait").value, effect: $("#q-effect").value, group: $("#q-group").value, side: $("#q-side").value };
+}
+function renderResults() {
+  const hits = searchCharas(charas, query()).sort((a, b) => (b.first_date || "").localeCompare(a.first_date || ""));
+  $("#count").textContent = `${hits.length} / ${charas.length} 件（新しい順）`;
+  $("#results").innerHTML = hits.slice(0, 300).map((c) => `
+    <div class="card" data-cd="${c.cd}" title="${esc(c.epithet)}">
+      <span class="b">${c.rarity} ${c.zokusei}${c.type}</span>
+      <img loading="lazy" src="${iconUrl(c)}" alt="">
+      <div class="n">${esc(c.name)}<br><span class="src">${esc(c.epithet)}</span></div>
+    </div>`).join("") + (hits.length > 300 ? `<p class="src">先頭300件だけ表示</p>` : "");
+}
+document.querySelectorAll("#filters input, #filters select").forEach((el) => el.addEventListener("input", renderResults));
+
+// 編成
+// 編成はモードごとに持つ（ドンパチ襲撃と迎撃は同じカードを使えない）
+const forms = emptyForms();
+let sel = 0;
+const fid = () => $("#t-mode").value;
+const teamNow = () => forms[fid()].map((cd) => (cd ? byCd.get(cd) : null));
+$("#results").addEventListener("click", (ev) => {
+  const card = ev.target.closest(".card"); if (!card) return;
+  const c = byCd.get(card.dataset.cd);
+  if (ev.shiftKey || ev.altKey) return showDetail(c);
+  const why = checkPlace(forms, fid(), sel, c.cd, (cd) => byCd.get(cd).name);
+  $("#warn").textContent = why;
+  if (why) return;
+  forms[fid()][sel] = c.cd; sel = Math.min(sel + 1, TEAM_SIZE - 1); renderTeam();
+});
+$("#results").addEventListener("contextmenu", (ev) => {
+  const card = ev.target.closest(".card"); if (!card) return; ev.preventDefault(); showDetail(byCd.get(card.dataset.cd));
+});
+function renderTeam() {
+  const team = teamNow();
+  $("#slots").innerHTML = team.map((c, i) => `
+    <div class="slot ${i === 0 ? "leader" : ""} ${i === sel ? "sel" : ""}" data-i="${i}">
+      ${slotLabel(fid(), i)}
+      ${c ? `<span class="x" data-x="${i}">×</span><img src="${iconUrl(c)}" alt=""><div>${esc(c.name)}</div><div class="src">${c.zokusei}${c.type} ${esc(c.traits.join("・"))}</div>` : `<div class="src" style="margin-top:30px">空き</div>`}
+    </div>`).join("");
+  const opt = { modeId: fid(), zetsugi: $("#t-zetsugi").value === "1" };
+  const { members, enemy } = simulate(team, opt);
+  const table = (rows) => rows.length ? `<table><tr><th>効果</th><th class="num">合計</th><th>内訳</th></tr>${rows.map((r) => `
+      <tr class="${r.always ? "" : "cond"}"><td>${esc(r.effect)}${r.always ? "" : "<br><span class='src'>条件付き・一部</span>"}</td><td class="num">${fmtTotal(r)}</td>
+      <td class="src">${r.sources.map(esc).join("<br>")}</td></tr>`).join("")}</table>` : `<p class="src">なし</p>`;
+  let html = "";
+  members.forEach((m, i) => {
+    if (!m) return;
+    const rows = summarize(m.passive);
+    html += `<details ${i === 0 ? "open" : ""}><summary>${i === 0 ? "★" : ""}${esc(m.ch.name)} が受ける常時効果（${rows.filter((r) => r.always).length}種＋条件付き${rows.filter((r) => !r.always).length}）</summary>${table(rows)}</details>`;
+  });
+  const enemyRows = summarize(enemy.filter((x) => x.bucket === "passive").map((x) => ({ ...x, how: x.e.cond ? "条件付き" : "" })));
+  html += `<details><summary>敵への常時効果（${enemyRows.length}）</summary>${table(enemyRows)}</details>`;
+  const act = members.flatMap((m) => (m ? m.active : []));
+  html += `<details><summary>BS・HA で味方が受ける効果（${act.length}件）</summary>${table(summarize(act.map((x) => ({ ...x, how: x.how || "発動時" }))))}</details>`;
+  $("#summary").innerHTML = html;
+}
+$("#slots").addEventListener("click", (ev) => {
+  if (ev.target.dataset.x) { forms[fid()][+ev.target.dataset.x] = null; $("#warn").textContent = ""; return renderTeam(); }
+  const s = ev.target.closest(".slot"); if (!s) return;
+  sel = +s.dataset.i;
+  if (teamNow()[sel] && ev.detail === 2) showDetail(teamNow()[sel]);
+  renderTeam();
+});
+$("#t-mode").addEventListener("input", () => { const i = forms[fid()].findIndex((x) => !x); sel = i < 0 ? 0 : i; });
+["#t-mode", "#t-zetsugi"].forEach((s) => $(s).addEventListener("input", () => { $("#warn").textContent = ""; renderTeam(); }));
+
+function showDetail(c) {
+  const d = $("#detail");
+  d.innerHTML = `<h3>[${esc(c.epithet)}] ${esc(c.name)} <small class="src">${c.rarity} ${c.zokusei}${c.type} / 特性: ${esc(c.traits.join("・"))} / ${c.first_date}</small></h3>
+    <p class="src">体力 ${c.hp ?? "-"}・攻撃 ${c.atk ?? "-"}・防御 ${c.def ?? "-"}・速度 ${c.spd ?? "-"} ${c.url ? `<a href="${c.url}" target="_blank">公式</a>` : ""}</p>
+    ${c.skills.map((s) => `<div class="sk"><b>${esc(s.slot)}</b> ${esc(s.name)} ${s.ct ? `<span class="src">CT${s.ct}</span>` : ""}
+      <div class="src">${esc(s.text)}</div>
+      ${s.effects.map((e) => `<div class="lbl ${e.unresolved ? "unres" : ""}">${esc(e.label)}</div>`).filter((v, i, a) => a.indexOf(v) === i).join("")}</div>`).join("")}
+    <form method="dialog"><button>閉じる</button></form>`;
+  d.showModal();
+}
+renderResults(); renderTeam();
+</script>
+</body>
+</html>
