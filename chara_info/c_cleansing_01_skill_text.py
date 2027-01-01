@@ -29,6 +29,7 @@
   - 二択（70%で｢A｣または30%で｢B｣）は 1 項目にし、枝ごとの箇条を or_branches に持つ
 
 正規化: 各項目の "normalized" に c_cleansing_02_normalize.to_json の結果を入れる（奥義・ゲージ上昇の枠は除く）
+  HA の各項目の "tap_values" にタップ判定の倍率（Excellent 1.2倍）が掛かる数値を入れる（c_cleansing_03_tap_scale）
   表記ゆれ対応表 normalize_terms.csv（kind=言い換え/条件の言い換え/モード/条件/対象/効果、原文の言い回しの数字は n）も毎回作る
 """
 from __future__ import annotations
@@ -43,6 +44,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from c_cleansing_02_normalize import SKIP_GROUPS as NORMALIZE_SKIP, TERM_FIELDS, term_rows, to_json as normalize  # noqa: E402
+from c_cleansing_03_tap_scale import HTML_DIR, add_tap_values, load_manual, write_checks  # noqa: E402
 
 BASE = Path(__file__).resolve().parent
 RAW_DIR = BASE / "raw_chara_json"
@@ -374,17 +376,22 @@ def main() -> None:
         existing.setdefault(p.stem.split("_")[1], []).append(p)
     counts = {"新規": 0, "raw更新(old退避)": 0, "規則・マスタ変更で上書き": 0, "変更なし": 0, "raw削除でold退避": 0}
     seen = set()
+    manual, manual_used, tap_checks, tap_lost = load_manual(), set(), [], 0
     for path in sorted(RAW_DIR.glob("raw_*.json")):
         d = json.loads(path.read_text(encoding="utf-8"))
         cd = d["character_cd"]
         seen.add(cd)
         src_hash = file_hash(path)
         out = OUT_DIR / f"cleansed_{path.stem[len('raw_'):]}.json"
+        skills = cleanse(d)
+        checks, lost = add_tap_values(cd, d.get("character_name", ""), skills, HTML_DIR / f"{path.stem}.html", manual, manual_used)
+        tap_checks += checks
+        tap_lost += lost
         doc = {
             "character_cd": cd, "character_name": d.get("character_name", ""), "sub_name": d.get("sub_name", ""),
             "master": master.get(cd, {k: "" for k in MASTER_COLS}),
             "source_file": f"raw_chara_json/{path.name}", "source_hash": src_hash,
-            "skills": cleanse(d),
+            "skills": skills,
         }
         text = json.dumps(doc, ensure_ascii=False, indent=1) + "\n"
         prev_files = existing.get(cd, [])
@@ -415,6 +422,9 @@ def main() -> None:
         w.writeheader()
         w.writerows(term_rows())
     print(f"表記ゆれ対応表: {TERMS_CSV.name}")
+    write_checks(tap_checks)
+    print(f"タップ倍率: 太字の付け漏れを補完 {len(tap_checks)} / 項目に割り当てられない数値 {tap_lost}"
+          f" / 該当なしの手動指定 {sorted(set(manual) - manual_used)}")
 
 
 if __name__ == "__main__":
