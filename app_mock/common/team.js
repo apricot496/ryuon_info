@@ -209,6 +209,37 @@ export function fmtTotal(r) {
   return `${+r.total.toFixed(2)}${r.unit}`;
 }
 
+// 階層検索：スキルの種類 → カテゴリ → 効果名 → 対象（自身/味方/敵）。件数はキャラ数
+export const SKILL_GROUPS = ["リーダースキル", "アビリティ", "エクストラアビリティ", "バトルスキル", "ヒートアクション"];
+const effectHit = (s, e, q) => (!q.group || s.group === q.group) && (!q.cat || e.category === q.cat) &&
+  (!q.eff || e.effect === q.eff) && (!q.side || (e.side || "").startsWith(q.side)) && (!q.tfilter || e.filter === q.tfilter);
+// 選択肢と件数。level＝"cat" | "eff" | "side" | "tfilter"（その段より上の選択だけで数える）
+export function treeOptions(charas, q, level) {
+  const upper = { group: q.group, cat: level === "cat" ? "" : q.cat, eff: ["cat", "eff"].includes(level) ? "" : q.eff,
+    side: ["cat", "eff", "side"].includes(level) ? "" : q.side, tfilter: "" };
+  const key = { cat: (e) => e.category, eff: (e) => e.effect, side: (e) => (e.side || "（戦闘外）").replace(/全体|\d体/, ""), tfilter: (e) => e.filter }[level];
+  const cnt = new Map();
+  for (const c of charas) {
+    const seen = new Set();
+    for (const s of c.skills) for (const e of s.effects) if (!e.unresolved && effectHit(s, e, upper)) seen.add(key(e) || "");
+    for (const k of seen) if (k) cnt.set(k, (cnt.get(k) || 0) + 1);
+  }
+  return [...cnt.entries()].sort((a, b) => b[1] - a[1]);
+}
+// 奥義の一覧（種類ごと）と持っているキャラ数
+export function ougiOptions(charas, ougiMaster = {}) {
+  const cnt = new Map();
+  for (const c of charas) for (const n of new Set(c.skills.filter((s) => s.group === "奥義").map((s) => s.name))) cnt.set(n, (cnt.get(n) || 0) + 1);
+  const byType = new Map();
+  for (const [n, k] of cnt) { const t = ougiMaster[n]?.type || "その他"; byType.set(t, [...(byType.get(t) || []), [n, k]]); }
+  return [...byType.entries()].map(([t, xs]) => [t, xs.sort((a, b) => b[1] - a[1])]);
+}
+// 階層検索に当たった効果のラベル（結果の表示用）
+export function matchedLabels(c, q) {
+  if (!(q.cat || q.eff || q.side)) return [];
+  return [...new Set(c.skills.flatMap((s) => s.effects.filter((e) => effectHit(s, e, q)).map((e) => `${shortSlot(baseSlot(s))} ${e.label}`)))];
+}
+
 // 検索（A/B 共通）
 export function searchCharas(charas, q) {
   const kw = (q.text || "").trim();
@@ -220,6 +251,9 @@ export function searchCharas(charas, q) {
     if (q.sex && c.sex !== q.sex) return false;
     if (q.trait && !c.traits.includes(q.trait)) return false;
     if (kw && !(c.name + c.yomi + c.epithet).includes(kw)) return false;
+    if ((q.cat || q.eff || q.side || q.tfilter) && !c.skills.some((s) => s.effects.some((e) => !e.unresolved && effectHit(s, e, q)))) return false;
+    if (q.ougi && !c.skills.some((s) => s.group === "奥義" && s.name === q.ougi)) return false;
+    if (q.ougiType && !c.skills.some((s) => s.group === "奥義" && q.ougiMaster?.[s.name]?.type === q.ougiType)) return false;
     if (eff) {
       const hit = c.skills.some((s) => (!q.group || s.group === q.group) &&
         s.effects.some((e) => e.label.includes(eff) && (!q.side || e.side.startsWith(q.side))));

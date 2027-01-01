@@ -55,12 +55,18 @@
     <h2>タイプ</h2><div id="q-type"></div>
     <h2>性別</h2><select id="q-sex"><option value="">指定なし</option><option value="M">男性</option><option value="F">女性</option></select>
     <h2>特性</h2><select id="q-trait"><option value="">指定なし</option></select>
-    <h2>効果で探す（正規化ラベルの部分一致）</h2>
-    <input type="text" id="q-effect" placeholder="例: 攻撃力上昇 / 不死 / ヒートゲージ">
+    <h2>スキルの効果で探す（種類 → カテゴリ → 効果 → 対象）</h2>
     <div class="row">
-      <select id="q-group"><option value="">全スキル</option><option>リーダースキル</option><option>アビリティ</option><option>バトルスキル</option><option>ヒートアクション</option></select>
+      <select id="q-group"><option value="">全スキル</option><option>リーダースキル</option><option>アビリティ</option><option>エクストラアビリティ</option><option>バトルスキル</option><option>ヒートアクション</option></select>
       <select id="q-side"><option value="">対象すべて</option><option>自身</option><option>味方</option><option>敵</option></select>
     </div>
+    <select id="q-cat" class="tree" style="margin-top:4px"></select>
+    <select id="q-eff" class="tree" style="margin-top:4px"></select>
+    <select id="q-tfilter" class="tree" style="margin-top:4px"></select>
+    <input type="text" id="q-effect" placeholder="ラベルの文字で絞る（例: 不死 / 劣勢時）" style="margin-top:4px">
+    <h2>奥義で探す</h2>
+    <div class="row"><select id="q-ougiType"><option value="">種類すべて</option><option>陣</option><option>構え</option><option>ボス襲撃</option></select>
+      <select id="q-ougi"></select></div>
   </section>
   <section>
     <div class="count" id="count"></div>
@@ -79,7 +85,7 @@
 </main>
 <dialog id="detail"></dialog>
 <script type="module">
-import { TEAM_SIZE, MODES, RARITY_ORDER, emptyForms, checkPlace, slotLabel, simulateDonpachi, exMaxStage, exStageLabel, zetsugiBases, ougiChoices, chosenOugi, baseSlot, shortSlot, registerTraits, simulate, summarize, fmtTotal, searchCharas, iconUrl } from "../common/team.js?v=6";
+import { treeOptions, ougiOptions, matchedLabels, TEAM_SIZE, MODES, RARITY_ORDER, emptyForms, checkPlace, slotLabel, simulateDonpachi, exMaxStage, exStageLabel, zetsugiBases, ougiChoices, chosenOugi, baseSlot, shortSlot, registerTraits, simulate, summarize, fmtTotal, searchCharas, iconUrl } from "../common/team.js?v=7";
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
@@ -100,19 +106,33 @@ $("#t-mode").innerHTML = MODES.map((m) => `<option value="${m.id}" ${m.id === "d
 const checked = (el) => [...document.querySelectorAll(`${el} input:checked`)].map((i) => i.value);
 function query() {
   return { text: $("#q-text").value, rarity: checked("#q-rarity"), zokusei: checked("#q-zokusei"), type: checked("#q-type"),
-    sex: $("#q-sex").value, trait: $("#q-trait").value, effect: $("#q-effect").value, group: $("#q-group").value, side: $("#q-side").value };
+    sex: $("#q-sex").value, trait: $("#q-trait").value, effect: $("#q-effect").value, group: $("#q-group").value, side: $("#q-side").value,
+    cat: $("#q-cat").value, eff: $("#q-eff").value, tfilter: $("#q-tfilter").value, ougi: $("#q-ougi").value, ougiType: $("#q-ougiType").value, ougiMaster };
+}
+// 階層の選択肢を、上の段で選んだものに合わせて作り直す（件数＝キャラ数）
+function fillTree() {
+  const q = query();
+  const fill = (id, level, all) => { const cur = $(id).value; const opts = treeOptions(charas, q, level);
+    $(id).innerHTML = `<option value="">${all}</option>` + opts.map(([k, n]) => `<option value="${esc(k)}" ${k === cur ? "selected" : ""}>${esc(k)}（${n}）</option>`).join("");
+    if (cur && !opts.some(([k]) => k === cur)) $(id).value = ""; };
+  fill("#q-cat", "cat", "カテゴリすべて"); fill("#q-eff", "eff", "効果すべて"); fill("#q-tfilter", "tfilter", "絞り込み（タイプ・特性など）すべて");
+  const curO = $("#q-ougi").value;
+  $("#q-ougi").innerHTML = `<option value="">奥義すべて</option>` + ougiOptions(charas, ougiMaster)
+    .filter(([t]) => !$("#q-ougiType").value || t === $("#q-ougiType").value)
+    .map(([t, xs]) => `<optgroup label="${esc(t)}">${xs.map(([n, k]) => `<option value="${esc(n)}" ${n === curO ? "selected" : ""}>${esc(n)}（${k}）</option>`).join("")}</optgroup>`).join("");
 }
 function renderResults() {
-  const hits = searchCharas(charas, query()).sort((a, b) => (b.first_date || "").localeCompare(a.first_date || ""));
+  const q = query();
+  const hits = searchCharas(charas, q).sort((a, b) => (b.first_date || "").localeCompare(a.first_date || ""));
   $("#count").textContent = `${hits.length} / ${charas.length} 件（新しい順）`;
   $("#results").innerHTML = hits.slice(0, 300).map((c) => `
-    <div class="card" data-cd="${c.cd}" title="${esc(c.epithet)}">
+    <div class="card" data-cd="${c.cd}" title="${esc([c.epithet, ...matchedLabels(c, q)].join("\n"))}">
       <span class="b">${c.rarity} ${c.zokusei}${c.type}</span>
       <img loading="lazy" src="${iconUrl(c)}" alt="">
       <div class="n">${esc(c.name)}<br><span class="src">${esc(c.epithet)}</span></div>
     </div>`).join("") + (hits.length > 300 ? `<p class="src">先頭300件だけ表示</p>` : "");
 }
-document.querySelectorAll("#filters input, #filters select").forEach((el) => el.addEventListener("input", renderResults));
+document.querySelectorAll("#filters input, #filters select").forEach((el) => el.addEventListener("input", () => { fillTree(); renderResults(); }));
 
 // 編成
 // 編成はモードごとに持つ（ドンパチ襲撃と迎撃は同じカードを使えない）
@@ -226,7 +246,7 @@ function showDetail(c) {
     <form method="dialog"><button>閉じる</button></form>`;
   d.showModal();
 }
-renderResults(); renderTeam();
+fillTree(); renderResults(); renderTeam();
 </script>
 </body>
 </html>

@@ -45,9 +45,19 @@
       <select id="f-zokusei"><option value="">属性</option><option>心</option><option>技</option><option>体</option><option>陽</option><option>陰</option></select>
       <select id="f-type"><option value="">タイプ</option><option>攻</option><option>防</option><option>回</option><option>補</option></select>
       <select id="f-trait"><option value="">特性</option></select>
-      <input id="f-effect" placeholder="効果名（例: 不死）" size="12">
-      <select id="f-group"><option value="">全スキル</option><option>リーダースキル</option><option>アビリティ</option><option>バトルスキル</option><option>ヒートアクション</option></select>
+    </div>
+    <div class="form" style="margin-top:6px">
+      <span class="mut">効果で探す</span>
+      <select id="f-group"><option value="">全スキル</option><option>リーダースキル</option><option>アビリティ</option><option>エクストラアビリティ</option><option>バトルスキル</option><option>ヒートアクション</option></select>
+      <select id="f-cat" class="tree"></select><select id="f-eff" class="tree"></select>
       <select id="f-side"><option value="">対象</option><option>自身</option><option>味方</option><option>敵</option></select>
+      <select id="f-tfilter" class="tree"></select>
+      <input id="f-effect" placeholder="ラベルの文字（例: 劣勢時）" size="14">
+    </div>
+    <div class="form" style="margin-top:6px">
+      <span class="mut">奥義で探す</span>
+      <select id="f-ougiType"><option value="">種類</option><option>陣</option><option>構え</option><option>ボス襲撃</option></select>
+      <select id="f-ougi"></select>
     </div>
     <pre class="sql" id="search-sql"></pre>
     <div class="tbl" id="search-out"></div>
@@ -75,7 +85,7 @@
   </div>
 </div>
 <script type="module">
-import { MODES, emptyForms, checkPlace, slotLabel, shortSlot } from "../common/team.js?v=6";
+import { MODES, emptyForms, checkPlace, slotLabel, shortSlot } from "../common/team.js?v=7";
 import * as duckdb from "https://cdn.jsdelivr.net/npm/@duckdb/duckdb-wasm@1.29.0/+esm";
 
 const $ = (s) => document.querySelector(s);
@@ -133,6 +143,32 @@ function table(rows, { pick, icon } = {}) {
 // --- ① 検索 ---
 for (const r of await q("SELECT trait, count(*) n FROM bridge_chara_trait GROUP BY 1 ORDER BY 2 DESC"))
   $("#f-trait").insertAdjacentHTML("beforeend", `<option value="${esc(r.trait)}">${esc(r.trait)}（${r.n}）</option>`);
+// 効果の階層（種類 → カテゴリ → 効果 → 対象 → 絞り込み）の WHERE 条件。upto＝その段より上だけ使う
+function effWhere(upto = 99) {
+  const v = (id) => $(id).value.trim();
+  const ew = [`e.cd = d.cd`, `NOT e.unresolved`];
+  if (v("#f-group")) ew.push(`e.slot_group = ${lit(v("#f-group"))}`);
+  if (upto > 1 && v("#f-cat")) ew.push(`e.category = ${lit(v("#f-cat"))}`);
+  if (upto > 2 && v("#f-eff")) ew.push(`e.effect = ${lit(v("#f-eff"))}`);
+  if (upto > 2 && v("#f-side")) ew.push(`e.side LIKE ${lit(v("#f-side") + "%")}`);
+  if (upto > 3 && v("#f-tfilter")) ew.push(`e.filter = ${lit(v("#f-tfilter"))}`);
+  if (upto > 3 && v("#f-effect")) ew.push(`e.label LIKE ${lit("%" + v("#f-effect") + "%")}`);
+  return ew;
+}
+// 選択肢（件数＝キャラ数）を上の段に合わせて SQL で数え直す
+async function fillTree() {
+  const fill = async (id, col, upto, all) => {
+    const cur = $(id).value;
+    const rows = await q(`SELECT e.${col} AS k, count(DISTINCT e.cd) AS n FROM fact_effect e JOIN dim_chara d USING (cd)
+      WHERE ${effWhere(upto).join(" AND ")} AND e.${col} <> '' GROUP BY 1 ORDER BY 2 DESC`);
+    $(id).innerHTML = `<option value="">${all}</option>` + rows.map((r) => `<option value="${esc(r.k)}" ${r.k === cur ? "selected" : ""}>${esc(r.k)}（${r.n}）</option>`).join("");
+  };
+  await fill("#f-cat", "category", 1, "カテゴリ"); await fill("#f-eff", "effect", 2, "効果"); await fill("#f-tfilter", "filter", 3, "絞り込み（タイプ・特性など）");
+  const curO = $("#f-ougi").value, t = $("#f-ougiType").value;
+  const rows = await q(`SELECT o.ougi_type AS t, s.skill_name AS k, count(DISTINCT s.cd) AS n FROM fact_skill s
+    JOIN (SELECT DISTINCT ougi, ougi_type FROM dim_ougi) o ON o.ougi = s.skill_name WHERE s.slot_group = '奥義'${t ? ` AND o.ougi_type = ${lit(t)}` : ""} GROUP BY 1, 2 ORDER BY 1, 3 DESC`);
+  $("#f-ougi").innerHTML = `<option value="">奥義すべて</option>` + rows.map((r) => `<option value="${esc(r.k)}" ${r.k === curO ? "selected" : ""}>[${esc(r.t)}] ${esc(r.k)}（${r.n}）</option>`).join("");
+}
 async function runSearch() {
   const w = [];
   const v = (id) => $(id).value.trim();
@@ -140,13 +176,16 @@ async function runSearch() {
   for (const [id, col] of [["#f-rarity", "rarity"], ["#f-zokusei", "zokusei"], ["#f-type", "type"]]) if (v(id)) w.push(`d.${col} = ${lit(v(id))}`);
   if (v("#f-trait")) w.push(`EXISTS (SELECT 1 FROM bridge_chara_trait b WHERE b.cd = d.cd AND b.trait = ${lit(v("#f-trait"))})`);
   let effCol = "";
-  if (v("#f-effect")) {
-    const ew = [`e.cd = d.cd`, `e.label LIKE ${lit("%" + v("#f-effect") + "%")}`];
-    if (v("#f-group")) ew.push(`e.slot_group = ${lit(v("#f-group"))}`);
-    if (v("#f-side")) ew.push(`e.side LIKE ${lit(v("#f-side") + "%")}`);
+  await fillTree();
+  if (["#f-effect", "#f-cat", "#f-eff", "#f-tfilter"].some((id) => v(id)) || (v("#f-side") && (v("#f-group") || v("#f-cat")))) {
+    const ew = effWhere();
     effCol = `,\n  (SELECT string_agg(DISTINCT e.label, ' / ') FROM fact_effect e WHERE ${ew.join(" AND ")}) AS 該当効果`;
     w.push(`EXISTS (SELECT 1 FROM fact_effect e WHERE ${ew.join(" AND ")})`);
   }
+  if (v("#f-ougi")) w.push(`EXISTS (SELECT 1 FROM fact_skill s WHERE s.cd = d.cd AND s.slot_group = '奥義' AND s.skill_name = ${lit(v("#f-ougi"))})`);
+  else if (v("#f-ougiType")) w.push(`EXISTS (SELECT 1 FROM fact_skill s JOIN (SELECT DISTINCT ougi, ougi_type FROM dim_ougi) o ON o.ougi = s.skill_name
+    WHERE s.cd = d.cd AND s.slot_group = '奥義' AND o.ougi_type = ${lit(v("#f-ougiType"))})`);
+  if (v("#f-ougi") || v("#f-ougiType")) effCol += `,\n  (SELECT string_agg(s.skill_name || CASE WHEN s.variant = '絶技' THEN '（絶技）' ELSE '' END, ' / ') FROM fact_skill s WHERE s.cd = d.cd AND s.slot_group = '奥義') AS 奥義`;
   const sql = `SELECT d.cd, d.icon, d.name AS 名前, d.epithet AS 二つ名, d.rarity AS レア, d.zokusei AS 属性, d.type AS タイプ,
   d.traits AS 特性, d.atk AS 攻撃, d.first_date AS 実装日${effCol}
 FROM dim_chara d${w.length ? "\nWHERE " + w.join("\n  AND ") : ""}

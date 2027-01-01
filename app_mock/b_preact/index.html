@@ -54,7 +54,7 @@
 import { h, render } from "preact";
 import { useState, useMemo, useEffect } from "preact/hooks";
 import { html } from "htm/preact";
-import { TEAM_SIZE, MODES, RARITY_ORDER, checkPlace, slotLabel, simulateDonpachi, exMaxStage, exStageLabel, zetsugiBases, ougiChoices, chosenOugi, baseSlot, shortSlot, registerTraits, simulate, summarize, fmtTotal, searchCharas, iconUrl, filterMatch, pickSkills, modeApplies } from "../common/team.js?v=6";
+import { treeOptions, ougiOptions, matchedLabels, TEAM_SIZE, MODES, RARITY_ORDER, checkPlace, slotLabel, simulateDonpachi, exMaxStage, exStageLabel, zetsugiBases, ougiChoices, chosenOugi, baseSlot, shortSlot, registerTraits, simulate, summarize, fmtTotal, searchCharas, iconUrl, filterMatch, pickSkills, modeApplies } from "../common/team.js?v=7";
 
 const charas = await (await fetch("../data/chara.json")).json();
 registerTraits(charas);
@@ -77,10 +77,16 @@ function Multi({ opts, value, onChange }) {
 }
 
 function SearchTab({ team, place }) {
-  const [q, setQ] = useState({ text: "", rarity: [], zokusei: [], type: [], sex: "", trait: "", effect: "", group: "", side: "" });
+  const [q, setQ] = useState({ text: "", rarity: [], zokusei: [], type: [], sex: "", trait: "", effect: "", group: "", side: "",
+    cat: "", eff: "", tfilter: "", ougi: "", ougiType: "", ougiMaster });
+  const opts = (level) => treeOptions(charas, q, level);
+  const treeSel = (k, level, all) => { const xs = opts(level); return html`<select value=${xs.some(([v]) => v === q[k]) ? q[k] : ""} onChange=${up(k)}>
+    <option value="">${all}</option>${xs.map(([v, n]) => html`<option value=${v}>${v}（${n}）</option>`)}</select>`; };
   const [sort, setSort] = useState({ key: "first_date", dir: -1 });
   const [open, setOpen] = useState(null);
-  const up = (k) => (e) => setQ({ ...q, [k]: e.target ? e.target.value : e });
+  // 上の段を変えたら下の段は選び直し（種類 → カテゴリ → 効果 → 絞り込み）
+  const RESET = { group: ["cat", "eff", "tfilter"], cat: ["eff", "tfilter"], eff: ["tfilter"], side: ["tfilter"], ougiType: ["ougi"] };
+  const up = (k) => (e) => setQ({ ...q, [k]: e.target ? e.target.value : e, ...Object.fromEntries((RESET[k] || []).map((x) => [x, ""])) });
   const hits = useMemo(() => {
     const r = searchCharas(charas, q);
     return r.sort((a, b) => {
@@ -99,8 +105,17 @@ function SearchTab({ team, place }) {
       <select value=${q.sex} onChange=${up("sex")}><option value="">性別</option><option value="M">男性</option><option value="F">女性</option></select>
       <select value=${q.trait} onChange=${up("trait")}><option value="">特性</option>${allTraits.map((t) => html`<option>${t}</option>`)}</select>
       <input placeholder="効果（例: 不死, 攻撃力上昇）" value=${q.effect} onInput=${up("effect")} />
-      <select value=${q.group} onChange=${up("group")}><option value="">全スキル</option><option>リーダースキル</option><option>アビリティ</option><option>バトルスキル</option><option>ヒートアクション</option></select>
+    </div>
+    <div class="bar" style="margin-top:6px">
+      <b style="font-size:12px">効果で探す</b>
+      <select value=${q.group} onChange=${up("group")}><option value="">全スキル</option><option>リーダースキル</option><option>アビリティ</option><option>エクストラアビリティ</option><option>バトルスキル</option><option>ヒートアクション</option></select>
+      ${treeSel("cat", "cat", "カテゴリ")} ${treeSel("eff", "eff", "効果")}
       <select value=${q.side} onChange=${up("side")}><option value="">対象</option><option>自身</option><option>味方</option><option>敵</option></select>
+      ${treeSel("tfilter", "tfilter", "絞り込み（タイプ・特性など）")}
+      <b style="font-size:12px;margin-left:12px">奥義</b>
+      <select value=${q.ougiType} onChange=${up("ougiType")}><option value="">種類</option><option>陣</option><option>構え</option><option>ボス襲撃</option></select>
+      <select value=${q.ougi} onChange=${up("ougi")}><option value="">奥義すべて</option>
+        ${ougiOptions(charas, ougiMaster).filter(([t]) => !q.ougiType || t === q.ougiType).map(([t, xs]) => html`<optgroup label=${t}>${xs.map(([n, k]) => html`<option value=${n}>${n}（${k}）</option>`)}</optgroup>`)}</select>
       <span class="mut">${hits.length}件</span>
     </div>
     <table>
@@ -109,6 +124,8 @@ function SearchTab({ team, place }) {
         <tr>
           <td><img loading="lazy" src=${iconUrl(c)} /></td>
           <td><a href="#" onClick=${(e) => { e.preventDefault(); setOpen(open === c.cd ? null : c.cd); }}>${c.name}</a><div class="mut">${c.epithet}</div>
+            ${matchedLabels(c, q).slice(0, 4).map((l) => html`<div class="lbl" style="color:var(--acc)">${l}</div>`)}
+            ${q.ougi || q.ougiType ? html`<div class="mut">奥義: ${c.skills.filter((s) => s.group === "奥義").map((s) => s.name + (s.variant === "絶技" ? "（絶技）" : "")).join(" / ")}</div>` : ""}
             ${open === c.cd && html`<div style="margin-top:6px">${c.skills.map((s) => html`<div><b class="mut">${s.slot}</b> ${s.name}
               ${[...new Set(s.effects.map((e) => e.label))].map((l) => html`<div class="lbl">${l}</div>`)}</div>`)}</div>`}
           </td>
