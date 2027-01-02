@@ -205,7 +205,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体に敵出血者数×1500の固定ダメージで追撃",
      "normalized": {
-      "label": "敵全体：固定ダメージ 1500",
+      "label": "敵全体：固定ダメージ 1500×敵出血者数",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -219,7 +219,7 @@
       },
       "category": "攻撃",
       "effect": "固定ダメージ",
-      "amount": "1500",
+      "amount": "1500×敵出血者数",
       "duration_s": "",
       "prob": "",
       "note": "",

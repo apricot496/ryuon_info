@@ -314,12 +314,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身の再起はプラス効果解除の効果を受けない",
      "normalized": {
-      "label": "〔自身の再起〕自身：プラス効果解除",
+      "label": "自身：プラス効果解除無効（再起）",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "自身の再起"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -328,8 +326,8 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "プラス効果解除",
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（再起）",
       "amount": "",
       "duration_s": "",
       "prob": "",

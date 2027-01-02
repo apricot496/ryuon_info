@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージ200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -51,9 +51,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -153,7 +153,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージ200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -161,9 +161,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -232,7 +232,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵2体へ魅了状態の敵人数×攻撃力120%追撃",
      "normalized": {
-      "label": "敵2体：追撃 120%",
+      "label": "敵2体：追撃 120%×魅了状態の敵人数",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -246,7 +246,7 @@
       },
       "category": "攻撃",
       "effect": "追撃",
-      "amount": "120%",
+      "amount": "120%×魅了状態の敵人数",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -309,7 +309,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵2体へ魅了状態の敵人数×攻撃力200%追撃",
      "normalized": {
-      "label": "敵2体：追撃 200%",
+      "label": "敵2体：追撃 200%×魅了状態の敵人数",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -323,7 +323,7 @@
       },
       "category": "攻撃",
       "effect": "追撃",
-      "amount": "200%",
+      "amount": "200%×魅了状態の敵人数",
       "duration_s": "",
       "prob": "",
       "note": "",

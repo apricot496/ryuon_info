@@ -539,7 +539,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の状態異常を除く相手へのダメージを10%増幅(和服と維新の特性を持つ味方は+5%増幅)",
      "normalized": {
-      "label": "全体：ダメージ増幅 10%",
+      "label": "全体：ダメージ増幅 10% ／和服と維新：さらに +5%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -557,7 +557,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "和服と維新",
+        "mode": "",
+        "cond": "",
+        "amount": "5%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

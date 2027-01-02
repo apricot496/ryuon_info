@@ -193,18 +193,48 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "自身へ10.0秒間の挑発と反射(被ダメージの70%を攻撃者へ反射)",
+     "item_text": "自身へ10.0秒間の挑発",
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ10.0秒間の挑発と反射(被ダメージの70%を攻撃者へ反射)",
+     "item_text_filled": "自身へ10.0秒間の挑発",
      "normalized": {
-      "label": "〔自身へ10.0秒間の挑発と〕自身：反射 70%",
+      "label": "自身：挑発（10s）",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "自身へ10.0秒間の挑発と"
-      ],
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発",
+      "amount": "",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     },
+     "tap_values": []
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "反射(被ダメージの70%を攻撃者へ反射)",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ反射(被ダメージの70%を攻撃者へ反射)",
+     "normalized": {
+      "label": "自身：反射 70%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "自身",

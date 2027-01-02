@@ -136,7 +136,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に敵のヒートゲージを500減少",
      "normalized": {
-      "label": "〔バトル開始時〕敵全体：ヒートゲージ減少 500",
+      "label": "〔バトル開始時〕敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -144,9 +144,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -169,10 +169,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "補助タイプの味方がBS・HACTで異なる状態異常・特殊効果を重ね掛けした際に狂乱が発生(※1回のスキルで複数の状態異常・特殊効果を付与しても狂乱は発動しない)",
      "normalized": {
-      "label": "補助タイプ：狂乱発生",
+      "label": "〔BS・HAで異なる状態異常・特殊効果を重ね掛けした際〕補助タイプ：狂乱発生",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "BS・HAで異なる状態異常・特殊効果を重ね掛けした際"
+      ],
       "cond_prob": "",
       "target": {
        "side": "味方",
@@ -308,7 +310,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチのバトル開始時に敵のヒートゲージを500減少",
      "normalized": {
-      "label": "〔ドンパチ時〕〔バトル開始時〕敵全体：ヒートゲージ減少 500",
+      "label": "〔ドンパチ時〕〔バトル開始時〕敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "ドンパチ時",
       "cond": [
@@ -316,9 +318,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -341,10 +343,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成時に補助タイプの味方がBS・HACTで異なる状態異常・特殊効果を重ね掛けした際に狂乱が発生(※1回のスキルで複数の状態異常・特殊効果を付与しても狂乱は発動しない)",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕補助タイプ：狂乱発生",
+      "label": "〔ドンパチ迎撃時〕〔BS・HAで異なる状態異常・特殊効果を重ね掛けした際〕補助タイプ：狂乱発生",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
-      "cond": [],
+      "cond": [
+       "BS・HAで異なる状態異常・特殊効果を重ね掛けした際"
+      ],
       "cond_prob": "",
       "target": {
        "side": "味方",
@@ -800,15 +804,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTのヒートゲージ上昇を100低減",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵全体：ヒートゲージ上昇（BS・HA）の低減 100",
+      "label": "〔ドンパチ・タイマン時〕敵編成：ヒートゲージ上昇（BS・HA）の低減 100",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -1002,7 +1006,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成時に味方のプラス効果がBS・HACTで解除されたとき味方のヒートゲージを500増加",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔味方のプラス効果がBS・HAで解除された時〕全体：ヒートゲージ上昇 500",
+      "label": "〔ドンパチ迎撃時〕〔味方のプラス効果がBS・HAで解除された時〕編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
@@ -1010,9 +1014,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -1270,7 +1274,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成時に味方がBS・HACTでプラス効果を使用するたび敵のヒートゲージを200減少",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔味方がBS・HAでプラス効果を使用するたび〕敵全体：ヒートゲージ減少 200",
+      "label": "〔ドンパチ迎撃時〕〔味方がBS・HAでプラス効果を使用するたび〕敵編成：ヒートゲージ減少 200",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
@@ -1278,9 +1282,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

@@ -138,7 +138,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に東城会・組長・和服の特性を持つ味方への麻痺と恐怖を無効",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕東城会・組長・和服：恐怖無効",
+      "label": "〔ドンパチ・タイマン時〕東城会・組長・和服：麻痺・恐怖無効",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -151,7 +151,7 @@
        "exclude_self": false
       },
       "category": "耐性",
-      "effect": "恐怖無効",
+      "effect": "麻痺・恐怖無効",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -308,15 +308,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージを300増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 300",
+      "label": "編成：ヒートゲージ上昇 300",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -472,7 +472,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体の再起・強壮解除",
      "normalized": {
-      "label": "敵全体：強壮解除",
+      "label": "敵全体：再起・強壮解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -485,7 +485,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "強壮解除",
+      "effect": "再起・強壮解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -863,15 +863,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージを100増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 100",
+      "label": "編成：ヒートゲージ上昇 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -1151,11 +1151,11 @@
      "item_no": 2,
      "group_no": "2",
      "depends_on": "",
-     "item_text": "敵3体へ5.0秒間の封印と打撲(5.0秒間で160000ダメージ)",
+     "item_text": "敵3体へ5.0秒間の封印",
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体へ5.0秒間の封印と打撲(5.0秒間で160000ダメージ)",
+     "item_text_filled": "敵3体へ5.0秒間の封印",
      "normalized": {
       "label": "敵3体：封印（5s）",
       "unresolved": false,
@@ -1180,6 +1180,37 @@
     },
     {
      "item_no": 3,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "打撲(5.0秒間で160000ダメージ)",
+     "target": "敵3体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵3体へ打撲(5.0秒間で160000ダメージ)",
+     "normalized": {
+      "label": "敵3体：打撲（5s）160000",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "3体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "打撲",
+      "amount": "160000",
+      "duration_s": "5",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
+    },
+    {
+     "item_no": 4,
      "group_no": "3",
      "depends_on": "",
      "item_text": "味方のヒートゲージを500増加",
@@ -1188,15 +1219,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージを500増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 500",
+      "label": "編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

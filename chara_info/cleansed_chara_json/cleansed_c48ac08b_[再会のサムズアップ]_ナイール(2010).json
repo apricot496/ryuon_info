@@ -220,14 +220,14 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "封印状態中の敵のスキルクールタイムを18%減速",
      "normalized": {
-      "label": "（戦闘外）：BSのCT減速 18%",
+      "label": "敵[封印状態中]：BSのCT減速 18%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "敵",
+       "filter": "封印状態中",
        "count": "",
        "select": "",
        "exclude_self": false
@@ -261,7 +261,7 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "自身の戦闘不能直後に敵全体へ6.00秒間の封印付与",
-     "target": "自身",
+     "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "自身の戦闘不能直後に敵全体へ6.00秒間の封印付与",

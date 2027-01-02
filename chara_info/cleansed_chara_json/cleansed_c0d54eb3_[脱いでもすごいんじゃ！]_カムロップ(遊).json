@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージ200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -51,9 +51,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -122,7 +122,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵ランダムに90%で遅効性の打撲(10.0秒後に3000ダメージ)",
      "normalized": {
-      "label": "敵：打撲 （10.0秒後に3000ダメージ）",
+      "label": "敵：打撲 （10.0秒後に3000ダメージ） (90%)",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -138,7 +138,7 @@
       "effect": "打撲",
       "amount": "（10.0秒後に3000ダメージ）",
       "duration_s": "",
-      "prob": "",
+      "prob": "90",
       "note": "",
       "rule_note": ""
      }

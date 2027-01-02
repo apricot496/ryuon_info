@@ -247,7 +247,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "残HPが低い敵3体へ防御力無視で攻撃力210%攻撃",
      "normalized": {
-      "label": "敵3体(残HP低)：攻撃 210%",
+      "label": "敵3体(残HP低)：防御力無視攻撃 210%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -260,7 +260,7 @@
        "exclude_self": false
       },
       "category": "攻撃",
-      "effect": "攻撃",
+      "effect": "防御力無視攻撃",
       "amount": "210%",
       "duration_s": "",
       "prob": "",
@@ -278,15 +278,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自陣のヒートゲージ100減少",
      "normalized": {
-      "label": "全体：ヒートゲージ減少 100",
+      "label": "編成：ヒートゲージ減少 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -324,7 +324,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "残HPが低い敵3体へ防御力無視で攻撃力230%攻撃",
      "normalized": {
-      "label": "敵3体(残HP低)：攻撃 230%",
+      "label": "敵3体(残HP低)：防御力無視攻撃 230%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -337,7 +337,7 @@
        "exclude_self": false
       },
       "category": "攻撃",
-      "effect": "攻撃",
+      "effect": "防御力無視攻撃",
       "amount": "230%",
       "duration_s": "",
       "prob": "",

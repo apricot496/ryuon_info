@@ -567,7 +567,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のプラス効果がBS・HACTで解除されたとき味方のヒートゲージを500増加",
      "normalized": {
-      "label": "〔味方のプラス効果がBS・HAで解除された時〕全体：ヒートゲージ上昇 500",
+      "label": "〔味方のプラス効果がBS・HAで解除された時〕編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -575,9 +575,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -929,11 +929,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成のBS・HACTで味方の特殊効果解除時に敵の攻撃力を6秒間50%減少",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔BS・HAで味方〕敵：特殊効果解除",
+      "label": "〔ドンパチ迎撃時〕〔BS・HAで味方の特殊効果解除時〕敵：攻撃力減少（6s）50%",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
-       "BS・HAで味方"
+       "BS・HAで味方の特殊効果解除時"
       ],
       "cond_prob": "",
       "target": {
@@ -943,10 +943,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "特殊効果解除",
-      "amount": "",
-      "duration_s": "",
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "50%",
+      "duration_s": "6",
       "prob": "",
       "note": "",
       "rule_note": ""

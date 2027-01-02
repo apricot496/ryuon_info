@@ -135,7 +135,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体へ敵出血者数×20%で5.0秒間の麻痺",
      "normalized": {
-      "label": "敵全体：麻痺（5s） (20%)",
+      "label": "敵全体：麻痺（5s） (20%×敵出血者数)",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -151,7 +151,7 @@
       "effect": "麻痺",
       "amount": "",
       "duration_s": "5",
-      "prob": "20",
+      "prob": "20%×敵出血者数",
       "note": "",
       "rule_note": ""
      },

@@ -74,7 +74,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージ300増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 300",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 300",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -82,9 +82,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -434,7 +434,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体のプラス効果・カウンター解除",
      "normalized": {
-      "label": "敵全体：カウンター解除",
+      "label": "敵全体：プラス効果・カウンター解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -447,7 +447,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "カウンター解除",
+      "effect": "プラス効果・カウンター解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -520,7 +520,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体のプラス効果・カウンター解除",
      "normalized": {
-      "label": "敵全体：カウンター解除",
+      "label": "敵全体：プラス効果・カウンター解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -533,7 +533,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "カウンター解除",
+      "effect": "プラス効果・カウンター解除",
       "amount": "",
       "duration_s": "",
       "prob": "",

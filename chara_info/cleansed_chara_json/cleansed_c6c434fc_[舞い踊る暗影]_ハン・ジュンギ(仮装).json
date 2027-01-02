@@ -246,7 +246,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ時に味方全体のHPを4.0秒間0.5秒毎に80%継続回復(タイマン時は4.0秒間0.5秒毎に60%継続回復)",
      "normalized": {
-      "label": "〔ドンパチ時〕全体：継続回復（4s）80%/0.5s",
+      "label": "〔ドンパチ時〕全体：継続回復（4s）80%/0.5s ／〔タイマン時〕（4s）60%/0.5s",
       "unresolved": false,
       "mode": "ドンパチ時",
       "cond": [],
@@ -264,7 +264,16 @@
       "duration_s": "4",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "タイマン時",
+        "cond": "",
+        "amount": "60%/0.5s",
+        "replace": true
+       }
+      ]
      }
     }
    ]
@@ -587,7 +596,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "残HP50%以下のとき味方のヒートゲージ400増加",
      "normalized": {
-      "label": "〔残HP50%以下時〕全体：ヒートゲージ上昇 400",
+      "label": "〔残HP50%以下時〕編成：ヒートゲージ上昇 400",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -595,9 +604,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

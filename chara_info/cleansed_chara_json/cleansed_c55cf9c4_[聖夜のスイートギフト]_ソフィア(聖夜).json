@@ -555,23 +555,23 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの襲撃部隊編成時BS・HACTで味方の状態異常解除時に味方のヒートゲージ200増加",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕〔BS・HA〕味方：状態異常解除",
+      "label": "〔ドンパチ襲撃時〕〔BS・HAで味方の状態異常解除時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
       "cond": [
-       "BS・HA"
+       "BS・HAで味方の状態異常解除時"
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
        "count": "",
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "状態異常解除",
-      "amount": "",
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "200",
       "duration_s": "",
       "prob": "",
       "note": "",

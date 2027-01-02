@@ -105,7 +105,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に敵のヒートゲージを300減少",
      "normalized": {
-      "label": "〔バトル開始時〕敵全体：ヒートゲージ減少 300",
+      "label": "〔バトル開始時〕敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -113,9 +113,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -248,7 +248,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマンのバトル開始時に敵のヒートゲージを300減少",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵全体：ヒートゲージ減少 300",
+      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
@@ -256,9 +256,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

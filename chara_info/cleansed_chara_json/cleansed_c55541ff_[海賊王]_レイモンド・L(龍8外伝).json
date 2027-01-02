@@ -865,7 +865,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマンで残HP50%以下のとき味方のヒートゲージを500増加",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔残HP50%以下時〕全体：ヒートゲージ上昇 500",
+      "label": "〔ドンパチ・タイマン時〕〔残HP50%以下時〕編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
@@ -873,9 +873,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

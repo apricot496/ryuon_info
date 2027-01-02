@@ -375,16 +375,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "状態異常の味方優先で2体の状態異常回復",
      "normalized": {
-      "label": "状態異常：状態異常回復",
+      "label": "2体(状態異常優先)：状態異常回復",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
        "side": "味方",
-       "filter": "状態異常",
-       "count": "",
-       "select": "",
+       "filter": "",
+       "count": "2体",
+       "select": "状態異常優先",
        "exclude_self": false
       },
       "category": "回復",
@@ -468,7 +468,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "防御力が15%上昇（究極闘技時は更に35%上昇）",
      "normalized": {
-      "label": "自身：防御力上昇 15%",
+      "label": "自身：防御力上昇 15% ／〔究極闘技時〕さらに +35%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -486,7 +486,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "究極闘技時",
+        "cond": "",
+        "amount": "35%",
+        "replace": false
+       }
+      ]
      }
     }
    ]
@@ -560,7 +569,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "スキルクールタイムを10%加速（究極闘技時は更に18%加速）",
      "normalized": {
-      "label": "自身：BSのCT加速 10%",
+      "label": "自身：BSのCT加速 10% ／〔究極闘技時〕さらに +18%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -578,7 +587,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "究極闘技時",
+        "cond": "",
+        "amount": "18%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

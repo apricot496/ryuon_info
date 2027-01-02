@@ -136,7 +136,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に敵のヒートゲージを500減少",
      "normalized": {
-      "label": "〔バトル開始時〕敵全体：ヒートゲージ減少 500",
+      "label": "〔バトル開始時〕敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -144,9 +144,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -277,7 +277,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマンのバトル開始時に敵のヒートゲージを500減少",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵全体：ヒートゲージ減少 500",
+      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
@@ -285,9 +285,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -786,15 +786,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを300減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 300",
+      "label": "敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -988,7 +988,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のバトルスキルとヒートアクションの威力を100%低減",
      "normalized": {
-      "label": "敵：HA威力低減 100%",
+      "label": "敵：BS・HA威力低減 100%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -1001,7 +1001,7 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "HA威力低減",
+      "effect": "BS・HA威力低減",
       "amount": "100%",
       "duration_s": "",
       "prob": "",
@@ -1067,7 +1067,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)味方のヒートゲージを500増加",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔自身被状態異常時〕全体：ヒートゲージ上昇 500",
+      "label": "〔ドンパチ迎撃時〕〔自身被状態異常時〕編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
@@ -1075,9 +1075,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -1141,12 +1141,12 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "ドンパチの迎撃部隊編成で自身が回復不可状態になった直後に全味方の状態異常回復",
-     "target": "ドンパチの迎撃部隊編成で自身",
+     "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成で自身が回復不可状態になった直後に全味方の状態異常回復",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔自身回復不可状態になった直後〕自身：状態異常回復",
+      "label": "〔ドンパチ迎撃時〕〔自身回復不可状態になった直後〕全体：状態異常回復",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
@@ -1154,9 +1154,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "自身",
+       "side": "味方",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },
@@ -1174,20 +1174,20 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "6秒間の状態異常予防(状態異常を1回まで無効)",
-     "target": "ドンパチの迎撃部隊編成で自身",
+     "target": "全味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの迎撃部隊編成で自身が6秒間の状態異常予防(状態異常を1回まで無効)",
+     "item_text_filled": "全味方に6秒間の状態異常予防(状態異常を1回まで無効)",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕自身：状態異常予防（6s）1回",
+      "label": "全体：状態異常予防（6s）1回",
       "unresolved": false,
-      "mode": "ドンパチ迎撃時",
+      "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "自身",
+       "side": "味方",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },

@@ -509,11 +509,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "BS・HACTで味方の特殊効果解除時に全味方の攻撃力を6.0秒間20%上昇",
      "normalized": {
-      "label": "〔BS・HAで味方〕全体：特殊効果解除",
+      "label": "〔BS・HAで味方の特殊効果解除時〕全体：攻撃力上昇（6s）20%",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "BS・HAで味方"
+       "BS・HAで味方の特殊効果解除時"
       ],
       "cond_prob": "",
       "target": {
@@ -523,10 +523,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "特殊効果解除",
-      "amount": "",
-      "duration_s": "",
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "20%",
+      "duration_s": "6",
       "prob": "",
       "note": "",
       "rule_note": ""

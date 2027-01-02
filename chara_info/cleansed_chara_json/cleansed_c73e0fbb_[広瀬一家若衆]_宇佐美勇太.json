@@ -247,20 +247,22 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "地方極道の特性を持つ敵1体につき自身の攻撃力が20%上昇(ドンパチ・タイマン時)",
-     "target": "地方極道の特性を持つ敵1体",
+     "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "地方極道の特性を持つ敵1体につき自身の攻撃力が20%上昇(ドンパチ・タイマン時)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵[地方極道]1体：攻撃力上昇 20%",
+      "label": "〔ドンパチ・タイマン時〕〔地方極道の特性を持つ敵1体につき〕自身：攻撃力上昇 20%",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
-      "cond": [],
+      "cond": [
+       "地方極道の特性を持つ敵1体につき"
+      ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
-       "filter": "地方極道",
-       "count": "1体",
+       "side": "自身",
+       "filter": "",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -293,20 +295,22 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "海外組織の特性を持つ敵1体につき自身の攻撃力が20%上昇(ドンパチ・タイマン時)",
-     "target": "海外組織の特性を持つ敵1体",
+     "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "海外組織の特性を持つ敵1体につき自身の攻撃力が20%上昇(ドンパチ・タイマン時)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵[海外組織]1体：攻撃力上昇 20%",
+      "label": "〔ドンパチ・タイマン時〕〔海外組織の特性を持つ敵1体につき〕自身：攻撃力上昇 20%",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
-      "cond": [],
+      "cond": [
+       "海外組織の特性を持つ敵1体につき"
+      ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
-       "filter": "海外組織",
-       "count": "1体",
+       "side": "自身",
+       "filter": "",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

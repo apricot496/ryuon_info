@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正規化チェック</title>
+<style>
+:root{color-scheme:light dark;--bg:#f5f6f8;--panel:#fff;--line:#d5d9e0;--text:#1c2430;--sub:#5d6877;--accent:#2459c4;--mark:#ffe79a;--ok:#1d7a46;--ng:#c0322b;--re:#96600a;--soft:#eef2fa}
+@media(prefers-color-scheme:dark){:root{--bg:#14171c;--panel:#1d2229;--line:#39414d;--text:#e7eaef;--sub:#a0abba;--accent:#86aeff;--mark:#67530f;--ok:#62cb90;--ng:#ff8a81;--re:#eab55c;--soft:#262e3b}}
+*{box-sizing:border-box}body{margin:0;height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--text);font:15px/1.65 "Yu Gothic UI","Meiryo",sans-serif}
+button,select,input,textarea{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:5px 10px}
+button{cursor:pointer}button:hover{border-color:var(--accent)}:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+header{padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+h1{font-size:17px;margin:0}#prog{color:var(--sub);font-variant-numeric:tabular-nums}#q{flex:1;min-width:150px}
+#err{display:none;padding:8px 16px;background:var(--ng);color:var(--panel);font-weight:bold}
+main{flex:1;min-height:0;display:grid;grid-template-columns:340px 1fr}
+#list{overflow:auto;border-right:1px solid var(--line);background:var(--panel)}
+.row{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:8px 12px;font-size:13px;line-height:1.5}
+.row[aria-current=true]{background:var(--soft);box-shadow:inset 3px 0 var(--accent)}
+.row span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.row small,.sub{color:var(--sub)}
+.OK{color:var(--ok)!important;font-weight:bold}.NG{color:var(--ng)!important;font-weight:bold}.RE{color:var(--re)!important;font-weight:bold}
+#detail{overflow:auto;padding:18px 24px 40px}#detail>*{max-width:900px}
+h2{font-size:13px;color:var(--sub);margin:18px 0 4px}.raw,.pair{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;overflow-wrap:anywhere}
+.pair{display:grid;grid-template-columns:70px 1fr;gap:8px 12px;font-size:17px}.pair b{font-size:13px;color:var(--sub);padding-top:3px}
+mark{background:var(--mark);color:inherit;border-radius:3px;padding:1px 0}.miss{text-decoration:underline wavy var(--ng);text-underline-offset:4px}
+table{border-collapse:collapse;width:100%;background:var(--panel);font-size:13px}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top;overflow-wrap:anywhere}tr.cur{background:var(--soft)}th{color:var(--sub);white-space:nowrap}
+.fields{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;margin-top:8px}.fields i{font-style:normal;color:var(--sub);margin-right:5px}
+#judge{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:18px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.big{font-weight:bold;padding:8px 24px}.big[aria-pressed=true]{background:var(--soft);border:2px solid currentColor}
+#memo{width:100%;min-height:58px;margin-top:8px;display:block}.chips{margin-top:8px}.chips button{font-size:13px;padding:2px 10px}
+.prev{border-left:4px solid var(--re);background:var(--panel);padding:8px 14px;margin-top:12px;font-size:14px}
+@media(max-width:800px){main{grid-template-columns:1fr;grid-template-rows:170px 1fr}#list{border-right:0;border-bottom:1px solid var(--line)}#detail{padding:12px}}
+</style></head><body>
+<header><h1>正規化チェック</h1><span id="prog">読み込み中…</span>
+<select id="f-status" aria-label="判定"><option value="todo">未確認＋再確認</option><option value="re">再確認</option><option value="NG">NG</option><option value="OK">OK</option><option value="memo">メモあり</option><option value="">すべて</option></select>
+<select id="f-slot" aria-label="スキルの種類"><option value="">全スキル</option></select>
+<select id="f-cat" aria-label="カテゴリ"><option value="">全カテゴリ</option></select>
+<select id="f-flag" aria-label="要注意"><option value="">要注意で絞らない</option><option>未対応</option><option>一部が原文のまま</option><option>正規化なし</option></select>
+<select id="f-sort" aria-label="並び順"><option value="count">件数の多い順</option><option value="chara">キャラごと</option></select>
+<input id="q" type="search" placeholder="原文・正規化・キャラ名・メモを検索" aria-label="検索">
+<button id="reload">データを読み直す</button></header>
+<div id="err" role="alert"></div>
+<main><nav id="list" aria-label="項目"></nav><section id="detail"></section></main>
+<script>
+const $=(s)=>document.querySelector(s);
+const esc=(s)=>String(s??"").replace(/[&<>"']/g,(c)=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const REASONS=["対象が違う","条件が抜けている","数値・秒数が違う","効果が抜けている","効果名が違う","区切り方が違う","言い方を変えたい"];
+const LIMIT=300;
+let D,view=[],pos=0,ex=0,cur=null,dirty=false,queue=Promise.resolve();
+const stateOf=(g)=>g.status||(g.prev.length?"RE":"");
+const stateName={OK:"OK",NG:"NG",RE:"再確認","":"未確認"};
+const showErr=(m)=>{$("#err").textContent=m||"";$("#err").style.display=m?"block":"none"};
+
+async function load(){
+  const r=await fetch("/api/data"),d=await r.json();
+  if(!r.ok)throw new Error(d.error);
+  D=d;
+  D.groups.forEach((g)=>{
+    const names=[...new Set(g.refs.map(([s])=>D.skills[s].chara+" "+D.skills[s].name))].join(" ");
+    const [s,i]=g.refs[0],it=D.skills[s].items[i];
+    g.hay=(g.text_type+" "+g.label_type+" "+it.text+" "+it.label+" "+names).toLowerCase();
+  });
+  const fill=(sel,vals)=>{const e=$(sel),v=e.value;while(e.options.length>1)e.remove(1);[...new Set(vals)].filter(Boolean).sort().forEach((x)=>e.add(new Option(x,x)));e.value=v};
+  fill("#f-slot",D.groups.flatMap((g)=>g.slots));fill("#f-cat",D.groups.map((g)=>g.category));
+  showErr("");filter();
+}
+function filter(){
+  const st=$("#f-status").value,sl=$("#f-slot").value,ca=$("#f-cat").value,fl=$("#f-flag").value,q=$("#q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  view=D.groups.filter((g)=>{
+    const s=stateOf(g);
+    return (!st||(st==="todo"?s===""||s==="RE":st==="re"?s==="RE":st==="memo"?g.memo:s===st))
+      &&(!sl||g.slots.includes(sl))&&(!ca||g.category===ca)&&(!fl||g.flag===fl)
+      &&q.every((w)=>g.hay.includes(w)||g.memo.toLowerCase().includes(w));
+  });
+  if($("#f-sort").value==="chara")view.sort((a,b)=>a.refs[0][0]-b.refs[0][0]||a.refs[0][1]-b.refs[0][1]);
+  go(0);
+}
+function progress(){
+  const n={OK:0,NG:0,RE:0,"":0};let items=0,done=0;
+  D.groups.forEach((g)=>{n[stateOf(g)]++;items+=g.refs.length;if(g.status)done+=g.refs.length});
+  $("#prog").textContent=`OK ${n.OK}・NG ${n.NG}・再確認 ${n.RE}・未確認 ${n[""]}（全${items.toLocaleString()}項目の${(done/items*100).toFixed(1)}%を確認済み）`;
+}
+function list(){
+  const from=Math.max(0,Math.min(pos-50,view.length-LIMIT)),rows=view.slice(from,from+LIMIT);
+  $("#list").innerHTML=`<div class="row">${view.length.toLocaleString()}件中 ${view.length?from+1:0}〜${from+rows.length}件目を表示</div>`+rows.map((g,k)=>{
+    const [s,i]=g.refs[0],it=D.skills[s].items[i],st=stateOf(g);
+    return `<button class="row" data-i="${from+k}" aria-current="${from+k===pos}"><small><b class="${st}">${stateName[st]}</b>・${g.refs.length}件${g.flag?"・"+esc(g.flag):""}${g.memo?"・メモあり":""}</small><span>${esc(it.text)}</span></button>`}).join("");
+  $('#list [aria-current=true]')?.scrollIntoView({block:"nearest"});
+}
+// 原文の中で、今の項目に色を付け、どの項目にも入っていない部分に波線を引く
+function markRaw(sk,idx){
+  const own=new Array(sk.raw.length).fill(-1);let at=0;
+  sk.items.forEach((it,i)=>{
+    let p=sk.raw.indexOf(it.raw,at);if(p<0)p=sk.raw.indexOf(it.raw);if(p<0)return;
+    for(let k=p;k<p+it.raw.length;k++)if(own[k]<0||i===idx)own[k]=i;
+    at=p+it.raw.length;
+  });
+  let out="",i=0;
+  while(i<own.length){
+    let j=i;const kind=own[i]===idx?2:own[i]<0?0:1;
+    while(j<own.length&&(own[j]===idx?2:own[j]<0?0:1)===kind)j++;
+    const t=sk.raw.slice(i,j);
+    out+=kind===2?`<mark>${esc(t)}</mark>`:kind===0&&t.replace(/※[^※/（]*/g,(m)=>sk.note.includes(m.slice(1).trim().replace(/と$/,""))?"":m).replace(/（(?:スキル|アビリティ)レベル最大時）|[\s/／、,。・＆&とし且つかつさらに()（）]/g,"")?`<span class="miss" title="どの項目にも入っていない部分">${esc(t)}</span>`:esc(t);
+    i=j;
+  }
+  return out;
+}
+function detail(){
+  cur=view[pos]||null;dirty=false;
+  if(!cur){$("#detail").innerHTML="<p>この条件に合う項目はありません。上の絞り込みを変えてください。</p>";return}
+  const g=cur,[s,i]=g.refs[ex],sk=D.skills[s],it=sk.items[i],n=it.n,t=n.target||{},st=stateOf(g);
+  const f=[["モード",n.mode],["条件",[].concat(n.cond||[]).join("、")],["条件の確率",n.cond_prob],["対象",t.side&&[t.also_self?"自身＋":"",t.side,t.filter,t.count,t.select,t.exclude_self?"自身を除く":""].filter(Boolean).join(" ")],["カテゴリ",n.category],["効果",n.effect],["量",n.amount],["秒数",n.duration_s],["確率",n.prob],["補足",n.note],["全Excellent",it.tap.join("、")]].filter((x)=>x[1]);
+  $("#detail").innerHTML=`<div class="btns"><b>${pos+1} / ${view.length}</b><b class="${st}">${stateName[st]}</b><span class="sub">数値だけ違う同じ型 ${g.refs.length}件に効く</span>
+   ${g.refs.length>1?`<button data-ex="-1">前の例</button><span>${ex+1}/${g.refs.length}</span><button data-ex="1">次の例</button>`:""}</div>
+  <h2>原文（${esc(sk.chara)}［${esc(sk.sub)}］ ${esc(sk.slot)}「${esc(sk.name)}」）</h2><div class="raw">${markRaw(sk,i)}</div>
+  ${sk.note?`<div class="fields"><span><i>注記（項目とは別に保持）</i>${esc(sk.note)}</span></div>`:""}<h2>見比べる</h2><div class="pair"><b>原文</b><div>${esc(it.text)}</div><b>正規化</b><div>${esc(it.label)}</div></div>
+  <div class="fields">${f.map(([k,v])=>`<span><i>${k}</i>${esc(v)}</span>`).join("")}</div>
+  ${g.status?"":g.prev.map((p)=>`<div class="prev"><b>前回の判定: ${esc(p.status||"メモのみ")}</b>（${esc(p.updated_at)}）<br>${p.memo?"メモ: "+esc(p.memo)+"<br>":""}前の原文: ${esc(p.item_text)}<br>前の正規化: ${esc(p.label)}</div>`).join("")}
+  <div id="judge"><div class="btns"><button class="big OK" data-st="OK" aria-pressed="${g.status==="OK"}">OK（1）</button><button class="big NG" data-st="NG" aria-pressed="${g.status==="NG"}">NG（2）</button><button data-st="">未確認に戻す（0）</button><button data-go="-1">前へ（←）</button><button data-go="1">次へ（→）</button><span id="saved" class="sub" role="status"></span></div>
+  <div class="btns chips">${REASONS.map((r)=>`<button data-reason="${r}">${r}</button>`).join("")}</div>
+  <textarea id="memo" aria-label="メモ" placeholder="メモ（なぜだめか、どう直したいか）。Ctrl+Enter で保存して次へ">${esc(g.memo)}</textarea></div>
+  <h2>このスキルの全項目</h2><table><tr><th></th><th>原文</th><th>正規化</th></tr>${sk.items.map((x,k)=>`<tr class="${k===i?"cur":""}"><td>${k+1}</td><td>${esc(x.text)}</td><td>${esc(x.label)}</td></tr>`).join("")}</table>`;
+}
+function go(p){flush();pos=Math.max(0,Math.min(p,view.length-1));ex=0;progress();list();detail();$("#detail").scrollTop=0}
+// 保存は押した順に1つずつ。失敗したら元に戻して知らせる
+function save(g,status,memo){
+  const old={status:g.status,memo:g.memo},[s,i]=g.refs[g===cur?ex:0],sk=D.skills[s],it=sk.items[i];
+  g.status=status;g.memo=memo.trim();
+  const body=JSON.stringify({status,memo,item_text:it.text,label:it.label,character_cd:sk.cd,character_name:sk.chara,slot:sk.slot,skill_name:sk.name,text_type:g.text_type,label_type:g.label_type});
+  const job=queue.then(async()=>{
+    const r=await fetch("/api/check",{method:"POST",headers:{"Content-Type":"application/json"},body});
+    if(!r.ok)throw new Error((await r.json()).error);
+  });
+  queue=job.then(()=>{showErr("");if(g===cur&&$("#saved"))$("#saved").textContent="保存しました"},(e)=>{
+    Object.assign(g,old);progress();list();
+    showErr(`「${it.text}」の判定は保存されていません（${e.message==="Failed to fetch"?"アプリが止まっています。起動し直してください":e.message}）${memo?" メモ: "+memo:""}`);
+  });
+}
+function flush(){if(cur&&dirty){const m=$("#memo");dirty=false;if(m&&m.value.trim()!==cur.memo)save(cur,cur.status,m.value)}}
+function judge(st,next){
+  if(!cur)return;
+  dirty=false;save(cur,st,$("#memo").value);
+  if(next&&pos<view.length-1)go(pos+1);
+  else{const keep=ex;progress();list();detail();ex=keep}
+}
+$("#list").onclick=(e)=>{const b=e.target.closest("[data-i]");if(b)go(+b.dataset.i)};
+$("#detail").onclick=(e)=>{
+  const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+  if(d.st!==undefined){judge(d.st,d.st==="OK");if(d.st==="NG")$("#memo").focus()}
+  else if(d.go)go(pos+ +d.go);
+  else if(d.ex){flush();ex=(ex+ +d.ex+cur.refs.length)%cur.refs.length;detail()}
+  else if(d.reason){const m=$("#memo");m.value=(m.value.trim()?m.value.trim()+"\n":"")+d.reason+"：";dirty=true;if(cur.status!=="NG")judge("NG",false);const x=$("#memo");x.focus();x.setSelectionRange(x.value.length,x.value.length)}
+};
+$("#detail").addEventListener("input",(e)=>{if(e.target.id==="memo")dirty=true});
+$("#detail").addEventListener("change",(e)=>{if(e.target.id==="memo"){flush();list()}});
+document.addEventListener("keydown",(e)=>{
+  if(!D||e.isComposing)return;
+  if(e.target.id==="memo"){if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)){e.preventDefault();judge(cur.status||"NG",true);$("#memo")?.blur()}else if(e.key==="Escape")e.target.blur();return}
+  if(e.target.matches("input,select")||e.ctrlKey||e.metaKey||e.altKey)return;
+  const k=e.key;
+  if(k==="1")judge("OK",true);else if(k==="2"){judge("NG",false);$("#memo")?.focus()}else if(k==="0")judge("",false);
+  else if(k==="ArrowRight")go(pos+1);else if(k==="ArrowLeft")go(pos-1);else return;
+  e.preventDefault();
+});
+["#f-status","#f-slot","#f-cat","#f-flag","#f-sort"].forEach((s)=>$(s).onchange=()=>{flush();filter()});
+let timer;$("#q").oninput=()=>{clearTimeout(timer);timer=setTimeout(()=>{flush();filter()},200)};
+const start=()=>load().catch((e)=>showErr("データを読み込めません: "+e.message));
+$("#reload").onclick=()=>{flush();queue.then(()=>{cur=null;return start()})};
+window.addEventListener("beforeunload",()=>flush());
+start();
+</script></body></html>

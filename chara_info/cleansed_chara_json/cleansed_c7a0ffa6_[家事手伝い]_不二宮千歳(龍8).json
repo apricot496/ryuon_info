@@ -74,7 +74,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージ200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -82,9 +82,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -516,11 +516,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "BS・HACTで味方の特殊効果解除時に全味方のバトルスキルCTを6秒間20%加速",
      "normalized": {
-      "label": "〔BS・HAで味方〕全体：特殊効果解除",
+      "label": "〔BS・HAで味方の特殊効果解除時〕全体：BSのCT加速（6s）20%",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "BS・HAで味方"
+       "BS・HAで味方の特殊効果解除時"
       ],
       "cond_prob": "",
       "target": {
@@ -530,10 +530,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "特殊効果解除",
-      "amount": "",
-      "duration_s": "",
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "20%",
+      "duration_s": "6",
       "prob": "",
       "note": "",
       "rule_note": ""

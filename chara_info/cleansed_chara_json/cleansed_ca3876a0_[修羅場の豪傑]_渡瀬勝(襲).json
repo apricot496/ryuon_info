@@ -138,7 +138,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に敵のヒートゲージを500減少",
      "normalized": {
-      "label": "〔バトル開始時〕敵全体：ヒートゲージ減少 500",
+      "label": "〔バトル開始時〕敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -146,9 +146,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -171,10 +171,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "補助タイプの味方がBS・HACTで異なる状態異常・特殊効果を重ね掛けした際に狂乱が発生(※1回のスキルで複数の状態異常・特殊効果を付与しても狂乱は発動しない)",
      "normalized": {
-      "label": "補助タイプ：狂乱発生",
+      "label": "〔BS・HAで異なる状態異常・特殊効果を重ね掛けした際〕補助タイプ：狂乱発生",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "BS・HAで異なる状態異常・特殊効果を重ね掛けした際"
+      ],
       "cond_prob": "",
       "target": {
        "side": "味方",
@@ -312,7 +314,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチのバトル開始時に敵のヒートゲージを500減少",
      "normalized": {
-      "label": "〔ドンパチ時〕〔バトル開始時〕敵全体：ヒートゲージ減少 500",
+      "label": "〔ドンパチ時〕〔バトル開始時〕敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "ドンパチ時",
       "cond": [
@@ -320,9 +322,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -455,15 +457,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを300減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 300",
+      "label": "敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -859,7 +861,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のバトルスキルとヒートアクションの威力を60%低減",
      "normalized": {
-      "label": "敵：HA威力低減 60%",
+      "label": "敵：BS・HA威力低減 60%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -872,7 +874,7 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "HA威力低減",
+      "effect": "BS・HA威力低減",
       "amount": "60%",
       "duration_s": "",
       "prob": "",
@@ -1142,7 +1144,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成で敵がヒートアクション発動時35%の確率で味方のヒートゲージを500増加",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔敵がHA発動時(35%)〕全体：ヒートゲージ上昇 500",
+      "label": "〔ドンパチ迎撃時〕〔敵がHA発動時(35%)〕編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
@@ -1150,9 +1152,9 @@
       ],
       "cond_prob": "35",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -1221,11 +1223,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成のBS・HACTで敵が特殊効果解除時に敵全体のバトルスキルCTを5秒間30%減速",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔BS・HA〕敵全体：特殊効果解除",
+      "label": "〔ドンパチ迎撃時〕〔BS・HAで敵が特殊効果解除時〕敵全体：BSのCT減速（5s）30%",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
-       "BS・HA"
+       "BS・HAで敵が特殊効果解除時"
       ],
       "cond_prob": "",
       "target": {
@@ -1235,10 +1237,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "特殊効果解除",
-      "amount": "",
-      "duration_s": "",
+      "category": "CT",
+      "effect": "BSのCT減速",
+      "amount": "30%",
+      "duration_s": "5",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -1254,15 +1256,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを300減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 300",
+      "label": "敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

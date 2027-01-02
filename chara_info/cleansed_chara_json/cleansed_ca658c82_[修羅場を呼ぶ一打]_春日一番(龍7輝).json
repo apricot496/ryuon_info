@@ -138,7 +138,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージを200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -146,9 +146,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -248,7 +248,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に敵3体へ3.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵3体：BSのCT後退 4%",
+      "label": "〔ドンパチ・タイマン時〕敵3体：失神（3s）（BS/HAの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退）",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -260,10 +260,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "CT",
-      "effect": "BSのCT後退",
-      "amount": "4%",
-      "duration_s": "",
+      "category": "状態異常",
+      "effect": "失神",
+      "amount": "（BS/HAの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退）",
+      "duration_s": "3",
       "prob": "",
       "note": "",
       "rule_note": ""

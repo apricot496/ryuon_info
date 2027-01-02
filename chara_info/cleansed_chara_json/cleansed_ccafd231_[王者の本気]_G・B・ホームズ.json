@@ -237,13 +237,13 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "敵単体へ攻撃力200%で2連打と攻撃力の高い味方3体の会心威力を9秒間30%上昇",
+     "item_text": "敵単体へ攻撃力200%で2連打",
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力200%で2連打と攻撃力の高い味方3体の会心威力を9秒間30%上昇",
+     "item_text_filled": "敵単体へ攻撃力200%で2連打",
      "normalized": {
-      "label": "敵単体：会心威力上昇（9s）30%",
+      "label": "敵単体：攻撃 200%×2回",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -255,10 +255,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "ステータス",
-      "effect": "会心威力上昇",
-      "amount": "30%",
-      "duration_s": "9",
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "200%×2回",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -269,7 +269,40 @@
        "unit": "%",
        "excellent": "240",
        "source": "サイト太字"
+      }
+     ]
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃力の高い味方3体の会心威力を9秒間30%上昇",
+     "target": "攻撃力の高い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方3体の会心威力を9秒間30%上昇",
+     "normalized": {
+      "label": "3体(攻撃力高)：会心威力上昇（9s）30%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃力高",
+       "exclude_self": false
       },
+      "category": "ステータス",
+      "effect": "会心威力上昇",
+      "amount": "30%",
+      "duration_s": "9",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     },
+     "tap_values": [
       {
        "value": "30",
        "unit": "%",
@@ -297,13 +330,13 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "敵単体へ攻撃力218%で2連打と攻撃力の高い味方3体の会心威力を10秒間40%上昇",
+     "item_text": "敵単体へ攻撃力218%で2連打",
      "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵単体へ攻撃力218%で2連打と攻撃力の高い味方3体の会心威力を10秒間40%上昇",
+     "item_text_filled": "敵単体へ攻撃力218%で2連打",
      "normalized": {
-      "label": "敵単体：会心威力上昇（10s）40%",
+      "label": "敵単体：攻撃 218%×2回",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -315,10 +348,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "ステータス",
-      "effect": "会心威力上昇",
-      "amount": "40%",
-      "duration_s": "10",
+      "category": "攻撃",
+      "effect": "攻撃",
+      "amount": "218%×2回",
+      "duration_s": "",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -329,7 +362,40 @@
        "unit": "%",
        "excellent": "261.6",
        "source": "サイト太字"
+      }
+     ]
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "攻撃力の高い味方3体の会心威力を10秒間40%上昇",
+     "target": "攻撃力の高い味方3体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "攻撃力の高い味方3体の会心威力を10秒間40%上昇",
+     "normalized": {
+      "label": "3体(攻撃力高)：会心威力上昇（10s）40%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃力高",
+       "exclude_self": false
       },
+      "category": "ステータス",
+      "effect": "会心威力上昇",
+      "amount": "40%",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     },
+     "tap_values": [
       {
        "value": "10",
        "unit": "秒",

@@ -89,14 +89,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "【タイマン専用】連撃数5ごとに東城会特性の味方のHP20%回復",
      "normalized": {
-      "label": "〔タイマン時〕（戦闘外）：HP回復 20%",
+      "label": "〔タイマン時〕〔連撃数5ごと〕東城会：HP回復 20%",
       "unresolved": false,
       "mode": "タイマン時",
-      "cond": [],
+      "cond": [
+       "連撃数5ごと"
+      ],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "味方",
+       "filter": "東城会",
        "count": "",
        "select": "",
        "exclude_self": false
@@ -120,14 +122,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "連撃数5ごとに東城会特性の味方の攻撃力10%上昇",
      "normalized": {
-      "label": "（戦闘外）：攻撃力上昇 10%",
+      "label": "〔連撃数5ごと〕東城会：攻撃力上昇 10%",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "連撃数5ごと"
+      ],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "味方",
+       "filter": "東城会",
        "count": "",
        "select": "",
        "exclude_self": false
@@ -320,7 +324,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵単体へ防御力無視で攻撃力200%攻撃",
      "normalized": {
-      "label": "敵単体：攻撃 200%",
+      "label": "敵単体：防御力無視攻撃 200%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -333,7 +337,7 @@
        "exclude_self": false
       },
       "category": "攻撃",
-      "effect": "攻撃",
+      "effect": "防御力無視攻撃",
       "amount": "200%",
       "duration_s": "",
       "prob": "",
@@ -413,7 +417,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵単体へ防御力無視で攻撃力300%攻撃",
      "normalized": {
-      "label": "敵単体：攻撃 300%",
+      "label": "敵単体：防御力無視攻撃 300%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -426,7 +430,7 @@
        "exclude_self": false
       },
       "category": "攻撃",
-      "effect": "攻撃",
+      "effect": "防御力無視攻撃",
       "amount": "300%",
       "duration_s": "",
       "prob": "",

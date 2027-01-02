@@ -460,11 +460,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマンで敵がBS・HACTでマイナス効果解除時に自身のバトルスキルCTを6秒間35%加速",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔敵がBS・HA〕自身：マイナス効果解除",
+      "label": "〔ドンパチ・タイマン時〕〔敵がBS・HAでマイナス効果解除時〕自身：BSのCT加速（6s）35%",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
-       "敵がBS・HA"
+       "敵がBS・HAでマイナス効果解除時"
       ],
       "cond_prob": "",
       "target": {
@@ -474,10 +474,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "マイナス効果解除",
-      "amount": "",
-      "duration_s": "",
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "35%",
+      "duration_s": "6",
       "prob": "",
       "note": "",
       "rule_note": ""

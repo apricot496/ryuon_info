@@ -120,15 +120,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に敵のヒートゲージを200減少",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵全体：ヒートゲージ減少 200",
+      "label": "〔ドンパチ・タイマン時〕敵編成：ヒートゲージ減少 200",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -341,27 +341,29 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "ドンパチ・タイマン時にBS・HACTで敵の状態異常解除後に敵全体の攻撃力を4秒間15%減少",
-     "target": "BS・HACTで敵",
+     "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時にBS・HACTで敵の状態異常解除後に敵全体の攻撃力を4秒間15%減少",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕（戦闘外）：状態異常解除",
+      "label": "〔ドンパチ・タイマン時〕〔BS・HAで敵の状態異常解除後〕敵全体：攻撃力減少（4s）15%",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
-      "cond": [],
+      "cond": [
+       "BS・HAで敵の状態異常解除後"
+      ],
       "cond_prob": "",
       "target": {
-       "side": "",
+       "side": "敵",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "状態異常解除",
-      "amount": "",
-      "duration_s": "",
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "15%",
+      "duration_s": "4",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -377,15 +379,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵ヒートゲージ100減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 100",
+      "label": "敵編成：ヒートゲージ減少 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

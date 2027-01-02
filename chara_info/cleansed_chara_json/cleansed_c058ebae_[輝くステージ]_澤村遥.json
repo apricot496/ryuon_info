@@ -74,16 +74,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "HP50%以上の陽属性の味方(ボス除く)の防御力を60%上昇",
      "normalized": {
-      "label": "（戦闘外）：防御力上昇 60%",
+      "label": "陽属性(残HP50%以上)：防御力上昇 60%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "味方",
+       "filter": "陽属性",
        "count": "",
-       "select": "",
+       "select": "残HP50%以上",
        "exclude_self": false
       },
       "category": "ステータス",
@@ -312,7 +312,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "防御力が9%上昇（ドンパチ・救援イベント時は更に9%上昇）",
      "normalized": {
-      "label": "自身：防御力上昇 9%",
+      "label": "自身：防御力上昇 9% ／〔ドンパチ・救援イベント時〕さらに +9%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -330,7 +330,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "ドンパチ・救援イベント時",
+        "cond": "",
+        "amount": "9%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

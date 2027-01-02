@@ -74,7 +74,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に敵のヒートゲージを300減少",
      "normalized": {
-      "label": "〔バトル開始時〕敵全体：ヒートゲージ減少 300",
+      "label": "〔バトル開始時〕敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -82,9 +82,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -138,7 +138,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "回復タイプの味方の無敵が無敵(治癒)に変化(無敵に攻撃を受けた際に自身のHPを10%回復)",
      "normalized": {
-      "label": "回復タイプ：HP回復 10%",
+      "label": "回復タイプ：無敵→無敵(治癒) 被攻撃時HP10%回復",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -150,9 +150,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "回復",
-      "effect": "HP回復",
-      "amount": "10%",
+      "category": "プラス効果",
+      "effect": "無敵→無敵(治癒)",
+      "amount": "被攻撃時HP10%回復",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -202,15 +202,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを100減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 100",
+      "label": "敵編成：ヒートゲージ減少 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -279,7 +279,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時バトル開始時に敵のヒートゲージ300減少",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵全体：ヒートゲージ減少 300",
+      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
@@ -287,9 +287,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -343,7 +343,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊時に回復タイプの味方の無敵が無敵(治癒)に変化(無敵に攻撃を受けた際に自身のHPを10%回復)",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕回復タイプ：HP回復 10%",
+      "label": "〔ドンパチ迎撃時〕回復タイプ：無敵→無敵(治癒) 被攻撃時HP10%回復",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [],
@@ -355,9 +355,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "回復",
-      "effect": "HP回復",
-      "amount": "10%",
+      "category": "プラス効果",
+      "effect": "無敵→無敵(治癒)",
+      "amount": "被攻撃時HP10%回復",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -374,7 +374,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチで自身回復時に回復タイプの味方に5.0秒間無敵(2回)",
      "normalized": {
-      "label": "〔ドンパチ時〕〔自身回復時〕回復タイプ：無敵 2回",
+      "label": "〔ドンパチ時〕〔自身回復時〕回復タイプ：無敵（5s）2回",
       "unresolved": false,
       "mode": "ドンパチ時",
       "cond": [
@@ -391,7 +391,7 @@
       "category": "プラス効果",
       "effect": "無敵",
       "amount": "2回",
-      "duration_s": "",
+      "duration_s": "5",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -407,15 +407,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージ100減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 100",
+      "label": "敵編成：ヒートゲージ減少 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -1021,7 +1021,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成時に味方の無敵がBS・HACTで解除されたとき味方のヒートゲージを500増加",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔味方の無敵がBS・HAで解除された時〕全体：ヒートゲージ上昇 500",
+      "label": "〔ドンパチ迎撃時〕〔味方の無敵がBS・HAで解除された時〕編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
@@ -1029,9 +1029,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

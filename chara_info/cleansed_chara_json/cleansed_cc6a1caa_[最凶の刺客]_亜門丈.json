@@ -43,9 +43,9 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "HP50%以上の時自身に貫通付与(究極闘技時)",
      "normalized": {
-      "label": "〔残HP50%以上時〕自身：貫通付与",
+      "label": "〔究極闘技時〕〔残HP50%以上時〕自身：貫通付与",
       "unresolved": false,
-      "mode": "",
+      "mode": "究極闘技時",
       "cond": [
        "残HP50%以上時"
       ],
@@ -162,18 +162,55 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "自身へ18.0秒間の挑発と無敵(受ける攻撃を3回まで無効)",
+     "item_text": "自身へ18.0秒間の挑発",
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ18.0秒間の挑発と無敵(受ける攻撃を3回まで無効)",
+     "item_text_filled": "自身へ18.0秒間の挑発",
      "normalized": {
-      "label": "〔自身へ18.0秒間の挑発と〕自身：無敵 3回",
+      "label": "自身：挑発（18s）",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "自身へ18.0秒間の挑発と"
-      ],
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発",
+      "amount": "",
+      "duration_s": "18",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     },
+     "tap_values": [
+      {
+       "value": "18.0",
+       "unit": "秒",
+       "excellent": "21.6",
+       "source": "サイト太字"
+      }
+     ]
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "無敵(受ける攻撃を3回まで無効)",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ無敵(受ける攻撃を3回まで無効)",
+     "normalized": {
+      "label": "自身：無敵 3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -190,14 +227,7 @@
       "note": "",
       "rule_note": ""
      },
-     "tap_values": [
-      {
-       "value": "18.0",
-       "unit": "秒",
-       "excellent": "21.6",
-       "source": "サイト太字"
-      }
-     ]
+     "tap_values": []
     }
    ]
   },

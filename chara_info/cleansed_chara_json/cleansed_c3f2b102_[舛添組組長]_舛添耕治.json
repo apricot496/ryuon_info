@@ -83,11 +83,11 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "敵3体の回避率を10.0秒間30.0%低下と敵全体へ70%で打撲(10.0秒間に1500ダメージ)",
+     "item_text": "敵3体の回避率を10.0秒間30.0%低下",
      "target": "敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵3体の回避率を10.0秒間30.0%低下と敵全体へ70%で打撲(10.0秒間に1500ダメージ)",
+     "item_text_filled": "敵3体の回避率を10.0秒間30.0%低下",
      "normalized": {
       "label": "敵3体：回避率減少（10s）30%",
       "unresolved": false,
@@ -106,6 +106,37 @@
       "amount": "30%",
       "duration_s": "10",
       "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "敵全体へ70%で打撲(10.0秒間に1500ダメージ)",
+     "target": "敵全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "敵全体へ70%で打撲(10.0秒間に1500ダメージ)",
+     "normalized": {
+      "label": "敵全体：打撲 （10.0秒間に1500ダメージ） (70%)",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "全体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "打撲",
+      "amount": "（10.0秒間に1500ダメージ）",
+      "duration_s": "",
+      "prob": "70",
       "note": "",
       "rule_note": ""
      }

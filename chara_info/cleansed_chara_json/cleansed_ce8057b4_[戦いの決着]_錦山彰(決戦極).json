@@ -160,13 +160,13 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "攻撃力の高い敵3体の攻撃力を7秒間30%低下と自身へ再起(致死ダメージ時HP50%復帰)",
+     "item_text": "攻撃力の高い敵3体の攻撃力を7秒間30%低下",
      "target": "攻撃力の高い敵3体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃力の高い敵3体の攻撃力を7秒間30%低下と自身へ再起(致死ダメージ時HP50%復帰)",
+     "item_text_filled": "攻撃力の高い敵3体の攻撃力を7秒間30%低下",
      "normalized": {
-      "label": "敵3体(攻撃力高)：再起 HP50%",
+      "label": "敵3体(攻撃力高)：攻撃力減少（7s）30%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -178,10 +178,10 @@
        "select": "攻撃力高",
        "exclude_self": false
       },
-      "category": "プラス効果",
-      "effect": "再起",
-      "amount": "HP50%",
-      "duration_s": "",
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "30%",
+      "duration_s": "7",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -192,7 +192,40 @@
        "unit": "%",
        "excellent": "36",
        "source": "サイト太字"
+      }
+     ]
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "自身へ再起(致死ダメージ時HP50%復帰)",
+     "target": "自身",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ再起(致死ダメージ時HP50%復帰)",
+     "normalized": {
+      "label": "自身：再起 HP50%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
       },
+      "category": "プラス効果",
+      "effect": "再起",
+      "amount": "HP50%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     },
+     "tap_values": [
       {
        "value": "50",
        "unit": "%",

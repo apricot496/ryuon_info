@@ -74,7 +74,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージ200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -82,9 +82,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -456,15 +456,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のBS・HACTのヒートゲージ減少を200低減",
      "normalized": {
-      "label": "全体：被ヒートゲージ減少（敵BS・HA）の軽減 200",
+      "label": "編成：被ヒートゲージ減少（敵BS・HA）の軽減 200",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

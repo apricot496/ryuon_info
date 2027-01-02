@@ -74,13 +74,13 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "迎撃部隊編成時にBS・HACTで味方の状態異常解除",
      "normalized": {
-      "label": "〔迎撃時〕（戦闘外）：状態異常解除",
+      "label": "〔迎撃時〕味方：状態異常解除",
       "unresolved": false,
       "mode": "迎撃時",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
+       "side": "味方",
        "filter": "",
        "count": "",
        "select": "",
@@ -105,10 +105,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "特殊効果解除時に回復タイプの味方に12.0秒間の無敵(受ける攻撃を4回まで無効)",
      "normalized": {
-      "label": "回復タイプ：特殊効果解除",
+      "label": "〔特殊効果解除時〕回復タイプ：無敵（12s）4回",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "特殊効果解除時"
+      ],
       "cond_prob": "",
       "target": {
        "side": "味方",
@@ -117,10 +119,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "特殊効果解除",
-      "amount": "",
-      "duration_s": "",
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "4回",
+      "duration_s": "12",
       "prob": "",
       "note": "",
       "rule_note": ""

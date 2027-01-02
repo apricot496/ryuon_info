@@ -223,7 +223,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "防御力が7%上昇（ドンパチ・救援イベント時は更に6%上昇）",
      "normalized": {
-      "label": "自身：防御力上昇 7%",
+      "label": "自身：防御力上昇 7% ／〔ドンパチ・救援イベント時〕さらに +6%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -241,7 +241,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "ドンパチ・救援イベント時",
+        "cond": "",
+        "amount": "6%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

@@ -151,16 +151,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時にCTが高い異性の敵3体へ7.0秒間の魅了",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕（戦闘外）：魅了（7s）",
+      "label": "〔ドンパチ・タイマン時〕敵[異性]3体(BSのCT高)：魅了（7s）",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
-       "count": "",
-       "select": "",
+       "side": "敵",
+       "filter": "異性",
+       "count": "3体",
+       "select": "BSのCT高",
        "exclude_self": false
       },
       "category": "状態異常",
@@ -275,7 +275,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身へ被ダメージの70%を蓄積(BSで攻撃時に蓄積量分を固定ダメージ追撃)",
      "normalized": {
-      "label": "自身：蓄積 70%",
+      "label": "自身：蓄積 70% ＋原文「(BSで攻撃時に蓄積量分を固定ダメージ追撃)」",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -293,7 +293,8 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "leftover": "(BSで攻撃時に蓄積量分を固定ダメージ追撃)"
      },
      "tap_values": []
     }

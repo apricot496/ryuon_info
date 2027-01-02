@@ -268,7 +268,7 @@ src AS (  -- 常時効果の出どころ：アビリティ全員分＋リーダ�
               THEN least(greatest(coalesce(t.ex_stage, 99) - sk.ex_before, 0), sk.level) END AS ex_lv,
          sk.level AS skill_lv,
          (e.scope = '戦闘外') AS off_field,
-         (e.effect LIKE '%ヒートゲージ%' AND (e.side = '自身' OR e.side LIKE '味方%')) AS shared_gauge  -- ヒートゲージは陣営で1本
+         (e.side = '編成' OR e.effect LIKE '%ヒートゲージ%' AND (e.side = '自身' OR e.side LIKE '味方%')) AS shared_gauge  -- ヒートゲージは陣営で1本
   FROM team t JOIN sk ON sk.form = t.form AND sk.pos = t.pos AND sk.rn = 1
   JOIN fact_effect e ON e.skill_id = sk.skill_id
   WHERE (sk.slot_group = 'アビリティ' OR (sk.slot_group = 'リーダースキル' AND t.pos = 1)

@@ -107,7 +107,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に補助タイプの味方への魅了と麻痺を無効",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕補助タイプ：麻痺無効",
+      "label": "〔ドンパチ・タイマン時〕補助タイプ：魅了・麻痺無効",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -120,7 +120,7 @@
        "exclude_self": false
       },
       "category": "耐性",
-      "effect": "麻痺無効",
+      "effect": "魅了・麻痺無効",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -479,7 +479,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体の挑発・かばう・カウンター解除",
      "normalized": {
-      "label": "敵全体：カウンター解除",
+      "label": "敵全体：挑発・かばう・カウンター解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -492,7 +492,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "カウンター解除",
+      "effect": "挑発・かばう・カウンター解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -826,20 +826,22 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "ドンパチの襲撃部隊編成で被状態異常直後に全味方の状態異常回復",
-     "target": "ドンパチの襲撃部隊編成で被状態異常直後に全味方",
+     "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの襲撃部隊編成で被状態異常直後に全味方の状態異常回復",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕（戦闘外）：状態異常回復",
+      "label": "〔ドンパチ襲撃時〕〔被状態異常直後〕全体：状態異常回復",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
-      "cond": [],
+      "cond": [
+       "被状態異常直後"
+      ],
       "cond_prob": "",
       "target": {
-       "side": "",
+       "side": "味方",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },
@@ -857,20 +859,20 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "8秒間の状態異常予防(状態異常を2回まで無効)",
-     "target": "ドンパチの襲撃部隊編成で被状態異常直後に全味方",
+     "target": "全味方",
      "target_source": "引継",
      "battle_scope": "戦闘内",
-     "item_text_filled": "ドンパチの襲撃部隊編成で被状態異常直後に全味方に8秒間の状態異常予防(状態異常を2回まで無効)",
+     "item_text_filled": "全味方に8秒間の状態異常予防(状態異常を2回まで無効)",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕（戦闘外）：状態異常予防（8s）2回",
+      "label": "全体：状態異常予防（8s）2回",
       "unresolved": false,
-      "mode": "ドンパチ襲撃時",
+      "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
+       "side": "味方",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },
@@ -1216,13 +1218,13 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "連撃数を30加算",
      "normalized": {
-      "label": "（戦闘外）：連撃数加算 +30",
+      "label": "編成：連撃数加算 +30",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
+       "side": "編成",
        "filter": "",
        "count": "",
        "select": "",

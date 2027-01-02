@@ -138,7 +138,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージを200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -146,9 +146,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -217,15 +217,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージを陽属性の味方人数×80増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 80×陽属性の味方人数",
+      "label": "編成：ヒートゲージ上昇 80×陽属性の味方人数",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -356,7 +356,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体の無敵・カウンター解除",
      "normalized": {
-      "label": "敵全体：カウンター解除",
+      "label": "敵全体：無敵・カウンター解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -369,7 +369,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "カウンター解除",
+      "effect": "無敵・カウンター解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -550,15 +550,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のBS・HACTのヒートゲージ減少を100低減",
      "normalized": {
-      "label": "全体：被ヒートゲージ減少（敵BS・HA）の軽減 100",
+      "label": "編成：被ヒートゲージ減少（敵BS・HA）の軽減 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

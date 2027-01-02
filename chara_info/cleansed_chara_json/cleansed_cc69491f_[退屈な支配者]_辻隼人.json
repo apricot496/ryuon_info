@@ -328,7 +328,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵の混乱異常者数×1900の固定ダメージで敵全体に追撃",
      "normalized": {
-      "label": "敵：固定ダメージ 1900",
+      "label": "敵全体：固定ダメージ 1900×敵の混乱異常者数",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -336,13 +336,13 @@
       "target": {
        "side": "敵",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },
       "category": "攻撃",
       "effect": "固定ダメージ",
-      "amount": "1900",
+      "amount": "1900×敵の混乱異常者数",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -421,7 +421,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵の混乱異常者数×2200の固定ダメージで敵全体に追撃",
      "normalized": {
-      "label": "敵：固定ダメージ 2200",
+      "label": "敵全体：固定ダメージ 2200×敵の混乱異常者数",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -429,13 +429,13 @@
       "target": {
        "side": "敵",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },
       "category": "攻撃",
       "effect": "固定ダメージ",
-      "amount": "2200",
+      "amount": "2200×敵の混乱異常者数",
       "duration_s": "",
       "prob": "",
       "note": "",

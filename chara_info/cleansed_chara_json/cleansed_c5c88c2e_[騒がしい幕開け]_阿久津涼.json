@@ -558,7 +558,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "会心率が7.0%上昇（ドンパチ・救援イベント時は更に6.0%上昇）",
      "normalized": {
-      "label": "自身：会心率上昇 7%",
+      "label": "自身：会心率上昇 7% ／〔ドンパチ・救援イベント時〕さらに +6%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -576,7 +576,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "ドンパチ・救援イベント時",
+        "cond": "",
+        "amount": "6%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

@@ -131,7 +131,8 @@ export function exStageLabel(ch, stage) {
 }
 
 // ヒートゲージは陣営共通（味方・自身のヒートゲージ増減は編成全体の効果として扱う）
-export const isSharedGauge = (e) => /ヒートゲージ/.test(e.effect) && (e.side === "自身" || e.side.startsWith("味方"));
+// 対象が「編成」のもの（ヒートゲージの増減・連撃数加算）も同じ
+export const isSharedGauge = (e) => e.side === "編成" || /ヒートゲージ/.test(e.effect) && (e.side === "自身" || e.side.startsWith("味方"));
 const howOf = (e) => (e.cond || e.cond_prob ? "条件付き" : e.duration_s ? "時限" : "");
 
 // 返り値: members[i] = { ch, passive: [{e, from, how}], active: [...] }

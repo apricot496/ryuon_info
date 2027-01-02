@@ -437,11 +437,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "BS・HACTで味方の特殊効果解除時に攻撃タイプ優先で味方1体のバトルスキルCTを40%進行",
      "normalized": {
-      "label": "〔BS・HAで味方〕1体(攻撃タイプ優先)：特殊効果解除",
+      "label": "〔BS・HAで味方の特殊効果解除時〕1体(攻撃タイプ優先)：BSのCT進行 40%",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "BS・HAで味方"
+       "BS・HAで味方の特殊効果解除時"
       ],
       "cond_prob": "",
       "target": {
@@ -451,9 +451,9 @@
        "select": "攻撃タイプ優先",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "特殊効果解除",
-      "amount": "",
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "40%",
       "duration_s": "",
       "prob": "",
       "note": "",

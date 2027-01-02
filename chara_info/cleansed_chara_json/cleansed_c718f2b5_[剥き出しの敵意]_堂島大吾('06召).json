@@ -397,18 +397,48 @@
      "item_no": 3,
      "group_no": "3",
      "depends_on": "",
-     "item_text": "自身に6.0秒間の挑発と無敵(受ける攻撃を3回まで無効)",
+     "item_text": "自身に6.0秒間の挑発",
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身に6.0秒間の挑発と無敵(受ける攻撃を3回まで無効)",
+     "item_text_filled": "自身に6.0秒間の挑発",
      "normalized": {
-      "label": "〔自身に6.0秒間の挑発と〕自身：無敵 3回",
+      "label": "自身：挑発（6s）",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "自身に6.0秒間の挑発と"
-      ],
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     },
+     "tap_values": []
+    },
+    {
+     "item_no": 4,
+     "group_no": "3",
+     "depends_on": "",
+     "item_text": "無敵(受ける攻撃を3回まで無効)",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身に無敵(受ける攻撃を3回まで無効)",
+     "normalized": {
+      "label": "自身：無敵 3回",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "自身",

@@ -205,7 +205,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "残HPの低い敵2体へ強壮状態の味方人数×攻撃力100%追撃",
      "normalized": {
-      "label": "敵2体(残HP低)：追撃 100%",
+      "label": "敵2体(残HP低)：追撃 100%×強壮状態の味方人数",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -219,7 +219,7 @@
       },
       "category": "攻撃",
       "effect": "追撃",
-      "amount": "100%",
+      "amount": "100%×強壮状態の味方人数",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -382,12 +382,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "東京卍會の特性を持つ味方へ強壮状態の味方人数×1%攻撃力を上昇",
      "normalized": {
-      "label": "〔東京卍會〕東京卍會：攻撃力上昇 1%×の特性を持つ味方へ強壮状態の味方人数",
+      "label": "東京卍會：攻撃力上昇 1%×強壮状態の味方人数",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "東京卍會"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "味方",
@@ -398,7 +396,7 @@
       },
       "category": "ステータス",
       "effect": "攻撃力上昇",
-      "amount": "1%×の特性を持つ味方へ強壮状態の味方人数",
+      "amount": "1%×強壮状態の味方人数",
       "duration_s": "",
       "prob": "",
       "note": "",

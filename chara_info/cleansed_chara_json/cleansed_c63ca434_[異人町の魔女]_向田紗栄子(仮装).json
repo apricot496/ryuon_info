@@ -130,20 +130,22 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "敵の混乱者数1体につき味方全体の攻撃力・速度を8秒間10%上昇",
-     "target": "敵",
+     "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "敵の混乱者数1体につき味方全体の攻撃力・速度を8秒間10%上昇",
      "normalized": {
-      "label": "敵：攻撃力・速度上昇（8s）10%",
+      "label": "〔敵の混乱者数1体につき〕全体：攻撃力・速度上昇（8s）10%",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "敵の混乱者数1体につき"
+      ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "味方",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },

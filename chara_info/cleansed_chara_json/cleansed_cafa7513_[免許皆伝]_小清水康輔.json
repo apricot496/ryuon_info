@@ -544,12 +544,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自パーティの体属性キャラクター1体につき会心時の攻撃力を6%上昇",
      "normalized": {
-      "label": "〔自パーティの体属性キャラクター1体につき会心時〕自身：攻撃力上昇 6%",
+      "label": "自身：会心時の攻撃力上昇 6%×体属性の味方人数",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "自パーティの体属性キャラクター1体につき会心時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -559,8 +557,8 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "攻撃力上昇",
-      "amount": "6%",
+      "effect": "会心時の攻撃力上昇",
+      "amount": "6%×体属性の味方人数",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -592,12 +590,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自パーティの体属性キャラクター1体につき会心時の攻撃力を10%上昇",
      "normalized": {
-      "label": "〔自パーティの体属性キャラクター1体につき会心時〕自身：攻撃力上昇 10%",
+      "label": "自身：会心時の攻撃力上昇 10%×体属性の味方人数",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "自パーティの体属性キャラクター1体につき会心時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -607,8 +603,8 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "攻撃力上昇",
-      "amount": "10%",
+      "effect": "会心時の攻撃力上昇",
+      "amount": "10%×体属性の味方人数",
       "duration_s": "",
       "prob": "",
       "note": "",

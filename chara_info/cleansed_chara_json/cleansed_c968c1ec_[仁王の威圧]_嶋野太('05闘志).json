@@ -554,11 +554,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの襲撃部隊編成時にBS・HACTで味方の特殊効果解除時に自身の攻撃力を5秒間25%上昇",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕〔BS・HAで味方〕自身：特殊効果解除",
+      "label": "〔ドンパチ襲撃時〕〔BS・HAで味方の特殊効果解除時〕自身：攻撃力上昇（5s）25%",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
       "cond": [
-       "BS・HAで味方"
+       "BS・HAで味方の特殊効果解除時"
       ],
       "cond_prob": "",
       "target": {
@@ -568,10 +568,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "特殊効果解除",
-      "amount": "",
-      "duration_s": "",
+      "category": "ステータス",
+      "effect": "攻撃力上昇",
+      "amount": "25%",
+      "duration_s": "5",
       "prob": "",
       "note": "",
       "rule_note": ""

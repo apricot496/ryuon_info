@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "防御タイプの味方が付与するBS・HACTの反射の与ダメージを10%強化",
      "normalized": {
-      "label": "防御タイプ：反射ダメージ増加（BS・HA） 10%",
+      "label": "防御タイプ：反射ダメージ増加（BS・HA） 10% ＋原文「付与する」",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -61,7 +61,8 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "leftover": "付与する"
      }
     }
    ]
@@ -338,12 +339,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に自身の反射はプラス効果解除の効果を受けない",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔自身の反射〕自身：プラス効果解除",
+      "label": "〔ドンパチ・タイマン時〕自身：プラス効果解除無効（反射）",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
-      "cond": [
-       "自身の反射"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -352,8 +351,8 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "プラス効果解除",
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（反射）",
       "amount": "",
       "duration_s": "",
       "prob": "",

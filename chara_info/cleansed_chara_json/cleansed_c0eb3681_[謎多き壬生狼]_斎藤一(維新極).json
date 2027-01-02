@@ -151,15 +151,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方全体のヒートゲージを100増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 100",
+      "label": "編成：ヒートゲージ上昇 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -197,7 +197,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体の無敵・再起解除",
      "normalized": {
-      "label": "敵全体：再起解除",
+      "label": "敵全体：無敵・再起解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -210,7 +210,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "再起解除",
+      "effect": "無敵・再起解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -283,7 +283,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の状態異常を除く相手へのダメージを10%増幅(和服と維新の特性を持つ味方は+5%増幅)",
      "normalized": {
-      "label": "全体：ダメージ増幅 10%",
+      "label": "全体：ダメージ増幅 10% ／和服と維新：さらに +5%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -301,7 +301,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "和服と維新",
+        "mode": "",
+        "cond": "",
+        "amount": "5%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

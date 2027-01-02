@@ -107,15 +107,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージ200増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 200",
+      "label": "編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -356,15 +356,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージを300増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 300",
+      "label": "編成：ヒートゲージ上昇 300",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -410,7 +410,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体の再起・カウンター解除",
      "normalized": {
-      "label": "敵全体：カウンター解除",
+      "label": "敵全体：再起・カウンター解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -423,7 +423,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "カウンター解除",
+      "effect": "再起・カウンター解除",
       "amount": "",
       "duration_s": "",
       "prob": "",

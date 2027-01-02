@@ -243,16 +243,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "出血中の敵優先で敵2体へ攻撃力150%で2回の連打攻撃",
      "normalized": {
-      "label": "敵[出血中]：攻撃 150%×2回",
+      "label": "敵2体(出血中優先)：攻撃 150%×2回",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
        "side": "敵",
-       "filter": "出血中",
-       "count": "",
-       "select": "",
+       "filter": "",
+       "count": "2体",
+       "select": "出血中優先",
        "exclude_self": false
       },
       "category": "攻撃",
@@ -336,16 +336,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "出血中の敵優先で敵2体へ攻撃力200%で2回の連打攻撃",
      "normalized": {
-      "label": "敵[出血中]：攻撃 200%×2回",
+      "label": "敵2体(出血中優先)：攻撃 200%×2回",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
        "side": "敵",
-       "filter": "出血中",
-       "count": "",
-       "select": "",
+       "filter": "",
+       "count": "2体",
+       "select": "出血中優先",
        "exclude_self": false
       },
       "category": "攻撃",

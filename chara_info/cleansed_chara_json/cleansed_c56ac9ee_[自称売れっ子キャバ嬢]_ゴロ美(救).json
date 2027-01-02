@@ -269,7 +269,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "男性の敵単体へ防御力無視で攻撃力300%追撃",
      "normalized": {
-      "label": "敵[男性]単体：追撃 300%",
+      "label": "敵[男性]単体：防御力無視追撃 300%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -282,7 +282,7 @@
        "exclude_self": false
       },
       "category": "攻撃",
-      "effect": "追撃",
+      "effect": "防御力無視追撃",
       "amount": "300%",
       "duration_s": "",
       "prob": "",
@@ -401,7 +401,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "男性の敵へ防御力無視で攻撃力300%追撃",
      "normalized": {
-      "label": "敵[男性]：追撃 300%",
+      "label": "敵[男性]：防御力無視追撃 300%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -414,7 +414,7 @@
        "exclude_self": false
       },
       "category": "攻撃",
-      "effect": "追撃",
+      "effect": "防御力無視追撃",
       "amount": "300%",
       "duration_s": "",
       "prob": "",
@@ -532,15 +532,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のBS・HACTのヒートゲージ減少を100低減",
      "normalized": {
-      "label": "全体：被ヒートゲージ減少（敵BS・HA）の軽減 100",
+      "label": "編成：被ヒートゲージ減少（敵BS・HA）の軽減 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

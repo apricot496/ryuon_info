@@ -166,7 +166,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵3体へ防御力無視で攻撃力308%攻撃",
      "normalized": {
-      "label": "敵3体：攻撃 308%",
+      "label": "敵3体：防御力無視攻撃 308%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -179,7 +179,7 @@
        "exclude_self": false
       },
       "category": "攻撃",
-      "effect": "攻撃",
+      "effect": "防御力無視攻撃",
       "amount": "308%",
       "duration_s": "",
       "prob": "",
@@ -268,7 +268,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃力が7%上昇（ドンパチ・救援イベント時は更に6%上昇）",
      "normalized": {
-      "label": "自身：攻撃力上昇 7%",
+      "label": "自身：攻撃力上昇 7% ／〔ドンパチ・救援イベント時〕さらに +6%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -286,7 +286,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "ドンパチ・救援イベント時",
+        "cond": "",
+        "amount": "6%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

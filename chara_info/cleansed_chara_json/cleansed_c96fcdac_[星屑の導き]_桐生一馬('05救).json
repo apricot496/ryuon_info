@@ -454,11 +454,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ヒートゲージ3以下のとき自身のヒートアクションの攻撃力を20%上昇",
      "normalized": {
-      "label": "〔ヒートゲージ3以下のとき自身のHA〕自身：攻撃力上昇 20%",
+      "label": "〔ヒートゲージ3以下時〕自身：HAの攻撃力上昇 20%",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "ヒートゲージ3以下のとき自身のHA"
+       "ヒートゲージ3以下時"
       ],
       "cond_prob": "",
       "target": {
@@ -469,7 +469,7 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "攻撃力上昇",
+      "effect": "HAの攻撃力上昇",
       "amount": "20%",
       "duration_s": "",
       "prob": "",
@@ -566,15 +566,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージ60増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 60",
+      "label": "編成：ヒートゲージ上昇 60",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

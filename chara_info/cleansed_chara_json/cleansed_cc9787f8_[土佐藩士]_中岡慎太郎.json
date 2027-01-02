@@ -168,12 +168,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身に10秒間不死(60%で致死ダメージをHP1で耐える)",
      "normalized": {
-      "label": "〔自身に10秒間〕自身：不死 60%",
+      "label": "自身：不死（10s）60%",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "自身に10秒間"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -185,7 +183,7 @@
       "category": "プラス効果",
       "effect": "不死",
       "amount": "60%",
-      "duration_s": "",
+      "duration_s": "10",
       "prob": "",
       "note": "",
       "rule_note": ""

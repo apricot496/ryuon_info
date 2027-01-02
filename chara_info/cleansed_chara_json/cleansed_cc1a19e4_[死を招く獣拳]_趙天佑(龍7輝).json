@@ -138,7 +138,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "回復タイプの味方の無敵が無敵(治癒)に変化(無敵に攻撃を受けた際に自身のHPを10%回復)",
      "normalized": {
-      "label": "回復タイプ：HP回復 10%",
+      "label": "回復タイプ：無敵→無敵(治癒) 被攻撃時HP10%回復",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -150,9 +150,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "回復",
-      "effect": "HP回復",
-      "amount": "10%",
+      "category": "プラス効果",
+      "effect": "無敵→無敵(治癒)",
+      "amount": "被攻撃時HP10%回復",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -343,8 +343,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成時に回復タイプの味方の無敵が無敵(治癒10%)に変化",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕回復タイプ：（未対応）回復タイプの味方の無敵が無敵(治癒10%)に変化",
-      "unresolved": true,
+      "label": "〔ドンパチ迎撃時〕回復タイプ：無敵→無敵(治癒) 被攻撃時HP10%回復",
+      "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [],
       "cond_prob": "",
@@ -355,9 +355,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "プラス効果",
+      "effect": "無敵→無敵(治癒)",
+      "amount": "被攻撃時HP10%回復",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -996,7 +996,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)味方のヒートゲージを500増加",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔自身被状態異常時〕全体：ヒートゲージ上昇 500",
+      "label": "〔ドンパチ迎撃時〕〔自身被状態異常時〕編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
@@ -1004,9 +1004,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -1299,15 +1299,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを300減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 300",
+      "label": "敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

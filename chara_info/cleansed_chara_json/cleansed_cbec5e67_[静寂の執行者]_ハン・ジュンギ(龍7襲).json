@@ -138,12 +138,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "補助タイプの味方へカウンターはプラス効果解除の影響を受けない",
      "normalized": {
-      "label": "〔補助タイプ〕補助タイプ：プラス効果解除無効（カウンター）",
+      "label": "補助タイプ：プラス効果解除無効（カウンター）",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "補助タイプ"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "味方",
@@ -380,7 +378,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ時に味方全体の状態異常予防・再起解除",
      "normalized": {
-      "label": "〔ドンパチ時〕全体：再起解除",
+      "label": "〔ドンパチ時〕全体：状態異常予防・再起解除",
       "unresolved": false,
       "mode": "ドンパチ時",
       "cond": [],
@@ -393,7 +391,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "再起解除",
+      "effect": "状態異常予防・再起解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -528,15 +526,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のBS・HACTのヒートゲージ減少を100低減",
      "normalized": {
-      "label": "全体：被ヒートゲージ減少（敵BS・HA）の軽減 100",
+      "label": "編成：被ヒートゲージ減少（敵BS・HA）の軽減 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -730,7 +728,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの襲撃部隊編成時に敵のプラス効果がBS・HACTで解除されたとき味方のヒートゲージを200増加",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕〔敵のプラス効果がBS・HAで解除された時〕全体：ヒートゲージ上昇 200",
+      "label": "〔ドンパチ襲撃時〕〔敵のプラス効果がBS・HAで解除された時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
       "cond": [
@@ -738,9 +736,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

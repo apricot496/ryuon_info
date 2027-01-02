@@ -43,12 +43,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身の反射はプラス効果解除の効果を受けない",
      "normalized": {
-      "label": "〔自身の反射〕自身：プラス効果解除",
+      "label": "自身：プラス効果解除無効（反射）",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "自身の反射"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -57,8 +55,8 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "プラス効果解除",
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（反射）",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -184,12 +182,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に自身の反射はプラス効果解除の効果を受けない",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔自身の反射〕自身：プラス効果解除",
+      "label": "〔ドンパチ・タイマン時〕自身：プラス効果解除無効（反射）",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
-      "cond": [
-       "自身の反射"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -198,8 +194,8 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "プラス効果解除",
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（反射）",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -226,18 +222,47 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "自身へ10.0秒間の挑発と反射(被ダメージの60%を攻撃者へ反射)",
+     "item_text": "自身へ10.0秒間の挑発",
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ10.0秒間の挑発と反射(被ダメージの60%を攻撃者へ反射)",
+     "item_text_filled": "自身へ10.0秒間の挑発",
      "normalized": {
-      "label": "〔自身へ10.0秒間の挑発と〕自身：反射 60%",
+      "label": "自身：挑発（10s）",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "自身へ10.0秒間の挑発と"
-      ],
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発",
+      "amount": "",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "反射(被ダメージの60%を攻撃者へ反射)",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ反射(被ダメージの60%を攻撃者へ反射)",
+     "normalized": {
+      "label": "自身：反射 60%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -256,7 +281,7 @@
      }
     },
     {
-     "item_no": 2,
+     "item_no": 3,
      "group_no": "1",
      "depends_on": "",
      "item_text": "強壮(22000ダメージまでHP減少無効)",

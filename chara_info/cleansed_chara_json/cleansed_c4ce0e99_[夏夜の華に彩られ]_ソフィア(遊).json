@@ -391,7 +391,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の状態異常を除く相手へのダメージを8%増幅(女性の味方は+7%増幅)",
      "normalized": {
-      "label": "全体：ダメージ増幅 8%",
+      "label": "全体：ダメージ増幅 8% ／女性：さらに +7%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -409,7 +409,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "女性",
+        "mode": "",
+        "cond": "",
+        "amount": "7%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

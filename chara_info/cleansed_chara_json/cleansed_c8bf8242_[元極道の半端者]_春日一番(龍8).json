@@ -138,12 +138,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "補助タイプの味方へ再起はプラス効果解除の影響を受けない",
      "normalized": {
-      "label": "〔補助タイプ〕補助タイプ：プラス効果解除無効（再起）",
+      "label": "補助タイプ：プラス効果解除無効（再起）",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "補助タイプ"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "味方",
@@ -412,7 +410,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体の挑発・カウンター解除",
      "normalized": {
-      "label": "敵全体：カウンター解除",
+      "label": "敵全体：挑発・カウンター解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -425,7 +423,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "カウンター解除",
+      "effect": "挑発・カウンター解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -873,7 +871,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの襲撃部隊編成で通常攻撃時味方のヒートゲージを100増加",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕〔通常攻撃時〕全体：ヒートゲージ上昇 100",
+      "label": "〔ドンパチ襲撃時〕〔通常攻撃時〕編成：ヒートゲージ上昇 100",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
       "cond": [
@@ -881,9 +879,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -985,13 +983,13 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "連撃数を5加算",
      "normalized": {
-      "label": "（戦闘外）：連撃数加算 +5",
+      "label": "編成：連撃数加算 +5",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
+       "side": "編成",
        "filter": "",
        "count": "",
        "select": "",

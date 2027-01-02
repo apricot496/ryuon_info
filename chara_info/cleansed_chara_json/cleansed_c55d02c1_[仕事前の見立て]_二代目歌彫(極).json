@@ -135,17 +135,18 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身と男性の味方に8.0秒間の状態異常予防(状態異常を1回まで無効)",
      "normalized": {
-      "label": "自身：状態異常予防（8s）1回",
+      "label": "自身＋男性：状態異常予防（8s）1回",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "自身",
-       "filter": "",
+       "side": "味方",
+       "filter": "男性",
        "count": "",
        "select": "",
-       "exclude_self": false
+       "exclude_self": false,
+       "also_self": true
       },
       "category": "プラス効果",
       "effect": "状態異常予防",

@@ -375,7 +375,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方全体のバトルスキルCTを7.0秒間24%加速(回復タイプの味方は+12%加速)",
      "normalized": {
-      "label": "全体：BSのCT加速（7s）24%",
+      "label": "全体：BSのCT加速（7s）24% ／回復タイプ：さらに +12%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -393,7 +393,16 @@
       "duration_s": "7",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "回復タイプ",
+        "mode": "",
+        "cond": "",
+        "amount": "12%",
+        "replace": false
+       }
+      ]
      },
      "tap_values": [
       {

@@ -74,7 +74,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に敵のヒートゲージ500減少",
      "normalized": {
-      "label": "〔バトル開始時〕敵全体：ヒートゲージ減少 500",
+      "label": "〔バトル開始時〕敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -82,9 +82,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -186,7 +186,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマンのバトル開始時に敵のヒートゲージ500減少",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵全体：ヒートゲージ減少 500",
+      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
@@ -194,9 +194,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -602,12 +602,12 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "ドンパチ・タイマンで自身を除く味方が一人以上生存しているとき自身の戦闘不能直後に敵単体へ無属性で180000の貫通固定ダメージ",
-     "target": "自身",
+     "target": "敵単体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマンで自身を除く味方が一人以上生存しているとき自身の戦闘不能直後に敵単体へ無属性で180000の貫通固定ダメージ",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔自身を除く味方が一人以上生存しているとき自身の戦闘不能直後〕敵単体：貫通固定ダメージ 180000",
+      "label": "〔ドンパチ・タイマン時〕〔自身を除く味方が一人以上生存しているとき自身の戦闘不能直後〕敵単体：貫通固定ダメージ 180000（無属性）",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
@@ -623,7 +623,7 @@
       },
       "category": "攻撃",
       "effect": "貫通固定ダメージ",
-      "amount": "180000",
+      "amount": "180000（無属性）",
       "duration_s": "",
       "prob": "",
       "note": "",

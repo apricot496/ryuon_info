@@ -205,7 +205,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体へ80%でプラス効果を解除",
      "normalized": {
-      "label": "敵全体：プラス効果解除",
+      "label": "敵全体：プラス効果解除 (80%)",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -221,7 +221,7 @@
       "effect": "プラス効果解除",
       "amount": "",
       "duration_s": "",
-      "prob": "",
+      "prob": "80",
       "note": "",
       "rule_note": ""
      },
@@ -298,7 +298,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体へ80%でプラス効果を解除",
      "normalized": {
-      "label": "敵全体：プラス効果解除",
+      "label": "敵全体：プラス効果解除 (80%)",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -314,7 +314,7 @@
       "effect": "プラス効果解除",
       "amount": "",
       "duration_s": "",
-      "prob": "",
+      "prob": "80",
       "note": "",
       "rule_note": ""
      },
@@ -391,7 +391,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "防御力が7%上昇（ドンパチ・救援イベント時は更に6%上昇）",
      "normalized": {
-      "label": "自身：防御力上昇 7%",
+      "label": "自身：防御力上昇 7% ／〔ドンパチ・救援イベント時〕さらに +6%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -409,7 +409,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "ドンパチ・救援イベント時",
+        "cond": "",
+        "amount": "6%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

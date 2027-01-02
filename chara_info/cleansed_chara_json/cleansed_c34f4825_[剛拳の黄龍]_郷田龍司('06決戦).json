@@ -166,7 +166,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵ランダムに4回防御力無視で攻撃力300%攻撃",
      "normalized": {
-      "label": "敵(ランダム)：攻撃 300%",
+      "label": "敵(ランダム)：防御力無視攻撃 300%×4回",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -179,8 +179,8 @@
        "exclude_self": false
       },
       "category": "攻撃",
-      "effect": "攻撃",
-      "amount": "300%",
+      "effect": "防御力無視攻撃",
+      "amount": "300%×4回",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -298,7 +298,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージを200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -306,9 +306,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

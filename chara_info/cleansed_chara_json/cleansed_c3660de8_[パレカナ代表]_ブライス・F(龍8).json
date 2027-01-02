@@ -138,15 +138,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを200減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 200",
+      "label": "敵編成：ヒートゲージ減少 200",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -169,10 +169,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "補助タイプの味方がBS・HACTで異なる状態異常・特殊効果を重ね掛けした際に狂乱が発生(※1回のスキルで複数の状態異常・特殊効果を付与しても狂乱は発動しない)",
      "normalized": {
-      "label": "補助タイプ：狂乱発生",
+      "label": "〔BS・HAで異なる状態異常・特殊効果を重ね掛けした際〕補助タイプ：狂乱発生",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "BS・HAで異なる状態異常・特殊効果を重ね掛けした際"
+      ],
       "cond_prob": "",
       "target": {
        "side": "味方",
@@ -310,15 +312,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを200減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 200",
+      "label": "敵編成：ヒートゲージ減少 200",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -341,10 +343,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成時に補助タイプの味方がBS・HACTで異なる状態異常・特殊効果を重ね掛けした際に狂乱が発生(※1回のスキルで複数の状態異常・特殊効果を付与しても狂乱は発動しない)",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕補助タイプ：狂乱発生",
+      "label": "〔ドンパチ迎撃時〕〔BS・HAで異なる状態異常・特殊効果を重ね掛けした際〕補助タイプ：狂乱発生",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
-      "cond": [],
+      "cond": [
+       "BS・HAで異なる状態異常・特殊効果を重ね掛けした際"
+      ],
       "cond_prob": "",
       "target": {
        "side": "味方",
@@ -932,11 +936,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成時にBS・HACTで敵が状態異常または特殊効果解除時に全味方に6秒間の無敵(受ける攻撃を3回まで無効)",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔BS・HAで敵が状態異常また〕全体：特殊効果解除",
+      "label": "〔ドンパチ迎撃時〕〔BS・HAで敵が状態異常または特殊効果解除時〕全体：無敵（6s）3回",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
-       "BS・HAで敵が状態異常また"
+       "BS・HAで敵が状態異常または特殊効果解除時"
       ],
       "cond_prob": "",
       "target": {
@@ -946,10 +950,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "特殊効果解除",
-      "amount": "",
-      "duration_s": "",
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "3回",
+      "duration_s": "6",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -965,15 +969,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを300減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 300",
+      "label": "敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -1011,23 +1015,23 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成で敵がBS・HACTでマイナス効果解除時に味方のヒートゲージを500増加",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔敵がBS・HA〕味方：マイナス効果解除",
+      "label": "〔ドンパチ迎撃時〕〔敵がBS・HAでマイナス効果解除時〕編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
-       "敵がBS・HA"
+       "敵がBS・HAでマイナス効果解除時"
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
        "count": "",
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "マイナス効果解除",
-      "amount": "",
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "500",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -1167,7 +1171,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成時に味方の強壮がBS・HACTで解除されたとき味方のヒートゲージを500増加",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔味方の強壮がBS・HAで解除された時〕全体：ヒートゲージ上昇 500",
+      "label": "〔ドンパチ迎撃時〕〔味方の強壮がBS・HAで解除された時〕編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
@@ -1175,9 +1179,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

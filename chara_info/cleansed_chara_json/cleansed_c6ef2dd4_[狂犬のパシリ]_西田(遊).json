@@ -74,7 +74,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージ300増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 300",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 300",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -82,9 +82,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -261,7 +261,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃力を10%上昇(水商売の特性を持つ味方は+10%上昇)",
      "normalized": {
-      "label": "全体：攻撃力上昇 10%",
+      "label": "全体：攻撃力上昇 10% ／水商売：さらに +10%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -279,7 +279,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "水商売",
+        "mode": "",
+        "cond": "",
+        "amount": "10%",
+        "replace": false
+       }
+      ]
      }
     }
    ]
@@ -355,7 +364,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "水商売の特性を持つ味方のバトルスキルCT・ヒートアクションCTを12%加速",
      "normalized": {
-      "label": "水商売：HAのCT加速 12%",
+      "label": "水商売：BSのCT・HAのCT加速 12%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -368,7 +377,7 @@
        "exclude_self": false
       },
       "category": "CT",
-      "effect": "HAのCT加速",
+      "effect": "BSのCT・HAのCT加速",
       "amount": "12%",
       "duration_s": "",
       "prob": "",

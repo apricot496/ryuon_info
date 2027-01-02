@@ -105,7 +105,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に敵のヒートゲージを500減少",
      "normalized": {
-      "label": "〔バトル開始時〕敵全体：ヒートゲージ減少 500",
+      "label": "〔バトル開始時〕敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -113,9 +113,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -248,7 +248,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマンのバトル開始時に敵のヒートゲージを500減少",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵全体：ヒートゲージ減少 500",
+      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
@@ -256,9 +256,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -639,7 +639,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体の無敵・カウンター解除",
      "normalized": {
-      "label": "敵全体：カウンター解除",
+      "label": "敵全体：無敵・カウンター解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -652,7 +652,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "カウンター解除",
+      "effect": "無敵・カウンター解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -763,7 +763,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に敵全体の通常攻撃のヒートゲージ上昇量を30%減少(最高値のみ適用)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵全体：ヒートゲージ獲得量減少 30%",
+      "label": "〔ドンパチ・タイマン時〕敵全体：ヒートゲージ獲得量減少 30% ＋原文「通常攻撃」",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -781,7 +781,8 @@
       "duration_s": "",
       "prob": "",
       "note": "最高値のみ適用",
-      "rule_note": ""
+      "rule_note": "",
+      "leftover": "通常攻撃"
      }
     },
     {
@@ -873,15 +874,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを100減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 100",
+      "label": "敵編成：ヒートゲージ減少 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -950,15 +951,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に敵のBS・HACTのヒートゲージ上昇を100低減",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵全体：ヒートゲージ上昇（BS・HA）の低減 100",
+      "label": "〔ドンパチ・タイマン時〕敵編成：ヒートゲージ上昇（BS・HA）の低減 100",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -1155,7 +1156,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成で敵がヒートアクション発動時35%の確率で味方のヒートゲージを500増加",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔敵がHA発動時(35%)〕全体：ヒートゲージ上昇 500",
+      "label": "〔ドンパチ迎撃時〕〔敵がHA発動時(35%)〕編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
@@ -1163,9 +1164,9 @@
       ],
       "cond_prob": "35",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

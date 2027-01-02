@@ -105,7 +105,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に敵のヒートゲージ300減少",
      "normalized": {
-      "label": "〔バトル開始時〕敵全体：ヒートゲージ減少 300",
+      "label": "〔バトル開始時〕敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -113,9 +113,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -248,7 +248,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマンのバトル開始時に敵のヒートゲージ300減少",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵全体：ヒートゲージ減少 300",
+      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
@@ -256,9 +256,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -769,7 +769,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマンの残HP50%以下のとき味方のヒートゲージ300増加",
      "normalized": {
-      "label": "〔ドンパチ・タイマンの残HP50%以下時〕全体：ヒートゲージ上昇 300",
+      "label": "〔ドンパチ・タイマンの残HP50%以下時〕編成：ヒートゲージ上昇 300",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -777,9 +777,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -802,10 +802,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方の迎撃部隊編成時ヒートアクション2を発動",
      "normalized": {
-      "label": "味方：HA2を発動",
+      "label": "〔迎撃部隊編成時〕味方：HA2を発動",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "迎撃部隊編成時"
+      ],
       "cond_prob": "",
       "target": {
        "side": "味方",

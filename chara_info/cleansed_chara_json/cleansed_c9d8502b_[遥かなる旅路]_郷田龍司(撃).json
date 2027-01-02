@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方全体の防御力を20%・会心率を10%上昇",
      "normalized": {
-      "label": "全体：会心率上昇 10%",
+      "label": "全体：会心率上昇 10% ＋原文「防御力を20%・」",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -61,7 +61,8 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "leftover": "防御力を20%・"
      }
     }
    ]
@@ -151,7 +152,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵3体へ60%で遅効性の打撲(8秒後に8000ダメージ)",
      "normalized": {
-      "label": "敵3体：打撲 （8秒後に8000ダメージ）",
+      "label": "敵3体：打撲 （8秒後に8000ダメージ） (60%)",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -167,7 +168,7 @@
       "effect": "打撲",
       "amount": "（8秒後に8000ダメージ）",
       "duration_s": "",
-      "prob": "",
+      "prob": "60",
       "note": "",
       "rule_note": ""
      }

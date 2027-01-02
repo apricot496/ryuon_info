@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃タイプの味方の会心時の攻撃力が10%上昇",
      "normalized": {
-      "label": "攻撃タイプ：攻撃力上昇 10%",
+      "label": "攻撃タイプ：会心時の攻撃力上昇 10%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -56,7 +56,7 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "攻撃力上昇",
+      "effect": "会心時の攻撃力上昇",
       "amount": "10%",
       "duration_s": "",
       "prob": "",
@@ -89,7 +89,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃タイプの味方の会心時の攻撃力が20%上昇",
      "normalized": {
-      "label": "攻撃タイプ：攻撃力上昇 20%",
+      "label": "攻撃タイプ：会心時の攻撃力上昇 20%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -102,7 +102,7 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "攻撃力上昇",
+      "effect": "会心時の攻撃力上昇",
       "amount": "20%",
       "duration_s": "",
       "prob": "",
@@ -166,7 +166,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃力が高い敵2体へ70%で10秒間骨折(行動毎1000ダメージ)",
      "normalized": {
-      "label": "敵2体(攻撃力高)：骨折 1000/行動",
+      "label": "敵2体(攻撃力高)：骨折（10s）1000/行動 (70%)",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -181,8 +181,8 @@
       "category": "状態異常",
       "effect": "骨折",
       "amount": "1000/行動",
-      "duration_s": "",
-      "prob": "",
+      "duration_s": "10",
+      "prob": "70",
       "note": "",
       "rule_note": ""
      }

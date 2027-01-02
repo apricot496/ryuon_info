@@ -367,14 +367,14 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に反射状態の敵のバトルスキルCTを20%減速",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕（戦闘外）：BSのCT減速 20%",
+      "label": "〔ドンパチ・タイマン時〕敵[反射状態]：BSのCT減速 20%",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "敵",
+       "filter": "反射状態",
        "count": "",
        "select": "",
        "exclude_self": false

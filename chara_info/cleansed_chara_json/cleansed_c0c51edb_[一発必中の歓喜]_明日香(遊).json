@@ -74,7 +74,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージ300増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 300",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 300",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -82,9 +82,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -415,7 +415,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃力を8%上昇(女性の味方は+7%上昇)",
      "normalized": {
-      "label": "全体：攻撃力上昇 8%",
+      "label": "全体：攻撃力上昇 8% ／女性：さらに +7%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -433,7 +433,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "女性",
+        "mode": "",
+        "cond": "",
+        "amount": "7%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

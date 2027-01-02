@@ -276,9 +276,9 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体のスキルクールタイムを9秒間50%減速(タイマン・ドンパチ時)",
      "normalized": {
-      "label": "敵全体：BSのCT減速（9s）50%",
+      "label": "〔ドンパチ・タイマン時〕敵全体：BSのCT減速（9s）50%",
       "unresolved": false,
-      "mode": "",
+      "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
       "target": {
@@ -415,7 +415,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のバトルスキルの攻撃力が10%減少(ドンパチ・タイマン時)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵：攻撃力減少 10%",
+      "label": "〔ドンパチ・タイマン時〕敵：BSの攻撃力減少 10%",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -428,7 +428,7 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "攻撃力減少",
+      "effect": "BSの攻撃力減少",
       "amount": "10%",
       "duration_s": "",
       "prob": "",

@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃タイプの味方のバトルスキルの攻撃力が10%上昇",
      "normalized": {
-      "label": "攻撃タイプ：攻撃力上昇 10%",
+      "label": "攻撃タイプ：BSの攻撃力上昇 10%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -56,7 +56,7 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "攻撃力上昇",
+      "effect": "BSの攻撃力上昇",
       "amount": "10%",
       "duration_s": "",
       "prob": "",
@@ -393,7 +393,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "速度が7%上昇（ドンパチ・救援イベント時は更に6%上昇）",
      "normalized": {
-      "label": "自身：速度上昇 7%",
+      "label": "自身：速度上昇 7% ／〔ドンパチ・救援イベント時〕さらに +6%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -411,7 +411,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "ドンパチ・救援イベント時",
+        "cond": "",
+        "amount": "6%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

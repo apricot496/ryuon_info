@@ -89,14 +89,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "【タイマン専用】連撃数5ごとに近江特性の味方のHP20%回復",
      "normalized": {
-      "label": "〔タイマン時〕（戦闘外）：HP回復 20%",
+      "label": "〔タイマン時〕〔連撃数5ごと〕近江：HP回復 20%",
       "unresolved": false,
       "mode": "タイマン時",
-      "cond": [],
+      "cond": [
+       "連撃数5ごと"
+      ],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "味方",
+       "filter": "近江",
        "count": "",
        "select": "",
        "exclude_self": false
@@ -120,14 +122,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "連撃数5ごとに近江特性の味方の攻撃力10%上昇",
      "normalized": {
-      "label": "（戦闘外）：攻撃力上昇 10%",
+      "label": "〔連撃数5ごと〕近江：攻撃力上昇 10%",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "連撃数5ごと"
+      ],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "味方",
+       "filter": "近江",
        "count": "",
        "select": "",
        "exclude_self": false
@@ -197,15 +201,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを300減少（ドンパチ・タイマン時）",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵全体：ヒートゲージ減少 300",
+      "label": "〔ドンパチ・タイマン時〕敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -274,15 +278,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを500減少（ドンパチ・タイマン時）",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵全体：ヒートゲージ減少 500",
+      "label": "〔ドンパチ・タイマン時〕敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

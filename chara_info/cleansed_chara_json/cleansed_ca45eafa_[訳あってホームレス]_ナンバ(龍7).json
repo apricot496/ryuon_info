@@ -89,7 +89,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方全体へ7.0秒間無敵(受ける攻撃を1回まで無効)",
      "normalized": {
-      "label": "全体：無敵 1回",
+      "label": "全体：無敵（7s）1回",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -104,7 +104,7 @@
       "category": "プラス効果",
       "effect": "無敵",
       "amount": "1回",
-      "duration_s": "",
+      "duration_s": "7",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -151,14 +151,14 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "さらに街の住人特性を持つ味方のスキルCTを7.0秒間26%加速",
      "normalized": {
-      "label": "（戦闘外）：BSのCT加速（7s）26%",
+      "label": "街の住人：BSのCT加速（7s）26%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "味方",
+       "filter": "街の住人",
        "count": "",
        "select": "",
        "exclude_self": false
@@ -236,15 +236,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃力の高い味方2体のヒートゲージを300増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 300",
+      "label": "編成：ヒートゲージ上昇 300",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

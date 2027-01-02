@@ -487,18 +487,20 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "ドンパチ・タイマンで敵の戦闘不能直後に自身のヒートアクションCTを50%進行",
-     "target": "ドンパチ・タイマンで敵",
+     "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマンで敵の戦闘不能直後に自身のヒートアクションCTを50%進行",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵：HAのCT進行 50%",
+      "label": "〔ドンパチ・タイマン時〕〔敵の戦闘不能直後〕自身：HAのCT進行 50%",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
-      "cond": [],
+      "cond": [
+       "敵の戦闘不能直後"
+      ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "自身",
        "filter": "",
        "count": "",
        "select": "",
@@ -523,15 +525,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージ100増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 100",
+      "label": "編成：ヒートゲージ上昇 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

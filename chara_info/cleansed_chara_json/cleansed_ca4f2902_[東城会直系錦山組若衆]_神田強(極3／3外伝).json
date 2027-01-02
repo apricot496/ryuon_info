@@ -418,7 +418,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体の無敵・再起解除",
      "normalized": {
-      "label": "敵全体：再起解除",
+      "label": "敵全体：無敵・再起解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -431,7 +431,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "再起解除",
+      "effect": "無敵・再起解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -689,7 +689,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの襲撃部隊編成で自身がBS・HACTで状態異常の対象になったとき(防いでも発動)味方のヒートゲージを200増加",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕〔自身被状態異常時〕全体：ヒートゲージ上昇 200",
+      "label": "〔ドンパチ襲撃時〕〔自身被状態異常時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
       "cond": [
@@ -697,9 +697,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -768,15 +768,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のBS・HACTのヒートゲージ減少を100低減",
      "normalized": {
-      "label": "全体：被ヒートゲージ減少（敵BS・HA）の軽減 100",
+      "label": "編成：被ヒートゲージ減少（敵BS・HA）の軽減 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

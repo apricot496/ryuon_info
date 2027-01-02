@@ -138,7 +138,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に東城会と組長の特性を持つ味方への泥酔と麻痺を無効",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕東城会と組長：麻痺無効",
+      "label": "〔ドンパチ・タイマン時〕東城会と組長：泥酔・麻痺無効",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -151,7 +151,7 @@
        "exclude_self": false
       },
       "category": "耐性",
-      "effect": "麻痺無効",
+      "effect": "泥酔・麻痺無効",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -277,15 +277,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージを300増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 300",
+      "label": "編成：ヒートゲージ上昇 300",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -448,7 +448,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体の無敵・再起・継続回復解除",
      "normalized": {
-      "label": "敵全体：継続回復解除",
+      "label": "敵全体：無敵・再起・継続回復解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -461,7 +461,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "継続回復解除",
+      "effect": "無敵・再起・継続回復解除",
       "amount": "",
       "duration_s": "",
       "prob": "",

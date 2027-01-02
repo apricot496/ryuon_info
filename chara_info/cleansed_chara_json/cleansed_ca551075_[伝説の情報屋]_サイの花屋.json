@@ -197,7 +197,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵単体の攻撃タイプの攻撃力を7.0秒間46%上昇",
      "normalized": {
-      "label": "敵単体：攻撃力上昇（7s）46%",
+      "label": "敵単体：攻撃力上昇（7s）46% ＋原文「攻撃タイプ」",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -215,7 +215,8 @@
       "duration_s": "7",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "leftover": "攻撃タイプ"
      }
     }
    ]
@@ -243,15 +244,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ヒートゲージを500増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 500",
+      "label": "編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

@@ -62,7 +62,7 @@
       "amount": "30%",
       "duration_s": "",
       "prob": "",
-      "note": "",
+      "note": "戦闘不能者除く",
       "rule_note": ""
      }
     }
@@ -141,7 +141,7 @@
       "amount": "40%",
       "duration_s": "",
       "prob": "",
-      "note": "",
+      "note": "戦闘不能者除く",
       "rule_note": ""
      }
     }
@@ -262,15 +262,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ヒートゲージ100増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 100",
+      "label": "編成：ヒートゲージ上昇 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -340,7 +340,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に敵3体へ60%で4.0秒間の阻害(BS・HACTのステータス上昇効果を無効化)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵3体：阻害（4s）（BS・HAのステータス上昇効果を無効化）",
+      "label": "〔ドンパチ・タイマン時〕敵3体：阻害（4s）（BS・HAのステータス上昇効果を無効化） (60%)",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -356,7 +356,7 @@
       "effect": "阻害",
       "amount": "（BS・HAのステータス上昇効果を無効化）",
       "duration_s": "4",
-      "prob": "",
+      "prob": "60",
       "note": "",
       "rule_note": ""
      },

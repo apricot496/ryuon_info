@@ -89,7 +89,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身に10秒間挑発とカウンターを付与(70%の確率で攻撃力400％反撃)し、敵のヒートゲージを200減少(ドンパチ・タイマン時)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕自身：挑発・カウンター 70%（10s） 反撃400%",
+      "label": "〔ドンパチ・タイマン時〕自身：挑発・カウンター 70%（10s） 反撃400% ＋原文「し、敵のヒートゲージを200減少」",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -107,7 +107,8 @@
       "duration_s": "10",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "leftover": "し、敵のヒートゲージを200減少"
      }
     }
    ]
@@ -135,7 +136,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方全体に10秒間不死(34%で致死ダメージをHP1で耐える)",
      "normalized": {
-      "label": "全体：不死 34%",
+      "label": "全体：不死（10s）34%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -150,7 +151,7 @@
       "category": "プラス効果",
       "effect": "不死",
       "amount": "34%",
-      "duration_s": "",
+      "duration_s": "10",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -174,15 +175,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方全体にヒートゲージを400増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 400",
+      "label": "編成：ヒートゲージ上昇 400",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -274,7 +275,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方全体のカウンターの反撃時の攻撃力を100%上昇",
      "normalized": {
-      "label": "全体：攻撃力上昇 100%",
+      "label": "全体：カウンターの反撃時の攻撃力上昇 100%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -287,7 +288,7 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "攻撃力上昇",
+      "effect": "カウンターの反撃時の攻撃力上昇",
       "amount": "100%",
       "duration_s": "",
       "prob": "",

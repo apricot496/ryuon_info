@@ -547,11 +547,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に敵がBS・HACTでマイナス効果解除時にバトルスキルCTの高い敵単体のバトルスキルCTを15%後退",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔敵がBS・HA〕敵単体(BSのCT高)：マイナス効果解除",
+      "label": "〔ドンパチ・タイマン時〕〔敵がBS・HAでマイナス効果解除時〕敵単体(BSのCT高)：BSのCT後退 15%",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
-       "敵がBS・HA"
+       "敵がBS・HAでマイナス効果解除時"
       ],
       "cond_prob": "",
       "target": {
@@ -561,9 +561,9 @@
        "select": "BSのCT高",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "マイナス効果解除",
-      "amount": "",
+      "category": "CT",
+      "effect": "BSのCT後退",
+      "amount": "15%",
       "duration_s": "",
       "prob": "",
       "note": "",

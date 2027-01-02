@@ -120,15 +120,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方全体にヒートゲージを100増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 100",
+      "label": "編成：ヒートゲージ上昇 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -166,17 +166,18 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身と最も防御力の高い味方1体に7.0秒間のカウンターを付与(70%の確率で攻撃力100%反撃)",
      "normalized": {
-      "label": "自身：カウンター 70%（7s） 反撃100%",
+      "label": "自身＋1体(防御力最高)：カウンター 70%（7s） 反撃100%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "自身",
+       "side": "味方",
        "filter": "",
-       "count": "",
-       "select": "",
-       "exclude_self": false
+       "count": "1体",
+       "select": "防御力最高",
+       "exclude_self": false,
+       "also_self": true
       },
       "category": "プラス効果",
       "effect": "カウンター",
@@ -226,7 +227,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方全体のカウンターの反撃時の攻撃力を80%上昇",
      "normalized": {
-      "label": "全体：攻撃力上昇 80%",
+      "label": "全体：カウンターの反撃時の攻撃力上昇 80%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -239,7 +240,7 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "攻撃力上昇",
+      "effect": "カウンターの反撃時の攻撃力上昇",
       "amount": "80%",
       "duration_s": "",
       "prob": "",

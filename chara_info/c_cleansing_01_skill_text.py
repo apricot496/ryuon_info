@@ -70,7 +70,7 @@ NOTE_RE = re.compile(r"※[^※]*?(?:可能|有効|無効|不可|まで|のみ|�
 PREDICATES = (
     "上昇", "減少", "回復", "解除", "カット", "加速", "増加", "低減", "無効", "無効化", "獲得", "増幅",
     "進行", "付与", "後退", "減速", "追撃", "強化", "加算", "不可", "有効", "攻撃", "特殊進行", "延長",
-    "短縮", "消費", "発動", "ダメージ", "変化",
+    "短縮", "消費", "発動", "ダメージ", "変化", "連打", "低下",
 )
 TYPES_RE = re.compile(r"^(攻撃|防御|回復|補助)(タイプ|・|と)")
 SKILL_WORD_RE = re.compile(r"^(バトルスキル|BS|ヒートアクション|HACT)")
@@ -114,12 +114,13 @@ def split_points(s: str) -> list[int]:
     for i, ch in enumerate(s):
         if dm[i] or i == 0 or i == len(s) - 1:
             continue
-        if ch == "、" and s[i + 1:].startswith("さらに") and s[:i].endswith(PREDICATES):
+        if ch == "、" and s[i + 1:].startswith(("さらに", "ドンパチ")) and s[:i].endswith(PREDICATES):
             pts.append(i)  # 「〜回避不可攻撃、さらに自身の残HP50%以下のとき〜」
         elif ch == "/":
             if not (s[i - 1].isdigit() and s[i + 1].isdigit()):
                 pts.append(i)
-        elif ch == "し" and s[:i].endswith(PREDICATES) and not s[i + 1:].startswith(("て", "た", "、")):
+        elif ch == "し" and s[:i].endswith(PREDICATES) and not s[i + 1:].startswith(("て", "た")) and (
+                s[i + 1] != "、" or s[i + 2:].startswith(("敵", "味方", "自身", "全味方"))):
             pts.append(i)  # 「攻撃し与ダメージ〜」「回復し状態異常回復」
         elif ch == "と":
             before, after = s[:i], s[i + 1:]
@@ -130,8 +131,9 @@ def split_points(s: str) -> list[int]:
                 continue
             status_end = next((n for n in STATUS_NAMES if before.endswith(n)), None)
             if status_end:
-                if any(after.startswith(n) for n in STATUS_NAMES):
-                    continue  # 「泥酔と麻痺を無効」
+                nx = next((n for n in STATUS_NAMES if after.startswith(n)), None)
+                if nx and not re.match(r"[(（と]|$", after[len(nx):]):
+                    continue  # 「泥酔と麻痺を無効」。「封印と打撲(5.0秒間で〜)」「魅了と回復不可」は別々の効果なので分ける
                 pts.append(i)
                 continue
             if before.endswith(PREDICATES):
@@ -142,7 +144,7 @@ def split_points(s: str) -> list[int]:
                     len(before) == 2 or before[-3] in "のにへと・、/"
                 ):
                     continue
-                if before.endswith("攻撃") and SKILL_WORD_RE.match(after):
+                if before.endswith("攻撃") and SKILL_WORD_RE.match(after) and not re.search(r"(?:%|連打|無視|貫通|不可|回)攻撃$", before):
                     continue
                 pts.append(i)
     return pts
@@ -150,7 +152,7 @@ def split_points(s: str) -> list[int]:
 
 # 対象: 条件（〜時に／〜とき／〜たび）の後ろで、最初に出てくる「〇〇敵／味方／自身…」＋助詞
 # 強い条件（〜時に／〜とき／〜たび…）: これより前の「味方の戦闘不能時に」等は対象にしない
-STRONG_COND_RE = re.compile(r"(?:部隊時[に、]?|時(?=全味方|味方|敵|自身)|の時(?![間にはの、])|時に|時、|時は(?:さらに)?|(?:以上|以下|未満)で|とき、?|場合、?|たび|(?<!秒)度に|(?<!秒)毎に)")
+STRONG_COND_RE = re.compile(r"(?:部隊時[に、]?|時(?=全味方|味方|敵|自身)|の時(?![間にはの、])|時に|時、|時は(?:さらに)?|(?:以上|以下|未満)で|直後に|解除後に|体につき|とき、?|場合、?|たび|(?<!秒)度に|(?<!秒)毎に)")
 # 弱い区切り（n%の確率で／n秒毎に／n分間、）: 対象の前にも後ろにも来るので、後ろから順に対象を探す
 WEAK_COND_RE = re.compile(r"(?:確率で|秒毎に|秒度に|分間、)")
 TARGET_RES = [
@@ -216,7 +218,7 @@ def fill_targets(items: list[tuple[str, str]]) -> list[dict[str, str]]:
       既定   対象が書かれていない → 自身
       戦闘外 ドンパチの戦闘外効果（獲得Pt・奥義pt）。対象なし
     """
-    out, prev, prev_per = [], None, None
+    out, prev, prev_per, prev_dur = [], None, None, ""
     for sep, it in items:
         if sep == "/":
             prev, prev_per = None, None
@@ -236,9 +238,13 @@ def fill_targets(items: list[tuple[str, str]]) -> list[dict[str, str]]:
         elif prev and not NO_INHERIT_RE.search(it):
             i = cond_end(it)
             particle = "に" if prev[1] in ("の", "") and it[i:i + 1].isdigit() else prev[1] or "に"  # 「味方全体の7.0秒間の〜」を避ける
+            if it in STATUS_NAMES and prev_dur:  # 「6.0秒間の魅了と回復不可」の回復不可も 6.0 秒
+                particle += prev_dur
             row.update(target=prev[0], target_source="引継", item_text_filled=f"{it[:i]}{prev[0]}{particle}{it[i:]}")
         else:
             row.update(target="自身", target_source="既定")
+        dm = re.search(r"([\d.]+秒間の)[^\d(（]+$", it)
+        prev_dur = dm.group(1) if dm else ""
         # 「敵生存人数×5%回避率を上昇と×2%BSCTを加速」: 後ろの「×2%」は前の「〜人数」を引き継ぐ
         pm = PER_RE.search(it)
         if pm:
@@ -292,9 +298,11 @@ def to_items(text: str) -> tuple[list[dict[str, str]], str, str]:
         pos = m.end()
     kept.append(body[pos:])
     body = "".join(kept).replace("　", " ").strip()
+    # 公式の区切り忘れ: 「〜回復通常攻撃の連撃数を〜」「〜上昇バトル開始時に〜」
+    body = re.sub(r"(?<=回復|付与|上昇)(?=通常攻撃の連撃数を|バトル開始時に)", "/", body)
     items, prev, sep = [], 0, ""
     for p in split_points(body) + [len(body)]:
-        seg = body[prev:p].strip(" /")
+        seg = body[prev:p].strip(" /、")
         seg = seg[1:] if seg[:1] in ("と", "し") and prev else seg
         if seg:
             items.append((sep, seg))
@@ -417,6 +425,10 @@ def main() -> None:
                 archive(p, stamp)
             counts["raw削除でold退避"] += 1
     print(" / ".join(f"{k} {v}" for k, v in counts.items()))
+    labels = [it["normalized"] for p in OUT_DIR.glob("cleansed_*.json") for s in json.loads(p.read_text(encoding="utf-8"))["skills"]
+              for it in s["items"] if it.get("normalized")]
+    print(f"正規化: {len(labels)}項目 / 未対応 {sum(n['unresolved'] for n in labels)} / 一部が原文のまま {sum('leftover' in n for n in labels)}"
+          "（どちらも原文を label に残す）")
     with TERMS_CSV.open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=TERM_FIELDS)
         w.writeheader()

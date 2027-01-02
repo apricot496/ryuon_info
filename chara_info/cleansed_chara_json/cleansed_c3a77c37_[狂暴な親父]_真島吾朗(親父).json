@@ -291,7 +291,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃タイプ優先で敵3体に味方技属性人数×16%で6秒間の封印",
      "normalized": {
-      "label": "敵3体(攻撃タイプ優先)：封印（6s） (16%)",
+      "label": "敵3体(攻撃タイプ優先)：封印（6s） (16%×味方技属性人数)",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -307,7 +307,7 @@
       "effect": "封印",
       "amount": "",
       "duration_s": "6",
-      "prob": "16",
+      "prob": "16%×味方技属性人数",
       "note": "",
       "rule_note": ""
      },
@@ -345,7 +345,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃タイプ優先で敵3体に味方技属性人数×21%で6秒間の封印",
      "normalized": {
-      "label": "敵3体(攻撃タイプ優先)：封印（6s） (21%)",
+      "label": "敵3体(攻撃タイプ優先)：封印（6s） (21%×味方技属性人数)",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -361,7 +361,7 @@
       "effect": "封印",
       "amount": "",
       "duration_s": "6",
-      "prob": "21",
+      "prob": "21%×味方技属性人数",
       "note": "",
       "rule_note": ""
      },

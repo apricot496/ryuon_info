@@ -557,11 +557,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "BS・HACTで味方の状態異常解除時に自身のバトルスキルCTを6秒間30%加速",
      "normalized": {
-      "label": "〔BS・HAで味方〕自身：状態異常解除",
+      "label": "〔BS・HAで味方の状態異常解除時〕自身：BSのCT加速（6s）30%",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "BS・HAで味方"
+       "BS・HAで味方の状態異常解除時"
       ],
       "cond_prob": "",
       "target": {
@@ -571,10 +571,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "状態異常解除",
-      "amount": "",
-      "duration_s": "",
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "30%",
+      "duration_s": "6",
       "prob": "",
       "note": "",
       "rule_note": ""

@@ -89,7 +89,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "【タイマン専用】HP50%以上のとき上裸特性の味方へ不死(50%で致死ダメージHP1耐久)",
      "normalized": {
-      "label": "〔タイマン時〕〔残HP50%以上時〕（戦闘外）：（未対応）HP50%以上のとき上裸特性の味方へ不死(50%で致死ダメージHP1耐久)",
+      "label": "〔タイマン時〕〔残HP50%以上時〕上裸：（未対応）HP50%以上のとき上裸特性の味方へ不死(50%で致死ダメージHP1耐久)",
       "unresolved": true,
       "mode": "タイマン時",
       "cond": [
@@ -97,8 +97,8 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "味方",
+       "filter": "上裸",
        "count": "",
        "select": "",
        "exclude_self": false
@@ -122,14 +122,14 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "上裸特性の味方へスキルCT30%加速",
      "normalized": {
-      "label": "（戦闘外）：BSのCT加速 30%",
+      "label": "上裸：BSのCT加速 30%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "味方",
+       "filter": "上裸",
        "count": "",
        "select": "",
        "exclude_self": false

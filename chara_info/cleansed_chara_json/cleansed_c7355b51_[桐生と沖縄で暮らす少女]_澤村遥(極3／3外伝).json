@@ -169,7 +169,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージを200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -177,9 +177,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -474,7 +474,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ時に味方全体の状態異常予防・再起解除",
      "normalized": {
-      "label": "〔ドンパチ時〕全体：再起解除",
+      "label": "〔ドンパチ時〕全体：状態異常予防・再起解除",
       "unresolved": false,
       "mode": "ドンパチ時",
       "cond": [],
@@ -487,7 +487,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "再起解除",
+      "effect": "状態異常予防・再起解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -545,13 +545,13 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの襲撃部隊編成時に連撃数を15加算",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕（戦闘外）：連撃数加算 +15",
+      "label": "〔ドンパチ襲撃時〕編成：連撃数加算 +15",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
+       "side": "編成",
        "filter": "",
        "count": "",
        "select": "",
@@ -898,15 +898,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージを200増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 200",
+      "label": "編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -1133,13 +1133,13 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "連撃数を15加算",
      "normalized": {
-      "label": "（戦闘外）：連撃数加算 +15",
+      "label": "編成：連撃数加算 +15",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
+       "side": "編成",
        "filter": "",
        "count": "",
        "select": "",

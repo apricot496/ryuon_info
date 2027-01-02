@@ -120,7 +120,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体に6秒間回復不可",
      "normalized": {
-      "label": "敵全体：回復不可",
+      "label": "敵全体：回復不可（6s）",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -135,7 +135,7 @@
       "category": "状態異常",
       "effect": "回復不可",
       "amount": "",
-      "duration_s": "",
+      "duration_s": "6",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -166,14 +166,14 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃・補助タイプの味方のスキルクールタイムを20%進行",
      "normalized": {
-      "label": "（戦闘外）：BSのCT進行 20%",
+      "label": "攻撃・補助タイプ：BSのCT進行 20%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "味方",
+       "filter": "攻撃・補助タイプ",
        "count": "",
        "select": "",
        "exclude_self": false

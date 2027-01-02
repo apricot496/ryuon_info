@@ -43,12 +43,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身の再起はプラス効果解除の効果を受けない(ドンパチ・タイマン時)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔自身の再起〕自身：プラス効果解除",
+      "label": "〔ドンパチ・タイマン時〕自身：プラス効果解除無効（再起）",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
-      "cond": [
-       "自身の再起"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -57,8 +55,8 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "プラス効果解除",
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（再起）",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -91,17 +89,18 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身と味方2体へ10.0秒間の反射(被ダメージの44%を攻撃者へ反射)",
      "normalized": {
-      "label": "自身：反射（10s）44%",
+      "label": "自身＋2体：反射（10s）44%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "自身",
+       "side": "味方",
        "filter": "",
-       "count": "",
+       "count": "2体",
        "select": "",
-       "exclude_self": false
+       "exclude_self": false,
+       "also_self": true
       },
       "category": "プラス効果",
       "effect": "反射",
@@ -122,17 +121,18 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身と味方2体へ再起(致死ダメージ時にHP40%で復帰)",
      "normalized": {
-      "label": "自身：再起 HP40%",
+      "label": "自身＋2体：再起 HP40%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "自身",
+       "side": "味方",
        "filter": "",
-       "count": "",
+       "count": "2体",
        "select": "",
-       "exclude_self": false
+       "exclude_self": false,
+       "also_self": true
       },
       "category": "プラス効果",
       "effect": "再起",
@@ -207,17 +207,18 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身とHPの低い味方2体のHPを20%回復",
      "normalized": {
-      "label": "自身：HP回復 20%",
+      "label": "自身＋2体(HP低)：HP回復 20%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "自身",
+       "side": "味方",
        "filter": "",
-       "count": "",
-       "select": "",
-       "exclude_self": false
+       "count": "2体",
+       "select": "HP低",
+       "exclude_self": false,
+       "also_self": true
       },
       "category": "回復",
       "effect": "HP回復",

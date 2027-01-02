@@ -43,14 +43,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時男性の味方のHP30%回復(戦闘不能除く)",
      "normalized": {
-      "label": "（戦闘外）：HP回復 30%",
+      "label": "〔バトル開始時〕男性：HP回復 30%",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "バトル開始時"
+      ],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "味方",
+       "filter": "男性",
        "count": "",
        "select": "",
        "exclude_self": false
@@ -60,7 +62,7 @@
       "amount": "30%",
       "duration_s": "",
       "prob": "",
-      "note": "",
+      "note": "戦闘不能除く",
       "rule_note": ""
      }
     }

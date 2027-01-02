@@ -120,7 +120,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "さらにドンパチ・タイマン時に異性の敵3体へ7.0秒間の魅了",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕（戦闘外）：魅了（7s）",
+      "label": "〔ドンパチ・タイマン時〕敵[異性]3体：魅了（7s）",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -128,9 +128,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
-       "count": "",
+       "side": "敵",
+       "filter": "異性",
+       "count": "3体",
        "select": "",
        "exclude_self": false
       },

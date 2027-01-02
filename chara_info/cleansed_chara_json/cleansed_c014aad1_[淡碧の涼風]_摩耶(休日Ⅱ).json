@@ -105,7 +105,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ボスがプラス効果のスキルの対象になるたび敵ヒートゲージ100減少",
      "normalized": {
-      "label": "〔ボスがプラス効果のスキルの対象になるたび〕敵全体：ヒートゲージ減少 100",
+      "label": "〔ボスがプラス効果のスキルの対象になるたび〕敵編成：ヒートゲージ減少 100",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -113,9 +113,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

@@ -166,15 +166,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを400減少(ドンパチ・タイマン時)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵全体：ヒートゲージ減少 400",
+      "label": "〔ドンパチ・タイマン時〕敵編成：ヒートゲージ減少 400",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -214,19 +214,50 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "攻撃時50%の確率でHPが16%回復通常攻撃の連撃数を1加算",
+     "item_text": "攻撃時50%の確率でHPが16%回復",
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "攻撃時50%の確率でHPが16%回復通常攻撃の連撃数を1加算",
+     "item_text_filled": "攻撃時50%の確率でHPが16%回復",
      "normalized": {
-      "label": "〔攻撃時HPが16%回復(50%)〕自身：通常攻撃の連撃数加算 +1",
+      "label": "〔攻撃時(50%)〕自身：HP回復 16%",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "攻撃時HPが16%回復"
+       "攻撃時"
       ],
       "cond_prob": "50",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "回復",
+      "effect": "HP回復",
+      "amount": "16%",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃の連撃数を1加算",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃の連撃数を1加算",
+     "normalized": {
+      "label": "自身：通常攻撃の連撃数加算 +1",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
       "target": {
        "side": "自身",
        "filter": "",
@@ -262,19 +293,50 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "通常攻撃時50%の確率で6.0秒間の封印付与通常攻撃の連撃数を1加算",
+     "item_text": "通常攻撃時50%の確率で6.0秒間の封印付与",
      "target": "自身",
      "target_source": "既定",
      "battle_scope": "戦闘内",
-     "item_text_filled": "通常攻撃時50%の確率で6.0秒間の封印付与通常攻撃の連撃数を1加算",
+     "item_text_filled": "通常攻撃時50%の確率で6.0秒間の封印付与",
      "normalized": {
-      "label": "〔通常攻撃時6.0秒間の封印付与(50%)〕自身：通常攻撃の連撃数加算 +1",
+      "label": "〔通常攻撃時(50%)〕敵1体：封印（6s）",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "通常攻撃時6.0秒間の封印付与"
+       "通常攻撃時"
       ],
       "cond_prob": "50",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "1体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "封印",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "通常攻撃の連撃数を1加算",
+     "target": "自身",
+     "target_source": "既定",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "通常攻撃の連撃数を1加算",
+     "normalized": {
+      "label": "自身：通常攻撃の連撃数加算 +1",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
       "target": {
        "side": "自身",
        "filter": "",

@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃タイプの味方の攻撃力が15%、会心率が10%上昇",
      "normalized": {
-      "label": "攻撃タイプ：会心率上昇 10%",
+      "label": "攻撃タイプ：会心率上昇 10% ＋原文「攻撃力が15%」",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -61,7 +61,8 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "leftover": "攻撃力が15%"
      }
     }
    ]
@@ -205,7 +206,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵の封印異常者数×4000の固定ダメージで敵全体に追撃",
      "normalized": {
-      "label": "敵：固定ダメージ 4000",
+      "label": "敵全体：固定ダメージ 4000×敵の封印異常者数",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -213,13 +214,13 @@
       "target": {
        "side": "敵",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },
       "category": "攻撃",
       "effect": "固定ダメージ",
-      "amount": "4000",
+      "amount": "4000×敵の封印異常者数",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -361,15 +362,15 @@
     },
     {
      "item_no": 2,
-     "group_no": "1",
+     "group_no": "2",
      "depends_on": "",
      "item_text": "自身の戦闘不能直後に味方全体のスキルCTを20%加速",
-     "target": "自身",
+     "target": "味方全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "自身の戦闘不能直後に味方全体のスキルCTを20%加速",
      "normalized": {
-      "label": "〔自身の戦闘不能直後〕自身：BSのCT加速 20%",
+      "label": "〔自身の戦闘不能直後〕全体：BSのCT加速 20%",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -377,9 +378,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "自身",
+       "side": "味方",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },

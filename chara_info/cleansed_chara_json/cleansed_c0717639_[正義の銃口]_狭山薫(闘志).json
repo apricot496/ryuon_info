@@ -618,11 +618,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "BS・HACTで味方の状態異常解除時にバトルスキルCTの低い味方単体のバトルスキルCTを15%進行",
      "normalized": {
-      "label": "〔BS・HAで味方〕単体(BSのCT低)：状態異常解除",
+      "label": "〔BS・HAで味方の状態異常解除時〕単体(BSのCT低)：BSのCT進行 15%",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "BS・HAで味方"
+       "BS・HAで味方の状態異常解除時"
       ],
       "cond_prob": "",
       "target": {
@@ -632,9 +632,9 @@
        "select": "BSのCT低",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "状態異常解除",
-      "amount": "",
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "15%",
       "duration_s": "",
       "prob": "",
       "note": "",

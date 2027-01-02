@@ -120,17 +120,18 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身と残HPの低い味方1体のHPを40%回復",
      "normalized": {
-      "label": "自身：HP回復 40%",
+      "label": "自身＋1体(残HP低)：HP回復 40%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "自身",
+       "side": "味方",
        "filter": "",
-       "count": "",
-       "select": "",
-       "exclude_self": false
+       "count": "1体",
+       "select": "残HP低",
+       "exclude_self": false,
+       "also_self": true
       },
       "category": "回復",
       "effect": "HP回復",
@@ -290,7 +291,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマンのバトル開始時に敵ヒートゲージ200減少",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵全体：ヒートゲージ減少 200",
+      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵編成：ヒートゲージ減少 200",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
@@ -298,9 +299,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

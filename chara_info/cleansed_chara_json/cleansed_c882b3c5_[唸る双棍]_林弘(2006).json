@@ -89,14 +89,14 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃・防御タイプの味方へ5秒間カウンターを付与(40%の確率で攻撃力200%反撃)",
      "normalized": {
-      "label": "（戦闘外）：カウンター 40%（5s） 反撃200%",
+      "label": "攻撃・防御タイプ：カウンター 40%（5s） 反撃200%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "味方",
+       "filter": "攻撃・防御タイプ",
        "count": "",
        "select": "",
        "exclude_self": false
@@ -174,7 +174,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "残HPの高い敵3体80%で10秒間骨折(行動毎5000ダメージ)",
      "normalized": {
-      "label": "敵3体(残HP高)：骨折 5000/行動",
+      "label": "敵3体(残HP高)：骨折（10s）5000/行動 (80%)",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -189,8 +189,8 @@
       "category": "状態異常",
       "effect": "骨折",
       "amount": "5000/行動",
-      "duration_s": "",
-      "prob": "",
+      "duration_s": "10",
+      "prob": "80",
       "note": "",
       "rule_note": ""
      },

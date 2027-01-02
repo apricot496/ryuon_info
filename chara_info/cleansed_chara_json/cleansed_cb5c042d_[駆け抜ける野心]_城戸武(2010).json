@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージ200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -51,9 +51,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -91,16 +91,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "東城会の特性を持つ味方優先で味方4体へ8.0秒間の反射(被ダメージの40%を攻撃者へ反射)",
      "normalized": {
-      "label": "東城会：反射（8s）40%",
+      "label": "4体(東城会優先)：反射（8s）40%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
        "side": "味方",
-       "filter": "東城会",
-       "count": "",
-       "select": "",
+       "filter": "",
+       "count": "4体",
+       "select": "東城会優先",
        "exclude_self": false
       },
       "category": "プラス効果",

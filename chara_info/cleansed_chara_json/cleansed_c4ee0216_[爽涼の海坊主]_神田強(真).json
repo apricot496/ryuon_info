@@ -252,7 +252,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃力を10%上昇(上裸の特性を持つ味方は+10%上昇)",
      "normalized": {
-      "label": "全体：攻撃力上昇 10%",
+      "label": "全体：攻撃力上昇 10% ／上裸：さらに +10%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -270,7 +270,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "上裸",
+        "mode": "",
+        "cond": "",
+        "amount": "10%",
+        "replace": false
+       }
+      ]
      }
     }
    ]
@@ -377,15 +386,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージ減少を100低減",
      "normalized": {
-      "label": "全体：被ヒートゲージ減少（敵）の軽減 100",
+      "label": "編成：被ヒートゲージ減少（敵）の軽減 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

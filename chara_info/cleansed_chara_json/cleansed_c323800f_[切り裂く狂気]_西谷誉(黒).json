@@ -105,7 +105,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に敵のヒートゲージ500減少",
      "normalized": {
-      "label": "〔バトル開始時〕敵全体：ヒートゲージ減少 500",
+      "label": "〔バトル開始時〕敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -113,9 +113,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -215,7 +215,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマンでバトル開始時に敵のヒートゲージ500減少",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵全体：ヒートゲージ減少 500",
+      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
@@ -223,9 +223,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -325,7 +325,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ時に回復タイプの味方のHPを4.0秒間0.5秒毎に80%継続回復(タイマン時は4.0秒間0.5秒毎に60%継続回復)",
      "normalized": {
-      "label": "〔ドンパチ時〕回復タイプ：継続回復（4s）80%/0.5s",
+      "label": "〔ドンパチ時〕回復タイプ：継続回復（4s）80%/0.5s ／〔タイマン時〕（4s）60%/0.5s",
       "unresolved": false,
       "mode": "ドンパチ時",
       "cond": [],
@@ -343,7 +343,16 @@
       "duration_s": "4",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "タイマン時",
+        "cond": "",
+        "amount": "60%/0.5s",
+        "replace": true
+       }
+      ]
      }
     }
    ]

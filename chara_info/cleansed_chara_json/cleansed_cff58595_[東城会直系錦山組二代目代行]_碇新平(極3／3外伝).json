@@ -138,15 +138,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを500減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 500",
+      "label": "敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -200,7 +200,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "回復タイプの味方の無敵が無敵(治癒)に変化(無敵に攻撃を受けた際に自身のHPを10%回復)",
      "normalized": {
-      "label": "回復タイプ：HP回復 10%",
+      "label": "回復タイプ：無敵→無敵(治癒) 被攻撃時HP10%回復",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -212,9 +212,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "回復",
-      "effect": "HP回復",
-      "amount": "10%",
+      "category": "プラス効果",
+      "effect": "無敵→無敵(治癒)",
+      "amount": "被攻撃時HP10%回復",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -341,15 +341,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを500減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 500",
+      "label": "敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -403,7 +403,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成時に回復タイプの味方の無敵が無敵(治癒)に変化(無敵に攻撃を受けた際に自身のHPを10%回復)",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕回復タイプ：HP回復 10%",
+      "label": "〔ドンパチ迎撃時〕回復タイプ：無敵→無敵(治癒) 被攻撃時HP10%回復",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [],
@@ -415,9 +415,9 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "回復",
-      "effect": "HP回復",
-      "amount": "10%",
+      "category": "プラス効果",
+      "effect": "無敵→無敵(治癒)",
+      "amount": "被攻撃時HP10%回復",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -542,7 +542,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "110%の確率で敵3体へ4.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退)",
      "normalized": {
-      "label": "敵3体：BSのCT後退 4% (110%)",
+      "label": "敵3体：失神（4s）（BS/HAの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退） (110%)",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -554,10 +554,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "CT",
-      "effect": "BSのCT後退",
-      "amount": "4%",
-      "duration_s": "",
+      "category": "状態異常",
+      "effect": "失神",
+      "amount": "（BS/HAの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退）",
+      "duration_s": "4",
       "prob": "110",
       "note": "",
       "rule_note": ""
@@ -1078,7 +1078,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成で残HP50%以下のとき味方のヒートゲージを500増加",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔残HP50%以下時〕全体：ヒートゲージ上昇 500",
+      "label": "〔ドンパチ迎撃時〕〔残HP50%以下時〕編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
@@ -1086,9 +1086,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -1269,15 +1269,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを300減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 300",
+      "label": "敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

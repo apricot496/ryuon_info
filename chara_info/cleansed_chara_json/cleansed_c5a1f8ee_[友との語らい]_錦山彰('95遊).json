@@ -74,7 +74,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に敵のヒートゲージ500減少",
      "normalized": {
-      "label": "〔バトル開始時〕敵全体：ヒートゲージ減少 500",
+      "label": "〔バトル開始時〕敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -82,9 +82,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -107,15 +107,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のBS・HACTのヒートゲージ増加を200低減",
      "normalized": {
-      "label": "敵全体：ヒートゲージ上昇（BS・HA）の低減 200",
+      "label": "敵編成：ヒートゲージ上昇（BS・HA）の低減 200",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -184,7 +184,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマンのバトル開始時に敵のヒートゲージ500減少",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵全体：ヒートゲージ減少 500",
+      "label": "〔ドンパチ・タイマン時〕〔バトル開始時〕敵編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
@@ -192,9 +192,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -294,15 +294,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に敵のヒートゲージを300減少",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵全体：ヒートゲージ減少 300",
+      "label": "〔ドンパチ・タイマン時〕敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -487,11 +487,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時にBS・HACTで自身の特殊効果解除時に敵全体へ5秒間の泥酔(行動毎20000ダメージ)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔BS・HA〕敵全体：特殊効果解除",
+      "label": "〔ドンパチ・タイマン時〕〔BS・HAで自身の特殊効果解除時〕敵全体：泥酔（5s）20000/行動",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
-       "BS・HA"
+       "BS・HAで自身の特殊効果解除時"
       ],
       "cond_prob": "",
       "target": {
@@ -501,10 +501,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "特殊効果解除",
-      "amount": "",
-      "duration_s": "",
+      "category": "特殊効果",
+      "effect": "泥酔",
+      "amount": "20000/行動",
+      "duration_s": "5",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -520,7 +520,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体へ5秒間バトルスキルCTを15%減速",
      "normalized": {
-      "label": "敵全体：BSのCT減速 15%",
+      "label": "敵全体：BSのCT減速（5s）15%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -535,7 +535,7 @@
       "category": "CT",
       "effect": "BSのCT減速",
       "amount": "15%",
-      "duration_s": "",
+      "duration_s": "5",
       "prob": "",
       "note": "",
       "rule_note": ""

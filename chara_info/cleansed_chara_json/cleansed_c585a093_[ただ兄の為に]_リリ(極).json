@@ -38,20 +38,22 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "味方戦闘不能直後に全味方のHP100%回復",
-     "target": "味方戦闘不能直後に全味方",
+     "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "味方戦闘不能直後に全味方のHP100%回復",
      "normalized": {
-      "label": "味方：HP回復 100%",
+      "label": "〔味方戦闘不能直後〕全体：HP回復 100%",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "味方戦闘不能直後"
+      ],
       "cond_prob": "",
       "target": {
        "side": "味方",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },

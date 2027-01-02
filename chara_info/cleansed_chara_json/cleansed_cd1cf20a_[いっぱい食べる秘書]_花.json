@@ -43,16 +43,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "HP50%以上の回復タイプの味方へ10%分状態異常を除く全ダメージカット",
      "normalized": {
-      "label": "（戦闘外）：ダメージカット 10%",
+      "label": "回復タイプ(残HP50%以上)：ダメージカット 10%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "味方",
+       "filter": "回復タイプ",
        "count": "",
-       "select": "",
+       "select": "残HP50%以上",
        "exclude_self": false
       },
       "category": "プラス効果",
@@ -74,16 +74,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "HP50%以上の回復タイプの味方へスキルCTを50%加速",
      "normalized": {
-      "label": "（戦闘外）：BSのCT加速 50%",
+      "label": "回復タイプ(残HP50%以上)：BSのCT加速 50%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "味方",
+       "filter": "回復タイプ",
        "count": "",
-       "select": "",
+       "select": "残HP50%以上",
        "exclude_self": false
       },
       "category": "CT",

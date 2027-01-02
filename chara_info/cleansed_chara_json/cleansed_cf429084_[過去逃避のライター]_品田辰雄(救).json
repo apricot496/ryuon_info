@@ -107,7 +107,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージを200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -115,9 +115,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -325,7 +325,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵3体へ防御力無視で攻撃力600%の回避不可追撃",
      "normalized": {
-      "label": "敵3体：回避不可追撃 600%",
+      "label": "敵3体：防御力無視・回避不可追撃 600%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -338,7 +338,7 @@
        "exclude_self": false
       },
       "category": "攻撃",
-      "effect": "回避不可追撃",
+      "effect": "防御力無視・回避不可追撃",
       "amount": "600%",
       "duration_s": "",
       "prob": "",

@@ -197,12 +197,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身の会心時の攻撃力を9.0秒間50%上昇",
      "normalized": {
-      "label": "〔自身の会心時〕自身：攻撃力上昇（9s）50%",
+      "label": "自身：会心時の攻撃力上昇（9s）50%",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "自身の会心時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -212,7 +210,7 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "攻撃力上昇",
+      "effect": "会心時の攻撃力上昇",
       "amount": "50%",
       "duration_s": "9",
       "prob": "",
@@ -276,12 +274,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身の会心時の攻撃力を14.0秒間70%上昇",
      "normalized": {
-      "label": "〔自身の会心時〕自身：攻撃力上昇（14s）70%",
+      "label": "自身：会心時の攻撃力上昇（14s）70%",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "自身の会心時"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -291,7 +287,7 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "攻撃力上昇",
+      "effect": "会心時の攻撃力上昇",
       "amount": "70%",
       "duration_s": "14",
       "prob": "",
@@ -363,13 +359,13 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "8.0秒間自身の会心率36%上昇",
      "normalized": {
-      "label": "（戦闘外）：会心率上昇 36%",
+      "label": "自身：会心率上昇（8s）36%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
+       "side": "自身",
        "filter": "",
        "count": "",
        "select": "",
@@ -378,7 +374,7 @@
       "category": "ステータス",
       "effect": "会心率上昇",
       "amount": "36%",
-      "duration_s": "",
+      "duration_s": "8",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -456,13 +452,13 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "8.0秒間自身の会心率46%上昇",
      "normalized": {
-      "label": "（戦闘外）：会心率上昇 46%",
+      "label": "自身：会心率上昇（8s）46%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
+       "side": "自身",
        "filter": "",
        "count": "",
        "select": "",
@@ -471,7 +467,7 @@
       "category": "ステータス",
       "effect": "会心率上昇",
       "amount": "46%",
-      "duration_s": "",
+      "duration_s": "8",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -510,7 +506,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "会心率が7.0%上昇（ドンパチ・救援イベント時は更に6.0%上昇）",
      "normalized": {
-      "label": "自身：会心率上昇 7%",
+      "label": "自身：会心率上昇 7% ／〔ドンパチ・救援イベント時〕さらに +6%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -528,7 +524,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "ドンパチ・救援イベント時",
+        "cond": "",
+        "amount": "6%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

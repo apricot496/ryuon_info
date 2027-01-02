@@ -182,8 +182,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に自身へ85000の無属性貫通固定ダメージ(タイマン時は更に85000の追加固定ダメージ)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕自身：（未対応）自身へ85000の無属性貫通固定ダメージ(タイマン時は更に85000の追加固定ダメージ)",
-      "unresolved": true,
+      "label": "〔ドンパチ・タイマン時〕自身：貫通固定ダメージ 85000（無属性） ／〔タイマン時〕さらに +85000",
+      "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
@@ -194,13 +194,22 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "攻撃",
+      "effect": "貫通固定ダメージ",
+      "amount": "85000（無属性）",
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "タイマン時",
+        "cond": "",
+        "amount": "85000",
+        "replace": false
+       }
+      ]
      }
     }
    ]
@@ -290,8 +299,8 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に自身へ85000の無属性貫通固定ダメージ(タイマン時は更に65000の追加固定ダメージ)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕自身：（未対応）自身へ85000の無属性貫通固定ダメージ(タイマン時は更に65000の追加固定ダメージ)",
-      "unresolved": true,
+      "label": "〔ドンパチ・タイマン時〕自身：貫通固定ダメージ 85000（無属性） ／〔タイマン時〕さらに +65000",
+      "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
@@ -302,13 +311,22 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "",
-      "effect": "",
-      "amount": "",
+      "category": "攻撃",
+      "effect": "貫通固定ダメージ",
+      "amount": "85000（無属性）",
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "タイマン時",
+        "cond": "",
+        "amount": "65000",
+        "replace": false
+       }
+      ]
      }
     }
    ]

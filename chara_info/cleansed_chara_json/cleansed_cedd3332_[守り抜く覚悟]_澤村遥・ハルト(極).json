@@ -38,20 +38,22 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "味方戦闘不能直後に全味方のHP100%回復",
-     "target": "味方戦闘不能直後に全味方",
+     "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "味方戦闘不能直後に全味方のHP100%回復",
      "normalized": {
-      "label": "味方：HP回復 100%",
+      "label": "〔味方戦闘不能直後〕全体：HP回復 100%",
       "unresolved": false,
       "mode": "",
-      "cond": [],
+      "cond": [
+       "味方戦闘不能直後"
+      ],
       "cond_prob": "",
       "target": {
        "side": "味方",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },
@@ -105,14 +107,14 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "かばう状態中の味方のバトルスキルCTが40%減速",
      "normalized": {
-      "label": "（戦闘外）：BSのCT減速 40%",
+      "label": "かばう状態中：BSのCT減速 40%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "味方",
+       "filter": "かばう状態中",
        "count": "",
        "select": "",
        "exclude_self": false
@@ -533,7 +535,7 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "自身の戦闘不能直後に敵全体へ6秒間の封印付与",
-     "target": "自身",
+     "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "自身の戦闘不能直後に敵全体へ6秒間の封印付与",

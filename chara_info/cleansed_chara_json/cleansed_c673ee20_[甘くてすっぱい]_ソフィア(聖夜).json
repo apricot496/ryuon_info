@@ -43,9 +43,9 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "男性の敵の攻撃力を10%減少(ドンパチ・救援時)",
      "normalized": {
-      "label": "敵[男性]：攻撃力減少 10%",
+      "label": "〔ドンパチ・救援イベント時〕敵[男性]：攻撃力減少 10%",
       "unresolved": false,
-      "mode": "",
+      "mode": "ドンパチ・救援イベント時",
       "cond": [],
       "cond_prob": "",
       "target": {
@@ -120,7 +120,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "男性の敵へ確定で出血(5秒後にHP12%減少)",
      "normalized": {
-      "label": "敵[男性]：出血 （5秒後にHP12%減少）",
+      "label": "敵[男性]：出血 （5秒後にHP12%減少） ＋原文「確定」",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -138,7 +138,8 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "leftover": "確定"
      }
     }
    ]

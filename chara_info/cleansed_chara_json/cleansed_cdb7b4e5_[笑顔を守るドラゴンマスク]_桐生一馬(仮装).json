@@ -138,12 +138,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "補助タイプの味方へカウンターはプラス効果解除の影響を受けない",
      "normalized": {
-      "label": "〔補助タイプ〕補助タイプ：プラス効果解除無効（カウンター）",
+      "label": "補助タイプ：プラス効果解除無効（カウンター）",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "補助タイプ"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "味方",
@@ -171,7 +169,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージを200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -179,9 +177,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -1103,13 +1101,13 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "連撃数を7加算",
      "normalized": {
-      "label": "（戦闘外）：連撃数加算 +7",
+      "label": "編成：連撃数加算 +7",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
+       "side": "編成",
        "filter": "",
        "count": "",
        "select": "",

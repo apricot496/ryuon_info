@@ -107,12 +107,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に東城会と組長の特性を持つ味方に強壮はプラス効果解除の影響を受けない",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔東城会と組長〕東城会と組長：プラス効果解除無効（強壮）",
+      "label": "〔ドンパチ・タイマン時〕東城会と組長：プラス効果解除無効（強壮）",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
-      "cond": [
-       "東城会と組長"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "味方",
@@ -217,15 +215,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージを300増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 300",
+      "label": "編成：ヒートゲージ上昇 300",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -552,15 +550,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "襲撃部隊編成時に敵のBS・HACTのヒートゲージ減少を100低減",
      "normalized": {
-      "label": "〔襲撃時〕全体：被ヒートゲージ減少（敵BS・HA）の軽減 100",
+      "label": "〔襲撃時〕編成：被ヒートゲージ減少（敵BS・HA）の軽減 100",
       "unresolved": false,
       "mode": "襲撃時",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

@@ -74,7 +74,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージ300増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 300",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 300",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -82,9 +82,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -122,7 +122,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体の無敵・反射解除",
      "normalized": {
-      "label": "敵全体：反射解除",
+      "label": "敵全体：無敵・反射解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -135,7 +135,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "反射解除",
+      "effect": "無敵・反射解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -199,15 +199,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ヒートゲージを500増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 500",
+      "label": "編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -362,7 +362,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "街の住人の特性を持つ味方のHACTの攻撃力を20%上昇",
      "normalized": {
-      "label": "街の住人：攻撃力上昇 20%",
+      "label": "街の住人：HAの攻撃力上昇 20%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -375,7 +375,7 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "攻撃力上昇",
+      "effect": "HAの攻撃力上昇",
       "amount": "20%",
       "duration_s": "",
       "prob": "",
@@ -408,15 +408,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のBS・HACTのヒートゲージ減少を200低減",
      "normalized": {
-      "label": "全体：被ヒートゲージ減少（敵BS・HA）の軽減 200",
+      "label": "編成：被ヒートゲージ減少（敵BS・HA）の軽減 200",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

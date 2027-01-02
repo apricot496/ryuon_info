@@ -74,16 +74,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "HP50%以下の攻撃タイプの味方へ貫通付与",
      "normalized": {
-      "label": "（戦闘外）：貫通付与",
+      "label": "攻撃タイプ(残HP50%以下)：貫通付与",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "味方",
+       "filter": "攻撃タイプ",
        "count": "",
-       "select": "",
+       "select": "残HP50%以下",
        "exclude_self": false
       },
       "category": "攻撃性能",

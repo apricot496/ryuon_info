@@ -324,12 +324,12 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "自身の戦闘不能直後に敵全体の攻撃力・会心率を30%減少",
-     "target": "自身",
+     "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "自身の戦闘不能直後に敵全体の攻撃力・会心率を30%減少",
      "normalized": {
-      "label": "〔自身の戦闘不能直後〕自身：攻撃力・会心率減少 30%",
+      "label": "〔自身の戦闘不能直後〕敵全体：攻撃力・会心率減少 30%",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -337,9 +337,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "自身",
+       "side": "敵",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },

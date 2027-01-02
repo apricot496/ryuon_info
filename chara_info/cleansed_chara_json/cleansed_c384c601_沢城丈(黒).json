@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ボスがプラス効果のスキルの対象になるたび敵ヒートゲージ200減少",
      "normalized": {
-      "label": "〔ボスがプラス効果のスキルの対象になるたび〕敵全体：ヒートゲージ減少 200",
+      "label": "〔ボスがプラス効果のスキルの対象になるたび〕敵編成：ヒートゲージ減少 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -51,9 +51,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -162,13 +162,13 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "敵4体へ攻撃力250%で回避不可の2連打と味方全体のマイナス効果解除",
+     "item_text": "敵4体へ攻撃力250%で回避不可の2連打",
      "target": "敵4体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "敵4体へ攻撃力250%で回避不可の2連打と味方全体のマイナス効果解除",
+     "item_text_filled": "敵4体へ攻撃力250%で回避不可の2連打",
      "normalized": {
-      "label": "敵4体：マイナス効果解除",
+      "label": "敵4体：回避不可攻撃 250%×2回",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -177,6 +177,37 @@
        "side": "敵",
        "filter": "",
        "count": "4体",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "攻撃",
+      "effect": "回避不可攻撃",
+      "amount": "250%×2回",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
+    },
+    {
+     "item_no": 2,
+     "group_no": "2",
+     "depends_on": "",
+     "item_text": "味方全体のマイナス効果解除",
+     "target": "味方全体",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "味方全体のマイナス効果解除",
+     "normalized": {
+      "label": "全体：マイナス効果解除",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "味方",
+       "filter": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },

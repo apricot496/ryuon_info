@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に全味方の強壮はプラス効果解除の効果を受けない",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕全体：プラス効果解除",
+      "label": "〔ドンパチ・タイマン時〕全体：プラス効果解除無効（強壮）",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -55,8 +55,8 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "プラス効果解除",
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（強壮）",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -89,7 +89,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方全体の強壮を20000増加(強壮状態でない味方には30000の強壮付与)",
      "normalized": {
-      "label": "全体：強壮増加 +20000",
+      "label": "全体：強壮増加 +20000 ＋原文「(強壮状態でない味方には30000の強壮付与)」",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -107,7 +107,8 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "leftover": "(強壮状態でない味方には30000の強壮付与)"
      }
     },
     {
@@ -120,15 +121,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に敵のヒートゲージを400減少",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵全体：ヒートゲージ減少 400",
+      "label": "〔ドンパチ・タイマン時〕敵編成：ヒートゲージ減少 400",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

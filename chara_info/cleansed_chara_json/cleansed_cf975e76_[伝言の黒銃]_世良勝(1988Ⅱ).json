@@ -166,17 +166,18 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身と残HPの低い味方2体のHPを36%回復",
      "normalized": {
-      "label": "自身：HP回復 36%",
+      "label": "自身＋2体(残HP低)：HP回復 36%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "自身",
+       "side": "味方",
        "filter": "",
-       "count": "",
-       "select": "",
-       "exclude_self": false
+       "count": "2体",
+       "select": "残HP低",
+       "exclude_self": false,
+       "also_self": true
       },
       "category": "回復",
       "effect": "HP回復",
@@ -617,7 +618,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身が回復する度にヒートゲージを40増加",
      "normalized": {
-      "label": "〔自身回復するたび〕全体：ヒートゲージ上昇 40",
+      "label": "〔自身回復するたび〕編成：ヒートゲージ上昇 40",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -625,9 +626,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

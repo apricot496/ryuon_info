@@ -107,15 +107,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージ200増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 200",
+      "label": "編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -184,7 +184,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵単体へ防御力無視で攻撃力200%追撃",
      "normalized": {
-      "label": "敵単体：追撃 200%",
+      "label": "敵単体：防御力無視追撃 200%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -197,7 +197,7 @@
        "exclude_self": false
       },
       "category": "攻撃",
-      "effect": "追撃",
+      "effect": "防御力無視追撃",
       "amount": "200%",
       "duration_s": "",
       "prob": "",

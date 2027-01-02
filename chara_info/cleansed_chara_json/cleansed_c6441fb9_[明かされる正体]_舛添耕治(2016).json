@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の攻撃時30％の確率で攻撃した本人のHPを10%回復",
      "normalized": {
-      "label": "全体：HP回復 10%",
+      "label": "全体：HP回復 10% (30%) ＋原文「攻撃時攻撃した本人」",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -59,9 +59,10 @@
       "effect": "HP回復",
       "amount": "10%",
       "duration_s": "",
-      "prob": "",
+      "prob": "30",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "leftover": "攻撃時攻撃した本人"
      }
     }
    ]
@@ -317,7 +318,7 @@
       "amount": "20%",
       "duration_s": "",
       "prob": "",
-      "note": "",
+      "note": "戦闘不能者除く",
       "rule_note": ""
      }
     }

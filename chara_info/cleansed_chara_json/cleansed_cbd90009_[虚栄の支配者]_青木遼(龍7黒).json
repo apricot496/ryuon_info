@@ -480,7 +480,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に110%の確率で敵3体へ4.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵3体：BSのCT後退 4% (110%)",
+      "label": "〔ドンパチ・タイマン時〕敵3体：失神（4s）（BS/HAの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退） (110%)",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -492,10 +492,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "CT",
-      "effect": "BSのCT後退",
-      "amount": "4%",
-      "duration_s": "",
+      "category": "状態異常",
+      "effect": "失神",
+      "amount": "（BS/HAの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退）",
+      "duration_s": "4",
       "prob": "110",
       "note": "",
       "rule_note": ""
@@ -1023,15 +1023,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを300減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 300",
+      "label": "敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -1069,7 +1069,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成時に味方の強壮がBS・HACTで解除されたとき味方のヒートゲージを500増加",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔味方の強壮がBS・HAで解除された時〕全体：ヒートゲージ上昇 500",
+      "label": "〔ドンパチ迎撃時〕〔味方の強壮がBS・HAで解除された時〕編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
@@ -1077,9 +1077,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -1179,10 +1179,12 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成時に補助タイプの味方がBS・HACTで異なる状態異常・特殊効果を重ね掛けした際に狂乱が発生(※1回のスキルで複数の状態異常・特殊効果を付与しても狂乱は発動しない)",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕補助タイプ：狂乱発生",
+      "label": "〔ドンパチ迎撃時〕〔BS・HAで異なる状態異常・特殊効果を重ね掛けした際〕補助タイプ：狂乱発生",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
-      "cond": [],
+      "cond": [
+       "BS・HAで異なる状態異常・特殊効果を重ね掛けした際"
+      ],
       "cond_prob": "",
       "target": {
        "side": "味方",

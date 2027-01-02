@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のスキルCTを10%加速・BSのヒートゲージ上昇量を100%上昇",
      "normalized": {
-      "label": "味方：ヒートゲージ獲得量上昇（BS） 100%",
+      "label": "味方：ヒートゲージ獲得量上昇（BS） 100% ＋原文「BSCTを10%加速・」",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -61,7 +61,8 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "leftover": "BSCTを10%加速・"
      }
     },
     {
@@ -120,7 +121,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージ300増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 300",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 300",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -128,9 +129,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -199,15 +200,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵4体へヒートゲージ100増加",
      "normalized": {
-      "label": "敵全体：ヒートゲージ上昇 100",
+      "label": "敵編成：ヒートゲージ上昇 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

@@ -222,11 +222,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "残HP50％以上の時ヒートアクションの攻撃力が50%上昇",
      "normalized": {
-      "label": "〔残HP50%以上の時HA〕自身：攻撃力上昇 50%",
+      "label": "〔残HP50%以上時〕自身：HAの攻撃力上昇 50%",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "残HP50%以上の時HA"
+       "残HP50%以上時"
       ],
       "cond_prob": "",
       "target": {
@@ -237,7 +237,7 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "攻撃力上昇",
+      "effect": "HAの攻撃力上昇",
       "amount": "50%",
       "duration_s": "",
       "prob": "",

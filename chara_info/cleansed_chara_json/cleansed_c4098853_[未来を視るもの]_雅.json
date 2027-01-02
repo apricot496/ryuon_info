@@ -567,7 +567,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "会心率が7.0%上昇（ドンパチで敵陣営よりも連合Ptの割合が少ない場合は更に6.0%上昇）",
      "normalized": {
-      "label": "自身：会心率上昇 7%",
+      "label": "自身：会心率上昇 7% ／〔ドンパチ時〕〔劣勢時(割合)〕さらに +6%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -585,7 +585,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "ドンパチ時",
+        "cond": "劣勢時(割合)",
+        "amount": "6%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

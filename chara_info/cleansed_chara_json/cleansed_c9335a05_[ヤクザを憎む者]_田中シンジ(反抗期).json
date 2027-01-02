@@ -166,16 +166,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "状態異常の味方優先で3体のHPを36%回復",
      "normalized": {
-      "label": "状態異常：HP回復 36%",
+      "label": "3体(状態異常優先)：HP回復 36%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
        "side": "味方",
-       "filter": "状態異常",
-       "count": "",
-       "select": "",
+       "filter": "",
+       "count": "3体",
+       "select": "状態異常優先",
        "exclude_self": false
       },
       "category": "回復",
@@ -205,16 +205,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "状態異常の味方優先で3体の状態異常を回復",
      "normalized": {
-      "label": "状態異常：状態異常回復",
+      "label": "3体(状態異常優先)：状態異常回復",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
        "side": "味方",
-       "filter": "状態異常",
-       "count": "",
-       "select": "",
+       "filter": "",
+       "count": "3体",
+       "select": "状態異常優先",
        "exclude_self": false
       },
       "category": "回復",

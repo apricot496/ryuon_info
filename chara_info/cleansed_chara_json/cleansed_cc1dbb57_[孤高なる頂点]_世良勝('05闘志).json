@@ -107,7 +107,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージを200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -115,9 +115,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -349,7 +349,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体の無敵・再起解除",
      "normalized": {
-      "label": "敵全体：再起解除",
+      "label": "敵全体：無敵・再起解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -362,7 +362,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "再起解除",
+      "effect": "無敵・再起解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -589,11 +589,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの襲撃部隊編成時にBS・HACTで味方の特殊効果解除時に全味方に6秒間の無敵(受ける攻撃を2回まで無効)",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕〔BS・HAで味方〕全体：特殊効果解除",
+      "label": "〔ドンパチ襲撃時〕〔BS・HAで味方の特殊効果解除時〕全体：無敵（6s）2回",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
       "cond": [
-       "BS・HAで味方"
+       "BS・HAで味方の特殊効果解除時"
       ],
       "cond_prob": "",
       "target": {
@@ -603,10 +603,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "特殊効果解除",
-      "amount": "",
-      "duration_s": "",
+      "category": "プラス効果",
+      "effect": "無敵",
+      "amount": "2回",
+      "duration_s": "6",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -622,15 +622,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージを200増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 200",
+      "label": "編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

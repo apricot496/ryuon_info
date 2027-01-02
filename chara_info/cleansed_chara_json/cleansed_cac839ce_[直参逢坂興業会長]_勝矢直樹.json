@@ -83,18 +83,47 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "自身へ10秒間の挑発と反射（被ダメージの70%を攻撃者へ反射）",
+     "item_text": "自身へ10秒間の挑発",
      "target": "自身",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "自身へ10秒間の挑発と反射（被ダメージの70%を攻撃者へ反射）",
+     "item_text_filled": "自身へ10秒間の挑発",
      "normalized": {
-      "label": "〔自身へ10秒間の挑発と〕自身：反射 70%",
+      "label": "自身：挑発（10s）",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "自身へ10秒間の挑発と"
-      ],
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "自身",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "プラス効果",
+      "effect": "挑発",
+      "amount": "",
+      "duration_s": "10",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "反射（被ダメージの70%を攻撃者へ反射）",
+     "target": "自身",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "自身へ反射（被ダメージの70%を攻撃者へ反射）",
+     "normalized": {
+      "label": "自身：反射 70%",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "自身",
@@ -137,16 +166,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃タイプの敵優先で3体へ80%で5秒間の封印",
      "normalized": {
-      "label": "敵[攻撃タイプ]：封印（5s） (80%)",
+      "label": "敵3体(攻撃タイプ優先)：封印（5s） (80%)",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
        "side": "敵",
-       "filter": "攻撃タイプ",
-       "count": "",
-       "select": "",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃タイプ優先",
        "exclude_self": false
       },
       "category": "状態異常",
@@ -176,16 +205,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃タイプの敵優先で3体へ6秒間攻撃力40%減少",
      "normalized": {
-      "label": "敵[攻撃タイプ]：攻撃力減少（6s）40%",
+      "label": "敵3体(攻撃タイプ優先)：攻撃力減少（6s）40%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
        "side": "敵",
-       "filter": "攻撃タイプ",
-       "count": "",
-       "select": "",
+       "filter": "",
+       "count": "3体",
+       "select": "攻撃タイプ優先",
        "exclude_self": false
       },
       "category": "ステータス",
@@ -271,12 +300,12 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "自身の戦闘不能直後に敵全体の会心率を40.0%減少",
-     "target": "自身",
+     "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "自身の戦闘不能直後に敵全体の会心率を40.0%減少",
      "normalized": {
-      "label": "〔自身の戦闘不能直後〕自身：会心率減少 40%",
+      "label": "〔自身の戦闘不能直後〕敵全体：会心率減少 40%",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -284,9 +313,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "自身",
+       "side": "敵",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },

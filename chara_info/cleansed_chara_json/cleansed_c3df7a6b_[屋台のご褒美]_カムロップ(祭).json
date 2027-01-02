@@ -317,7 +317,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵3体へ3.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退)",
      "normalized": {
-      "label": "敵3体：BSのCT後退 4%",
+      "label": "敵3体：失神（3s）（BS/HAの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退）",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -329,10 +329,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "CT",
-      "effect": "BSのCT後退",
-      "amount": "4%",
-      "duration_s": "",
+      "category": "状態異常",
+      "effect": "失神",
+      "amount": "（BS/HAの攻撃を受けるたびにBSCTが4%後退し、ダメージ3回まで有効※被ダメによる覚醒時、ヒートCT30%後退）",
+      "duration_s": "3",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -799,15 +799,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のBS・HACTのヒートゲージ減少を200低減",
      "normalized": {
-      "label": "全体：被ヒートゲージ減少（敵BS・HA）の軽減 200",
+      "label": "編成：被ヒートゲージ減少（敵BS・HA）の軽減 200",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

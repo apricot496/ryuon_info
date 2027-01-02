@@ -74,7 +74,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージ300増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 300",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 300",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -82,9 +82,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -230,7 +230,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵単体と自身へ回避不可で150000の貫通固定ダメージ",
      "normalized": {
-      "label": "敵単体：貫通固定ダメージ 150000",
+      "label": "敵単体：回避不可・貫通固定ダメージ 150000",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -243,7 +243,7 @@
        "exclude_self": false
       },
       "category": "攻撃",
-      "effect": "貫通固定ダメージ",
+      "effect": "回避不可・貫通固定ダメージ",
       "amount": "150000",
       "duration_s": "",
       "prob": "",
@@ -348,7 +348,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方全体の回避不可で250000の貫通固定ダメージ",
      "normalized": {
-      "label": "全体：貫通固定ダメージ 250000",
+      "label": "全体：回避不可・貫通固定ダメージ 250000",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -361,7 +361,7 @@
        "exclude_self": false
       },
       "category": "攻撃",
-      "effect": "貫通固定ダメージ",
+      "effect": "回避不可・貫通固定ダメージ",
       "amount": "250000",
       "duration_s": "",
       "prob": "",
@@ -512,7 +512,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の通常攻撃のヒートゲージ上昇量を30%上昇",
      "normalized": {
-      "label": "全体：ヒートゲージ獲得量上昇 30%",
+      "label": "全体：ヒートゲージ獲得量上昇 30% ＋原文「通常攻撃」",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -530,7 +530,8 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "leftover": "通常攻撃"
      }
     }
    ]
@@ -558,15 +559,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のBS・HACTのヒートゲージ減少を200低減",
      "normalized": {
-      "label": "全体：被ヒートゲージ減少（敵BS・HA）の軽減 200",
+      "label": "編成：被ヒートゲージ減少（敵BS・HA）の軽減 200",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

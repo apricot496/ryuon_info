@@ -107,7 +107,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージを200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -115,9 +115,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -219,7 +219,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージを200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -227,9 +227,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -973,7 +973,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃タイプの敵のバトルスキルとヒートアクションの威力を100%低減",
      "normalized": {
-      "label": "敵[攻撃タイプ]：HA威力低減 100%",
+      "label": "敵[攻撃タイプ]：BS・HA威力低減 100%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -986,7 +986,7 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "HA威力低減",
+      "effect": "BS・HA威力低減",
       "amount": "100%",
       "duration_s": "",
       "prob": "",

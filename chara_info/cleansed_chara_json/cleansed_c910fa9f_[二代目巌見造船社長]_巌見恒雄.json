@@ -120,7 +120,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵ランダムに10秒間の骨折(行動毎7000ダメージ)(この骨折で一度に与えられる最大ダメージは7000)",
      "normalized": {
-      "label": "敵：骨折（10s）7000/行動",
+      "label": "敵：骨折（10s）7000/行動 ＋原文「(この骨折で一度に与えられる最大ダメージは7000)」",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -138,7 +138,8 @@
       "duration_s": "10",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "leftover": "(この骨折で一度に与えられる最大ダメージは7000)"
      }
     }
    ]
@@ -205,7 +206,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵の骨折異常者数×2000の固定ダメージで敵全体に追撃",
      "normalized": {
-      "label": "敵：固定ダメージ 2000",
+      "label": "敵全体：固定ダメージ 2000×敵の骨折異常者数",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -213,13 +214,13 @@
       "target": {
        "side": "敵",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },
       "category": "攻撃",
       "effect": "固定ダメージ",
-      "amount": "2000",
+      "amount": "2000×敵の骨折異常者数",
       "duration_s": "",
       "prob": "",
       "note": "",

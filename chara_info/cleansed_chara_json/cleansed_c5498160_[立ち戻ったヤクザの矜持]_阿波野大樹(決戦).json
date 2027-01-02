@@ -120,7 +120,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃タイプの敵へ3秒間スキルCT10%減速(ドンパチ・タイマン時)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵[攻撃タイプ]：BSのCT減速 10%",
+      "label": "〔ドンパチ・タイマン時〕敵[攻撃タイプ]：BSのCT減速（3s）10%",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -135,7 +135,7 @@
       "category": "CT",
       "effect": "BSのCT減速",
       "amount": "10%",
-      "duration_s": "",
+      "duration_s": "3",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -300,20 +300,20 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "自身の戦闘不能直後に味方の防御力を30%上昇",
-     "target": "自身",
+     "target": "味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "自身の戦闘不能直後に味方の防御力を30%上昇",
      "normalized": {
-      "label": "〔自身の戦闘不能直後に味方〕自身：防御力上昇 30%",
+      "label": "〔自身の戦闘不能直後〕味方：防御力上昇 30%",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "自身の戦闘不能直後に味方"
+       "自身の戦闘不能直後"
       ],
       "cond_prob": "",
       "target": {
-       "side": "自身",
+       "side": "味方",
        "filter": "",
        "count": "",
        "select": "",

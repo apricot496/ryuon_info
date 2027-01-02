@@ -120,14 +120,14 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "防御・補助タイプの敵へ3秒間の麻痺",
      "normalized": {
-      "label": "（戦闘外）：麻痺（3s）",
+      "label": "敵[防御・補助タイプ]：麻痺（3s）",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
-       "filter": "",
+       "side": "敵",
+       "filter": "防御・補助タイプ",
        "count": "",
        "select": "",
        "exclude_self": false
@@ -166,7 +166,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体へ回避不可で12000の固定ダメージ",
      "normalized": {
-      "label": "敵全体：固定ダメージ 12000",
+      "label": "敵全体：回避不可・固定ダメージ 12000",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -179,7 +179,7 @@
        "exclude_self": false
       },
       "category": "攻撃",
-      "effect": "固定ダメージ",
+      "effect": "回避不可・固定ダメージ",
       "amount": "12000",
       "duration_s": "",
       "prob": "",

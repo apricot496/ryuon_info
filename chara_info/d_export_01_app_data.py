@@ -76,6 +76,8 @@ def effect_rows(n, scope=""):
     # 「和服の特性を持つ味方はさらに+5%」「劣勢時はさらに9%」→ 同じ効果をもう1行（対象や条件だけ変える）
     # replace=True（東城会3人以上で6回 など）は元の量の代わりになる版。足し算しないよう extra="replace" を付ける
     base = rows[0]
+    if t.get("also_self"):  # 「自身と残HPの低い味方1体のHPを回復」→ 自身の分をもう1行
+        rows.append({**base, "side": "自身", "filter": "", "count": "", "select": "", "exclude_self": False})
     for x in n.get("extras") or []:
         rows.append({**base, "amount": x["amount"], "filter": x["filter"] or base["filter"],
                      "mode": x.get("mode") or base["mode"],
@@ -92,7 +94,7 @@ def amount_num(a):
 # 「A・B上昇」のように1つの効果名に2つ以上の効果が入っているものを分ける
 # 例: 被状態異常・特殊効果確率減少 → 被状態異常確率減少 / 被特殊効果確率減少、攻撃力・会心威力上昇 → 攻撃力上昇 / 会心威力上昇
 # （BS・HA）のような括弧書きや、貫通・防御力攻撃のような攻撃の付与はそのまま
-COMPOUND_RE = re.compile(r"^(被)?([^（）()]+?)(確率減少|上昇|減少)$")
+COMPOUND_RE = re.compile(r"^(被)?([^（）()]+?)(確率減少|上昇|減少|解除|無効|加速|減速|進行|後退)$")
 
 
 def split_effect(name):

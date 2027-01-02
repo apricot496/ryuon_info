@@ -3,7 +3,8 @@
 表示: 〔状況〕〔状況〕対象：効果（持続時間）効果量 (確率)
   - 持続時間は効果名の後ろに（Ns）（例: 速度上昇（7s）30%、無敵（6s）2回、継続回復（5s）8%/1s、骨折（10s）10000/行動）
   - 条件が複数（かつ）なら〔〕を並べる
-  - ヒートゲージは陣営（味方全体／敵全体）で共通のゲージなので、ゲージの効果の対象は「全体」か「敵全体」
+  - ヒートゲージは陣営（味方全体／敵全体）で共通のゲージなので、ゲージの効果の対象は「編成」か「敵編成」。
+    連撃数の加算も部隊で溜まるので「編成」。「自身」はキャラクター本人に影響する効果だけ
   - 対象: 味方は省略（補助3体 / 全体 / 自身）、敵は「敵」を付け絞り込みは []（敵[補助]3体）。
     優先条件は後ろの ()（敵2体(残HP低)）
   - モード条件は略さない（〔ドンパチ・タイマン時〕）。HACT・ヒートアクションは HA。CT は「BSのCT」「HAのCT」（HACT はヒートアクションと紛れるため）
@@ -18,7 +19,7 @@ import re
 SYNONYMS = [
     (r"％", "%"), (r"（", "("), (r"）", ")"),
     (r"\(防いでも発動\)", ""),  # 省略してよい補足
-    (r"ダメ―ジ", "ダメージ"), (r"%%", "%"),  # 公式の誤字
+    (r"残りHP", "残HP"), (r"ダメ―ジ", "ダメージ"), (r"%%", "%"),  # 公式の誤字
     (r"(カウンター|反射|かばう|不死|再起)[＆&・](?=(?:カウンター|反射|かばう|不死|再起)無視)", r"\1無視＆"),  # カウンター＆かばう無視
     (r"会心(?=を)", "会心率"),
     (r"バトルスキル・ヒートアクション", "BS・HA"),
@@ -30,13 +31,19 @@ SYNONYMS = [
 
 # 文末の「(ドンパチ・タイマン時)」もモード条件
 MODE_TAIL_RE = re.compile(r"[(（](ドンパチ・タイマン|ドンパチ|タイマン)(?:の)?(襲撃部隊|迎撃部隊)?(?:編成)?時[)）]$")
+# 文末のモード条件の書き方違い → そろえた形
+MODE_TAIL_SUBS = [
+    (re.compile(r"\((?:ドンパチ時・タイマン時|タイマン・ドンパチ時|ドンパチ・タイマン時専用(?:BS|HA))\)$"), "ドンパチ・タイマン時"),
+    (re.compile(r"\(ドンパチ・救援(?:イベント)?時\)$"), "ドンパチ・救援イベント時"),
+    (re.compile(r"\(究極闘技時\)$"), "究極闘技時"),
+]
 MODE_RE = re.compile(r"^(?:【(?P<only>タイマン|ドンパチ)専用】|【(?P<hen>襲撃|迎撃)編成時】|(?P<bare>襲撃|迎撃)部隊(?:編成)?(?:時[、に]?|の(?=攻撃時|防衛時))|(?P<mode>ドンパチ・タイマン|ドンパチ|タイマン)(?:の)?(?P<unit>襲撃部隊|迎撃部隊)?(?:編成)?(?:時|で|の(?=バトル|自身|味方|敵|BS|HA|通常|被|攻撃))[、に]?)")
 
 # ---------------------------------------------------------------- 対象
 STATUS_T = r"麻痺|出血|打撲|混乱|封印|骨折|回復不可|拘束|魅了|失神|睡眠|暗闇|伝染|恐怖|泥酔|裂傷"
 TARGET_RE = re.compile(
-    r"^(?P<select>(?:残HP|HP|BSCT|CT|攻撃力|防御力|速度|会心率)(?:の|が)(?:低い|高い)(?:敵|味方)優先で|(?:残HP|HP|BSCT|CT|攻撃力|防御力|速度|会心率)?(?:の|が)?(?:低い|高い)|状態異常(?:中)?の(?:味方|敵)優先で|(?:攻撃|防御|回復|補助)タイプ優先で|.{1,8}状態の敵を優先で)?"
-    r"(?P<filter>(?:(?:攻撃|防御|回復|補助)タイプ(?:以外)?|.属性|男性|女性|.+?の特性を持つ|(?:状態異常|特殊効果|マイナス効果|無敵|再起|不死|挑発|かばう|強壮|カウンター|" + STATUS_T + r")(?:状態|中)?)の?)?"
+    r"^(?P<select>(?:残HP|HP|BSCT|HACT|CT|攻撃力|防御力|速度|会心率)(?:の|が)(?:低い|高い)(?:敵|味方)優先で|(?:残HP|HP|BSCT|HACT|CT|攻撃力|防御力|速度|会心率)?(?:の|が)?(?:低い|高い)|(?:状態異常|特殊効果|マイナス効果|" + STATUS_T + r")(?:状態|中)?の(?:味方|敵)優先で|(?:攻撃|防御|回復|補助)タイプ(?:の(?:敵|味方))?優先で|.{1,8}状態の敵を優先で|.{1,12}?の特性を持つ(?:敵|味方)優先で)?"
+    r"(?P<filter>(?:(?:攻撃|防御|回復|補助)(?:・(?:攻撃|防御|回復|補助))*タイプ(?:以外)?|.属性|(?:男性|女性)(?:キャラ)?|異性|.+?の?特性を持つ|[^の]{1,8}特性|(?:状態異常|特殊効果|マイナス効果|無敵|再起|不死|挑発|かばう|強壮|反射|カウンター|" + STATUS_T + r")(?:状態中|状態|中)?)の?)?"
     r"(?P<side>敵味方|全味方|味方|敵|自身|自分|迎撃部隊|襲撃部隊|ボス)"
     r"(?P<filter2>(?:攻撃|防御|回復|補助)タイプ|.属性|男性|女性|リーダー)?"
     r"(?P<count>単体|全体|全員|\d+体)?"
@@ -48,7 +55,14 @@ SELECT_SHORT = {"速度が高い": "速度高", "攻撃力が高い": "攻撃力
 
 def target_parts(target: str) -> dict:
     t = re.sub(r"[(（](自身(?:を)?除く|自身含む|ボス除く)[)）]", "", target)
-    t = re.sub(r"^一度のBSやHAで受ける", "", t)
+    t = re.sub(r"^一度のBSやHAで受ける|^さらに", "", t)
+    t = re.sub(r"(味方|敵)優先で(?=\d+体)", r"\1優先で\1", t)  # 状態異常の味方優先で2体 → 〜優先で味方2体
+    sm = re.match(r"^自身と(?=.*味方)|(?<=.)と自身$", t)
+    if sm:  # 「自身と残HPの低い味方1体」: 自身にも掛かる
+        return {**target_parts(t[sm.end():] if sm.start() == 0 else t[:sm.start()]), "also_self": True, "text": target}
+    hm = re.match(r"^(?:残)?HP([\d.]+%(?:以上|以下))の", t)
+    if hm:  # HP50%以下の攻撃タイプの味方 → 攻撃タイプ(残HP50%以下)
+        return {**target_parts(t[hm.end():]), "select": f"残HP{hm.group(1)}", "text": target}
     excl0 = t.startswith("自身を除く")
     t = re.sub(r"^自身を除く", "", t)
     most = re.match(r"^(?:(残HP|HP|BSCT|攻撃力|防御力|速度|会心率)[がの]最も|最も(残HP|HP|BSCT|攻撃力|防御力|速度|会心率)[のが])(高い|低い)", t)
@@ -62,23 +76,25 @@ def target_parts(target: str) -> dict:
     side = {"全味方": "味方", "自分": "自身"}.get(m["side"], m["side"])
     count = m["count"] or ("全体" if m["side"] == "全味方" else "")
     select = (m["select"] or "").replace("優先で", "優先")
-    sm = re.match(r"^(残HP|HP|BSCT|CT|攻撃力|防御力|速度|会心率)(?:の|が)(高い|低い)", select)
+    sm = re.match(r"^(残HP|HP|BSCT|HACT|CT|攻撃力|防御力|速度|会心率)(?:の|が)(高い|低い)", select)
     if sm:  # 防御力の高い敵優先 → 防御力高
-        select = sm.group(1).replace("CT", "BSCT").replace("BSBSCT", "BSCT") + sm.group(2)[0]
-    select = SELECT_SHORT.get(select, re.sub(r"(の)?(味方|敵)", "", select))
-    filt = ((m["filter"] or "").rstrip("の").replace("の特性を持つ", "") + (m["filter2"] or "")).strip()
+        select = ("BSCT" if sm.group(1) == "CT" else sm.group(1)) + sm.group(2)[0]
+    select = SELECT_SHORT.get(select, re.sub(r"の特性を持つ|(の)?(味方|敵)", "", select))
+    filt = (re.sub(r"の?特性(?:を持つ)?", "", (m["filter"] or "").rstrip("の")).replace("キャラ", "") + (m["filter2"] or "")).strip()
     excl = re.search(r"自身(?:を)?除く", target) or excl0
     return {"side": side, "filter": filt, "count": count, "select": select,
             "exclude_self": bool(excl), "text": target}
 
 
 def target_label(p: dict) -> str:
+    if p.get("also_self"):
+        return "自身＋" + target_label({**p, "also_self": False})
     side, filt, count = p["side"], p["filter"], p["count"]
     if not side:
         return "（戦闘外）"
     if side == "自身":
         return "自身"
-    if side in ("迎撃部隊", "襲撃部隊", "攻撃対象", "ボス"):
+    if side in ("編成", "敵編成", "迎撃部隊", "襲撃部隊", "攻撃対象", "ボス"):
         return side
     if side == "敵":
         s = "敵" + (f"[{filt}]" if filt else "") + (count or "")
@@ -98,12 +114,18 @@ def target_label(p: dict) -> str:
 # ---------------------------------------------------------------- 効果
 STAT = r"攻撃力|防御力|速度|会心率|会心威力|回避率|命中率|最大HP"
 STATUS = r"麻痺|出血|打撲|混乱|封印|骨折|回復不可|拘束|魅了|失神|睡眠|暗闇|伝染|恐怖|泥酔|裂傷"
+RM = (r"(?:プラス効果|マイナス効果予防|マイナス効果|無敵|カウンター|再起|不死|強壮|反射|継続回復|かばう|挑発"
+      r"|状態異常予防|特殊効果予防|状態異常|特殊効果)")
+PMOD = r"(?:防御力?(?:[\d.]+%)?無視|強壮貫通|貫通|回避不可|カウンター無視|反射無視|かばう無視|再起無視|不死無視)"
 PER = r"(?:(?P<per>(?:[^\d×をへに、]|を持つ){1,16}?人数)×)?"  # 「敵生存人数×3%」
 EFFECTS = [
     # (正規表現, category, effect の作り方)。名前付きグループ: dur(秒) val unit prob hits
     # 攻撃: 「攻撃の仕方＋攻撃」を名前に（回避不可攻撃600%×2回 / 防御力攻撃500%）
-    (re.compile(r"(?:ランダムに(?P<rhits>\d+)回)?(?P<base>攻撃力|防御力|速度|最大HP)(?P<val>[\d.]+)%(?:で(?P<hits>\d+)(?:回の)?連打|で(?P<hits3>\d+)回(?=攻撃)|で(?P<hits4>\d+)回の)?(?:の|で)?"
-                r"(?P<mods>(?:貫通|回避不可|防御力?無視|強壮貫通|再起無視|カウンター無視|反射無視|かばう無視|不死無視|会心|連打|[＆&・での]|\([^)]*\))*)(?:の(?P<hits2>\d+)連打)?(?P<kind>攻撃|追撃)(?:\((?P<adet>[^)]*)\))?"), "攻撃", None),
+    # 失神(BS/HAの攻撃を受けるたびにBSCTが4%後退し…): 中の「BSCTが4%後退」を効果と読まないよう先に見る
+    (re.compile(r"(?:(?P<prob>\d+)%(?:の確率)?で)?(?P<dur>[\d.]+)秒間の(?P<status>失神)\((?P<detail>[^)]*)\)"), "状態異常", None),
+    (re.compile(r"無敵が無敵\(治癒(?:(?P<v3>[\d.]+)%)?\)に変化(?:\(無敵に攻撃を受けた際に自身のHPを(?P<val>[\d.]+)%回復\))?"), "プラス効果", "無敵→無敵(治癒)"),
+    (re.compile(r"(?:(?P<pmods>" + PMOD + r")(?:で|の|、)*)?" + PER + r"(?:(?:ランダムに)?(?P<rhits>\d+)回)?(?P<base>攻撃力|防御力|速度|最大HP)(?P<val>[\d.]+)%(?:で(?P<hits>\d+)(?:回の?)?連打|で(?P<hits3>\d+)回(?=攻撃)|で(?P<hits4>\d+)回の)?(?:の|で)?"
+                r"(?P<mods>(?:貫通|回避不可|防御力?無視|強壮貫通|再起無視|カウンター無視|反射無視|かばう無視|不死無視|会心|連打|[＆&・での]|\([^)]*\))*)(?:の(?P<hits2>\d+)(?:回の?)?連打)?(?P<kind>攻撃|追撃|(?<=連打)(?=$))(?:\((?P<adet>[^)]*)\))?"), "攻撃", None),
     (re.compile(r"(?:(?P<mods>防御力?無視|貫通|回避不可)で)?(?<![\d.])(?P<val>[\d.]+)%(?P<kind>攻撃|追撃)$"), "攻撃", "前置き修飾の攻撃"),
     # 敵出血者×5%の攻撃力で敵全体追撃 / 敵編成の体属性数×5%の攻撃力で敵2体追撃
     (re.compile(r"(?P<per>[^\d×]{1,12}?)×(?P<val>[\d.]+)%の攻撃力で(?P<tgt>敵(?:全体|単体|\d+体)?)に?"
@@ -117,7 +139,8 @@ EFFECTS = [
     (re.compile(r"獲得Ptに総連撃数の(?P<val>[\d.]+)%加算"), "戦闘外", "獲得Pt"),
     (re.compile(r"^効果無し$"), "その他", "効果無し"),
     (re.compile(r"総回復量(?P<val>[\d.]+)%分の固定ダメージ"), "攻撃", "総回復量固定ダメージ"),
-    (re.compile(r"(?:無属性で)?(?P<val>\d+)(?:の)?(?P<pen>貫通)?固定ダメージ"), "攻撃", "固定ダメージ"),
+    (re.compile(r"(?:(?P<per>[^\d×、へに]{1,20}?(?:者数|人数))×)?(?P<mu0>無属性で)?(?P<unavoid>回避不可で)?(?P<val>\d+)の?(?P<mu>無属性)?(?P<pen>貫通)?固定ダメージ"
+                r"(?:(?:で|を|の)?(?:(?P<tgt>敵(?:全体|単体|\d+体)?)[にへ]?)?追撃)?"), "攻撃", "固定ダメージ"),
     (re.compile(r"(?P<kind2>(?:状態異常|特殊効果)と(?:特殊効果|状態異常)|状態異常|特殊効果|マイナス効果|" + STATUS + r")(?:状態)?になる確率(?:を|が)" + PER + r"(?P<val>[\d.]+)%減少"), "耐性", None),
     (re.compile(r"(?P<per>(?:[^\d×をへに、]|を持つ){1,16}?人数)×(?P<val>[\d.]+)%(?P<kind2>状態異常|特殊効果)になる確率を?減少"), "耐性", None),
     (re.compile(r"被(?P<kind2>状態異常|特殊効果)確率を(?P<val>[\d.]+)%減少"), "耐性", None),
@@ -126,7 +149,7 @@ EFFECTS = [
     (re.compile(r"(?:(?P<dur>[\d.]+)秒間の?)?(?P<taunt>挑発と)?カウンター(?:を付与)?\((?P<cp>\d+)%の確率で(?P<cb>攻撃力|防御力)(?P<cv>[\d.]+)%反撃\)"), "プラス効果", "カウンター"),
     (re.compile(r"(?:(?P<dur>[\d.]+)秒間の?)?(?P<buff>挑発|阻害|かばう)(?=\(|$)(?:\((?P<detail>[^)]*)\))?"), "プラス効果", None),
     (re.compile(r"一度のBSやHAで受ける.{0,6}?複数回攻撃のダメージが2撃目以降1撃ごとに1撃前より受けるダメージが(?P<val>[\d.]+)%減少"), "プラス効果", "多段攻撃の被ダメージ逓減"),
-    (re.compile(r"(?P<ow>BS|HA\d?)の威力(?:を|に)(?P<val>[\d.]+)%(?P<dir>低減|上昇|加算)"), "ステータス", None),
+    (re.compile(r"(?P<ow>BSとHA|BS・HA|BS|HA\d?)の威力(?:を|に)(?P<val>[\d.]+)%(?P<dir>低減|上昇|加算)"), "ステータス", None),
     (re.compile(r"(?P<per>(?:[^\d×をへに、]|を持つ){1,16}?人数)×(?P<val>[\d.]+)%(?:回復量|総回復量)固定ダメージを(?P<dir>強化|低減)"), "攻撃性能", None),
     (re.compile(PER + r"(?:回復量|総回復量)固定ダメージを(?P<val>[\d.]+)%(?P<dir>強化|低減)"), "攻撃性能", None),
     (re.compile(r"HA(?:の)?(?P<hk>コスト|消費ゲージ)を(?P<val>\d+)(?P<dir>減少|増加)"), "HA", None),
@@ -172,18 +195,19 @@ EFFECTS = [
     (re.compile(r"(?:(?P<dur>[\d.]+)秒間の)?(?P<prev>状態異常|特殊効果|マイナス効果)予防\([^)]*?(?P<val>\d+)回(?:まで)?(?:無効化?|予防)\)"), "プラス効果", None),
     (re.compile(PER + r"(?P<val>[\d.]+)%(?:分状態異常を?除く全て?の?|の)ダメージ(?:を)?カット"), "プラス効果", "ダメージカット"),
     (re.compile(r"(?P<cure>状態異常|特殊効果)(?:を)?回復"), "回復", None),
-    (re.compile(r"(?P<keep>[^はの]+?)はプラス効果解除(?:の影響を受けない|不可)"), "プラス効果", None),
+    (re.compile(r"(?P<keep>[^はの]+?)はプラス効果解除(?:の(?:影響|効果)を受けない|不可)"), "プラス効果", None),
     (re.compile(r"HAの消費ゲージ増加効果を解除"), "解除", "HAコスト増加解除"),
-    (re.compile(r"(?P<rm>プラス効果|マイナス効果|無敵|カウンター|再起|不死|強壮|反射|継続回復|かばう|挑発|状態異常予防|特殊効果予防|状態異常|特殊効果)(?:を)?解除"), "解除", None),
+    # 「状態異常予防・再起解除」「プラス効果解除・再起解除」は並んだもの全部を残す。「〜解除時に」「〜解除後に」は条件なので効果にしない
+    (re.compile(r"(?P<rm>" + RM + r"(?:解除)?(?:[・と]" + RM + r"(?:解除(?=[・と]))?)*)(?:を)?(?:(?P<prob>[\d.]+)%で)?解除(?!時|後|直後|された)"), "解除", None),
     (re.compile(r"ボス襲撃時の獲得Ptが(?P<val>[\d.]+)%上昇"), "戦闘外", "ボス襲撃獲得Pt上昇"),
-    (re.compile(r"(?P<nullify>" + STATUS + r"|状態異常|特殊効果)(?:を)?無効"), "耐性", None),
+    (re.compile(r"(?P<nullify>(?:" + STATUS + r"|状態異常|特殊効果)(?:[・と](?:" + STATUS + r"|状態異常|特殊効果))*)(?:を)?無効"), "耐性", None),
     (re.compile(r"HPを(?:(?P<dur>[\d.]+)秒間)?(?P<interval>[\d.]+)秒毎に(?:(?P<tgt>[^\d]{1,16}?)[にへ])?(?P<val>[\d.]+)%継続回復"), "回復", "継続回復"),
     (re.compile(r"HP(?:を|が)?(?P<val>[\d.]+)(?P<pct>%)?回復"), "回復", "HP回復"),
     (re.compile(r"最大HP(?P<val>\d+)上昇"), "ステータス", "最大HP上昇（固定値）"),
-    (re.compile(r"(?:(?P<dur0>[\d.]+)秒間の?)?(?P<stat>(?:" + STAT + r")(?:[と・](?:" + STAT + r"))*)(?:を|が)?(?:(?P<dur>[\d.]+)秒間、?)?" + PER + r"(?P<val>[\d.]+)%分?(?P<each>ずつ)?(?P<dir>上昇|減少|低下)"), "ステータス", None),
-    (re.compile(r"(?P<ct>BSCT|HAのCT|HACT)(?:を|が)?(?:(?P<dur>[\d.]+)秒間)?" + PER + r"(?P<val>[\d.]+)%(?P<dir>後退|進行|加速|減速|特殊進行)"), "CT", None),
-    (re.compile(r"(?:(?P<dur>[\d.]+)秒間の)?無敵\((?:受ける(?:攻撃|ダメージ)を|攻撃を?)?(?P<val>\d+)回(?:まで)?(?:無効)?\)"), "プラス効果", "無敵"),
-    (re.compile(r"(?:(?P<prob>\d+)%(?:の確率)?で)?(?:(?P<dur>[\d.]+)秒間(?:行動毎(?P<pact>\d+)ダメージ)?の(?P<status>" + STATUS + r")|(?P<status2>" + STATUS + r")(?=\(|$|を?付与))(?:を?付与)?"
+    (re.compile(r"(?:(?P<dur0>[\d.]+)秒間の?)?(?:(?P<sc>BS・HA|BS|HA|会心時|カウンターの反撃時|有利属性へ|不利属性へ)の)?(?P<stat>(?:" + STAT + r")(?:[と・](?:" + STAT + r"))*)(?:を|が)?(?:(?P<dur>[\d.]+)秒間、?)?" + PER + r"(?P<val>[\d.]+)%分?(?P<each>ずつ)?(?P<dir>上昇|減少|低下)"), "ステータス", None),
+    (re.compile(r"(?P<ct>BSCT[・と]HACT|HACT[・と]BSCT|BSCT|HAのCT|HACT)(?:を|が)?(?:(?P<dur>[\d.]+)秒間)?" + PER + r"(?P<val>[\d.]+)%(?P<dir>後退|進行|加速|減速|特殊進行)"), "CT", None),
+    (re.compile(r"(?:(?P<dur>[\d.]+)秒間の?)?無敵\((?:受ける(?:攻撃|ダメージ)を|攻撃を?)?(?P<val>\d+)回(?:まで)?(?:無効)?\)"), "プラス効果", "無敵"),
+    (re.compile(r"(?:(?P<prob>\d+)%(?:の確率)?で)?(?:(?P<dur>[\d.]+)秒間?(?:行動毎(?P<pact>\d+)ダメージ)?の?(?P<status>" + STATUS + r")|(?P<status2>" + STATUS + r")(?=\(|$|を?付与))(?:を?付与)?"
                 r"(?:\((?P<detail>[^)]*)\))?"), "状態異常", None),
     (re.compile(r"(?:(?P<who>自身)の)?HA(?P<no>\d)を発動"), "行動", None),
     (re.compile(r"倒した敵人数分奥義pt(?P<val>\d+)獲得"), "戦闘外", "奥義pt獲得"),
@@ -209,7 +233,7 @@ def parse_effect(text: str) -> dict | None:
             continue
         g = {k: v for k, v in m.groupdict().items() if v}
         if "per" in g:  # 「自身の男性の敵人数」→「男性の敵人数」
-            g["per"] = re.sub(r"^(?:自身|全味方|味方全体|味方)の", "", g["per"])
+            g["per"] = re.sub(r"^.*(?:味方|敵)へ|^(?:自身|全味方|味方全体|味方)?の", "", g["per"])
         dur = num(g.get("dur", "") or g.get("dur0", ""))
         if cat == "攻撃" and name in ("前置き修飾の攻撃", "人数比例の攻撃"):
             g["base"] = "攻撃力"
@@ -218,10 +242,12 @@ def parse_effect(text: str) -> dict | None:
             mdet = "".join(f"（{x}）" for x in re.findall(r"\(([^)]*)\)", mods))  # 不死無視(残HP40%以下の敵の不死を無効)
             mods = re.sub(r"[＆&・での]|連打|\([^)]*\)", "", mods)
             mdet += f"（{g['adet']}）" if "adet" in g else ""
+            pmods = re.sub(r"^防御(?=[\d無])", "防御力", g.get("pmods", ""))  # 「防御力50%無視で攻撃力500%攻撃」の前置き
             mods = mods.replace("防御無視", "防御力無視")
             mlist = re.findall(r"強壮貫通|貫通|回避不可|防御力無視|再起無視|カウンター無視|反射無視|かばう無視|不死無視|会心", mods)
+            mlist = [x for x in [pmods] if x and x not in mlist] + mlist
             base = "" if g["base"] == "攻撃力" else g["base"]
-            name = "・".join(mlist + ([base + g["kind"]] if base else [])) + ("" if base else g["kind"])  # 回避不可・防御力攻撃
+            name = "・".join(mlist + ([base + g.get("kind", "攻撃")] if base else [])) + ("" if base else g.get("kind", "攻撃"))  # 回避不可・防御力攻撃
             hits = g.get("hits") or g.get("rhits") or g.get("hits2") or g.get("hits3") or g.get("hits4")
             pre = ""
             hm = re.search(r"（残HP([\d.]+)%(以下|未満)の敵の不死を無効）", mdet)
@@ -266,12 +292,12 @@ def parse_effect(text: str) -> dict | None:
             name, amount = g["stat"] + g["dir"], f"{num(g['val'])}%×{g['who']}の味方人数"
             return {"category": cat, "effect": name, "amount": amount, "duration_s": "", "prob": "", "span": m.span(), "self": True}
         elif "stat" in g:
-            name = g["stat"].replace("と", "・") + g["dir"].replace("低下", "減少")
+            name = (g["sc"] + "の" if "sc" in g else "") + g["stat"].replace("と", "・") + g["dir"].replace("低下", "減少")
             amount = f"{num(g['val'])}%" + ("ずつ" if "each" in g else "") + (f"×{g['per']}" if "per" in g else "")
         elif "ct" in g:
             unit = "s" if cat == "CT" and re.search(r"秒(減少|短縮|増加)", m.group()) else "%"
             d = {"減少": "短縮", "増加": "延長"}.get(g["dir"], g["dir"]) if unit == "s" else g["dir"]  # 秒で減らすのは短縮
-            name = ("BSCT" if g["ct"] == "BSCT" else "HACT") + d
+            name = ("BSCT・HACT" if re.search("[・と]", g["ct"]) else "BSCT" if g["ct"] == "BSCT" else "HACT") + d
             amount = f"{num(g['val'])}{unit}" + (f"×{g['per']}" if "per" in g else "")
         elif name == "カウンター":  # 表示: カウンター 50%（7s）反撃200%（発動確率・持続・反撃の威力）
             amount = f"{g['cp']}%"
@@ -318,7 +344,7 @@ def parse_effect(text: str) -> dict | None:
         elif "inflict" in g:
             name, amount = f"{g['inflict']}付与確率上昇", f"{num(g['val'])}%"
         elif "ow" in g:
-            name, amount = f"{g['ow']}威力{g['dir']}", f"{num(g['val'])}%"
+            name, amount = f"{g['ow'].replace('と', '・')}威力{g['dir']}", f"{num(g['val'])}%"
         elif cat == "攻撃性能" and "dir" in g:
             name, amount = f"総回復量固定ダメージ{g['dir']}", f"{num(g['val'])}%" + (f"×{g['per']}" if "per" in g else "")
         elif cat == "HA" and "dir" in g:
@@ -343,8 +369,8 @@ def parse_effect(text: str) -> dict | None:
             return {"category": "ゲージ" if "ゲージ" in x else cat, "effect": f"{x}" + (f"（{src}）" if src else "") + "の低減",
                     "amount": num(g["val"]) + g.get("pct", ""), "duration_s": "", "prob": "", "span": m.span(), "side": "敵"}
         elif name and name.startswith("固定ダメージ"):
-            amount = f"{num(g['val'])}%" if "総回復量" in name else g["val"]
-            name = ("貫通" if g.get("pen") else "") + name
+            amount = g["val"] + (f"×{g['per']}" if "per" in g else "") + ("（無属性）" if "mu" in g or "mu0" in g else "")
+            name = ("回避不可・" if "unavoid" in g else "") + ("貫通" if g.get("pen") else "") + name
         elif "kind2" in g:
             name, amount = f"被{g['kind2'].replace('と', '・')}確率減少", f"{num(g['val'])}%" + (f"×{g['per']}" if "per" in g else "")
         elif name == "不死":
@@ -366,14 +392,16 @@ def parse_effect(text: str) -> dict | None:
             keep = re.sub(r"^.*[にへの]", "", g["keep"])  # 「補助タイプの味方へカウンター」→「カウンター」
             name, amount = "プラス効果解除無効（" + "・".join(re.split(r"と|・", keep)) + "）", ""
         elif "rm" in g:
-            name, amount = f"{g['rm']}解除", ""
+            name, amount = "・".join(dict.fromkeys(re.split(r"[・と]", g["rm"].replace("解除", "")))) + "解除", ""
         elif name == "連撃数加算":
             name = "通常攻撃の連撃数加算" if "na" in g else name
             amount = f"+{g['val']}"
         elif name == "ボス襲撃獲得Pt上昇":
             amount = f"{num(g['val'])}%"
         elif "nullify" in g:
-            name, amount = f"{g['nullify']}無効", ""
+            name, amount = g["nullify"].replace("と", "・") + "無効", ""
+        elif name == "無敵→無敵(治癒)":
+            amount = f"被攻撃時HP{num(g.get('val') or g.get('v3', ''))}%回復"
         elif "no" in g:
             name, amount = f"HA{g['no']}を発動", ""
         elif name == "奥義pt獲得":
@@ -409,6 +437,11 @@ def normalize_cond(c: str) -> str:
     return c
 
 
+# 対象と効果の間・効果の後ろに残っても意味を持たない文字（助詞など）
+MID_IGNORE_RE = re.compile(r"^(?:の|に|へ|を|が|は|で|、|・|さらに|更に|遅効性の?|自身|効果|対して|敵から|無属性で)+|(?:の|に|へ|を|が|は|で|、)+$")
+TAIL_IGNORE_RE = re.compile(r"^(?:を|の|に|で|と|、|。|\)|付与|する|される|発動|可能|状態)+$|^[、。]+|[、。]+$")
+
+
 # ---------------------------------------------------------------- 1項目
 def normalize_or(item: dict) -> dict:
     """二択: 70%で｢A｣または30%で｢B｣ → (70%)敵2体：攻撃 400%＋出血（10s）HP10% or (30%)…"""
@@ -440,6 +473,10 @@ def normalize_item(item: dict, record: bool = True) -> dict:
         mode_raw = mt.group()
         mode = (mt.group(1) or "") + (mt.group(2) or "").replace("部隊", "") + "時"
         text = text[:mt.start()]
+    for rx, md in MODE_TAIL_SUBS:
+        mt = rx.search(text)
+        if mt:
+            mode_raw, mode, text = mt.group(), md, text[:mt.start()]
     m = MODE_RE.match(text)
     if m:
         mode_raw = m.group()
@@ -457,17 +494,21 @@ def normalize_item(item: dict, record: bool = True) -> dict:
         text = text[:nm.start()]
     # 「(和服の特性を持つ味方はさらに+5%上昇)」「(敵陣営より連合Ptの割合が少ないとさらに9%上昇)」は追加の効果（extra）
     extra_raw = ""
-    xm = re.search(r"\(([^()]*さらに[^()]*)\)", text)
+    xm = re.search(r"\(([^()]*(?:さらに|更に|は[+＋][\d.]+%)[^()]*|タイマン時は[^()]*継続回復)\)", text)
     if xm:
         extra_raw = xm.group(1)
         text = text[:xm.start()] + text[xm.end():]
+    nm = re.search(r"\(戦闘不能者?除く\)$", text)
+    if nm:
+        note = "／".join(x for x in (note, nm.group()[1:-1]) if x)
+        text = text[:nm.start()]
     rule_note = ""
     if re.search(r"最大[\d.]+%", note):  # 1連合毎の減少値の合計は最大30% → ルール
         rule_note, note = note, ""
     target = item["target"]
     for a, b in SYNONYMS:
         target = re.sub(a, b, target)
-    target = MODE_RE.sub("", target)
+    target = re.sub(r"^(?:バトル開始時に?|連撃数\d+ごとに|[\d.]+秒間)", "", MODE_RE.sub("", target))
     eff = parse_effect(text)
     # 効果の直前にある対象を使う（「味方が再起するたび味方の…」の前の「味方」は条件側）
     i = -1
@@ -480,6 +521,34 @@ def normalize_item(item: dict, record: bool = True) -> dict:
         head = text[:eff["span"][0]]
         cond = re.sub(r"(自身|全味方|味方全体|敵.{0,4})(?:に|へ|の|は|が)*$", "", head)
     cond_raw = cond
+    # 対象と効果の間に残った文字。確率と持続は効果に入れ、残りは leftover で見えるようにする
+    mid = text[i + len(target):eff["span"][0]] if eff and i >= 0 else ""
+    dm = re.search(r"([\d.]+)秒間$", cond)
+    if eff and dm and not eff["duration_s"]:  # 「60%の確率で4秒間自身の防御力を〜」
+        eff["duration_s"], cond = num(dm.group(1)), re.sub(r"(?:自身)?[のにへ]$", "", cond[:dm.start()])
+    if mid and not eff["prob"]:
+        m2 = re.search(r"(?:([^\d×へに]{1,16}?人数)×)?([\d.]+)%(?:の確率)?で", mid)
+        if m2:
+            eff["prob"] = num(m2.group(2)) + (f"%×{m2.group(1)}" if m2.group(1) else "")
+            mid = mid[:m2.start()] + mid[m2.end():]
+    m2 = re.search(r"([^\d×へに]{1,20}?(?:人数|者数))×$", mid)  # 不死状態の味方人数×強壮 / 味方技属性人数×16%で封印
+    if m2:
+        if eff["prob"]:
+            eff["prob"] += ("" if "%" in eff["prob"] else "%") + "×" + m2.group(1)
+        else:
+            eff["amount"] += "×" + m2.group(1).lstrip("の")
+        mid = mid[:m2.start()]
+    m2 = re.search(r"(?:ランダムに)?(\d+)回", mid)  # 敵ランダムに4回防御力無視の攻撃力350%攻撃
+    if m2 and eff["category"] == "攻撃" and "回" not in eff["amount"]:
+        eff["amount"] += f"×{m2.group(1)}回"
+        mid = mid[:m2.start()] + mid[m2.end():]
+    m2 = re.search(r"^[のにへがを]?(BS・HAで.+?際|迎撃部隊編成時|バトル開始時)に?$", mid)  # 対象の後ろに書かれた条件
+    if m2 and not cond:
+        cond, mid = m2.group(1), ""
+    if mid and not eff["duration_s"]:
+        m2 = re.search(r"([\d.]+)秒間?の?、?$", mid)
+        if m2:
+            eff["duration_s"], mid = num(m2.group(1)), mid[:m2.start()]
     pm = re.search(r"(?:([^\d×]{1,16}?人数)×)?([\d.]+)%の確率で?", cond)
     cond_prob = ""
     if pm and eff and not eff["prob"]:
@@ -540,8 +609,14 @@ def normalize_item(item: dict, record: bool = True) -> dict:
         tp = {**tp, "side": "自身"}
     if eff and "×" in eff["amount"] and tp.get("text") and tp["text"] in eff["amount"] and text.find(tp["text"]) >= eff["span"][0]:  # 攻撃タイプの敵の人数×10% → 本人に掛かる
         tp = {"side": "自身", "filter": "", "count": "", "select": "", "text": ""}
-    if eff and (eff["category"] == "戦闘外" or eff["effect"] == "連撃数加算"):
+    if eff and eff["category"] == "戦闘外":
         tp = {"side": "", "filter": "", "count": "", "select": "", "text": ""}
+    if eff and eff["effect"] == "連撃数加算":  # 戦闘中に部隊で溜まる（戦闘上の効果）。「通常攻撃の連撃数加算」はキャラ本人の性能なので対象のまま
+        tp = {"side": "編成", "filter": "", "count": "", "select": "", "text": ""}
+    if cond and cond == tp.get("filter"):
+        cond = ""  # 絞り込みの語が条件にも残ったもの
+    if eff and eff["category"] != "戦闘外" and not tp["side"]:  # 対象が読めないもの。（戦闘外）とは表示しない
+        tp = {**tp, "side": "味方" if target.endswith("味方") else "自身"}
     if eff and eff.get("side"):  # 敵の BS・HA の効果を下げる系: 絞り込みは効果名へ、対象は陣営全体
         src_filter = f"[{tp['filter']}]" if tp["side"] == "敵" and tp["filter"] else ""
         eff["effect"] = eff["effect"].replace("{filter}", src_filter)
@@ -549,7 +624,7 @@ def normalize_item(item: dict, record: bool = True) -> dict:
     if eff and eff["category"] == "ゲージ":
         # ヒートゲージは陣営共通。「敵の BS・HA による減少を軽減」は味方のゲージを守る効果
         side = eff.get("side") or ("味方" if tp["side"] != "敵" else "敵")
-        tp = {**tp, "side": side, "count": "全体", "filter": "", "select": ""}
+        tp = {"side": "編成" if side == "味方" else "敵編成", "filter": "", "count": "", "select": "", "text": ""}
     # 表示の CT 名: HACT はヒートアクションそのものと紛れるので「HAのCT」、そろえて「BSのCT」（内部の照合は BSCT のまま）
     cond, tp = ct_name(cond), {**tp, "select": ct_name(tp.get("select", ""))}
     if eff:
@@ -560,10 +635,20 @@ def normalize_item(item: dict, record: bool = True) -> dict:
             eff["effect"], cond = "ボス襲撃の獲得Pt上昇", cond.replace("ボス襲撃時", "")
         elif cond == "攻撃時":
             eff["effect"], cond = "戦闘の獲得Pt上昇", ""
+    leftover = []
+    if eff:  # どこにも使わなかった原文。捨てずに leftover と表示の末尾（＋原文「…」）に残す
+        used_mid = pm2 or eff.get("tgt") or eff.get("side") or tp["side"] == "自身" and not item["target"]
+        rest_mid = "" if used_mid else MID_IGNORE_RE.sub("", mid)
+        rest_tail = TAIL_IGNORE_RE.sub("", text[eff["span"][1]:])
+        leftover = [x for x in (rest_mid, rest_tail) if x]
     extras = []
     if eff and extra_raw:
-        xa = re.match(r"^(?P<f>.+?)(?:の特性を持つ|の)?(?P<side>味方|敵)はさらに[+＋]?(?P<val>[\d.]+)%(?:上昇|増幅|減速|加速|減少|短縮)$", extra_raw)
-        xb = re.match(r"^(?:敵陣営|相手)より連合Ptの割合が(?:少ない|低い)と(?:さらに)?(?P<val>[\d.]+)%上昇$", extra_raw)
+        xa = re.match(r"^(?P<f>.+?)(?:の特性を持つ|の)?(?P<side>味方|敵)は(?:さらに|更に)?[+＋]?(?P<val>[\d.]+)%(?:上昇|増幅|減速|加速|減少|短縮|増加)$", extra_raw)
+        xb = re.match(r"^(?P<md>ドンパチで)?(?:敵陣営|相手)よりも?連合Ptの割合が(?:少ない|低い)(?:と|場合は)(?:さらに|更に)?(?P<val>[\d.]+)%上昇$", extra_raw)
+        # (ドンパチ・救援イベント時は更に9%上昇) (究極闘技時は更に35%上昇) (タイマン時は更に25000の追加固定ダメージ)
+        xd = re.match(r"^(?P<mode>ドンパチ・救援イベント|ドンパチ・タイマン|ドンパチ|タイマン|究極闘技)時は(?:さらに|更に)(?P<val>[\d.]+)(?:(?P<pct>%)(?:上昇|加速)|の追加固定ダメージ)$", extra_raw)
+        # (タイマン時は4.0秒間0.5秒毎に60%継続回復) は元の量の代わり
+        xe = re.match(r"^タイマン時は(?P<dur>[\d.]+)秒間(?P<iv>[\d.]+)秒毎に(?P<val>[\d.]+)%継続回復$", extra_raw)
         # (ドンパチ・タイマン時に東城会の特性を持つ味方3人以上で回数を+2増加、4人以上でさらに回数を+2増加)
         #   → 4回が 3人以上で6回、4人以上で8回（段階ごとに1つ）
         xc = re.match(r"^(?:(?P<mode>ドンパチ・タイマン|ドンパチ|タイマン)時に)?(?P<f>.+?)の特性を持つ味方(?P<n1>\d+)人以上で回数を\+(?P<a1>\d+)増加、"
@@ -572,7 +657,15 @@ def normalize_item(item: dict, record: bool = True) -> dict:
         if xa:
             extras = [{"filter": xa["f"], "mode": "", "cond": "", "amount": f"{num(xa['val'])}%", "label": f"{xa['f']}：さらに +{num(xa['val'])}%"}]
         elif xb:
-            extras = [{"filter": "", "mode": "", "cond": "劣勢時(割合)", "amount": f"{num(xb['val'])}%", "label": f"〔劣勢時(割合)〕さらに +{num(xb['val'])}%"}]
+            md = "ドンパチ時" if xb["md"] else ""
+            extras = [{"filter": "", "mode": md, "cond": "劣勢時(割合)", "amount": f"{num(xb['val'])}%",
+                       "label": f"{'〔' + md + '〕' if md else ''}〔劣勢時(割合)〕さらに +{num(xb['val'])}%"}]
+        elif xd:
+            amt = num(xd["val"]) + (xd["pct"] or "")
+            extras = [{"filter": "", "mode": f"{xd['mode']}時", "cond": "", "amount": amt, "label": f"〔{xd['mode']}時〕さらに +{amt}"}]
+        elif xe:
+            amt = f"{num(xe['val'])}%/{num(xe['iv'])}s"
+            extras = [{"filter": "", "mode": "タイマン時", "cond": "", "amount": amt, "replace": True, "label": f"〔タイマン時〕（{num(xe['dur'])}s）{amt}"}]
         elif xc and hm:
             md = f"{xc['mode']}時" if xc["mode"] else ""
             hits = int(hm.group(1))
@@ -582,8 +675,10 @@ def normalize_item(item: dict, record: bool = True) -> dict:
                 extras.append({"filter": "", "mode": md, "cond": c, "amount": amt, "replace": True,
                                "label": f"{'〔' + md + '〕' if md else ''}〔{c}〕×{hits + add}回"})
         else:
-            note = "／".join(x for x in (note, extra_raw) if x)  # 形が読めないものは注記に残す
+            leftover.append(extra_raw)  # 形が読めないものは表示に残す
     out = {"mode": mode, "cond": cond, "target": tp, "unresolved": eff is None, "note": note, "rule_note": rule_note}
+    if leftover:
+        out["leftover"] = "／".join(leftover)
     if extras:
         out["extras"] = extras
     if eff and tp["side"] == "敵" and not tp["count"] and re.search(r"ランダムに\d+回", text):
@@ -610,6 +705,8 @@ def normalize_item(item: dict, record: bool = True) -> dict:
     out["label"] = f"{label_cond}{target_label(tp)}：{body}"
     for x in extras:  # ／ 和服：さらに +5% 　／〔劣勢時(割合)〕さらに +9% 　／〔ドンパチ・タイマン時〕〔東城会の味方3人以上〕×6回
         out["label"] += f" ／{x['label']}"
+    if leftover:
+        out["label"] += f" ＋原文「{out['leftover']}」"
     if eff and eff["effect"] == "効果無し":
         out["label"] = "効果無し"
     if record and eff:
@@ -668,8 +765,12 @@ def to_json(item: dict) -> dict:
     out["cond"] = [c for c in (n["cond"], n.get("cond2", "")) if c]
     out["cond_prob"] = n.get("cond_prob", "")
     out["target"] = {k: n["target"].get(k, "" if k != "exclude_self" else False) for k in TARGET_KEYS}
+    if n["target"].get("also_self"):
+        out["target"]["also_self"] = True  # 「自身と残HPの低い味方1体」
     out.update({k: n.get(k, "") for k in EFFECT_KEYS})
     out["note"], out["rule_note"] = n["note"], n["rule_note"]
+    if n.get("leftover"):
+        out["leftover"] = n["leftover"]  # 読み切れなかった原文の一部（label の末尾にも出す）
     if n.get("extras"):
         # replace=True は元の量の代わり（回数が増えた版）、無いものは元の量に足す分
         out["extras"] = [{k: x.get(k, "") for k in ("filter", "mode", "cond", "amount")} | {"replace": bool(x.get("replace"))} for x in n["extras"]]

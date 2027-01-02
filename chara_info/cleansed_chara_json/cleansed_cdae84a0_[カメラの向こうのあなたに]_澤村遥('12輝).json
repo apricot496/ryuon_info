@@ -290,7 +290,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ時にHPを4.0秒間0.5秒毎に回復タイプの味方に80%継続回復(タイマン時は4.0秒間0.5秒毎に60%継続回復)",
      "normalized": {
-      "label": "〔ドンパチ時〕回復タイプ：継続回復（4s）80%/0.5s",
+      "label": "〔ドンパチ時〕回復タイプ：継続回復（4s）80%/0.5s ／〔タイマン時〕（4s）60%/0.5s",
       "unresolved": false,
       "mode": "ドンパチ時",
       "cond": [],
@@ -308,7 +308,16 @@
       "duration_s": "4",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "タイマン時",
+        "cond": "",
+        "amount": "60%/0.5s",
+        "replace": true
+       }
+      ]
      }
     }
    ]
@@ -539,7 +548,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "回復タイプの味方へ回復タイプの味方人数×2%防御力を上昇",
      "normalized": {
-      "label": "〔回〕回復タイプ：防御力上昇 2%×復タイプの味方へ回復タイプの味方人数",
+      "label": "〔回〕回復タイプ：防御力上昇 2%×回復タイプの味方人数",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -555,7 +564,7 @@
       },
       "category": "ステータス",
       "effect": "防御力上昇",
-      "amount": "2%×復タイプの味方へ回復タイプの味方人数",
+      "amount": "2%×回復タイプの味方人数",
       "duration_s": "",
       "prob": "",
       "note": "",

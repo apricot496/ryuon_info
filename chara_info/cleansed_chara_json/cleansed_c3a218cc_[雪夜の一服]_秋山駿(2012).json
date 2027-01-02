@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "全味方の無敵はプラス効果解除の効果を受けない(ドンパチ・タイマン時)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕全体：プラス効果解除",
+      "label": "〔ドンパチ・タイマン時〕全体：プラス効果解除無効（無敵）",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -55,8 +55,8 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "プラス効果解除",
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（無敵）",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -281,7 +281,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方全体が発動した味方へ適用するバトルスキル・ヒートアクションの無敵の効果を1回増加(ドンパチ・タイマン時)",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕全体：無敵枚数増加（BS・HA） 1回",
+      "label": "〔ドンパチ・タイマン時〕全体：無敵枚数増加（BS・HA） 1回 ＋原文「発動した味方へ適用する」",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -299,7 +299,8 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "leftover": "発動した味方へ適用する"
      }
     }
    ]

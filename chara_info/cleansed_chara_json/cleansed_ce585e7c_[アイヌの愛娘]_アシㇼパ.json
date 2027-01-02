@@ -89,7 +89,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方全体の攻撃力・会心率を7.0秒間25%上昇(異界と先人の特性を持つ味方は＋10%増加)",
      "normalized": {
-      "label": "全体：攻撃力・会心率上昇（7s）25%",
+      "label": "全体：攻撃力・会心率上昇（7s）25% ／異界と先人：さらに +10%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -107,7 +107,16 @@
       "duration_s": "7",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "異界と先人",
+        "mode": "",
+        "cond": "",
+        "amount": "10%",
+        "replace": false
+       }
+      ]
      }
     }
    ]
@@ -167,15 +176,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵3体へヒートゲージを300増加",
      "normalized": {
-      "label": "敵全体：ヒートゲージ上昇 300",
+      "label": "敵編成：ヒートゲージ上昇 300",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

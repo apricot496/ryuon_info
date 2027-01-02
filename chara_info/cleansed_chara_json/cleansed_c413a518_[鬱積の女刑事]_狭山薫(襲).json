@@ -74,7 +74,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に補助タイプの味方の不死はプラス効果解除の効果を受けない",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕補助タイプ：プラス効果解除",
+      "label": "〔ドンパチ・タイマン時〕補助タイプ：プラス効果解除無効（不死）",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
@@ -86,8 +86,8 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "プラス効果解除",
+      "category": "プラス効果",
+      "effect": "プラス効果解除無効（不死）",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -229,15 +229,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを200減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 200",
+      "label": "敵編成：ヒートゲージ減少 200",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

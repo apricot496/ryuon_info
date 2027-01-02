@@ -43,9 +43,9 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "男性の敵の攻撃力を15%減少(ドンパチ・救援時)",
      "normalized": {
-      "label": "敵[男性]：攻撃力減少 15%",
+      "label": "〔ドンパチ・救援イベント時〕敵[男性]：攻撃力減少 15%",
       "unresolved": false,
-      "mode": "",
+      "mode": "ドンパチ・救援イベント時",
       "cond": [],
       "cond_prob": "",
       "target": {
@@ -166,7 +166,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "男性の敵へ男性の敵人数×14%で6秒間の麻痺",
      "normalized": {
-      "label": "〔男性の敵へ〕敵[男性]：麻痺（6s） (14%)",
+      "label": "〔男性の敵へ〕敵[男性]：麻痺（6s） (14%) ＋原文「人数×」",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -186,7 +186,8 @@
       "duration_s": "6",
       "prob": "14",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "leftover": "人数×"
      },
      "tap_values": [
       {

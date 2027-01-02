@@ -320,16 +320,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "打撲中の敵優先で敵3体へ攻撃力308%攻撃",
      "normalized": {
-      "label": "敵[打撲中]：攻撃 308%",
+      "label": "敵3体(打撲中優先)：攻撃 308%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
        "side": "敵",
-       "filter": "打撲中",
-       "count": "",
-       "select": "",
+       "filter": "",
+       "count": "3体",
+       "select": "打撲中優先",
        "exclude_self": false
       },
       "category": "攻撃",

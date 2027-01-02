@@ -631,11 +631,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成のBS・HACTで味方の特殊効果解除時に自身を除く味方2体のバトルスキルCTを30%進行",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔BS・HAで味方〕味方2体(自身除く)：特殊効果解除",
+      "label": "〔ドンパチ迎撃時〕〔BS・HAで味方の特殊効果解除時〕味方2体(自身除く)：BSのCT進行 30%",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
-       "BS・HAで味方"
+       "BS・HAで味方の特殊効果解除時"
       ],
       "cond_prob": "",
       "target": {
@@ -645,9 +645,9 @@
        "select": "",
        "exclude_self": true
       },
-      "category": "解除",
-      "effect": "特殊効果解除",
-      "amount": "",
+      "category": "CT",
+      "effect": "BSのCT進行",
+      "amount": "30%",
       "duration_s": "",
       "prob": "",
       "note": "",
@@ -820,15 +820,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートゲージを300減少",
      "normalized": {
-      "label": "敵全体：ヒートゲージ減少 300",
+      "label": "敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

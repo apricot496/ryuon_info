@@ -136,15 +136,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ヒートゲージを500減少",
      "normalized": {
-      "label": "全体：ヒートゲージ減少 500",
+      "label": "編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -275,15 +275,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ヒートゲージを500減少",
      "normalized": {
-      "label": "全体：ヒートゲージ減少 500",
+      "label": "編成：ヒートゲージ減少 500",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -769,7 +769,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃タイプの敵のバトルスキルとヒートアクションの威力を60%低減",
      "normalized": {
-      "label": "敵[攻撃タイプ]：HA威力低減 60%",
+      "label": "敵[攻撃タイプ]：BS・HA威力低減 60%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -782,7 +782,7 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "HA威力低減",
+      "effect": "BS・HA威力低減",
       "amount": "60%",
       "duration_s": "",
       "prob": "",
@@ -923,7 +923,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成で敵のバトルスキルCT進行時に味方のヒートゲージを500増加",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔敵のBSのCT進行時〕全体：ヒートゲージ上昇 500",
+      "label": "〔ドンパチ迎撃時〕〔敵のBSのCT進行時〕編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
@@ -931,9 +931,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -1081,7 +1081,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成で敵がヒートアクション発動時25%の確率で味方のヒートゲージを500増加",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔敵がHA発動時(25%)〕全体：ヒートゲージ上昇 500",
+      "label": "〔ドンパチ迎撃時〕〔敵がHA発動時(25%)〕編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
@@ -1089,9 +1089,9 @@
       ],
       "cond_prob": "25",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

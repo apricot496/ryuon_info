@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージ200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -51,9 +51,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -285,7 +285,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体のかばう・挑発解除",
      "normalized": {
-      "label": "敵全体：挑発解除",
+      "label": "敵全体：かばう・挑発解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -298,7 +298,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "挑発解除",
+      "effect": "かばう・挑発解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -448,23 +448,23 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "BS・HACTで味方の特殊効果解除時にヒートゲージ100増加",
      "normalized": {
-      "label": "〔BS・HAで味方〕自身：特殊効果解除",
+      "label": "〔BS・HAで味方の特殊効果解除時〕編成：ヒートゲージ上昇 100",
       "unresolved": false,
       "mode": "",
       "cond": [
-       "BS・HAで味方"
+       "BS・HAで味方の特殊効果解除時"
       ],
       "cond_prob": "",
       "target": {
-       "side": "自身",
+       "side": "編成",
        "filter": "",
        "count": "",
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "特殊効果解除",
-      "amount": "",
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "100",
       "duration_s": "",
       "prob": "",
       "note": "",

@@ -1042,7 +1042,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマンで自身がカウンター発動時に敵のヒートゲージを200減少",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕〔自身カウンター発動時〕敵全体：ヒートゲージ減少 200",
+      "label": "〔ドンパチ・タイマン時〕〔自身カウンター発動時〕敵編成：ヒートゲージ減少 200",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [
@@ -1050,9 +1050,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -1121,7 +1121,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成で敵がヒートアクション発動時35%の確率で味方のヒートゲージを500増加",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔敵がHA発動時(35%)〕全体：ヒートゲージ上昇 500",
+      "label": "〔ドンパチ迎撃時〕〔敵がHA発動時(35%)〕編成：ヒートゲージ上昇 500",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
@@ -1129,9 +1129,9 @@
       ],
       "cond_prob": "35",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

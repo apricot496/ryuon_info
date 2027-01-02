@@ -138,7 +138,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に敵のヒートゲージ200減少",
      "normalized": {
-      "label": "〔バトル開始時〕敵全体：ヒートゲージ減少 200",
+      "label": "〔バトル開始時〕敵編成：ヒートゲージ減少 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -146,9 +146,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -281,7 +281,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチのバトル開始時に敵のヒートゲージ200減少",
      "normalized": {
-      "label": "〔ドンパチ時〕〔バトル開始時〕敵全体：ヒートゲージ減少 200",
+      "label": "〔ドンパチ時〕〔バトル開始時〕敵編成：ヒートゲージ減少 200",
       "unresolved": false,
       "mode": "ドンパチ時",
       "cond": [
@@ -289,9 +289,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -391,15 +391,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時に敵のヒートゲージを300減少",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕敵全体：ヒートゲージ減少 300",
+      "label": "〔ドンパチ・タイマン時〕敵編成：ヒートゲージ減少 300",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "敵",
+       "side": "敵編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -809,11 +809,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの迎撃部隊編成時BS・HACTで味方の特殊効果解除時に攻撃タイプの敵の攻撃力を6.0秒間40%減少",
      "normalized": {
-      "label": "〔ドンパチ迎撃時〕〔BS・HAで味方〕敵[攻撃タイプ]：特殊効果解除",
+      "label": "〔ドンパチ迎撃時〕〔BS・HAで味方の特殊効果解除時〕敵[攻撃タイプ]：攻撃力減少（6s）40%",
       "unresolved": false,
       "mode": "ドンパチ迎撃時",
       "cond": [
-       "BS・HAで味方"
+       "BS・HAで味方の特殊効果解除時"
       ],
       "cond_prob": "",
       "target": {
@@ -823,10 +823,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "特殊効果解除",
-      "amount": "",
-      "duration_s": "",
+      "category": "ステータス",
+      "effect": "攻撃力減少",
+      "amount": "40%",
+      "duration_s": "6",
       "prob": "",
       "note": "",
       "rule_note": ""

@@ -205,16 +205,16 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "状態異常の味方優先で3体の状態異常回復",
      "normalized": {
-      "label": "状態異常：状態異常回復",
+      "label": "3体(状態異常優先)：状態異常回復",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
        "side": "味方",
-       "filter": "状態異常",
-       "count": "",
-       "select": "",
+       "filter": "",
+       "count": "3体",
+       "select": "状態異常優先",
        "exclude_self": false
       },
       "category": "回復",
@@ -295,12 +295,12 @@
      "group_no": "1",
      "depends_on": "",
      "item_text": "自身の戦闘不能直後に敵全体の攻撃力を30%減少",
-     "target": "自身",
+     "target": "敵全体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
      "item_text_filled": "自身の戦闘不能直後に敵全体の攻撃力を30%減少",
      "normalized": {
-      "label": "〔自身の戦闘不能直後〕自身：攻撃力減少 30%",
+      "label": "〔自身の戦闘不能直後〕敵全体：攻撃力減少 30%",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -308,9 +308,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "自身",
+       "side": "敵",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },

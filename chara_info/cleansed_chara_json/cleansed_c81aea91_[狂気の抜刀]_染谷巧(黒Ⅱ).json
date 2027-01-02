@@ -410,7 +410,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ時に味方全体の再起・プラス効果解除",
      "normalized": {
-      "label": "〔ドンパチ時〕全体：プラス効果解除",
+      "label": "〔ドンパチ時〕全体：再起・プラス効果解除",
       "unresolved": false,
       "mode": "ドンパチ時",
       "cond": [],
@@ -423,7 +423,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "プラス効果解除",
+      "effect": "再起・プラス効果解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -481,13 +481,13 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "襲撃部隊時、連撃数を15加算",
      "normalized": {
-      "label": "〔襲撃時〕（戦闘外）：連撃数加算 +15",
+      "label": "〔襲撃時〕編成：連撃数加算 +15",
       "unresolved": false,
       "mode": "襲撃時",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
+       "side": "編成",
        "filter": "",
        "count": "",
        "select": "",
@@ -597,15 +597,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身のBS・HACTのヒートゲージ減少を100低減",
      "normalized": {
-      "label": "全体：被ヒートゲージ減少（敵BS・HA）の軽減 100",
+      "label": "編成：被ヒートゲージ減少（敵BS・HA）の軽減 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -753,15 +753,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージ200増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 200",
+      "label": "編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

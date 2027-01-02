@@ -89,17 +89,18 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身と残HPの低い味方2体のHPを30%回復",
      "normalized": {
-      "label": "自身：HP回復 30%",
+      "label": "自身＋2体(残HP低)：HP回復 30%",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "自身",
+       "side": "味方",
        "filter": "",
-       "count": "",
-       "select": "",
-       "exclude_self": false
+       "count": "2体",
+       "select": "残HP低",
+       "exclude_self": false,
+       "also_self": true
       },
       "category": "回復",
       "effect": "HP回復",
@@ -197,7 +198,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "自身のHPを80%回復(最大HPを12.0秒間、過剰回復分の40%上昇)",
      "normalized": {
-      "label": "自身：HP回復 80%",
+      "label": "自身：HP回復 80% ＋原文「(最大HPを12.0秒間、過剰回復分の40%上昇)」",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -215,7 +216,8 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "leftover": "(最大HPを12.0秒間、過剰回復分の40%上昇)"
      },
      "tap_values": [
       {

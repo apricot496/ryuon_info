@@ -43,7 +43,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のヒートアクションの攻撃力30%減少(ドンパチ時)",
      "normalized": {
-      "label": "〔ドンパチ時〕敵：攻撃力減少 30%",
+      "label": "〔ドンパチ時〕敵：HAの攻撃力減少 30%",
       "unresolved": false,
       "mode": "ドンパチ時",
       "cond": [],
@@ -56,7 +56,7 @@
        "exclude_self": false
       },
       "category": "ステータス",
-      "effect": "攻撃力減少",
+      "effect": "HAの攻撃力減少",
       "amount": "30%",
       "duration_s": "",
       "prob": "",
@@ -120,7 +120,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方全体9秒間不死(32%で致死ダメージを耐久)",
      "normalized": {
-      "label": "全体：不死 32%",
+      "label": "全体：不死（9s）32%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -135,7 +135,7 @@
       "category": "プラス効果",
       "effect": "不死",
       "amount": "32%",
-      "duration_s": "",
+      "duration_s": "9",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -298,7 +298,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵味方全体の攻撃タイプ人数×スキルクールタイム5%加速",
      "normalized": {
-      "label": "敵味方全体：BSのCT加速 5%",
+      "label": "敵味方全体：BSのCT加速 5%×攻撃タイプ人数",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -312,7 +312,7 @@
       },
       "category": "CT",
       "effect": "BSのCT加速",
-      "amount": "5%",
+      "amount": "5%×攻撃タイプ人数",
       "duration_s": "",
       "prob": "",
       "note": "",

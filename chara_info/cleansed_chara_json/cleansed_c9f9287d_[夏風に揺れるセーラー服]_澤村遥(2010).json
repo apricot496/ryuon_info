@@ -129,11 +129,11 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "最も攻撃力の高い敵1体へ6.0秒間の封印と回復不可",
+     "item_text": "最も攻撃力の高い敵1体へ6.0秒間の封印",
      "target": "最も攻撃力の高い敵1体",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "最も攻撃力の高い敵1体へ6.0秒間の封印と回復不可",
+     "item_text_filled": "最も攻撃力の高い敵1体へ6.0秒間の封印",
      "normalized": {
       "label": "敵1体(攻撃力最高)：封印（6s）",
       "unresolved": false,
@@ -163,6 +163,38 @@
        "source": "サイト太字"
       }
      ]
+    },
+    {
+     "item_no": 2,
+     "group_no": "1",
+     "depends_on": "",
+     "item_text": "回復不可",
+     "target": "最も攻撃力の高い敵1体",
+     "target_source": "引継",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "最も攻撃力の高い敵1体へ6.0秒間の回復不可",
+     "normalized": {
+      "label": "敵1体(攻撃力最高)：回復不可（6s）",
+      "unresolved": false,
+      "mode": "",
+      "cond": [],
+      "cond_prob": "",
+      "target": {
+       "side": "敵",
+       "filter": "",
+       "count": "1体",
+       "select": "攻撃力最高",
+       "exclude_self": false
+      },
+      "category": "状態異常",
+      "effect": "回復不可",
+      "amount": "",
+      "duration_s": "6",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     },
+     "tap_values": []
     }
    ]
   },

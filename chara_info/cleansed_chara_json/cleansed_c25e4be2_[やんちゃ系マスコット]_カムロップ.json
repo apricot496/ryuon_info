@@ -631,7 +631,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "速度が7%上昇（ドンパチで敵陣営よりも連合Ptの割合が少ない場合は更に11%上昇）",
      "normalized": {
-      "label": "自身：速度上昇 7%",
+      "label": "自身：速度上昇 7% ／〔ドンパチ時〕〔劣勢時(割合)〕さらに +11%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -649,7 +649,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "ドンパチ時",
+        "cond": "劣勢時(割合)",
+        "amount": "11%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

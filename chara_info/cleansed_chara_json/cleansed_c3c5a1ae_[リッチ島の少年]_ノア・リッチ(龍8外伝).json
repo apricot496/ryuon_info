@@ -37,23 +37,21 @@
      "item_no": 1,
      "group_no": "1",
      "depends_on": "",
-     "item_text": "全味方の速度を100%上昇バトル開始時に味方のヒートゲージを200増加",
-     "target": "味方",
+     "item_text": "全味方の速度を100%上昇",
+     "target": "全味方",
      "target_source": "明記",
      "battle_scope": "戦闘内",
-     "item_text_filled": "全味方の速度を100%上昇バトル開始時に味方のヒートゲージを200増加",
+     "item_text_filled": "全味方の速度を100%上昇",
      "normalized": {
-      "label": "〔全〕味方：速度上昇 100%",
+      "label": "全体：速度上昇 100%",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "全"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "味方",
        "filter": "",
-       "count": "",
+       "count": "全体",
        "select": "",
        "exclude_self": false
       },
@@ -69,6 +67,39 @@
     {
      "item_no": 2,
      "group_no": "2",
+     "depends_on": "",
+     "item_text": "バトル開始時に味方のヒートゲージを200増加",
+     "target": "味方",
+     "target_source": "明記",
+     "battle_scope": "戦闘内",
+     "item_text_filled": "バトル開始時に味方のヒートゲージを200増加",
+     "normalized": {
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
+      "unresolved": false,
+      "mode": "",
+      "cond": [
+       "バトル開始時"
+      ],
+      "cond_prob": "",
+      "target": {
+       "side": "編成",
+       "filter": "",
+       "count": "",
+       "select": "",
+       "exclude_self": false
+      },
+      "category": "ゲージ",
+      "effect": "ヒートゲージ上昇",
+      "amount": "200",
+      "duration_s": "",
+      "prob": "",
+      "note": "",
+      "rule_note": ""
+     }
+    },
+    {
+     "item_no": 3,
+     "group_no": "3",
      "depends_on": "",
      "item_text": "補助タイプの味方の攻撃を回避不可にする",
      "target": "補助タイプの味方",
@@ -370,15 +401,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージを200増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 200",
+      "label": "編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -456,15 +487,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージを300増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 300",
+      "label": "編成：ヒートゲージ上昇 300",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -572,15 +603,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のBS・HACTのヒートゲージ減少を100低減",
      "normalized": {
-      "label": "全体：被ヒートゲージ減少（敵BS・HA）の軽減 100",
+      "label": "編成：被ヒートゲージ減少（敵BS・HA）の軽減 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },

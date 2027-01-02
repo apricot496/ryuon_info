@@ -166,7 +166,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体へ50％で攻撃力を4秒間46%減少",
      "normalized": {
-      "label": "敵全体：攻撃力減少（4s）46%",
+      "label": "敵全体：攻撃力減少（4s）46% (50%)",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -182,7 +182,7 @@
       "effect": "攻撃力減少",
       "amount": "46%",
       "duration_s": "4",
-      "prob": "",
+      "prob": "50",
       "note": "",
       "rule_note": ""
      }
@@ -522,7 +522,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "防御力が7%上昇（ドンパチ・救援イベント時は更に6%上昇）",
      "normalized": {
-      "label": "自身：防御力上昇 7%",
+      "label": "自身：防御力上昇 7% ／〔ドンパチ・救援イベント時〕さらに +6%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -540,7 +540,16 @@
       "duration_s": "",
       "prob": "",
       "note": "",
-      "rule_note": ""
+      "rule_note": "",
+      "extras": [
+       {
+        "filter": "",
+        "mode": "ドンパチ・救援イベント時",
+        "cond": "",
+        "amount": "6%",
+        "replace": false
+       }
+      ]
      }
     }
    ]

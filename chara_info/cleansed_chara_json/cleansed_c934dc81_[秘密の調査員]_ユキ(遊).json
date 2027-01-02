@@ -138,12 +138,10 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "補助タイプの味方へカウンターはプラス効果解除の影響を受けない",
      "normalized": {
-      "label": "〔補助タイプ〕補助タイプ：プラス効果解除無効（カウンター）",
+      "label": "補助タイプ：プラス効果解除無効（カウンター）",
       "unresolved": false,
       "mode": "",
-      "cond": [
-       "補助タイプ"
-      ],
+      "cond": [],
       "cond_prob": "",
       "target": {
        "side": "味方",
@@ -186,7 +184,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体の挑発・カウンター解除",
      "normalized": {
-      "label": "敵全体：カウンター解除",
+      "label": "敵全体：挑発・カウンター解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -199,7 +197,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "カウンター解除",
+      "effect": "挑発・カウンター解除",
       "amount": "",
       "duration_s": "",
       "prob": "",

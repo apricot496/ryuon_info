@@ -89,7 +89,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵3体へ防御力無視で攻撃力280%攻撃",
      "normalized": {
-      "label": "敵3体：攻撃 280%",
+      "label": "敵3体：防御力無視攻撃 280%",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -102,7 +102,7 @@
        "exclude_self": false
       },
       "category": "攻撃",
-      "effect": "攻撃",
+      "effect": "防御力無視攻撃",
       "amount": "280%",
       "duration_s": "",
       "prob": "",
@@ -205,7 +205,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "攻撃力の高い味方2体へ8.0秒間貫通を付与",
      "normalized": {
-      "label": "2体(攻撃力高)：貫通付与",
+      "label": "2体(攻撃力高)：貫通付与（8s）",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -220,7 +220,7 @@
       "category": "攻撃性能",
       "effect": "貫通付与",
       "amount": "",
-      "duration_s": "",
+      "duration_s": "8",
       "prob": "",
       "note": "",
       "rule_note": ""

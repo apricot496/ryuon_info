@@ -457,7 +457,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体の無敵・再起解除",
      "normalized": {
-      "label": "敵全体：再起解除",
+      "label": "敵全体：無敵・再起解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -470,7 +470,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "再起解除",
+      "effect": "無敵・再起解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -1060,7 +1060,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵2体へ3.0秒間の失神(BS/HACTの攻撃を受けるたびにBSCTが4%後退し、ダメージ1回まで有効※被ダメによる覚醒時、ヒートCT30%後退)",
      "normalized": {
-      "label": "敵2体：BSのCT後退 4%",
+      "label": "敵2体：失神（3s）（BS/HAの攻撃を受けるたびにBSCTが4%後退し、ダメージ1回まで有効※被ダメによる覚醒時、ヒートCT30%後退）",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -1072,10 +1072,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "CT",
-      "effect": "BSのCT後退",
-      "amount": "4%",
-      "duration_s": "",
+      "category": "状態異常",
+      "effect": "失神",
+      "amount": "（BS/HAの攻撃を受けるたびにBSCTが4%後退し、ダメージ1回まで有効※被ダメによる覚醒時、ヒートCT30%後退）",
+      "duration_s": "3",
       "prob": "",
       "note": "",
       "rule_note": ""

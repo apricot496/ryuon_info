@@ -378,7 +378,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体の無敵・不死解除",
      "normalized": {
-      "label": "敵全体：不死解除",
+      "label": "敵全体：無敵・不死解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -391,7 +391,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "不死解除",
+      "effect": "無敵・不死解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -495,13 +495,13 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチ・タイマン時にBS・HACTによる無敵の効果を1回増加",
      "normalized": {
-      "label": "〔ドンパチ・タイマン時〕（戦闘外）：無敵枚数増加（BS・HA） 1回",
+      "label": "〔ドンパチ・タイマン時〕自身：無敵枚数増加（BS・HA） 1回",
       "unresolved": false,
       "mode": "ドンパチ・タイマン時",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "",
+       "side": "自身",
        "filter": "",
        "count": "",
        "select": "",

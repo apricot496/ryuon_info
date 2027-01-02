@@ -107,7 +107,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "バトル開始時に味方のヒートゲージを200増加",
      "normalized": {
-      "label": "〔バトル開始時〕全体：ヒートゲージ上昇 200",
+      "label": "〔バトル開始時〕編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [
@@ -115,9 +115,9 @@
       ],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -302,15 +302,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージを300増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 300",
+      "label": "編成：ヒートゲージ上昇 300",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -395,7 +395,7 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵全体の無敵・かばう解除",
      "normalized": {
-      "label": "敵全体：かばう解除",
+      "label": "敵全体：無敵・かばう解除",
       "unresolved": false,
       "mode": "",
       "cond": [],
@@ -408,7 +408,7 @@
        "exclude_self": false
       },
       "category": "解除",
-      "effect": "かばう解除",
+      "effect": "無敵・かばう解除",
       "amount": "",
       "duration_s": "",
       "prob": "",
@@ -550,15 +550,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "敵のBS・HACTのヒートゲージ減少を100低減",
      "normalized": {
-      "label": "全体：被ヒートゲージ減少（敵BS・HA）の軽減 100",
+      "label": "編成：被ヒートゲージ減少（敵BS・HA）の軽減 100",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
@@ -596,11 +596,11 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "ドンパチの襲撃部隊編成時にBS・HACTで味方の特殊効果解除時に自身のバトルスキルCTを5秒間30%加速",
      "normalized": {
-      "label": "〔ドンパチ襲撃時〕〔BS・HAで味方〕自身：特殊効果解除",
+      "label": "〔ドンパチ襲撃時〕〔BS・HAで味方の特殊効果解除時〕自身：BSのCT加速（5s）30%",
       "unresolved": false,
       "mode": "ドンパチ襲撃時",
       "cond": [
-       "BS・HAで味方"
+       "BS・HAで味方の特殊効果解除時"
       ],
       "cond_prob": "",
       "target": {
@@ -610,10 +610,10 @@
        "select": "",
        "exclude_self": false
       },
-      "category": "解除",
-      "effect": "特殊効果解除",
-      "amount": "",
-      "duration_s": "",
+      "category": "CT",
+      "effect": "BSのCT加速",
+      "amount": "30%",
+      "duration_s": "5",
       "prob": "",
       "note": "",
       "rule_note": ""
@@ -629,15 +629,15 @@
      "battle_scope": "戦闘内",
      "item_text_filled": "味方のヒートゲージを200増加",
      "normalized": {
-      "label": "全体：ヒートゲージ上昇 200",
+      "label": "編成：ヒートゲージ上昇 200",
       "unresolved": false,
       "mode": "",
       "cond": [],
       "cond_prob": "",
       "target": {
-       "side": "味方",
+       "side": "編成",
        "filter": "",
-       "count": "全体",
+       "count": "",
        "select": "",
        "exclude_self": false
       },
