@@ -46,3 +46,4 @@ _Keep bullets factual and small; link issues or PRs when useful._
   - ci_check: 取り直し待ち・奥義の要確認を追加
 - 2027-01-01 手入力を含むファイルは `manual_` を付ける: chara_master/manual_chara.csv（読み・性別、旧 master_chara）、chara_master/manual_zukan_no.csv（確定番号＋自動の仮番号、旧 master_zukan_no）、master_ougi/manual_overrides.csv・manual_extra_urls.csv。rules/ は全部手入力
 - 2027-01-01 `chara_info/z_history.py`: git HEAD と比べて history/raw_changes.csv（キャラページの新規/更新/削除、内容ハッシュ前後、きっかけ news/番号・new・manual、old/ のファイル）と history/master_changes.csv（マスタの行追加/削除/値の変更）に追記。Actions の最後（コミット前）に実行
+- 2027-01-02 `a_raw_04_news_all.py`（手動実行、Actions 未登録）: 全ニュースを raw_news/news_{n}_{カテゴリ}_{title}.html に保存。取得済みと記事なし（_missing.csv）は飛ばして再開。glossary.csv を約40行→100行に拡充
